@@ -168,11 +168,32 @@ Two differences from Study 02 that Step 1 has to handle:
 - **Windows paths.** The findings store `lib\response.js`. Run Step 1 on the
   same Windows machine Study 06 ran on.
 
-Questions to settle before Step 1 runs:
+Decisions before Step 1 runs:
 
-1. Round 0 for core-engine: the three `resource/*` rules only, or also
-   `memory/missing-timer-cleanup` and `memory/missing-event-removal`, which
-   cover Study 06's two largest patterns?
+1. ~~Round 0 for core-engine: the three `resource/*` rules only, or also the
+   two `memory/*` rules?~~ Decided 2026-11-09: round 0 runs all five, but
+   only the three `resource/*` rules are calibrated and changed in this story.
+   `memory/missing-timer-cleanup` and `memory/missing-event-removal` are
+   measured only (counts by rule, a labelled sample, no rule changes); changing
+   them belongs to the Memory Leaks story on its own corpus. Whether `.on()`
+   and `pipe` belong to the resource category is a Stage 2 question.
+
+   Coverage by Study 06 method (pattern names, not matched findings): the three
+   `resource/*` rules overlap 1,862 of 33,625 findings (5.5%: connect,
+   getConnection, createConnection, createPool 1,332; createReadStream,
+   createWriteStream 414; openSync 116); the two `memory/*` rules a further
+   8,192 (setTimeout, setInterval 4,835; addEventListener 3,357), 10,054 in all
+   (29.9%). Nothing in core-engine covers the other 23,571: `.on()` and
+   addListener 16,028, `pipe` 6,453, `open` 893, `resource_without_cleanup` 197.
+
+   Known before round 0, from `resource-rules.ts` and `memory-rules.ts` (1.5.1):
+   - `connect` also matches a bare `connect(...)` call, so react-redux's
+     `connect(mapState)(Comp)` is reported as an unclosed connection.
+   - The close check passes on any `.close()`, `.end()`, `.release()` (and
+     so on) anywhere in the function, whatever the receiver: `res.end()` hides
+     an unreleased pool connection.
+   - The two `memory/*` rules test for cleanup by substring over the enclosing
+     function's source, or the whole file for module-level calls.
 2. ~~The 41 zero-finding rows and the non-JavaScript repositories among them~~
    Decided 2026-11-09: do as Blocking I/O did. Keep the published 323/368
    for reference, and report prevalence on the deduplicated, pinned
