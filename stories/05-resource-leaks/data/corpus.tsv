@@ -1,0 +1,369 @@
+index	repo	url	domain	study06_findings	first_run	cutoff	duplicate_of	shared_clone
+1	expressjs/express	https://github.com/expressjs/express	Web APIs / Backend Services	11	1	2026-03-23T09:36:15Z		
+2	fastify/fastify	https://github.com/fastify/fastify	Web APIs / Backend Services	29	1	2026-03-23T09:36:15Z		
+3	koajs/koa	https://github.com/koajs/koa	Web APIs / Backend Services	1	1	2026-03-23T09:36:15Z		
+4	nestjs/nest	https://github.com/nestjs/nest	Web APIs / Backend Services	234	1	2026-03-23T09:36:15Z		
+5	hapijs/hapi	https://github.com/hapijs/hapi	Web APIs / Backend Services	30	1	2026-03-23T09:36:15Z		
+6	trpc/trpc	https://github.com/trpc/trpc	Web APIs / Backend Services	62	1	2026-03-23T09:36:15Z		
+7	feathersjs/feathers	https://github.com/feathersjs/feathers	Web APIs / Backend Services	11	1	2026-03-23T09:36:15Z		
+8	adonisjs/core	https://github.com/adonisjs/core	Web APIs / Backend Services	4	1	2026-03-23T09:36:15Z		
+9	loopbackio/loopback-next	https://github.com/loopbackio/loopback-next	Web APIs / Backend Services	50	1	2026-03-23T09:36:15Z		
+10	moleculerjs/moleculer	https://github.com/moleculerjs/moleculer	Web APIs / Backend Services	251	1	2026-03-23T09:36:15Z		
+11	redwoodjs/redwood	https://github.com/redwoodjs/redwood	Web APIs / Backend Services	97	1	2026-03-23T09:36:15Z		
+12	total-typescript/ts-reset	https://github.com/total-typescript/ts-reset	Web APIs / Backend Services	0	1	2026-03-23T09:36:15Z		
+13	medusajs/medusa	https://github.com/medusajs/medusa	Web APIs / Backend Services	172	1	2026-03-23T09:36:15Z		
+14	payloadcms/payload	https://github.com/payloadcms/payload	Web APIs / Backend Services	81	1	2026-03-23T09:36:15Z		
+15	strapi/strapi	https://github.com/strapi/strapi	Web APIs / Backend Services	284	1	2026-03-23T09:36:15Z		
+16	directus/directus	https://github.com/directus/directus	Web APIs / Backend Services	172	1	2026-03-23T09:36:15Z		
+17	keystonejs/keystone	https://github.com/keystonejs/keystone	Web APIs / Backend Services	51	1	2026-03-23T09:36:15Z		
+18	sails-js/sails	https://github.com/balderdashy/sails	Web APIs / Backend Services	45	1	2026-03-23T09:36:15Z		
+19	actionhero/actionhero	https://github.com/actionhero/actionhero	Web APIs / Backend Services	67	1	2026-03-23T09:36:15Z		
+20	restify/node-restify	https://github.com/restify/node-restify	Web APIs / Backend Services	25	1	2026-03-23T09:36:15Z		
+49	calcom/cal.com	https://github.com/calcom/cal.com	Web APIs / Backend Services	99	1	2026-03-23T09:36:15Z		
+50	triggerdotdev/trigger.dev	https://github.com/triggerdotdev/trigger.dev	Web APIs / Backend Services	475	1	2026-03-23T09:36:15Z		
+51	tj/commander.js	https://github.com/tj/commander.js	CLI Tools	8	1	2026-03-23T09:36:15Z		
+52	yargs/yargs	https://github.com/yargs/yargs	CLI Tools	1	1	2026-03-23T09:36:15Z		
+53	SBoudrias/Inquirer.js	https://github.com/SBoudrias/Inquirer.js	CLI Tools	10	1	2026-03-23T09:36:15Z		
+54	terkelg/prompts	https://github.com/terkelg/prompts	CLI Tools	5	1	2026-03-23T09:36:15Z		
+55	sindresorhus/execa	https://github.com/sindresorhus/execa	CLI Tools	12	1	2026-03-23T09:36:15Z		
+56	google/zx	https://github.com/google/zx	CLI Tools	5	1	2026-03-23T09:36:15Z		
+57	vercel/pkg	https://github.com/vercel/pkg	CLI Tools	19	1	2026-03-23T09:36:15Z		
+58	nexe/nexe	https://github.com/nexe/nexe	CLI Tools	16	1	2026-03-23T09:36:15Z		
+59	oclif/oclif	https://github.com/oclif/oclif	CLI Tools	7	1	2026-03-23T09:36:15Z		
+60	chalk/chalk	https://github.com/chalk/chalk	CLI Tools	0	1	2026-03-23T09:36:15Z		
+61	npm/cli	https://github.com/npm/cli	CLI Tools	25	1	2026-03-23T09:36:15Z		
+62	pnpm/pnpm	https://github.com/pnpm/pnpm	CLI Tools	86	1	2026-03-23T09:36:15Z		
+63	yarnpkg/berry	https://github.com/yarnpkg/berry	CLI Tools	117	1	2026-03-23T09:36:15Z		
+64	npm/npx	https://github.com/npm/npx	CLI Tools	5	4	2026-03-23T11:57:07Z		
+65	npm/node-gyp	https://github.com/nodejs/node-gyp	CLI Tools	5	4	2026-03-23T11:57:07Z		
+66	commitizen/cz-cli	https://github.com/commitizen/cz-cli	CLI Tools	5	1	2026-03-23T09:36:15Z		
+67	conventional-changelog/conventional-changelog	https://github.com/conventional-changelog/conventional-changelog	CLI Tools	6	1	2026-03-23T09:36:15Z		
+68	release-it/release-it	https://github.com/release-it/release-it	CLI Tools	13	1	2026-03-23T09:36:15Z		
+69	semantic-release/semantic-release	https://github.com/semantic-release/semantic-release	CLI Tools	0	1	2026-03-23T09:36:15Z		
+70	lerna/lerna	https://github.com/lerna/lerna	CLI Tools	34	1	2026-03-23T09:36:15Z		
+71	changesets/changesets	https://github.com/changesets/changesets	CLI Tools	2	1	2026-03-23T09:36:15Z		
+72	plop-templates/plop	https://github.com/plopjs/plop	CLI Tools	1	1	2026-03-23T09:36:15Z		
+73	yeoman/yo	https://github.com/yeoman/yo	CLI Tools	4	1	2026-03-23T09:36:15Z		
+74	vercel/turbo	https://github.com/vercel/turbo	CLI Tools	11	1	2026-03-23T09:36:15Z		
+75	nrwl/nx	https://github.com/nrwl/nx	CLI Tools	392	1	2026-03-23T09:36:15Z		
+76	danger/danger-js	https://github.com/danger/danger-js	CLI Tools	9	1	2026-03-23T09:36:15Z		
+77	husky-js/husky	https://github.com/typicode/husky	CLI Tools	0	1	2026-03-23T09:36:15Z		
+78	okonet/lint-staged	https://github.com/lint-staged/lint-staged	CLI Tools	3	1	2026-03-23T09:36:15Z		
+79	typicode/json-server	https://github.com/typicode/json-server	CLI Tools	0	1	2026-03-23T09:36:15Z		
+80	mikaelbr/node-notifier	https://github.com/mikaelbr/node-notifier	CLI Tools	3	1	2026-03-23T09:36:15Z		
+81	sindresorhus/got	https://github.com/sindresorhus/got	CLI Tools	14	1	2026-03-23T09:36:15Z		
+82	axios/axios	https://github.com/axios/axios	CLI Tools	39	1	2026-03-23T09:36:15Z		
+83	sindresorhus/p-retry	https://github.com/sindresorhus/p-retry	CLI Tools	1	3	2026-03-23T11:28:42Z		
+84	sindresorhus/ky	https://github.com/sindresorhus/ky	CLI Tools	2	1	2026-03-23T09:36:15Z		
+85	winstonjs/winston	https://github.com/winstonjs/winston	CLI Tools	33	1	2026-03-23T09:36:15Z		
+86	pinojs/pino	https://github.com/pinojs/pino	CLI Tools	8	1	2026-03-23T09:36:15Z		
+87	log4js-node/log4js-node	https://github.com/log4js-node/log4js-node	CLI Tools	27	1	2026-03-23T09:36:15Z		
+88	debug-js/debug	https://github.com/debug-js/debug	CLI Tools	0	1	2026-03-23T09:36:15Z		
+89	sindresorhus/ora	https://github.com/sindresorhus/ora	CLI Tools	10	1	2026-03-23T09:36:15Z		
+90	SamVerschworener/listr2	https://github.com/listr2/listr2	CLI Tools	24	1	2026-03-23T09:36:15Z		
+91	cacjs/cac	https://github.com/cacjs/cac	CLI Tools	0	1	2026-03-23T09:36:15Z		
+92	lukeed/sade	https://github.com/lukeed/sade	CLI Tools	0	1	2026-03-23T09:36:15Z		
+93	sindresorhus/meow	https://github.com/sindresorhus/meow	CLI Tools	0	1	2026-03-23T09:36:15Z		
+94	mattallty/Caporal.js	https://github.com/mattallty/Caporal.js	CLI Tools	1	1	2026-03-23T09:36:15Z		
+95	dthree/vorpal	https://github.com/dthree/vorpal	CLI Tools	9	1	2026-03-23T09:36:15Z		
+96	cronvel/terminal-kit	https://github.com/cronvel/terminal-kit	CLI Tools	353	1	2026-03-23T09:36:15Z		
+97	vadimdemedes/ink	https://github.com/vadimdemedes/ink	CLI Tools	3	1	2026-03-23T09:36:15Z		
+98	shelljs/shelljs	https://github.com/shelljs/shelljs	CLI Tools	5	1	2026-03-23T09:36:15Z		
+99	google/clasp	https://github.com/google/clasp	CLI Tools	13	1	2026-03-23T09:36:15Z		
+100	infinitered/gluegun	https://github.com/infinitered/gluegun	CLI Tools	5	1	2026-03-23T09:36:15Z		
+101	prisma/prisma	https://github.com/prisma/prisma	Database / ORM Libraries	95	1	2026-03-23T09:36:15Z		
+102	knex/knex	https://github.com/knex/knex	Database / ORM Libraries	82	1	2026-03-23T09:36:15Z		
+103	sequelize/sequelize	https://github.com/sequelize/sequelize	Database / ORM Libraries	35	1	2026-03-23T09:36:15Z		
+104	typeorm/typeorm	https://github.com/typeorm/typeorm	Database / ORM Libraries	53	1	2026-03-23T09:36:15Z		
+105	drizzle-team/drizzle-orm	https://github.com/drizzle-team/drizzle-orm	Database / ORM Libraries	100	1	2026-03-23T09:36:15Z		
+106	mikro-orm/mikro-orm	https://github.com/mikro-orm/mikro-orm	Database / ORM Libraries	57	1	2026-03-23T09:36:15Z		
+107	bookshelf/bookshelf	https://github.com/bookshelf/bookshelf	Database / ORM Libraries	5	1	2026-03-23T09:36:15Z		
+108	Vincit/objection.js	https://github.com/Vincit/objection.js	Database / ORM Libraries	13	1	2026-03-23T09:36:15Z		
+109	brianc/node-postgres	https://github.com/brianc/node-postgres	Database / ORM Libraries	49	1	2026-03-23T09:36:15Z		
+110	mysqljs/mysql	https://github.com/mysqljs/mysql	Database / ORM Libraries	66	1	2026-03-23T09:36:15Z		
+111	sidorares/node-mysql2	https://github.com/sidorares/node-mysql2	Database / ORM Libraries	36	1	2026-03-23T09:36:15Z		
+112	mongodb/node-mongodb-native	https://github.com/mongodb/node-mongodb-native	Database / ORM Libraries	3629	1	2026-03-23T09:36:15Z		
+113	Automattic/mongoose	https://github.com/Automattic/mongoose	Database / ORM Libraries	30	1	2026-03-23T09:36:15Z		
+114	redis/node-redis	https://github.com/redis/node-redis	Database / ORM Libraries	132	1	2026-03-23T09:36:15Z		
+115	luin/ioredis	https://github.com/redis/ioredis	Database / ORM Libraries	82	1	2026-03-23T09:36:15Z		
+116	louischatriot/nedb	https://github.com/louischatriot/nedb	Database / ORM Libraries	16	1	2026-03-23T09:36:15Z		
+117	typicode/lowdb	https://github.com/typicode/lowdb	Database / ORM Libraries	0	1	2026-03-23T09:36:15Z		
+118	pouchdb/pouchdb	https://github.com/pouchdb/pouchdb	Database / ORM Libraries	640	1	2026-03-23T09:36:15Z		
+119	WatermelonDB/WatermelonDB	https://github.com/Nozbe/WatermelonDB	Database / ORM Libraries	73	1	2026-03-23T09:36:15Z		
+120	kysely-org/kysely	https://github.com/kysely-org/kysely	Database / ORM Libraries	9	1	2026-03-23T09:36:15Z		
+121	arangodb/arangojs	https://github.com/arangodb/arangojs	Database / ORM Libraries	2	1	2026-03-23T09:36:15Z		
+122	elastic/elasticsearch-js	https://github.com/elastic/elasticsearch-js	Database / ORM Libraries	4	1	2026-03-23T09:36:15Z		
+123	influxdata/influxdb-client-js	https://github.com/influxdata/influxdb-client-js	Database / ORM Libraries	19	1	2026-03-23T09:36:15Z		
+124	neo4j/neo4j-javascript-driver	https://github.com/neo4j/neo4j-javascript-driver	Database / ORM Libraries	111	1	2026-03-23T09:36:15Z		
+125	cockroachdb/cockroach	https://github.com/cockroachdb/cockroach	Database / ORM Libraries	11	1	2026-03-23T09:36:15Z		
+126	timgit/pg-promise	https://github.com/vitaly-t/pg-promise	Database / ORM Libraries	6	1	2026-03-23T09:36:15Z		
+127	slonik/slonik	https://github.com/gajus/slonik	Database / ORM Libraries	82	1	2026-03-23T09:36:15Z		
+128	vitaly-t/pg-promise	https://github.com/vitaly-t/pg-promise	Database / ORM Libraries	6	3	2026-03-23T11:28:42Z	126	no
+129	sql-js/sql.js	https://github.com/sql-js/sql.js	Database / ORM Libraries	12	1	2026-03-23T09:36:15Z		
+130	better-sqlite3	https://github.com/WiseLibs/better-sqlite3	Database / ORM Libraries	3	1	2026-03-23T09:36:15Z		
+131	mapbox/node-sqlite3	https://github.com/TryGhost/node-sqlite3	Database / ORM Libraries	0	1	2026-03-23T09:36:15Z		
+132	hasura/graphql-engine	https://github.com/hasura/graphql-engine	Database / ORM Libraries	136	1	2026-03-23T09:36:15Z		
+133	edgedb/edgedb-js	https://github.com/edgedb/edgedb-js	Database / ORM Libraries	22	1	2026-03-23T09:36:15Z		
+134	planetscale/database-js	https://github.com/planetscale/database-js	Database / ORM Libraries	0	1	2026-03-23T09:36:15Z		
+135	dexie/Dexie.js	https://github.com/dexie/Dexie.js	Database / ORM Libraries	161	1	2026-03-23T09:36:15Z		
+136	orbitdb/orbitdb	https://github.com/orbitdb/orbitdb	Database / ORM Libraries	8	1	2026-03-23T09:36:15Z		
+137	pubkey/rxdb	https://github.com/pubkey/rxdb	Database / ORM Libraries	275	1	2026-03-23T09:36:15Z		
+138	agenda/agenda	https://github.com/agenda/agenda	Database / ORM Libraries	109	1	2026-03-23T09:36:15Z		
+139	OptimalBits/bull	https://github.com/OptimalBits/bull	Database / ORM Libraries	6	1	2026-03-23T09:36:15Z		
+140	taskforcesh/bullmq	https://github.com/taskforcesh/bullmq	Database / ORM Libraries	13	1	2026-03-23T09:36:15Z		
+141	bee-queue/bee-queue	https://github.com/bee-queue/bee-queue	Database / ORM Libraries	11	1	2026-03-23T09:36:15Z		
+142	kue/kue	https://github.com/Automattic/kue	Database / ORM Libraries	40	3	2026-03-23T11:28:42Z		
+143	OptimalBits/bull-board	https://github.com/felixmosh/bull-board	Database / ORM Libraries	25	3	2026-03-23T11:28:42Z		
+144	FerretDB/FerretDB	https://github.com/FerretDB/FerretDB	Database / ORM Libraries	18	1	2026-03-23T09:36:15Z		
+145	keyv/keyv	https://github.com/jaredwray/keyv	Database / ORM Libraries	23	1	2026-03-23T09:36:15Z		
+146	sindresorhus/keyv	https://github.com/jaredwray/keyv	Database / ORM Libraries	23	1	2026-03-23T09:36:15Z	145	no
+151	webpack/webpack	https://github.com/webpack/webpack	File Processing / Build Tools	68	1	2026-03-23T09:36:15Z		
+152	rollup/rollup	https://github.com/rollup/rollup	File Processing / Build Tools	16	1	2026-03-23T09:36:15Z		
+153	vitejs/vite	https://github.com/vitejs/vite	File Processing / Build Tools	92	1	2026-03-23T09:36:15Z		
+154	parcel-bundler/parcel	https://github.com/parcel-bundler/parcel	File Processing / Build Tools	61	1	2026-03-23T09:36:15Z		
+155	esbuild/esbuild	https://github.com/evanw/esbuild	File Processing / Build Tools	64	1	2026-03-23T09:36:15Z		
+156	privatenumber/esbuild-loader	https://github.com/privatenumber/esbuild-loader	File Processing / Build Tools	0	3	2026-03-23T11:28:42Z		
+157	babel/babel	https://github.com/babel/babel	File Processing / Build Tools	48	1	2026-03-23T09:36:15Z		
+158	gulpjs/gulp	https://github.com/gulpjs/gulp	File Processing / Build Tools	0	1	2026-03-23T09:36:15Z		
+159	gruntjs/grunt	https://github.com/gruntjs/grunt	File Processing / Build Tools	1	1	2026-03-23T09:36:15Z		
+160	postcss/postcss	https://github.com/postcss/postcss	File Processing / Build Tools	0	1	2026-03-23T09:36:15Z		
+161	sass/dart-sass	https://github.com/sass/dart-sass	File Processing / Build Tools	0	1	2026-03-23T09:36:15Z		
+162	less/less.js	https://github.com/less/less.js	File Processing / Build Tools	3	1	2026-03-23T09:36:15Z		
+163	tailwindlabs/tailwindcss	https://github.com/tailwindlabs/tailwindcss	File Processing / Build Tools	8	1	2026-03-23T09:36:15Z		
+164	stylelint/stylelint	https://github.com/stylelint/stylelint	File Processing / Build Tools	8	1	2026-03-23T09:36:15Z		
+165	eslint/eslint	https://github.com/eslint/eslint	File Processing / Build Tools	86	1	2026-03-23T09:36:15Z		
+166	dprint/dprint	https://github.com/dprint/dprint	File Processing / Build Tools	10	3	2026-03-23T11:28:42Z		
+167	standard/standard	https://github.com/standard/standard	File Processing / Build Tools	0	3	2026-03-23T11:28:42Z		
+168	oxc-project/oxc	https://github.com/oxc-project/oxc	File Processing / Build Tools	9	1	2026-03-23T09:36:15Z		
+169	nodejs/undici	https://github.com/nodejs/undici	File Processing / Build Tools	202	1	2026-03-23T09:36:15Z		
+170	isaacs/node-glob	https://github.com/isaacs/node-glob	File Processing / Build Tools	3	1	2026-03-23T09:36:15Z		
+171	micromatch/micromatch	https://github.com/micromatch/micromatch	File Processing / Build Tools	1	1	2026-03-23T09:36:15Z		
+172	paulmillr/chokidar	https://github.com/paulmillr/chokidar	File Processing / Build Tools	5	1	2026-03-23T09:36:15Z		
+173	remy/nodemon	https://github.com/remy/nodemon	File Processing / Build Tools	34	1	2026-03-23T09:36:15Z		
+174	open-cli-tools/concurrently	https://github.com/open-cli-tools/concurrently	File Processing / Build Tools	22	1	2026-03-23T09:36:15Z		
+175	pm2/pm2	https://github.com/Unitech/pm2	File Processing / Build Tools	177	1	2026-03-23T09:36:15Z		
+176	foreversd/forever	https://github.com/foreversd/forever	File Processing / Build Tools	29	1	2026-03-23T09:36:15Z		
+177	Marak/faker.js	https://github.com/faker-js/faker	File Processing / Build Tools	0	1	2026-03-23T09:36:15Z		
+178	jprichardson/node-fs-extra	https://github.com/jprichardson/node-fs-extra	File Processing / Build Tools	1	1	2026-03-23T09:36:15Z		
+179	sindresorhus/del	https://github.com/sindresorhus/del	File Processing / Build Tools	0	1	2026-03-23T09:36:15Z		
+180	isaacs/rimraf	https://github.com/isaacs/rimraf	File Processing / Build Tools	4	1	2026-03-23T09:36:15Z		
+181	jprichardson/node-jsonfile	https://github.com/jprichardson/node-jsonfile	File Processing / Build Tools	0	1	2026-03-23T09:36:15Z		
+182	LinusU/fs-xattr	https://github.com/LinusU/fs-xattr	File Processing / Build Tools	0	1	2026-03-23T09:36:15Z		
+183	sindresorhus/tempy	https://github.com/sindresorhus/tempy	File Processing / Build Tools	1	1	2026-03-23T09:36:15Z		
+184	Stuk/jszip	https://github.com/Stuk/jszip	File Processing / Build Tools	33	1	2026-03-23T09:36:15Z		
+185	archiverjs/node-archiver	https://github.com/archiverjs/node-archiver	File Processing / Build Tools	24	1	2026-03-23T09:36:15Z		
+186	thejoshwolfe/yauzl	https://github.com/thejoshwolfe/yauzl	File Processing / Build Tools	27	1	2026-03-23T09:36:15Z		
+187	ZJONSSON/node-unzipper	https://github.com/ZJONSSON/node-unzipper	File Processing / Build Tools	49	1	2026-03-23T09:36:15Z		
+188	mafintosh/tar-stream	https://github.com/mafintosh/tar-stream	File Processing / Build Tools	4	1	2026-03-23T09:36:15Z		
+189	imagemin/imagemin	https://github.com/imagemin/imagemin	File Processing / Build Tools	0	1	2026-03-23T09:36:15Z		
+190	lovell/sharp	https://github.com/lovell/sharp	File Processing / Build Tools	8	1	2026-03-23T09:36:15Z		
+191	jimp-dev/jimp	https://github.com/jimp-dev/jimp	File Processing / Build Tools	6	1	2026-03-23T09:36:15Z		
+192	nodeca/probe-image-size	https://github.com/nodeca/probe-image-size	File Processing / Build Tools	8	1	2026-03-23T09:36:15Z		
+193	fluent-ffmpeg/node-fluent-ffmpeg	https://github.com/fluent-ffmpeg/node-fluent-ffmpeg	File Processing / Build Tools	37	1	2026-03-23T09:36:15Z		
+194	sindresorhus/file-type	https://github.com/sindresorhus/file-type	File Processing / Build Tools	22	1	2026-03-23T09:36:15Z		
+195	node-formidable/formidable	https://github.com/node-formidable/formidable	File Processing / Build Tools	52	1	2026-03-23T09:36:15Z		
+196	mscdex/busboy	https://github.com/mscdex/busboy	File Processing / Build Tools	10	1	2026-03-23T09:36:15Z		
+197	expressjs/multer	https://github.com/expressjs/multer	File Processing / Build Tools	18	1	2026-03-23T09:36:15Z		
+198	tunafield/multer-s3	https://github.com/badunk/multer-s3	File Processing / Build Tools	2	1	2026-03-23T09:36:15Z		
+199	csv/node-csv	https://github.com/adaltas/node-csv	File Processing / Build Tools	52	1	2026-03-23T09:36:15Z		
+200	mholt/PapaParse	https://github.com/mholt/PapaParse	File Processing / Build Tools	63	1	2026-03-23T09:36:15Z		
+201	socketio/socket.io	https://github.com/socketio/socket.io	Real-time / WebSocket Applications	293	1	2026-03-23T09:36:15Z		
+202	websockets/ws	https://github.com/websockets/ws	Real-time / WebSocket Applications	40	1	2026-03-23T09:36:15Z		
+203	uNetworking/uWebSockets.js	https://github.com/uNetworking/uWebSockets.js	Real-time / WebSocket Applications	58	1	2026-03-23T09:36:15Z		
+204	primus/primus	https://github.com/primus/primus	Real-time / WebSocket Applications	143	1	2026-03-23T09:36:15Z		
+205	faye/faye	https://github.com/faye/faye	Real-time / WebSocket Applications	96	1	2026-03-23T09:36:15Z		
+206	centrifugal/centrifugo	https://github.com/centrifugal/centrifugo	Real-time / WebSocket Applications	11	1	2026-03-23T09:36:15Z		
+207	deepstreamIO/deepstream.io	https://github.com/deepstreamIO/deepstream.io	Real-time / WebSocket Applications	147	1	2026-03-23T09:36:15Z		
+208	feross/simple-peer	https://github.com/feross/simple-peer	Real-time / WebSocket Applications	32	1	2026-03-23T09:36:15Z		
+209	peers/peerjs	https://github.com/peers/peerjs	Real-time / WebSocket Applications	16	1	2026-03-23T09:36:15Z		
+210	amark/gun	https://github.com/amark/gun	Real-time / WebSocket Applications	488	1	2026-03-23T09:36:15Z		
+211	yjs/yjs	https://github.com/yjs/yjs	Real-time / WebSocket Applications	50	1	2026-03-23T09:36:15Z		
+212	share/sharedb	https://github.com/share/sharedb	Real-time / WebSocket Applications	43	1	2026-03-23T09:36:15Z		
+213	ably/ably-js	https://github.com/ably/ably-js	Real-time / WebSocket Applications	50	1	2026-03-23T09:36:15Z		
+214	pubnub/javascript	https://github.com/pubnub/javascript	Real-time / WebSocket Applications	124	1	2026-03-23T09:36:15Z		
+215	pusher/pusher-js	https://github.com/pusher/pusher-js	Real-time / WebSocket Applications	177	1	2026-03-23T09:36:15Z		
+216	crossbario/autobahn-js	https://github.com/crossbario/autobahn-js	Real-time / WebSocket Applications	19	1	2026-03-23T09:36:15Z		
+217	NodeBB/NodeBB	https://github.com/NodeBB/NodeBB	Real-time / WebSocket Applications	717	1	2026-03-23T09:36:15Z		
+218	RocketChat/Rocket.Chat	https://github.com/RocketChat/Rocket.Chat	Real-time / WebSocket Applications	630	1	2026-03-23T09:36:15Z		
+219	mattermost/mattermost	https://github.com/mattermost/mattermost	Real-time / WebSocket Applications	74	1	2026-03-23T09:36:15Z		
+220	thelounge/thelounge	https://github.com/thelounge/thelounge	Real-time / WebSocket Applications	76	1	2026-03-23T09:36:15Z		
+221	matrix-org/matrix-js-sdk	https://github.com/matrix-org/matrix-js-sdk	Real-time / WebSocket Applications	72	1	2026-03-23T09:36:15Z		
+222	revoltchat/revolt.js	https://github.com/revoltchat/revolt.js	Real-time / WebSocket Applications	8	1	2026-03-23T09:36:15Z		
+223	mqtt/mqtt.js	https://github.com/mqttjs/MQTT.js	Real-time / WebSocket Applications	31	1	2026-03-23T09:36:15Z		
+224	moscajs/aedes	https://github.com/moscajs/aedes	Real-time / WebSocket Applications	34	1	2026-03-23T09:36:15Z		
+225	vernemq/vernemq	https://github.com/vernemq/vernemq	Real-time / WebSocket Applications	39	1	2026-03-23T09:36:15Z		
+226	nats-io/nats.js	https://github.com/nats-io/nats.js	Real-time / WebSocket Applications	324	1	2026-03-23T09:36:15Z		
+227	amqp-node/amqplib	https://github.com/amqp-node/amqplib	Real-time / WebSocket Applications	27	1	2026-03-23T09:36:15Z		
+228	rabbitmq/rabbitmq-server	https://github.com/rabbitmq/rabbitmq-server	Real-time / WebSocket Applications	86	1	2026-03-23T09:36:15Z		
+229	kafkajs/kafkajs	https://github.com/tulios/kafkajs	Real-time / WebSocket Applications	53	1	2026-03-23T09:36:15Z		
+230	grpc/grpc-node	https://github.com/grpc/grpc-node	Real-time / WebSocket Applications	144	1	2026-03-23T09:36:15Z		
+231	improbable-eng/grpc-web	https://github.com/improbable-eng/grpc-web	Real-time / WebSocket Applications	24	1	2026-03-23T09:36:15Z		
+232	apollographql/subscriptions-transport-ws	https://github.com/apollographql/subscriptions-transport-ws	Real-time / WebSocket Applications	12	1	2026-03-23T09:36:15Z		
+233	enisdenjo/graphql-ws	https://github.com/enisdenjo/graphql-ws	Real-time / WebSocket Applications	31	1	2026-03-23T09:36:15Z		
+234	enisdenjo/graphql-sse	https://github.com/enisdenjo/graphql-sse	Real-time / WebSocket Applications	14	1	2026-03-23T09:36:15Z		
+235	liveblocks/liveblocks	https://github.com/liveblocks/liveblocks	Real-time / WebSocket Applications	51	1	2026-03-23T09:36:15Z		
+236	feathersjs/feathers	https://github.com/feathersjs/feathers	Real-time / WebSocket Applications	11	3	2026-03-23T11:28:42Z	7	yes
+237	colyseus/colyseus	https://github.com/colyseus/colyseus	Real-time / WebSocket Applications	136	1	2026-03-23T09:36:15Z		
+238	geckosio/geckos.io	https://github.com/geckosio/geckos.io	Real-time / WebSocket Applications	123	1	2026-03-23T09:36:15Z		
+239	versatica/mediasoup	https://github.com/versatica/mediasoup	Real-time / WebSocket Applications	113	1	2026-03-23T09:36:15Z		
+240	livekit/server-sdk-js	https://github.com/livekit/server-sdk-js	Real-time / WebSocket Applications	18	1	2026-03-23T09:36:15Z		
+241	daily-co/daily-js	https://github.com/daily-co/daily-js	Real-time / WebSocket Applications	10	1	2026-03-23T09:36:15Z		
+242	AgoraIO/API-Examples-Web	https://github.com/AgoraIO/API-Examples-Web	Real-time / WebSocket Applications	307	1	2026-03-23T09:36:15Z		
+243	supabase/realtime	https://github.com/supabase/realtime	Real-time / WebSocket Applications	7	1	2026-03-23T09:36:15Z		
+244	hopinc/js	https://github.com/hopinc/js	Real-time / WebSocket Applications	1	1	2026-03-23T09:36:15Z		
+245	soketi/soketi	https://github.com/soketi/soketi	Real-time / WebSocket Applications	30	1	2026-03-23T09:36:15Z		
+246	centrifugal/centrifuge-js	https://github.com/centrifugal/centrifuge-js	Real-time / WebSocket Applications	30	1	2026-03-23T09:36:15Z		
+247	mcollina/undici-fetch	https://github.com/nodejs/undici	Real-time / WebSocket Applications	202	1	2026-03-23T09:36:15Z	169	no
+248	EventEmitter2/EventEmitter2	https://github.com/EventEmitter2/EventEmitter2	Real-time / WebSocket Applications	2	1	2026-03-23T09:36:15Z		
+249	primus/eventemitter3	https://github.com/primus/eventemitter3	Real-time / WebSocket Applications	0	1	2026-03-23T09:36:15Z		
+250	docker/docker-node	https://github.com/nodejs/docker-node	DevOps / Infrastructure	0	1	2026-03-23T09:36:15Z		
+251	dockerode/dockerode	https://github.com/apocas/dockerode	DevOps / Infrastructure	13	4	2026-03-23T11:57:07Z		
+252	portainer/portainer	https://github.com/portainer/portainer	DevOps / Infrastructure	6	1	2026-03-23T09:36:15Z		
+253	traefik/traefik	https://github.com/traefik/traefik	DevOps / Infrastructure	3	1	2026-03-23T09:36:15Z		
+254	fastify/fastify-cli	https://github.com/fastify/fastify-cli	DevOps / Infrastructure	10	3	2026-03-23T11:28:42Z		
+255	verdaccio/verdaccio	https://github.com/verdaccio/verdaccio	DevOps / Infrastructure	73	1	2026-03-23T09:36:15Z		
+256	cnpm/cnpmjs.org	https://github.com/cnpm/cnpmjs.org	DevOps / Infrastructure	16	3	2026-03-23T11:28:42Z		
+257	github/github-script	https://github.com/actions/github-script	DevOps / Infrastructure	0	1	2026-03-23T09:36:15Z		
+258	actions/toolkit	https://github.com/actions/toolkit	DevOps / Infrastructure	29	1	2026-03-23T09:36:15Z		
+259	nektos/act	https://github.com/nektos/act	DevOps / Infrastructure	9	1	2026-03-23T09:36:15Z		
+260	ansible/awx	https://github.com/ansible/awx	DevOps / Infrastructure	8	1	2026-03-23T09:36:15Z		
+261	hashicorp/terraform-cdk	https://github.com/hashicorp/terraform-cdk	DevOps / Infrastructure	29	1	2026-03-23T09:36:15Z		
+262	serverless/serverless	https://github.com/serverless/serverless	DevOps / Infrastructure	220	3	2026-03-23T11:28:42Z		
+263	sst/sst	https://github.com/sst/sst	DevOps / Infrastructure	40	1	2026-03-23T09:36:15Z		
+264	aws/aws-sdk-js-v3	https://github.com/aws/aws-sdk-js-v3	DevOps / Infrastructure	37	1	2026-03-23T09:36:15Z		
+265	googleapis/google-cloud-node	https://github.com/googleapis/google-cloud-node	DevOps / Infrastructure	1030	1	2026-03-23T09:36:15Z		
+266	linode/linode-js-sdk	https://github.com/linode/manager	DevOps / Infrastructure	284	4	2026-03-23T11:57:07Z		
+267	localstack/localstack	https://github.com/localstack/localstack	DevOps / Infrastructure	0	1	2026-03-23T09:36:15Z		
+268	minio/minio-js	https://github.com/minio/minio-js	DevOps / Infrastructure	204	1	2026-03-23T09:36:15Z		
+269	prometheus/prom-client	https://github.com/siimon/prom-client	DevOps / Infrastructure	11	1	2026-03-23T09:36:15Z		
+270	elastic/apm-agent-nodejs	https://github.com/elastic/apm-agent-nodejs	DevOps / Infrastructure	121	1	2026-03-23T09:36:15Z		
+271	open-telemetry/opentelemetry-js	https://github.com/open-telemetry/opentelemetry-js	DevOps / Infrastructure	91	1	2026-03-23T09:36:15Z		
+272	jaegertracing/jaeger-client-node	https://github.com/jaegertracing/jaeger-client-node	DevOps / Infrastructure	11	1	2026-03-23T09:36:15Z		
+273	bugsnag/bugsnag-js	https://github.com/bugsnag/bugsnag-js	DevOps / Infrastructure	119	3	2026-03-23T11:28:42Z		
+274	DataDog/dd-trace-js	https://github.com/DataDog/dd-trace-js	DevOps / Infrastructure	276	1	2026-03-23T09:36:15Z		
+275	newrelic/node-newrelic	https://github.com/newrelic/node-newrelic	DevOps / Infrastructure	80	1	2026-03-23T09:36:15Z		
+276	clinicjs/node-clinic	https://github.com/clinicjs/node-clinic	DevOps / Infrastructure	11	1	2026-03-23T09:36:15Z		
+277	davidmarkclements/0x	https://github.com/davidmarkclements/0x	DevOps / Infrastructure	21	1	2026-03-23T09:36:15Z		
+278	GoogleCloudPlatform/cloud-debug-nodejs	https://github.com/GoogleCloudPlatform/cloud-debug-nodejs	DevOps / Infrastructure	22	1	2026-03-23T09:36:15Z		
+279	artilleryio/artillery	https://github.com/artilleryio/artillery	DevOps / Infrastructure	161	1	2026-03-23T09:36:15Z		
+280	grafana/k6	https://github.com/grafana/k6	DevOps / Infrastructure	51	1	2026-03-23T09:36:15Z		
+281	locustio/locust	https://github.com/locustio/locust	DevOps / Infrastructure	0	1	2026-03-23T09:36:15Z		
+282	Kong/insomnia	https://github.com/Kong/insomnia	DevOps / Infrastructure	135	3	2026-03-23T11:28:42Z		
+283	ladjs/supertest	https://github.com/ladjs/supertest	DevOps / Infrastructure	3	1	2026-03-23T09:36:15Z		
+284	nock/nock	https://github.com/nock/nock	DevOps / Infrastructure	238	1	2026-03-23T09:36:15Z		
+285	mswjs/msw	https://github.com/mswjs/msw	DevOps / Infrastructure	40	1	2026-03-23T09:36:15Z		
+286	wiremock/wiremock	https://github.com/wiremock/wiremock	DevOps / Infrastructure	38	1	2026-03-23T09:36:15Z		
+287	pactumjs/pactum	https://github.com/pactumjs/pactum	DevOps / Infrastructure	8	1	2026-03-23T09:36:15Z		
+288	apideck-libraries/portman	https://github.com/apideck-libraries/portman	DevOps / Infrastructure	1	1	2026-03-23T09:36:15Z		
+289	testcontainers/testcontainers-node	https://github.com/testcontainers/testcontainers-node	DevOps / Infrastructure	44	1	2026-03-23T09:36:15Z		
+290	apocas/dockerode	https://github.com/apocas/dockerode	DevOps / Infrastructure	13	1	2026-03-23T09:36:15Z	251	no
+291	kubernetes-client/javascript	https://github.com/kubernetes-client/javascript	DevOps / Infrastructure	84	1	2026-03-23T09:36:15Z		
+292	rancher/rancher	https://github.com/rancher/rancher	DevOps / Infrastructure	0	3	2026-03-23T11:28:42Z		
+293	Infisical/infisical	https://github.com/Infisical/infisical	DevOps / Infrastructure	266	1	2026-03-23T09:36:15Z		
+294	hashicorp/vault	https://github.com/hashicorp/vault	DevOps / Infrastructure	21	1	2026-03-23T09:36:15Z		
+295	bitwarden/clients	https://github.com/bitwarden/clients	DevOps / Infrastructure	2640	1	2026-03-23T09:36:15Z		
+296	1Password/connect-sdk-js	https://github.com/1Password/connect-sdk-js	DevOps / Infrastructure	4	1	2026-03-23T09:36:15Z		
+297	ory/hydra	https://github.com/ory/hydra	DevOps / Infrastructure	1	1	2026-03-23T09:36:15Z		
+298	casdoor/casdoor	https://github.com/casdoor/casdoor	DevOps / Infrastructure	70	1	2026-03-23T09:36:15Z		
+299	clerk/javascript	https://github.com/clerk/javascript	DevOps / Infrastructure	109	1	2026-03-23T09:36:15Z		
+300	jestjs/jest	https://github.com/jestjs/jest	Testing / Developer Tools	81	1	2026-03-23T09:36:15Z		
+301	mochajs/mocha	https://github.com/mochajs/mocha	Testing / Developer Tools	80	1	2026-03-23T09:36:15Z		
+302	avajs/ava	https://github.com/avajs/ava	Testing / Developer Tools	92	1	2026-03-23T09:36:15Z		
+303	vitest-dev/vitest	https://github.com/vitest-dev/vitest	Testing / Developer Tools	86	1	2026-03-23T09:36:15Z		
+304	jasmine/jasmine-npm	https://github.com/jasmine/jasmine-npm	Testing / Developer Tools	48	1	2026-03-23T09:36:15Z		
+305	cypress-io/cypress	https://github.com/cypress-io/cypress	Testing / Developer Tools	2649	1	2026-03-23T09:36:15Z		
+306	microsoft/playwright	https://github.com/microsoft/playwright	Testing / Developer Tools	969	1	2026-03-23T09:36:15Z		
+307	puppeteer/puppeteer	https://github.com/puppeteer/puppeteer	Testing / Developer Tools	265	1	2026-03-23T09:36:15Z		
+308	webdriverio/webdriverio	https://github.com/webdriverio/webdriverio	Testing / Developer Tools	234	1	2026-03-23T09:36:15Z		
+309	nightwatchjs/nightwatch	https://github.com/nightwatchjs/nightwatch	Testing / Developer Tools	85	1	2026-03-23T09:36:15Z		
+310	storybook/storybook	https://github.com/storybookjs/storybook	Testing / Developer Tools	133	1	2026-03-23T09:36:15Z		
+311	chromaui/chromatic-cli	https://github.com/chromaui/chromatic-cli	Testing / Developer Tools	30	1	2026-03-23T09:36:15Z		
+312	chaijs/chai	https://github.com/chaijs/chai	Testing / Developer Tools	0	1	2026-03-23T09:36:15Z		
+313	sinonjs/sinon	https://github.com/sinonjs/sinon	Testing / Developer Tools	5	1	2026-03-23T09:36:15Z		
+314	ladjs/superagent	https://github.com/ladjs/superagent	Testing / Developer Tools	50	1	2026-03-23T09:36:15Z		
+315	istanbuljs/nyc	https://github.com/istanbuljs/nyc	Testing / Developer Tools	0	1	2026-03-23T09:36:15Z		
+316	gotwarlost/istanbul	https://github.com/gotwarlost/istanbul	Testing / Developer Tools	22	1	2026-03-23T09:36:15Z		
+317	bcoe/c8	https://github.com/bcoe/c8	Testing / Developer Tools	0	1	2026-03-23T09:36:15Z		
+318	privatenumber/tsx	https://github.com/privatenumber/tsx	Testing / Developer Tools	26	1	2026-03-23T09:36:15Z		
+319	TypeStrong/ts-node	https://github.com/TypeStrong/ts-node	Testing / Developer Tools	7	1	2026-03-23T09:36:15Z		
+320	TypeStrong/typedoc	https://github.com/TypeStrong/typedoc	Testing / Developer Tools	67	1	2026-03-23T09:36:15Z		
+321	documentationjs/documentation	https://github.com/documentationjs/documentation	Testing / Developer Tools	15	1	2026-03-23T09:36:15Z		
+322	jsdoc/jsdoc	https://github.com/jsdoc/jsdoc	Testing / Developer Tools	15	1	2026-03-23T09:36:15Z		
+323	apiaryio/dredd	https://github.com/apiaryio/dredd	Testing / Developer Tools	88	1	2026-03-23T09:36:15Z		
+324	Surnet/swagger-jsdoc	https://github.com/Surnet/swagger-jsdoc	Testing / Developer Tools	0	1	2026-03-23T09:36:15Z		
+325	swagger-api/swagger-ui	https://github.com/swagger-api/swagger-ui	Testing / Developer Tools	2	1	2026-03-23T09:36:15Z		
+326	redocly/redoc	https://github.com/Redocly/redoc	Testing / Developer Tools	3	1	2026-03-23T09:36:15Z		
+327	stoplight/prism	https://github.com/stoplightio/prism	Testing / Developer Tools	188	1	2026-03-23T09:36:15Z		
+328	hoppscotch/hoppscotch	https://github.com/hoppscotch/hoppscotch	Testing / Developer Tools	312	1	2026-03-23T09:36:15Z		
+329	postmanlabs/newman	https://github.com/postmanlabs/newman	Testing / Developer Tools	39	1	2026-03-23T09:36:15Z		
+330	usebruno/bruno	https://github.com/usebruno/bruno	Testing / Developer Tools	262	3	2026-03-23T11:28:42Z		
+331	tapjs/tap	https://github.com/tapjs/node-tap	Testing / Developer Tools	103	1	2026-03-23T09:36:15Z		
+332	tape/tape	https://github.com/tape-testing/tape	Testing / Developer Tools	26	1	2026-03-23T09:36:15Z		
+333	nollup/nollup	https://github.com/PepsRyuu/nollup	Testing / Developer Tools	8	1	2026-03-23T09:36:15Z		
+334	egoist/tsup	https://github.com/egoist/tsup	Testing / Developer Tools	4	1	2026-03-23T09:36:15Z		
+335	unjs/unbuild	https://github.com/unjs/unbuild	Testing / Developer Tools	3	1	2026-03-23T09:36:15Z		
+336	privatenumber/pkgroll	https://github.com/privatenumber/pkgroll	Testing / Developer Tools	1	1	2026-03-23T09:36:15Z		
+337	ai/size-limit	https://github.com/ai/size-limit	Testing / Developer Tools	12	1	2026-03-23T09:36:15Z		
+338	siddharthkp/bundlesize	https://github.com/siddharthkp/bundlesize	Testing / Developer Tools	2	1	2026-03-23T09:36:15Z		
+339	mozilla/source-map	https://github.com/mozilla/source-map	Testing / Developer Tools	3	1	2026-03-23T09:36:15Z		
+340	evanw/node-source-map-support	https://github.com/evanw/node-source-map-support	Testing / Developer Tools	13	1	2026-03-23T09:36:15Z		
+341	depcheck/depcheck	https://github.com/depcheck/depcheck	Testing / Developer Tools	3	1	2026-03-23T09:36:15Z		
+342	pahen/madge	https://github.com/pahen/madge	Testing / Developer Tools	2	1	2026-03-23T09:36:15Z		
+343	browserify/detective	https://github.com/browserify/detective	Testing / Developer Tools	0	1	2026-03-23T09:36:15Z		
+344	browserify/resolve	https://github.com/browserify/resolve	Testing / Developer Tools	0	1	2026-03-23T09:36:15Z		
+345	webpack/enhanced-resolve	https://github.com/webpack/enhanced-resolve	Testing / Developer Tools	1	1	2026-03-23T09:36:15Z		
+346	ilearnio/module-alias	https://github.com/ilearnio/module-alias	Testing / Developer Tools	0	1	2026-03-23T09:36:15Z		
+347	thlorenz/proxyquire	https://github.com/thlorenz/proxyquire	Testing / Developer Tools	0	1	2026-03-23T09:36:15Z		
+348	jhnns/rewire	https://github.com/jhnns/rewire	Testing / Developer Tools	0	1	2026-03-23T09:36:15Z		
+349	caolan/highland	https://github.com/caolan/highland	Data Processing / Messaging	92	1	2026-03-23T09:36:15Z		
+350	rvagg/through2	https://github.com/rvagg/through2	Data Processing / Messaging	0	1	2026-03-23T09:36:15Z		
+351	mafintosh/pump	https://github.com/mafintosh/pump	Data Processing / Messaging	3	1	2026-03-23T09:36:15Z		
+352	mafintosh/pumpify	https://github.com/mafintosh/pumpify	Data Processing / Messaging	12	3	2026-03-23T11:28:42Z		
+353	mcollina/split2	https://github.com/mcollina/split2	Data Processing / Messaging	10	1	2026-03-23T09:36:15Z		
+354	mafintosh/tar-fs	https://github.com/mafintosh/tar-fs	Data Processing / Messaging	6	1	2026-03-23T09:36:15Z		
+355	dominictarr/JSONStream	https://github.com/dominictarr/JSONStream	Data Processing / Messaging	0	1	2026-03-23T09:36:15Z		
+356	dominictarr/event-stream	https://github.com/dominictarr/event-stream	Data Processing / Messaging	3	1	2026-03-23T09:36:15Z		
+357	maxogden/concat-stream	https://github.com/maxogden/concat-stream	Data Processing / Messaging	1	1	2026-03-23T09:36:15Z		
+358	nodejs/readable-stream	https://github.com/nodejs/readable-stream	Data Processing / Messaging	24	1	2026-03-23T09:36:15Z		
+359	BullMQ/BullMQ	https://github.com/taskforcesh/bullmq	Data Processing / Messaging	13	1	2026-03-23T09:36:15Z	140	no
+360	breejs/bree	https://github.com/breejs/bree	Data Processing / Messaging	17	1	2026-03-23T09:36:15Z		
+361	josdejong/workerpool	https://github.com/josdejong/workerpool	Data Processing / Messaging	22	1	2026-03-23T09:36:15Z		
+362	piscinajs/piscina	https://github.com/piscinajs/piscina	Data Processing / Messaging	11	1	2026-03-23T09:36:15Z		
+363	tinylibs/tinypool	https://github.com/tinylibs/tinypool	Data Processing / Messaging	12	1	2026-03-23T09:36:15Z		
+364	andywer/threads.js	https://github.com/andywer/threads.js	Data Processing / Messaging	10	1	2026-03-23T09:36:15Z		
+365	GoogleChromeLabs/comlink	https://github.com/GoogleChromeLabs/comlink	Data Processing / Messaging	5	1	2026-03-23T09:36:15Z		
+366	node-cron/node-cron	https://github.com/node-cron/node-cron	Data Processing / Messaging	20	1	2026-03-23T09:36:15Z		
+367	kelektiv/node-cron	https://github.com/kelektiv/node-cron	Data Processing / Messaging	4	1	2026-03-23T09:36:15Z		
+368	bunkat/later	https://github.com/bunkat/later	Data Processing / Messaging	44	1	2026-03-23T09:36:15Z		
+369	SGrondin/bottleneck	https://github.com/SGrondin/bottleneck	Data Processing / Messaging	31	1	2026-03-23T09:36:15Z		
+370	sindresorhus/p-queue	https://github.com/sindresorhus/p-queue	Data Processing / Messaging	5	1	2026-03-23T09:36:15Z		
+371	sindresorhus/p-limit	https://github.com/sindresorhus/p-limit	Data Processing / Messaging	4	1	2026-03-23T09:36:15Z		
+372	caolan/async	https://github.com/caolan/async	Data Processing / Messaging	18	1	2026-03-23T09:36:15Z		
+373	ReactiveX/rxjs	https://github.com/ReactiveX/rxjs	Data Processing / Messaging	2988	1	2026-03-23T09:36:15Z		
+374	cujojs/most	https://github.com/cujojs/most	Data Processing / Messaging	4	1	2026-03-23T09:36:15Z		
+375	staltz/xstream	https://github.com/staltz/xstream	Data Processing / Messaging	155	1	2026-03-23T09:36:15Z		
+376	baconjs/bacon.js	https://github.com/baconjs/bacon.js	Data Processing / Messaging	5	1	2026-03-23T09:36:15Z		
+377	kefirjs/kefir	https://github.com/kefirjs/kefir	Data Processing / Messaging	7	1	2026-03-23T09:36:15Z		
+378	sockjs/sockjs-client	https://github.com/sockjs/sockjs-client	Data Processing / Messaging	106	3	2026-03-23T11:28:42Z		
+379	bminer/ws-wrapper	https://github.com/bminer/ws-wrapper	Data Processing / Messaging	11	1	2026-03-23T09:36:15Z		
+380	pladaria/reconnecting-websocket	https://github.com/pladaria/reconnecting-websocket	Data Processing / Messaging	6	1	2026-03-23T09:36:15Z		
+381	mscdex/ssh2	https://github.com/mscdex/ssh2	Data Processing / Messaging	77	1	2026-03-23T09:36:15Z		
+382	microsoft/node-pty	https://github.com/microsoft/node-pty	Data Processing / Messaging	25	1	2026-03-23T09:36:15Z		
+383	chjj/blessed	https://github.com/chjj/blessed	Data Processing / Messaging	122	1	2026-03-23T09:36:15Z		
+384	vadimdemedes/ink	https://github.com/vadimdemedes/ink	Data Processing / Messaging	3	1	2026-03-23T09:36:15Z	97	yes
+385	klaudiosinani/signale	https://github.com/klaudiosinani/signale	Data Processing / Messaging	0	1	2026-03-23T09:36:15Z		
+386	unjs/consola	https://github.com/unjs/consola	Data Processing / Messaging	4	1	2026-03-23T09:36:15Z		
+387	stomp-js/stompjs	https://github.com/stomp-js/stompjs	Data Processing / Messaging	16	1	2026-03-23T09:36:15Z		
+388	zeromq/zeromq.js	https://github.com/zeromq/zeromq.js	Data Processing / Messaging	27	1	2026-03-23T09:36:15Z		
+389	nickdesaulniers/node-nanomsg	https://github.com/nickdesaulniers/node-nanomsg	Data Processing / Messaging	0	1	2026-03-23T09:36:15Z		
+390	redis/node-redis	https://github.com/redis/node-redis	Data Processing / Messaging	132	1	2026-03-23T09:36:15Z	114	yes
+391	SOHU-Co/kafka-node	https://github.com/SOHU-Co/kafka-node	Data Processing / Messaging	60	1	2026-03-23T09:36:15Z		
+392	bbc/sqs-consumer	https://github.com/bbc/sqs-consumer	Data Processing / Messaging	4	1	2026-03-23T09:36:15Z		
+393	amqp-node/amqplib	https://github.com/amqp-node/amqplib	Data Processing / Messaging	27	3	2026-03-23T11:28:42Z	227	yes
+394	googleapis/nodejs-pubsub	https://github.com/googleapis/nodejs-pubsub	Data Processing / Messaging	95	1	2026-03-23T09:36:15Z		
+395	temporalio/sdk-typescript	https://github.com/temporalio/sdk-typescript	Data Processing / Messaging	22	1	2026-03-23T09:36:15Z		
+396	inngest/inngest-js	https://github.com/inngest/inngest-js	Data Processing / Messaging	46	1	2026-03-23T09:36:15Z		
+397	quirrel-dev/quirrel	https://github.com/quirrel-dev/quirrel	Data Processing / Messaging	16	1	2026-03-23T09:36:15Z		
+398	graphile/worker	https://github.com/graphile/worker	Data Processing / Messaging	37	1	2026-03-23T09:36:15Z		
+399	hapijs/catbox	https://github.com/hapijs/catbox	Data Processing / Messaging	3	1	2026-03-23T09:36:15Z		
+400	isaacs/node-lru-cache	https://github.com/isaacs/node-lru-cache	Data Processing / Messaging	3	3	2026-03-23T11:28:42Z		
