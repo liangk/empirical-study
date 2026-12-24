@@ -23,7 +23,8 @@
  *    tests/, fixtures/ and the rest), so they are compared but not used:
  *    stepOneCore records the difference per repository. Writes
  *    results/round0.json (rule, file, line, severity per repository) for
- *    later rounds.
+ *    later rounds. With --no-check, round 0 is read back from
+ *    results/round0.json instead of rescanned.
  *
  * 2. Split. Every core-engine round 0 finding goes into one bucket, the first
  *    that applies:
@@ -41,8 +42,8 @@
  *    The pairing is a multiset: two findings on one line pair with two.
  *
  * Writes results/split-round0.json (totals, per-repository counts, and up to
- * SAMPLE examples per rule and bucket for Step 2's labelling) and prints the
- * tables.
+ * SAMPLE examples per rule and bucket), results/raw/_split-members.json (every
+ * finding with its bucket, for sample.js) and prints the tables.
  */
 const { fork } = require('child_process');
 const { createRequire } = require('module');
@@ -178,14 +179,21 @@ function scanRepo(entry, deps, check) {
     if (res.study06Check.missing || res.study06Check.extra) return res;
   }
 
-  // Round 0: core-engine on this tree.
-  const report = deps.ce.analyzeDirectory({ targetPath: dir }, deps.registry);
-  const round0 = report.issues.map((x) => ({ rule: x.rule, file: norm(x.file), line: x.line, severity: x.severity }));
-  res.round0 = { files: report.summary.filesScanned, findings: round0 };
+  // Round 0: core-engine on this tree, or, with --no-check, the round 0
+  // already saved in results/round0.json (round 0 does not change).
+  let round0;
+  if (deps.savedRound0) {
+    res.round0 = deps.savedRound0.repos[entry.repo];
+    round0 = res.round0.findings;
+  } else {
+    const report = deps.ce.analyzeDirectory({ targetPath: dir }, deps.registry);
+    round0 = report.issues.map((x) => ({ rule: x.rule, file: norm(x.file), line: x.line, severity: x.severity }));
+    res.round0 = { files: report.summary.filesScanned, findings: round0 };
+  }
   // A .cjs file no active rule reads is not counted (analyzeDirectory), and
   // the resource and memory rules read no .cjs.
-  res.coreWalkerMatches = coreSet.size === report.summary.filesScanned;
-  res.stepOneCore = diff(entry.round0.findings.map((x) => `${x.rule}:${x.file}:${x.line}`), round0.map((x) => `${x.rule}:${x.file}:${x.line}`), report.summary.filesScanned, entry.round0.files);
+  res.coreWalkerMatches = coreSet.size === res.round0.files;
+  res.stepOneCore = diff(entry.round0.findings.map((x) => `${x.rule}:${x.file}:${x.line}`), round0.map((x) => `${x.rule}:${x.file}:${x.line}`), res.round0.files, entry.round0.files);
 
   // Study 06 findings by file:line -> list of covered rules (multiset).
   const s06At = new Map();
@@ -206,7 +214,7 @@ function scanRepo(entry, deps, check) {
   const add = (side, rule, bucket, x) => {
     const k = `${side}|${rule}|${bucket}`;
     counts[k] = (counts[k] || 0) + 1;
-    samples.push({ side, rule, bucket, repo: entry.repo, file: x.file, line: x.line });
+    samples.push({ side, rule, bucket, repo: entry.repo, file: x.file, line: x.line, ...(x.method ? { patternType: x.patternType, method: x.method } : {}) });
   };
 
   // Core-engine side.
@@ -280,7 +288,10 @@ function loadDeps() {
   registry.registerAll(ce.resourceRules);
   registry.registerAll(ce.memoryRules.filter((r) => r.id === 'memory/missing-timer-cleanup' || r.id === 'memory/missing-event-removal'));
   const traverse = oldRequire('@babel/traverse');
+  const saved = path.join(ROOT, 'results', 'round0.json');
   return {
+    // In a child, argv[5] is '1' for a checked run and '0' for --no-check.
+    savedRound0: process.argv[5] === '0' && fs.existsSync(saved) ? JSON.parse(fs.readFileSync(saved, 'utf8')) : null,
     glob: oldRequire('glob').glob,
     parse: oldRequire('@babel/parser').parse,
     traverse: traverse.default || traverse,
@@ -353,7 +364,10 @@ function finish(results, check) {
     table, samples,
   };
   fs.writeFileSync(OUT, JSON.stringify(out, null, 2));
-  if (!process.env.ONLY) fs.writeFileSync(path.join(ROOT, 'results', 'round0.json'), JSON.stringify({
+  // Every finding with its bucket, for sample.js (not committed: results/raw/).
+  if (!process.env.ONLY) fs.writeFileSync(path.join(ROOT, 'results', 'raw', '_split-members.json'),
+    JSON.stringify(good.flatMap((r) => r.samples)));
+  if (!process.env.ONLY && check) fs.writeFileSync(path.join(ROOT, 'results', 'round0.json'), JSON.stringify({
     engine: process.env.CORE_ENGINE, scannedAt: out.scannedAt,
     repos: Object.fromEntries(good.map((r) => [r.repo, r.round0])),
   }));

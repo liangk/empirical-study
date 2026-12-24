@@ -1,0 +1,59 @@
+{
+  "compared": 100,
+  "allLabels": {
+    "n": 100,
+    "observed": 0.96,
+    "expected": 0.2744000000000001,
+    "kappa": 0.9448732083792722
+  },
+  "tpVsNot": {
+    "n": 100,
+    "observed": 0.99,
+    "expected": 0.8784,
+    "kappa": 0.9177631578947368
+  },
+  "confusion": {
+    "tp -> tp": 6,
+    "fp-tooling -> fp-tooling": 39,
+    "fp-released -> fp-released": 14,
+    "fp-owned -> fp-owned": 3,
+    "fp-lifetime -> fp-lifetime": 2,
+    "fp-not-resource -> fp-not-resource": 28,
+    "fp-oneshot -> fp-oneshot": 2,
+    "fp-not-resource -> fp-tooling": 1,
+    "tp -> fp-released": 1,
+    "unsure -> unsure": 2,
+    "fp-released -> fp-not-resource": 1,
+    "fp-tooling -> fp-released": 1
+  },
+  "disagreements": [
+    {
+      "id": "R167",
+      "first": "fp-not-resource",
+      "second": "fp-tooling",
+      "firstNote": "open() launches a browser at the Nx Cloud URL (nx CLI).",
+      "secondNote": "connectToNxCloudCommand is an nx CLI command; open() just launches the browser on a URL."
+    },
+    {
+      "id": "R201",
+      "first": "tp",
+      "second": "fp-released",
+      "firstNote": "LDAPManager.testSearch() connects and never disconnects, on success or error; the other methods in the class call ldap.disconnect() (lines 63, 103). Repeats per call of the REST endpoint ldap.testSearch (api/v1/ldap.ts:76 -> service.ts:23 -> Manager.ts:122).",
+      "secondNote": "testSearch (per admin API call) never calls ldap.disconnect(), but the ldapjs client is created with idleTimeout (default 1000ms, Connection.ts:70/720) and its idle handler calls disconnect() (Connection.ts:789-791), so it is auto-released; borderline."
+    },
+    {
+      "id": "R231",
+      "first": "fp-released",
+      "second": "fp-not-resource",
+      "firstNote": "same as R230.",
+      "secondNote": "AbstractSqliteQueryRunner.connect() (sqlite-abstract/AbstractSqliteQueryRunner.ts:56) returns the driver-wide databaseConnection already opened; nothing acquired per query."
+    },
+    {
+      "id": "R258",
+      "first": "fp-tooling",
+      "second": "fp-released",
+      "firstNote": "pnpify is Yarn tooling (node_modules emulation for editors and tools); the stream is also returned to the caller.",
+      "secondNote": "FS-layer passthrough: createReadStream returns the base fs stream to the caller, which owns it."
+    }
+  ]
+}

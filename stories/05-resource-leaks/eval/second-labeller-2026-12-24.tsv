@@ -1,0 +1,101 @@
+id	label	note
+R001	tp	beforeunload listener added to window in ConnectionManager constructor (one per Realtime client via Connection) and never removed; close() does not remove it, so each new client adds another.
+R002	tp	offline listener added to window in ConnectionManager constructor, created per Realtime client (connection.ts:21); no removeEventListener anywhere, so it accumulates per client instance.
+R008	fp-tooling	entry: docs/docsite/rst/rest_api/_swagger/swagger-ui-bundle.js, a vendored swagger-ui bundle in the docs site.
+R012	fp-released	Read stream is consumed to its end by streamReader (chunked-stream-reader-node/src/index.ts: on end/error, resume), so autoClose frees the descriptor on both success and error.
+R013	fp-released	Thin scheduler wrapper that returns the interval id to its caller, with clearInterval exposed alongside (scheduler.ts:13); the caller owns the release.
+R014	fp-owned	Click listener on fillGeneratedPasswordButton, a button element created in the same function (document.createElement); listener dies with the element.
+R015	fp-owned	Keyup listener on fillGeneratedPasswordButton, a button created in the same function; listener dies with the element.
+R018	tp	Every BrowserApi.addListener call on Safari non-background pages (browser-api.ts:605-606) calls setupUnloadListeners, which adds another pagehide listener to self that is never removed; repeats per addListener call.
+R019	fp-lifetime	Port opened in the constructor of ForegroundTaskSchedulerService, an app-wide DI singleton provider in popup/services/services.module.ts:672; created once per popup page.
+R020	fp-lifetime	Port opened in the constructor of ForegroundMemoryStorageService, built once by DI factory providers in popup/services/services.module.ts:454/470 and kept for the page lifetime.
+R021	fp-not-resource	SetPinComponent.open(dialogService) opens a dialog, not an acquisition of a connection, stream, fd, timer or listener.
+R023	fp-not-resource	DecryptionFailureDialogComponent.open() opens a dialog; not a resource acquisition.
+R024	fp-not-resource	dialogService.open() opens a dialog component; not a resource acquisition.
+R026	fp-not-resource	window.open() of a support URL; not a resource acquisition.
+R029	fp-not-resource	SendAddEditDialogComponent.open() opens a dialog; not a resource acquisition.
+R030	fp-not-resource	dialogService.open() opens a dialog component; not a resource acquisition.
+R031	fp-not-resource	dialogService.open() of the attachments dialog; not a resource acquisition.
+R032	fp-not-resource	TableDataSource.connect() is a CDK-style data source returning an observable (and toSignal unsubscribes on destroy); not a connection.
+R033	fp-not-resource	dialogService.open() of ProjectDeleteDialogComponent; not a resource acquisition.
+R034	fp-not-resource	dialogService.open() of SecretDialogComponent; not a resource acquisition.
+R035	fp-not-resource	Static helper calling dialogService.open(); opens a dialog, not a resource acquisition.
+R038	fp-not-resource	outlookService.connect() is a user-defined service method that builds an OAuth authorization URL; not a connection.
+R041	tp	Write stream for options.log stored in this._logger is never end()ed: Program.prototype.destroy (lib/program.js:462) does not close it; repeats per Program instance (public constructor).
+R044	fp-not-resource	react-redux connect(mapStateToProps, mapDispatchToProps); not a connection.
+R045	fp-tooling	packages/conventional-changelog/src/cli/cli.ts runProgram is the CLI command; process exits after the run.
+R047	fp-oneshot	browser/termkit.js (project browser build bundling the seventh promise lib): debounceUpdate setTimeout fires once per pending update and is not re-armed from its own callback.
+R048	fp-tooling	demo/issues-cjs/lib/399.js is a demo script for an issue reproduction; runs once and exits.
+R051	fp-oneshot	setTimeout(this.resetFullStateSent, ...) fires once to reset a flag and is not re-armed from its own callback.
+R053	fp-released	read() returns the GCS read stream to its caller (storage driver API), which owns consuming/closing it.
+R055	fp-tooling	examples/trace-kafka.js is an example script.
+R060	fp-tooling	core/packages/google-auth-library-nodejs/samples/verifyIdToken.js is a sample script; open() just launches the browser (child unref()ed).
+R063	fp-tooling	handwritten/storage/system-test/storage.ts is a system test (mocha before hook).
+R068	fp-tooling	runArchive only runs when fs.ts is executed as a one-off CLI child process (require.main === module, fs.ts:90) that process.exit()s; the write stream is also piped and closed on finalize (pipe-no-error).
+R069	fp-not-resource	connector calls react-redux connect(mapStateToProps)(Relationships); not a connection.
+R073	fp-not-resource	entry: scripts/ekg/jquery-1.6.4.js, vendored jQuery; xhr.open() of an XMLHttpRequest is not an acquisition.
+R074	fp-not-resource	entry: scripts/ekg/jquery-1.6.4.min.js, vendored minified jQuery; the only open call on line 4 is h.open() on an XMLHttpRequest.
+R075	fp-tooling	jest-reporters Status runs inside the jest test-runner CLI process (and runFinished clears the interval, Status.ts:115).
+R079	fp-tooling	entry: packages/insomnia/bin/yarn-standalone.js, a vendored standalone yarn bundle (lodash baseDelay inside it).
+R089	fp-not-resource	react-redux connect() wrapping a component; not a connection.
+R100	fp-not-resource	react-redux connect() wrapping a component; not a connection.
+R102	fp-not-resource	react-redux connect() wrapping a component; not a connection.
+R105	fp-not-resource	react-redux connect() wrapping a component; not a connection.
+R106	fp-not-resource	react-redux connect() wrapping a component; not a connection.
+R109	fp-not-resource	react-redux connect() wrapping a component; not a connection.
+R111	fp-not-resource	react-redux connect() wrapping a component; not a connection.
+R117	fp-released	Download.createReadStream() delegates to the artifact and returns the stream to the caller of the public API, who owns it.
+R122	fp-released	Listeners collected in the listeners array are removed in the finally block (eventsHelper.removeEventListeners, electron.ts:315).
+R123	fp-released	Session listeners stored in this._eventListeners are removed in didClose() (ffPage.ts:317), the teardown method.
+R124	fp-released	Context listeners stored in this._eventListeners are removed in HarTracer.stop() (harTracer.ts:530).
+R131	fp-tooling	packages/playwright/src/worker/testTracing.ts runs in the Playwright test runner worker; the write stream is also the pipe destination and closes on finish (pipe-no-error).
+R133	fp-not-resource	DatabaseDriver.getConnection() (core/src/drivers/DatabaseDriver.ts:214) just returns the driver-owned connection or a replica; it acquires nothing.
+R134	fp-released	Pool is handed to MysqlDialect and owned by the Kysely client, which is destroyed in AbstractSqlConnection.close() (sql/src/AbstractSqlConnection.ts:71).
+R135	fp-tooling	dev/duplex-streaming.js is a developer script that stops the brokers and exits.
+R141	fp-tooling	entry: docs/3.2/lib/highlight/highlight.pack.js, a vendored highlight.js pack in generated docs.
+R147	fp-tooling	entry: docs/4.4/assets/main.js, generated typedoc site asset (bundled lunr).
+R150	fp-tooling	entry: docs/6.7/assets/main.js, generated typedoc site asset (bundled lunr).
+R157	fp-tooling	examples/tls client/mqttclient.js is an example script.
+R159	fp-tooling	jetstream/examples/04_consume.js is an example script.
+R160	fp-tooling	jetstream/examples/js_readme_publish_examples.js is an example script.
+R167	fp-tooling	connectToNxCloudCommand is an nx CLI command; open() just launches the browser on a URL.
+R168	fp-tooling	oclif src/util.ts hash() is used by the oclif packaging CLI commands; the stream is also read to end/error so autoClose frees it.
+R173	fp-tooling	bin/dev-server.js is a development server script for building test bundles (dev tooling); write stream is a pipe destination (pipe-no-error).
+R176	fp-tooling	entry: docs/assets/js/4863.3836d43d.js, a generated docs-site (webpack/docusaurus) bundle.
+R177	tp	visibilitychange is added to document but close() removes it from window (signaling.ts:244), so it is never removed; a SignalingState is created per Google Drive replication (index.ts:200).
+R178	tp	visibilitychange is added to document but close() removes it from window (signaling.ts:252), so it is never removed; a SignalingState is created per OneDrive replication (index.ts:199).
+R182	fp-tooling	spec/javascripts/unit/core/pusher_spec.js is a unit test.
+R183	fp-released	Vendored oidc-client-ts in the management UI: CheckSessionIFrame.start() calls stop() first and stop() clears this._timer (oidc-client-ts.js:1001,1016), so the interval is cleared before re-arm and on stop.
+R184	fp-tooling	packages/rxjs/spec/schedulers/TestScheduler-spec.ts is a test.
+R185	fp-released	timeoutProvider.setTimeout is a pass-through that returns the timer handle to its caller with clearTimeout alongside (timeoutProvider.ts:26); the caller owns the release.
+R186	fp-tooling	doctests/cmds-hash.js is a documentation example script.
+R191	fp-tooling	examples/ script in the node-redis repo; runs once as a standalone example.
+R192	fp-tooling	examples/ script in the node-redis repo; runs once as a standalone example.
+R194	fp-released	RedisCluster.connect() opens the slot connections owned by the cluster, closed by its close()/destroy() teardown methods (cluster/index.ts:647,651).
+R195	fp-not-resource	xhr.open() on an XMLHttpRequest configures a request; not an acquisition.
+R196	fp-not-resource	xhr.open() on an XMLHttpRequest configures a request; not an acquisition.
+R200	fp-released	createReadStream() returns the webdav client stream to its caller, which owns consuming/closing it.
+R201	fp-released	testSearch (per admin API call) never calls ldap.disconnect(), but the ldapjs client is created with idleTimeout (default 1000ms, Connection.ts:70/720) and its idle handler calls disconnect() (Connection.ts:789-791), so it is auto-released; borderline.
+R206	fp-tooling	examples/counter-json1-vite/server.js is an example server; the connect runs once at startup.
+R207	fp-tooling	tools/common.js is a test helper (createConnection for the test suite).
+R212	fp-tooling	packages/slonik/src/helpers.test/createPoolTests.ts is a test suite.
+R216	unsure	Minified client-dist line 6 holds three addEventListener calls (module-level pagehide and offline, per-socket beforeunload removed in onClose); cannot tell which the finding is about, though none looks like a leak.
+R217	unsure	Minified socket.io.msgpack.min.js line 6 holds three addEventListener calls (module-level pagehide/offline, per-socket beforeunload removed on close); cannot tell which one is flagged.
+R218	fp-not-resource	xdr.open() on an XDomainRequest configures a request (like XMLHttpRequest.open); not an acquisition, and _cleanup aborts/clears it anyway.
+R222	fp-tooling	entry: test-storybooks/ember-cli/ember-output/assets/vendor.js, a generated Ember vendor bundle in a test storybook fixture.
+R223	fp-tooling	entry: test-storybooks/ember-cli/ember-output/assets/vendor.js, a generated Ember vendor bundle (RSVP) in a test storybook fixture.
+R227	fp-not-resource	Database.getConnection() (database/src/index.ts:217) returns the shared knex instance/query builder; the query uses the pool and acquires nothing itself.
+R228	fp-released	flushTimer interval is cleared in shutdown() via #clearTimer (runsReplicationService.server.ts:1042/1074).
+R229	fp-owned	Close listener on the WebSocket ws created in the same scope by the client; the listener dies with the socket.
+R231	fp-not-resource	AbstractSqliteQueryRunner.connect() (sqlite-abstract/AbstractSqliteQueryRunner.ts:56) returns the driver-wide databaseConnection already opened; nothing acquired per query.
+R232	fp-released	this.connect() obtains and caches the query runner connection in this.databaseConnection, closed in release() (OracleQueryRunner.ts:102-109), the runner teardown.
+R236	fp-tooling	packages/vite/bin/vite.js is the CLI entry; the inspector session is connected once when --profile is passed.
+R240	fp-tooling	wdio-browserstack-service uploadLogs runs inside the WebdriverIO test runner; the write stream is also a pipe destination ended on finish (pipe-no-error).
+R247	fp-tooling	entry: src/main/resources/assets/swagger-ui/swagger-ui-dist/swagger-ui-es-bundle.js, a vendored swagger-ui bundle.
+R248	fp-tooling	entry: packages/berry-cli/bin/berry.js, the bundled yarn CLI; a CLI process that exits.
+R249	fp-tooling	entry: packages/berry-cli/bin/berry.js, the bundled yarn CLI; a CLI process that exits.
+R253	fp-tooling	entry: packages/yarnpkg-cli/bin/yarn.js, the bundled yarn CLI (line holds bundled React reconciler code); a CLI process that exits.
+R254	fp-tooling	entry: packages/yarnpkg-cli/bin/yarn.js, the bundled yarn CLI (emscripten runtime on this line); a CLI process that exits.
+R255	fp-tooling	entry: packages/yarnpkg-cli/bin/yarn.js, the bundled yarn CLI; a CLI process that exits.
+R256	fp-tooling	entry: packages/yarnpkg-cli/bin/yarn.js, the bundled yarn CLI; a CLI process that exits.
+R258	fp-released	FS-layer passthrough: createReadStream returns the base fs stream to the caller, which owns it.

@@ -1,0 +1,1808 @@
+[
+  {
+    "id": "R001",
+    "repo": "ably/ably-js",
+    "file": "src/common/lib/transport/connectionmanager.ts",
+    "line": 296,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R002",
+    "repo": "ably/ably-js",
+    "file": "src/common/lib/transport/connectionmanager.ts",
+    "line": 330,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R003",
+    "repo": "actionhero/actionhero",
+    "file": "src/initializers/staticFile.ts",
+    "line": 97,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R004",
+    "repo": "AgoraIO/API-Examples-Web",
+    "file": "src/example/advanced/vadExtention/agora-extension-vad/index.esm.js",
+    "line": 5,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R005",
+    "repo": "AgoraIO/API-Examples-Web",
+    "file": "src/example/extension/virtualBackground/agora-extension-virtual-background/agora-extension-virtual-background.js",
+    "line": 1,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R006",
+    "repo": "AgoraIO/API-Examples-Web",
+    "file": "src/example/framework/react/assets/babel.min.js",
+    "line": 1,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R007",
+    "repo": "amark/gun",
+    "file": "lib/uws.js",
+    "line": 61,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R008",
+    "repo": "ansible/awx",
+    "file": "docs/docsite/rst/rest_api/_swagger/swagger-ui-bundle.js",
+    "line": 38,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R009",
+    "repo": "apollographql/subscriptions-transport-ws",
+    "file": "src/client.ts",
+    "line": 548,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R010",
+    "repo": "artilleryio/artillery",
+    "file": "packages/artillery/lib/launch-platform.js",
+    "line": 404,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R011",
+    "repo": "artilleryio/artillery",
+    "file": "packages/artillery/lib/launch-platform.js",
+    "line": 408,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R012",
+    "repo": "aws/aws-sdk-js-v3",
+    "file": "packages-internal/body-checksum-node/src/index.ts",
+    "line": 29,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R013",
+    "repo": "baconjs/bacon.js",
+    "file": "src/scheduler.ts",
+    "line": 12,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R014",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/autofill/overlay/inline-menu/pages/list/autofill-inline-menu-list.ts",
+    "line": 287,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R015",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/autofill/overlay/inline-menu/pages/list/autofill-inline-menu-list.ts",
+    "line": 291,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R016",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/background/nativeMessaging.background.ts",
+    "line": 420,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R017",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/dirt/phishing-detection/services/phishing-indexeddb.service.ts",
+    "line": 25,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R018",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/platform/browser/browser-api.ts",
+    "line": 636,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R019",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/platform/services/task-scheduler/foreground-task-scheduler.service.ts",
+    "line": 21,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R020",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/platform/storage/foreground-memory-storage.service.ts",
+    "line": 33,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R021",
+    "repo": "bitwarden/clients",
+    "file": "apps/desktop/src/app/accounts/settings.component.ts",
+    "line": 424,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R022",
+    "repo": "bitwarden/clients",
+    "file": "apps/desktop/src/services/desktop-premium-upgrade-prompt.service.ts",
+    "line": 24,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R023",
+    "repo": "bitwarden/clients",
+    "file": "apps/desktop/src/vault/app/vault-v3/vault-orig.component.ts",
+    "line": 472,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R024",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/admin-console/organizations/members/components/bulk/bulk-remove-dialog.component.ts",
+    "line": 57,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R025",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/admin-console/organizations/members/services/member-dialog-manager/member-dialog-manager.service.ts",
+    "line": 152,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R026",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/billing/individual/subscription/cloud-hosted-account-subscription.component.ts",
+    "line": 227,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R027",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/dirt/reports/pages/cipher-report.component.ts",
+    "line": 189,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R028",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/key-management/key-rotation/user-key-rotation.service.ts",
+    "line": 508,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R029",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/tools/send/send.component.ts",
+    "line": 198,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R030",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/vault/components/assign-collections/assign-collections-web.component.ts",
+    "line": 34,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R031",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/vault/components/vault-item-dialog/vault-item-dialog.component.ts",
+    "line": 528,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R032",
+    "repo": "bitwarden/clients",
+    "file": "bitwarden_license/bit-web/src/app/dirt/access-intelligence/all-applications/applications.component.ts",
+    "line": 92,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R033",
+    "repo": "bitwarden/clients",
+    "file": "bitwarden_license/bit-web/src/app/secrets-manager/projects/projects/projects.component.ts",
+    "line": 206,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R034",
+    "repo": "bitwarden/clients",
+    "file": "bitwarden_license/bit-web/src/app/secrets-manager/shared/new-menu.component.ts",
+    "line": 72,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R035",
+    "repo": "bitwarden/clients",
+    "file": "libs/angular/src/auth/login-approval/login-approval-dialog.component.ts",
+    "line": 123,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R036",
+    "repo": "bitwarden/clients",
+    "file": "libs/tools/send/send-ui/src/add-edit/send-add-edit-dialog.component.ts",
+    "line": 172,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R037",
+    "repo": "bitwarden/clients",
+    "file": "libs/vault/src/cipher-form/components/custom-fields/custom-fields.component.ts",
+    "line": 236,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R038",
+    "repo": "calcom/cal.com",
+    "file": "apps/api/v2/src/ee/calendars/controllers/calendars.controller.ts",
+    "line": 184,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R039",
+    "repo": "casdoor/casdoor",
+    "file": "swagger/swagger-ui-bundle.js",
+    "line": 2,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R040",
+    "repo": "casdoor/casdoor",
+    "file": "web/src/BaseListPage.js",
+    "line": 59,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R041",
+    "repo": "chjj/blessed",
+    "file": "lib/program.js",
+    "line": 51,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R042",
+    "repo": "chromaui/chromatic-cli",
+    "file": "node-src/lib/compress.ts",
+    "line": 19,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R043",
+    "repo": "chromaui/chromatic-cli",
+    "file": "node-src/lib/log.ts",
+    "line": 125,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R044",
+    "repo": "cockroachdb/cockroach",
+    "file": "pkg/ui/workspaces/cluster-ui/src/statementDetails/statementDetailsConnected.ts",
+    "line": 190,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R045",
+    "repo": "conventional-changelog/conventional-changelog",
+    "file": "packages/conventional-changelog/src/cli/cli.ts",
+    "line": 184,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R046",
+    "repo": "cronvel/terminal-kit",
+    "file": "browser/termkit.js",
+    "line": 39695,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R047",
+    "repo": "cronvel/terminal-kit",
+    "file": "browser/termkit.js",
+    "line": 41892,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R048",
+    "repo": "csv/node-csv",
+    "file": "demo/issues-cjs/lib/399.js",
+    "line": 6,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R049",
+    "repo": "cypress-io/cypress",
+    "file": "packages/server/lib/open_project.ts",
+    "line": 342,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R050",
+    "repo": "DataDog/dd-trace-js",
+    "file": "packages/dd-trace/src/runtime_metrics/runtime_metrics.js",
+    "line": 86,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R051",
+    "repo": "deepstreamIO/deepstream.io",
+    "file": "src/services/cluster-state/distributed-state-registry.ts",
+    "line": 331,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R052",
+    "repo": "directus/directus",
+    "file": "app/src/utils/geometry/controls.ts",
+    "line": 154,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R053",
+    "repo": "directus/directus",
+    "file": "packages/storage-driver-gcs/src/index.ts",
+    "line": 65,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R054",
+    "repo": "edgedb/edgedb-js",
+    "file": "packages/gel/src/rawConn.ts",
+    "line": 237,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R055",
+    "repo": "elastic/apm-agent-nodejs",
+    "file": "examples/trace-kafka.js",
+    "line": 53,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R056",
+    "repo": "faye/faye",
+    "file": "examples/public/mootools.js",
+    "line": 4115,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R057",
+    "repo": "faye/faye",
+    "file": "spec/javascript/client_spec.js",
+    "line": 234,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R058",
+    "repo": "faye/faye",
+    "file": "src/engines/proxy.js",
+    "line": 40,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R059",
+    "repo": "faye/faye",
+    "file": "src/transport/xhr.js",
+    "line": 29,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R060",
+    "repo": "googleapis/google-cloud-node",
+    "file": "core/packages/google-auth-library-nodejs/samples/verifyIdToken.js",
+    "line": 94,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R061",
+    "repo": "googleapis/google-cloud-node",
+    "file": "handwritten/storage/src/file.ts",
+    "line": 2345,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R062",
+    "repo": "googleapis/google-cloud-node",
+    "file": "handwritten/storage/system-test/kitchen.ts",
+    "line": 275,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R063",
+    "repo": "googleapis/google-cloud-node",
+    "file": "handwritten/storage/system-test/storage.ts",
+    "line": 3958,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R064",
+    "repo": "googleapis/google-cloud-node",
+    "file": "packages/google-cloud-connectors/src/v1/connectors_client.ts",
+    "line": 512,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R065",
+    "repo": "googleapis/google-cloud-node",
+    "file": "packages/google-cloud-speech/system-test/speech_system_test.js",
+    "line": 109,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R066",
+    "repo": "GoogleCloudPlatform/cloud-debug-nodejs",
+    "file": "src/agent/io/scanner.ts",
+    "line": 244,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R067",
+    "repo": "grpc/grpc-node",
+    "file": "packages/grpc-js-xds/src/load-balancer-weighted-target.ts",
+    "line": 216,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R068",
+    "repo": "hashicorp/terraform-cdk",
+    "file": "packages/cdktf/lib/private/fs.ts",
+    "line": 67,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R069",
+    "repo": "hasura/graphql-engine",
+    "file": "frontend/libs/console/legacy-ce/src/lib/components/Services/Actions/Types/Relationships/index.js",
+    "line": 11,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R070",
+    "repo": "hasura/graphql-engine",
+    "file": "frontend/libs/console/legacy-ce/src/lib/components/Services/ApiExplorer/GraphiQLWrapper/GraphiQLWrapper.js",
+    "line": 466,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R071",
+    "repo": "hasura/graphql-engine",
+    "file": "frontend/libs/console/legacy-ce/src/lib/features/SchemaRegistry/hooks/useSlackOAuth.ts",
+    "line": 146,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R072",
+    "repo": "hasura/graphql-engine",
+    "file": "frontend/libs/console/legacy-ce/src/lib/features/SchemaRegistry/hooks/useSlackOAuth.ts",
+    "line": 184,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R073",
+    "repo": "hasura/graphql-engine",
+    "file": "scripts/ekg/jquery-1.6.4.js",
+    "line": 7914,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R074",
+    "repo": "hasura/graphql-engine",
+    "file": "scripts/ekg/jquery-1.6.4.min.js",
+    "line": 4,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R075",
+    "repo": "jestjs/jest",
+    "file": "packages/jest-reporters/src/Status.ts",
+    "line": 108,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R076",
+    "repo": "josdejong/workerpool",
+    "file": "src/worker.js",
+    "line": 56,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R077",
+    "repo": "kafkajs/kafkajs",
+    "file": "examples/admin.js",
+    "line": 31,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R078",
+    "repo": "keyv/keyv",
+    "file": "storage/postgres/src/index.ts",
+    "line": 669,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R079",
+    "repo": "Kong/insomnia",
+    "file": "packages/insomnia/bin/yarn-standalone.js",
+    "line": 10403,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R080",
+    "repo": "Kong/insomnia",
+    "file": "packages/insomnia/bin/yarn-standalone.js",
+    "line": 125895,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R081",
+    "repo": "Kong/insomnia",
+    "file": "packages/insomnia/bin/yarn-standalone.js",
+    "line": 2628,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R082",
+    "repo": "Kong/insomnia",
+    "file": "packages/insomnia/bin/yarn-standalone.js",
+    "line": 38841,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R083",
+    "repo": "Kong/insomnia",
+    "file": "packages/insomnia/bin/yarn-standalone.js",
+    "line": 55391,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R084",
+    "repo": "Kong/insomnia",
+    "file": "packages/insomnia/bin/yarn-standalone.js",
+    "line": 67064,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R085",
+    "repo": "kubernetes-client/javascript",
+    "file": "src/portforward_test.ts",
+    "line": 27,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R086",
+    "repo": "ladjs/superagent",
+    "file": "src/node/index.js",
+    "line": 259,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R087",
+    "repo": "linode/linode-js-sdk",
+    "file": "packages/manager/src/mocks/indexedDB.ts",
+    "line": 594,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R088",
+    "repo": "loopbackio/loopback-next",
+    "file": "examples/greeting-app/src/caching-service.ts",
+    "line": 121,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R089",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/activity_log_modal/index.ts",
+    "line": 34,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R090",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/announcement_bar/version_bar/index.ts",
+    "line": 16,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R091",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/apps_form/index.ts",
+    "line": 33,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R092",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/channel_layout/channel_identifier_router/index.ts",
+    "line": 20,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R093",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/integrations/bots/index.ts",
+    "line": 67,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R094",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/integrations/edit_oauth_app/index.ts",
+    "line": 43,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R095",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/integrations/installed_oauth_app/index.ts",
+    "line": 22,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R096",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/markdown/index.ts",
+    "line": 68,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R097",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/mobile_channel_header/show_search_button/index.ts",
+    "line": 18,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R098",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/modal_controller/index.ts",
+    "line": 28,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R099",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/post_view/failed_post_options/index.ts",
+    "line": 23,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R100",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/post_view/message_attachments/action_button/index.ts",
+    "line": 18,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R101",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/post_view/message_attachments/message_attachment/index.ts",
+    "line": 31,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R102",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/rhs_header_post/index.ts",
+    "line": 77,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R103",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/rhs_thread/index.ts",
+    "line": 25,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R104",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/sidebar/sidebar_channel/channel_pencil_icon/index.ts",
+    "line": 40,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R105",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/team_controller/index.ts",
+    "line": 64,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R106",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/team_selector_modal/index.ts",
+    "line": 41,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R107",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/team_settings/team_info_tab/index.ts",
+    "line": 46,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R108",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/timestamp/index.ts",
+    "line": 43,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R109",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/user_settings/advanced/index.ts",
+    "line": 66,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R110",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/user_settings/security/user_access_token_section/index.ts",
+    "line": 40,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R111",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/view_user_group_modal/view_user_group_header_sub_menu/index.ts",
+    "line": 34,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R112",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/utils/a11y_controller.ts",
+    "line": 438,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R113",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/utils/contact_support_sales.ts",
+    "line": 51,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R114",
+    "repo": "medusajs/medusa",
+    "file": "packages/medusa/src/commands/db/create.ts",
+    "line": 17,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R115",
+    "repo": "mholt/PapaParse",
+    "file": "papaparse.min.js",
+    "line": 7,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R116",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/client/connect.ts",
+    "line": 119,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R117",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/client/download.ts",
+    "line": 60,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R118",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/bidi/bidiPage.ts",
+    "line": 80,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R119",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/bidi/bidiPage.ts",
+    "line": 81,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R120",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/chromium/crNetworkManager.ts",
+    "line": 69,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R121",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/chromium/crPage.ts",
+    "line": 431,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R122",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/electron/electron.ts",
+    "line": 299,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R123",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/firefox/ffPage.ts",
+    "line": 88,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R124",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/har/harTracer.ts",
+    "line": 103,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R125",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/utils/happyEyeballs.ts",
+    "line": 79,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R126",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/webkit/wkPage.ts",
+    "line": 385,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R127",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/webkit/wkPage.ts",
+    "line": 393,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R128",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/webkit/wkPage.ts",
+    "line": 400,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R129",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright/src/runner/dispatcher.ts",
+    "line": 581,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R130",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright/src/runner/watchMode.ts",
+    "line": 283,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R131",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright/src/worker/testTracing.ts",
+    "line": 393,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R132",
+    "repo": "mikro-orm/mikro-orm",
+    "file": "packages/mongodb/src/MongoDriver.ts",
+    "line": 242,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R133",
+    "repo": "mikro-orm/mikro-orm",
+    "file": "packages/mongodb/src/MongoDriver.ts",
+    "line": 412,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R134",
+    "repo": "mikro-orm/mikro-orm",
+    "file": "packages/mysql/src/MySqlConnection.ts",
+    "line": 14,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R135",
+    "repo": "moleculerjs/moleculer",
+    "file": "dev/duplex-streaming.js",
+    "line": 114,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R136",
+    "repo": "moleculerjs/moleculer",
+    "file": "dev/stream-caller.js",
+    "line": 43,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R137",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/2.2/js/jquery.js",
+    "line": 8672,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R138",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.0/js/jquery.js",
+    "line": 8670,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R139",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.0/lib/highlight/highlight.pack.js",
+    "line": 1,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R140",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.1/lib/highlight/highlight.pack.js",
+    "line": 1,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R141",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.2/lib/highlight/highlight.pack.js",
+    "line": 1,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R142",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.2/scripts/jquery.min.js",
+    "line": 6,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R143",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.3/lib/highlight/highlight.pack.js",
+    "line": 1,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R144",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.4/lib/highlight/highlight.pack.js",
+    "line": 1,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R145",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.5/lib/highlight/highlight.pack.js",
+    "line": 1,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R146",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.7/scripts/jquery.min.js",
+    "line": 6,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R147",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/4.4/assets/main.js",
+    "line": 2,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R148",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/5.2/assets/main.js",
+    "line": 2,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R149",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/5.7/assets/main.js",
+    "line": 3,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R150",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/6.7/assets/main.js",
+    "line": 3,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R151",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/js/instantclick.min.js",
+    "line": 10,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R152",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/s/lib/highlight/highlight.pack.js",
+    "line": 1,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R153",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "etc/crawfish.mjs",
+    "line": 72,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R154",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "src/cmap/connection_pool.ts",
+    "line": 702,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R155",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "src/cmap/connection.ts",
+    "line": 463,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R156",
+    "repo": "moscajs/aedes",
+    "file": "benchmarks/receiver.js",
+    "line": 35,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R157",
+    "repo": "mqtt/mqtt.js",
+    "file": "examples/tls client/mqttclient.js",
+    "line": 38,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R158",
+    "repo": "nats-io/nats.js",
+    "file": "docs/core/assets/main.js",
+    "line": 6,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R159",
+    "repo": "nats-io/nats.js",
+    "file": "jetstream/examples/04_consume.js",
+    "line": 21,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R160",
+    "repo": "nats-io/nats.js",
+    "file": "jetstream/examples/js_readme_publish_examples.js",
+    "line": 19,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R161",
+    "repo": "nats-io/nats.js",
+    "file": "services/examples/03_bigdata-client.ts",
+    "line": 38,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R162",
+    "repo": "nats-io/nats.js",
+    "file": "transport-deno/src/connect.ts",
+    "line": 46,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R163",
+    "repo": "nickdesaulniers/node-nanomsg",
+    "file": "examples/transforms.js",
+    "line": 7,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R164",
+    "repo": "nock/nock",
+    "file": "lib/interceptor.js",
+    "line": 205,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R165",
+    "repo": "NodeBB/NodeBB",
+    "file": "src/database/redis/pubsub.js",
+    "line": 14,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R166",
+    "repo": "nodejs/undici",
+    "file": "lib/dispatcher/client-h1.js",
+    "line": 564,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R167",
+    "repo": "nrwl/nx",
+    "file": "packages/nx/src/command-line/nx-cloud/connect/connect-to-nx-cloud.ts",
+    "line": 143,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R168",
+    "repo": "oclif/oclif",
+    "file": "src/util.ts",
+    "line": 92,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R169",
+    "repo": "open-telemetry/opentelemetry-js",
+    "file": "packages/opentelemetry-sdk-trace-base/src/platform/browser/export/BatchSpanProcessor.ts",
+    "line": 40,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R170",
+    "repo": "payloadcms/payload",
+    "file": "templates/ecommerce/src/utilities/useClickableCard.ts",
+    "line": 82,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R171",
+    "repo": "payloadcms/payload",
+    "file": "templates/ecommerce/src/utilities/useClickableCard.ts",
+    "line": 83,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R172",
+    "repo": "pnpm/pnpm",
+    "file": "pnpm/artifacts/exe/scripts/build-artifacts.ts",
+    "line": 135,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R173",
+    "repo": "pouchdb/pouchdb",
+    "file": "bin/dev-server.js",
+    "line": 53,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R174",
+    "repo": "primus/primus",
+    "file": "index.js",
+    "line": 941,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R175",
+    "repo": "primus/primus",
+    "file": "transformers/engine.io/library.js",
+    "line": 1762,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R176",
+    "repo": "pubkey/rxdb",
+    "file": "docs/assets/js/4863.3836d43d.js",
+    "line": 1,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R177",
+    "repo": "pubkey/rxdb",
+    "file": "src/plugins/replication-google-drive/signaling.ts",
+    "line": 106,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R178",
+    "repo": "pubkey/rxdb",
+    "file": "src/plugins/replication-microsoft-onedrive/signaling.ts",
+    "line": 105,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R179",
+    "repo": "pubkey/rxdb",
+    "file": "src/plugins/storage-foundationdb/rx-storage-instance-foundationdb.ts",
+    "line": 372,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R180",
+    "repo": "puppeteer/puppeteer",
+    "file": "packages/puppeteer-core/src/bidi/DeviceRequestPrompt.ts",
+    "line": 74,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R181",
+    "repo": "pusher/pusher-js",
+    "file": "spec/javascripts/integration/core/timeout_configuration_spec.js",
+    "line": 143,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R182",
+    "repo": "pusher/pusher-js",
+    "file": "spec/javascripts/unit/core/pusher_spec.js",
+    "line": 256,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R183",
+    "repo": "rabbitmq/rabbitmq-server",
+    "file": "deps/rabbitmq_management/priv/www/js/oidc-oauth/oidc-client-ts.js",
+    "line": 1010,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R184",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/schedulers/TestScheduler-spec.ts",
+    "line": 608,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R185",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/src/internal/scheduler/timeoutProvider.ts",
+    "line": 22,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R186",
+    "repo": "redis/node-redis",
+    "file": "doctests/cmds-hash.js",
+    "line": 7,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R187",
+    "repo": "redis/node-redis",
+    "file": "doctests/cmds-string.js",
+    "line": 11,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R188",
+    "repo": "redis/node-redis",
+    "file": "doctests/dt-hash.js",
+    "line": 7,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R189",
+    "repo": "redis/node-redis",
+    "file": "examples/search-hashes.js",
+    "line": 8,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R190",
+    "repo": "redis/node-redis",
+    "file": "examples/search-knn.js",
+    "line": 11,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R191",
+    "repo": "redis/node-redis",
+    "file": "examples/stream-consumer.js",
+    "line": 9,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R192",
+    "repo": "redis/node-redis",
+    "file": "examples/transaction-with-watch.js",
+    "line": 5,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R193",
+    "repo": "redis/node-redis",
+    "file": "packages/client/lib/client/socket.ts",
+    "line": 184,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R194",
+    "repo": "redis/node-redis",
+    "file": "packages/client/lib/cluster/index.ts",
+    "line": 341,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R195",
+    "repo": "redwoodjs/redwood",
+    "file": "packages/auth-providers/dbAuth/web/src/webAuthn.ts",
+    "line": 193,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R196",
+    "repo": "redwoodjs/redwood",
+    "file": "packages/auth-providers/dbAuth/web/src/webAuthn.ts",
+    "line": 70,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R197",
+    "repo": "RocketChat/Rocket.Chat",
+    "file": "apps/meteor/app/assets/server/assets.ts",
+    "line": 260,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R198",
+    "repo": "RocketChat/Rocket.Chat",
+    "file": "apps/meteor/app/file/server/file.server.ts",
+    "line": 168,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R199",
+    "repo": "RocketChat/Rocket.Chat",
+    "file": "apps/meteor/app/importer/server/methods/downloadPublicImportFile.ts",
+    "line": 23,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R200",
+    "repo": "RocketChat/Rocket.Chat",
+    "file": "apps/meteor/app/webdav/server/lib/webdavClientAdapter.ts",
+    "line": 70,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R201",
+    "repo": "RocketChat/Rocket.Chat",
+    "file": "apps/meteor/server/lib/ldap/Manager.ts",
+    "line": 122,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R202",
+    "repo": "RocketChat/Rocket.Chat",
+    "file": "packages/apps-engine/deno-runtime/error-handlers.ts",
+    "line": 32,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R203",
+    "repo": "RocketChat/Rocket.Chat",
+    "file": "packages/livechat/src/components/Popover/index.js",
+    "line": 61,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R204",
+    "repo": "serverless/serverless",
+    "file": "packages/serverless/lib/plugins/esbuild/index.js",
+    "line": 768,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R205",
+    "repo": "SGrondin/bottleneck",
+    "file": "light.js",
+    "line": 1204,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R206",
+    "repo": "share/sharedb",
+    "file": "examples/counter-json1-vite/server.js",
+    "line": 14,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R207",
+    "repo": "sidorares/node-mysql2",
+    "file": "tools/common.js",
+    "line": 71,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R208",
+    "repo": "sindresorhus/execa",
+    "file": "lib/stdio/handle-async.js",
+    "line": 44,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R209",
+    "repo": "sindresorhus/tempy",
+    "file": "index.js",
+    "line": 62,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R210",
+    "repo": "slonik/slonik",
+    "file": "packages/benchmark/clients/pg.js",
+    "line": 20,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R211",
+    "repo": "slonik/slonik",
+    "file": "packages/benchmark/clients/pg.js",
+    "line": 67,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R212",
+    "repo": "slonik/slonik",
+    "file": "packages/slonik/src/helpers.test/createPoolTests.ts",
+    "line": 996,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R213",
+    "repo": "socketio/socket.io",
+    "file": "packages/socket.io-adapter/lib/cluster-adapter.ts",
+    "line": 502,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R214",
+    "repo": "socketio/socket.io",
+    "file": "packages/socket.io-adapter/lib/cluster-adapter.ts",
+    "line": 761,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R215",
+    "repo": "socketio/socket.io",
+    "file": "packages/socket.io-client/lib/socket.ts",
+    "line": 287,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R216",
+    "repo": "socketio/socket.io",
+    "file": "packages/socket.io/client-dist/socket.io.min.js",
+    "line": 6,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R217",
+    "repo": "socketio/socket.io",
+    "file": "packages/socket.io/client-dist/socket.io.msgpack.min.js",
+    "line": 6,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R218",
+    "repo": "sockjs/sockjs-client",
+    "file": "lib/transport/sender/xdr.js",
+    "line": 61,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R219",
+    "repo": "SOHU-Co/kafka-node",
+    "file": "lib/consumerGroup.js",
+    "line": 731,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R220",
+    "repo": "sst/sst",
+    "file": "examples/aws-efs-surrealdb/index.ts",
+    "line": 10,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R221",
+    "repo": "storybook/storybook",
+    "file": "code/core/src/core-server/utils/open-browser/open-in-browser.ts",
+    "line": 26,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R222",
+    "repo": "storybook/storybook",
+    "file": "test-storybooks/ember-cli/ember-output/assets/vendor.js",
+    "line": 50926,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R223",
+    "repo": "storybook/storybook",
+    "file": "test-storybooks/ember-cli/ember-output/assets/vendor.js",
+    "line": 58238,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R224",
+    "repo": "storybook/storybook",
+    "file": "test-storybooks/ember-cli/ember-output/assets/vendor.js",
+    "line": 8833,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R225",
+    "repo": "storybook/storybook",
+    "file": "test-storybooks/ember-cli/ember-output/assets/vendor.js",
+    "line": 8839,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R226",
+    "repo": "strapi/strapi",
+    "file": "packages/core/admin/server/src/routes/serve-admin-panel.ts",
+    "line": 26,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R227",
+    "repo": "strapi/strapi",
+    "file": "packages/core/database/src/entity-manager/index.ts",
+    "line": 1310,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R228",
+    "repo": "triggerdotdev/trigger.dev",
+    "file": "apps/webapp/app/services/runsReplicationService.server.ts",
+    "line": 1068,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R229",
+    "repo": "trpc/trpc",
+    "file": "packages/client/src/links/wsLink/wsClient/wsClient.ts",
+    "line": 337,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R230",
+    "repo": "typeorm/typeorm",
+    "file": "src/driver/cordova/CordovaQueryRunner.ts",
+    "line": 58,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R231",
+    "repo": "typeorm/typeorm",
+    "file": "src/driver/nativescript/NativescriptQueryRunner.ts",
+    "line": 60,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R232",
+    "repo": "typeorm/typeorm",
+    "file": "src/driver/oracle/OracleQueryRunner.ts",
+    "line": 204,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R233",
+    "repo": "typeorm/typeorm",
+    "file": "src/driver/postgres/PostgresDriver.ts",
+    "line": 369,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R234",
+    "repo": "usebruno/bruno",
+    "file": "packages/bruno-electron/src/ipc/collection.js",
+    "line": 2242,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R235",
+    "repo": "vercel/pkg",
+    "file": "lib/producer.ts",
+    "line": 477,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R236",
+    "repo": "vitejs/vite",
+    "file": "packages/vite/bin/vite.js",
+    "line": 73,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R237",
+    "repo": "vitejs/vite",
+    "file": "packages/vite/src/node/server/environments/fullBundleEnvironment.ts",
+    "line": 193,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R238",
+    "repo": "vitest-dev/vitest",
+    "file": "packages/vitest/src/node/reporters/renderers/windowedRenderer.ts",
+    "line": 63,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R239",
+    "repo": "webdriverio/webdriverio",
+    "file": "packages/wdio-browserstack-service/src/Percy/Percy.ts",
+    "line": 71,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R240",
+    "repo": "webdriverio/webdriverio",
+    "file": "packages/wdio-browserstack-service/src/util.ts",
+    "line": 1403,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R241",
+    "repo": "webdriverio/webdriverio",
+    "file": "packages/wdio-utils/src/node/startWebDriver.ts",
+    "line": 199,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R242",
+    "repo": "webdriverio/webdriverio",
+    "file": "scripts/bidi/downloadSpec.ts",
+    "line": 100,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R243",
+    "repo": "webdriverio/webdriverio",
+    "file": "scripts/updateDocs.ts",
+    "line": 66,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "R244",
+    "repo": "webpack/webpack",
+    "file": "lib/dependencies/HarmonyExportImportedSpecifierDependency.js",
+    "line": 772,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "R245",
+    "repo": "websockets/ws",
+    "file": "lib/websocket.js",
+    "line": 609,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R246",
+    "repo": "winstonjs/winston",
+    "file": "lib/winston/transports/file.js",
+    "line": 95,
+    "call": "open / openSync"
+  },
+  {
+    "id": "R247",
+    "repo": "wiremock/wiremock",
+    "file": "src/main/resources/assets/swagger-ui/swagger-ui-dist/swagger-ui-es-bundle.js",
+    "line": 2,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R248",
+    "repo": "yarnpkg/berry",
+    "file": "packages/berry-cli/bin/berry.js",
+    "line": 140,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R249",
+    "repo": "yarnpkg/berry",
+    "file": "packages/berry-cli/bin/berry.js",
+    "line": 142,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R250",
+    "repo": "yarnpkg/berry",
+    "file": "packages/berry-cli/bin/berry.js",
+    "line": 146,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R251",
+    "repo": "yarnpkg/berry",
+    "file": "packages/berry-cli/bin/berry.js",
+    "line": 292,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R252",
+    "repo": "yarnpkg/berry",
+    "file": "packages/yarnpkg-cli/bin/yarn.js",
+    "line": 141,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R253",
+    "repo": "yarnpkg/berry",
+    "file": "packages/yarnpkg-cli/bin/yarn.js",
+    "line": 292,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R254",
+    "repo": "yarnpkg/berry",
+    "file": "packages/yarnpkg-cli/bin/yarn.js",
+    "line": 299,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R255",
+    "repo": "yarnpkg/berry",
+    "file": "packages/yarnpkg-cli/bin/yarn.js",
+    "line": 391,
+    "call": "addEventListener"
+  },
+  {
+    "id": "R256",
+    "repo": "yarnpkg/berry",
+    "file": "packages/yarnpkg-cli/bin/yarn.js",
+    "line": 7,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R257",
+    "repo": "yarnpkg/berry",
+    "file": "packages/yarnpkg-cli/bin/yarn.js",
+    "line": 711,
+    "call": "setTimeout / setInterval"
+  },
+  {
+    "id": "R258",
+    "repo": "yarnpkg/berry",
+    "file": "packages/yarnpkg-pnpify/sources/NodeModulesFS.ts",
+    "line": 265,
+    "call": "createReadStream / createWriteStream"
+  }
+]

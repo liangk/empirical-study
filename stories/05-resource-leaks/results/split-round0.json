@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-24T08:01:18.824Z",
+  "scannedAt": "2026-12-24T08:37:18.606Z",
   "engine": "/home/claude/r06/ce/node_modules/@code-evolution/core-engine",
-  "checked": true,
+  "checked": false,
   "repos": 359,
   "notUsed": [],
   "round0": {
@@ -18,23 +18,7 @@
     "files": 177844
   },
   "coreWalkerMismatch": [],
-  "study06FileCountOff": [
-    {
-      "repo": "sails-js/sails",
-      "files": 126,
-      "step1": 127
-    },
-    {
-      "repo": "vitejs/vite",
-      "files": 1023,
-      "step1": 1024
-    },
-    {
-      "repo": "avajs/ava",
-      "files": 288,
-      "step1": 287
-    }
-  ],
+  "study06FileCountOff": [],
   "table": {
     "core": {
       "resource/unclosed-stream": {

@@ -10,7 +10,7 @@ every fix against the labels.
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 done 2026-12-24 (all 364 clones reproduce; 33,195 of 33,195 findings); Step 2 item 1 (round 0 split) done 2026-12-24 |
+| 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 done 2026-12-24 (all 364 clones reproduce; 33,195 of 33,195 findings); Step 2 item 1 (round 0 split) and item 2 (labelling: 258 locations, blind second labeller on 100, kappa 0.92 on tp) done 2026-12-24 |
 | 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Not started |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
@@ -347,7 +347,7 @@ module-level calls. Splitting round 0 by that, and by walker (core-engine
 also scans `.jsx`/`.tsx` and skips a different directory list), is the first
 job of Step 2.
 
-## Step 2 — Split round 0 against Study 06 (item 1 done 2026-12-24)
+## Step 2 — Split round 0 against Study 06, then label (items 1–3 done 2026-12-24)
 
 Before labelling, every round 0 finding is put next to Study 06's, so the
 labels go where the two detectors disagree.
@@ -418,6 +418,108 @@ What the split says before any labelling:
 - **1,045 Study 06 findings sit in directories 1.5.0 now skips**, mostly
   `tests/`: the walker change, as decided 2026-10-12.
 
+### Step 2 item 2: first labelling pass (2026-12-24)
+
+`eval/criteria.md` was written before any sampled finding was read. A
+finding is `tp` only if what it acquires is not released on some path
+**and** the acquisition repeats while the process lives. Two amendments were
+made during the pass and are recorded there: vendored and generated assets
+(from R008) and either end of a `.pipe()` (at R061); no earlier label
+changed.
+
+`scripts/sample.js` drew eight seeded samples from the split (seed
+20261224), 260 draws over 258 distinct locations; `eval/context/<id>.txt`
+shows each one's code without saying which detector or bucket it came from
+(not committed: `sample.js` regenerates them from the kept trees).
+One labeller (Claude) labelled all 258 (first pass: `eval/labels-pass1.tsv`), tracing callers
+and teardown with `grep` in the kept trees. `scripts/estimate.js` writes
+`results/estimate-step2.json`. Population counts are locations. The tables below are the adjudicated labels (`eval/labels.tsv`, item 3). Of the 258: fp-tooling 106, fp-not-resource 68, fp-released 60, fp-lifetime 7, tp 6, fp-oneshot 6, fp-owned 3, unsure 2.
+
+| Sample | Bucket | n / population | tp | tp share (95% CI) |
+|---|---|---|---|---|
+| A | core-engine connection, module level | 40 / 520 | 0 | 0% (0–8.8%) |
+| B | connection, both detectors | 40 / 1,177 | 0 | 0% (0–8.8%) |
+| C | stream, both detectors | 40 / 369 | 1 | 2.5% (0.4–12.9%) |
+| D | Study 06 `open`, not in core-engine | 40 / 755 | 0 | 0% (0–8.8%) |
+| E | core-engine timer, logic | 25 / 109 | 0 | 0% (0–13.3%) |
+| F | Study 06 timer, logic | 25 / 440 | 0 | 0% (0–13.3%) |
+| G | core-engine event removal, logic | 25 / 59 | 3 | 12.0% (4.2–30.0%) |
+| H | Study 06 addEventListener, logic | 25 / 355 | 2 | 8.0% (2.2–25.0%) |
+
+Labels by sample:
+
+| Sample | tooling | not a resource | released | lifetime | owned | one-shot | unsure | tp |
+|---|---|---|---|---|---|---|---|---|
+| A | 14 | 26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| B | 14 | 10 | 12 | 4 | 0 | 0 | 0 | 0 |
+| C | 24 | 0 | 15 | 0 | 0 | 0 | 0 | 1 |
+| D | 4 | 31 | 4 | 1 | 0 | 0 | 0 | 0 |
+| E | 21 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
+| F | 11 | 1 | 11 | 0 | 0 | 2 | 0 | 0 |
+| G | 15 | 0 | 3 | 2 | 0 | 0 | 2 | 3 |
+| H | 5 | 0 | 15 | 0 | 3 | 0 | 0 | 2 |
+
+**What the first pass says:**
+
+- **Where the two detectors agree, almost nothing is a leak.** 1 of 40
+  connections and 1 of 40 streams that both report are `tp` in the first pass;
+  after adjudication, 0 of 40 connections. Agreement is
+  not evidence; the rules share the same mistakes.
+- **The largest class is code that does not run in a product** (`fp-tooling`,
+  106 of the 258 locations): `examples/`, `docs/` site bundles, `scripts/`, `benchmarks/`,
+  a vendored yarn or swagger-ui, and CLIs and test runners. The 1.5.0 walker
+  skips `tests/` but none of these.
+- **Module-level connections are not leaks: 0 of 40.** 26 are react-redux
+  `connect(mapStateToProps)`, which the rule matches by name, and 14 are
+  tooling.
+- **Study 06's `open` rule finds no leaks: 0 of 40;** 31 are dialogs,
+  `window.open` and `XMLHttpRequest.open`. core-engine's choice to take only
+  `fs.open` is right.
+- **"Released elsewhere" is the third class** (`fp-released`, 60): a pool
+  that releases internally, a stream returned to the caller or piped, a
+  handle stored on `this` and closed in `close()`. Both rules look for a
+  close call in the same function and miss ownership moving.
+- **The six `tp`** (seven in the first pass; R201 is not one, see item 3): a window listener added per client and never removed
+  (ably-js, R001 and R002); a `pagehide` listener added on every
+  `addListener` in a Safari popup (bitwarden, R018); a debug log stream per
+  `Program` that is never ended (blessed, R041); a `visibilitychange` listener
+  added to `document` but removed from `window` (rxdb, R177 and R178, two
+  plugins).
+
+### Step 2 item 3: blind second labeller (2026-12-24)
+
+A second labeller (a separate Claude agent) relabelled 100 locations: all 7
+first-pass `tp` and both `unsure`, plus 91 drawn at random from the rest
+(seed 20261225), sorted by id so the `tp` could not be picked out. It saw
+`eval/criteria.md`, the context files and the kept trees, and not the first
+pass. `scripts/compare-labels.js` writes `results/agreement-step2.json`.
+
+| | Agreement | Cohen's kappa |
+|---|---|---|
+| All eight labels | 96 of 100 | 0.94 |
+| `tp` against everything else | 99 of 100 | 0.92 |
+
+Adjudicated in `eval/adjudication-2026-12-24.tsv`:
+
+- **R201 is not a leak; the second labeller was right.** Rocket.Chat creates
+  the ldapjs client with an idle timeout (`LDAP_Idle_Timeout`, default
+  1,000 ms) and its `idle` handler calls `disconnect()`
+  (`Connection.ts`:789–791). The first pass checked `testSearch()` and the
+  class's other methods but not the client's own handlers. `tp` → `fp-released`.
+- **R231, and R230 with it** (not in the blind set, same class): typeorm's
+  SQLite query runners return the driver-wide connection from `connect()`
+  (`AbstractSqliteQueryRunner.ts`:57); nothing is acquired.
+  `fp-released` → `fp-not-resource`.
+- **R167, R258**: both labels fit; the order of questions keeps the first
+  pass's.
+
+The labeller also named six places where the criteria left room (vendored
+code that runs in the product, pass-through wrappers, automatic closes such
+as idle timeouts, a project's bundle that includes dependencies, dev
+processes, two labels that both fit). They are settled in the criteria's
+amendment "after the blind second labeller"; only R201 depended on one.
+
+
 ## Reproduce
 
 PowerShell, from `empirical-study/`:
@@ -453,6 +555,8 @@ KEEP=/work/keep node scripts/keep-trees.js --parallel 3   # 359 pruned trees, 4.
 KEEP=/work/keep OLD_JS=<s06>/node_modules/.old-js \
   CORE_ENGINE=<dir>/node_modules/@code-evolution/core-engine \
   node scripts/split-round0.js --parallel 2               # results/round0.json, results/split-round0.json
+KEEP=/work/keep node scripts/sample.js                     # eval/sample.json, eval/to-label.json, eval/context/
+node scripts/estimate.js                                   # results/estimate-step2.json, from eval/labels.tsv
 ```
 
 A clone that does not reproduce at its candidate can be retried on older

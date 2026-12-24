@@ -1,0 +1,1629 @@
+{
+  "seed": 20261224,
+  "samples": {
+    "A": {
+      "population": 520,
+      "size": 40,
+      "rule": "resource/unclosed-connection",
+      "side": "core",
+      "items": [
+        {
+          "repo": "redis/node-redis",
+          "file": "examples/transaction-with-watch.js",
+          "line": 5,
+          "id": "R192"
+        },
+        {
+          "repo": "mqtt/mqtt.js",
+          "file": "examples/tls client/mqttclient.js",
+          "line": 38,
+          "id": "R157"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/team_controller/index.ts",
+          "line": 64,
+          "id": "R105"
+        },
+        {
+          "repo": "hasura/graphql-engine",
+          "file": "frontend/libs/console/legacy-ce/src/lib/components/Services/ApiExplorer/GraphiQLWrapper/GraphiQLWrapper.js",
+          "line": 466,
+          "id": "R070"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/markdown/index.ts",
+          "line": 68,
+          "id": "R096"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "bitwarden_license/bit-web/src/app/dirt/access-intelligence/all-applications/applications.component.ts",
+          "line": 92,
+          "id": "R032"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/activity_log_modal/index.ts",
+          "line": 34,
+          "id": "R089"
+        },
+        {
+          "repo": "redis/node-redis",
+          "file": "examples/search-hashes.js",
+          "line": 8,
+          "id": "R189"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/modal_controller/index.ts",
+          "line": 28,
+          "id": "R098"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/rhs_thread/index.ts",
+          "line": 25,
+          "id": "R103"
+        },
+        {
+          "repo": "vitejs/vite",
+          "file": "packages/vite/bin/vite.js",
+          "line": 73,
+          "id": "R236"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/sidebar/sidebar_channel/channel_pencil_icon/index.ts",
+          "line": 40,
+          "id": "R104"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/user_settings/advanced/index.ts",
+          "line": 66,
+          "id": "R109"
+        },
+        {
+          "repo": "moscajs/aedes",
+          "file": "benchmarks/receiver.js",
+          "line": 35,
+          "id": "R156"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/post_view/message_attachments/action_button/index.ts",
+          "line": 18,
+          "id": "R100"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/timestamp/index.ts",
+          "line": 43,
+          "id": "R108"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/user_settings/security/user_access_token_section/index.ts",
+          "line": 40,
+          "id": "R110"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/team_selector_modal/index.ts",
+          "line": 41,
+          "id": "R106"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/integrations/edit_oauth_app/index.ts",
+          "line": 43,
+          "id": "R094"
+        },
+        {
+          "repo": "redis/node-redis",
+          "file": "examples/search-knn.js",
+          "line": 11,
+          "id": "R190"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/post_view/message_attachments/message_attachment/index.ts",
+          "line": 31,
+          "id": "R101"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/rhs_header_post/index.ts",
+          "line": 77,
+          "id": "R102"
+        },
+        {
+          "repo": "nats-io/nats.js",
+          "file": "jetstream/examples/04_consume.js",
+          "line": 21,
+          "id": "R159"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/apps_form/index.ts",
+          "line": 33,
+          "id": "R091"
+        },
+        {
+          "repo": "nickdesaulniers/node-nanomsg",
+          "file": "examples/transforms.js",
+          "line": 7,
+          "id": "R163"
+        },
+        {
+          "repo": "redis/node-redis",
+          "file": "examples/stream-consumer.js",
+          "line": 9,
+          "id": "R191"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/integrations/installed_oauth_app/index.ts",
+          "line": 22,
+          "id": "R095"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/channel_layout/channel_identifier_router/index.ts",
+          "line": 20,
+          "id": "R092"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/mobile_channel_header/show_search_button/index.ts",
+          "line": 18,
+          "id": "R097"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/announcement_bar/version_bar/index.ts",
+          "line": 16,
+          "id": "R090"
+        },
+        {
+          "repo": "redis/node-redis",
+          "file": "doctests/dt-hash.js",
+          "line": 7,
+          "id": "R188"
+        },
+        {
+          "repo": "nats-io/nats.js",
+          "file": "services/examples/03_bigdata-client.ts",
+          "line": 38,
+          "id": "R161"
+        },
+        {
+          "repo": "nats-io/nats.js",
+          "file": "jetstream/examples/js_readme_publish_examples.js",
+          "line": 19,
+          "id": "R160"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/view_user_group_modal/view_user_group_header_sub_menu/index.ts",
+          "line": 34,
+          "id": "R111"
+        },
+        {
+          "repo": "redis/node-redis",
+          "file": "doctests/cmds-string.js",
+          "line": 11,
+          "id": "R187"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/integrations/bots/index.ts",
+          "line": 67,
+          "id": "R093"
+        },
+        {
+          "repo": "redis/node-redis",
+          "file": "doctests/cmds-hash.js",
+          "line": 7,
+          "id": "R186"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/team_settings/team_info_tab/index.ts",
+          "line": 46,
+          "id": "R107"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/post_view/failed_post_options/index.ts",
+          "line": 23,
+          "id": "R099"
+        },
+        {
+          "repo": "cockroachdb/cockroach",
+          "file": "pkg/ui/workspaces/cluster-ui/src/statementDetails/statementDetailsConnected.ts",
+          "line": 190,
+          "id": "R044"
+        }
+      ]
+    },
+    "B": {
+      "population": 1177,
+      "size": 40,
+      "rule": "resource/unclosed-connection",
+      "side": "core",
+      "items": [
+        {
+          "repo": "typeorm/typeorm",
+          "file": "src/driver/postgres/PostgresDriver.ts",
+          "line": 369,
+          "id": "R233"
+        },
+        {
+          "repo": "pusher/pusher-js",
+          "file": "spec/javascripts/unit/core/pusher_spec.js",
+          "line": 256,
+          "id": "R182"
+        },
+        {
+          "repo": "AgoraIO/API-Examples-Web",
+          "file": "src/example/advanced/vadExtention/agora-extension-vad/index.esm.js",
+          "line": 5,
+          "id": "R004"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "src/cmap/connection_pool.ts",
+          "line": 702,
+          "id": "R154"
+        },
+        {
+          "repo": "mikro-orm/mikro-orm",
+          "file": "packages/mongodb/src/MongoDriver.ts",
+          "line": 242,
+          "id": "R132"
+        },
+        {
+          "repo": "sidorares/node-mysql2",
+          "file": "tools/common.js",
+          "line": 71,
+          "id": "R207"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/utils/happyEyeballs.ts",
+          "line": 79,
+          "id": "R125"
+        },
+        {
+          "repo": "kubernetes-client/javascript",
+          "file": "src/portforward_test.ts",
+          "line": 27,
+          "id": "R085"
+        },
+        {
+          "repo": "googleapis/google-cloud-node",
+          "file": "packages/google-cloud-connectors/src/v1/connectors_client.ts",
+          "line": 512,
+          "id": "R064"
+        },
+        {
+          "repo": "medusajs/medusa",
+          "file": "packages/medusa/src/commands/db/create.ts",
+          "line": 17,
+          "id": "R114"
+        },
+        {
+          "repo": "SOHU-Co/kafka-node",
+          "file": "lib/consumerGroup.js",
+          "line": 731,
+          "id": "R219"
+        },
+        {
+          "repo": "faye/faye",
+          "file": "src/engines/proxy.js",
+          "line": 40,
+          "id": "R058"
+        },
+        {
+          "repo": "pusher/pusher-js",
+          "file": "spec/javascripts/integration/core/timeout_configuration_spec.js",
+          "line": 143,
+          "id": "R181"
+        },
+        {
+          "repo": "NodeBB/NodeBB",
+          "file": "src/database/redis/pubsub.js",
+          "line": 14,
+          "id": "R165"
+        },
+        {
+          "repo": "edgedb/edgedb-js",
+          "file": "packages/gel/src/rawConn.ts",
+          "line": 237,
+          "id": "R054"
+        },
+        {
+          "repo": "elastic/apm-agent-nodejs",
+          "file": "examples/trace-kafka.js",
+          "line": 53,
+          "id": "R055"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/background/nativeMessaging.background.ts",
+          "line": 420,
+          "id": "R016"
+        },
+        {
+          "repo": "mikro-orm/mikro-orm",
+          "file": "packages/mysql/src/MySqlConnection.ts",
+          "line": 14,
+          "id": "R134"
+        },
+        {
+          "repo": "sst/sst",
+          "file": "examples/aws-efs-surrealdb/index.ts",
+          "line": 10,
+          "id": "R220"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/platform/storage/foreground-memory-storage.service.ts",
+          "line": 33,
+          "id": "R020"
+        },
+        {
+          "repo": "nats-io/nats.js",
+          "file": "transport-deno/src/connect.ts",
+          "line": 46,
+          "id": "R162"
+        },
+        {
+          "repo": "slonik/slonik",
+          "file": "packages/slonik/src/helpers.test/createPoolTests.ts",
+          "line": 996,
+          "id": "R212"
+        },
+        {
+          "repo": "typeorm/typeorm",
+          "file": "src/driver/oracle/OracleQueryRunner.ts",
+          "line": 204,
+          "id": "R232"
+        },
+        {
+          "repo": "redis/node-redis",
+          "file": "packages/client/lib/client/socket.ts",
+          "line": 184,
+          "id": "R193"
+        },
+        {
+          "repo": "slonik/slonik",
+          "file": "packages/benchmark/clients/pg.js",
+          "line": 20,
+          "id": "R210"
+        },
+        {
+          "repo": "redis/node-redis",
+          "file": "packages/client/lib/cluster/index.ts",
+          "line": 341,
+          "id": "R194"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/platform/services/task-scheduler/foreground-task-scheduler.service.ts",
+          "line": 21,
+          "id": "R019"
+        },
+        {
+          "repo": "calcom/cal.com",
+          "file": "apps/api/v2/src/ee/calendars/controllers/calendars.controller.ts",
+          "line": 184,
+          "id": "R038"
+        },
+        {
+          "repo": "mikro-orm/mikro-orm",
+          "file": "packages/mongodb/src/MongoDriver.ts",
+          "line": 412,
+          "id": "R133"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/client/connect.ts",
+          "line": 119,
+          "id": "R116"
+        },
+        {
+          "repo": "slonik/slonik",
+          "file": "packages/benchmark/clients/pg.js",
+          "line": 67,
+          "id": "R211"
+        },
+        {
+          "repo": "typeorm/typeorm",
+          "file": "src/driver/nativescript/NativescriptQueryRunner.ts",
+          "line": 60,
+          "id": "R231"
+        },
+        {
+          "repo": "share/sharedb",
+          "file": "examples/counter-json1-vite/server.js",
+          "line": 14,
+          "id": "R206"
+        },
+        {
+          "repo": "strapi/strapi",
+          "file": "packages/core/database/src/entity-manager/index.ts",
+          "line": 1310,
+          "id": "R227"
+        },
+        {
+          "repo": "kafkajs/kafkajs",
+          "file": "examples/admin.js",
+          "line": 31,
+          "id": "R077"
+        },
+        {
+          "repo": "webpack/webpack",
+          "file": "lib/dependencies/HarmonyExportImportedSpecifierDependency.js",
+          "line": 772,
+          "id": "R244"
+        },
+        {
+          "repo": "hasura/graphql-engine",
+          "file": "frontend/libs/console/legacy-ce/src/lib/components/Services/Actions/Types/Relationships/index.js",
+          "line": 11,
+          "id": "R069"
+        },
+        {
+          "repo": "faye/faye",
+          "file": "spec/javascript/client_spec.js",
+          "line": 234,
+          "id": "R057"
+        },
+        {
+          "repo": "RocketChat/Rocket.Chat",
+          "file": "apps/meteor/server/lib/ldap/Manager.ts",
+          "line": 122,
+          "id": "R201"
+        },
+        {
+          "repo": "typeorm/typeorm",
+          "file": "src/driver/cordova/CordovaQueryRunner.ts",
+          "line": 58,
+          "id": "R230"
+        }
+      ]
+    },
+    "C": {
+      "population": 369,
+      "size": 40,
+      "rule": "resource/unclosed-stream",
+      "side": "core",
+      "items": [
+        {
+          "repo": "conventional-changelog/conventional-changelog",
+          "file": "packages/conventional-changelog/src/cli/cli.ts",
+          "line": 184,
+          "id": "R045"
+        },
+        {
+          "repo": "webdriverio/webdriverio",
+          "file": "packages/wdio-browserstack-service/src/util.ts",
+          "line": 1403,
+          "id": "R240"
+        },
+        {
+          "repo": "webdriverio/webdriverio",
+          "file": "scripts/bidi/downloadSpec.ts",
+          "line": 100,
+          "id": "R242"
+        },
+        {
+          "repo": "RocketChat/Rocket.Chat",
+          "file": "apps/meteor/app/assets/server/assets.ts",
+          "line": 260,
+          "id": "R197"
+        },
+        {
+          "repo": "webdriverio/webdriverio",
+          "file": "packages/wdio-utils/src/node/startWebDriver.ts",
+          "line": 199,
+          "id": "R241"
+        },
+        {
+          "repo": "googleapis/google-cloud-node",
+          "file": "packages/google-cloud-speech/system-test/speech_system_test.js",
+          "line": 109,
+          "id": "R065"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/client/download.ts",
+          "line": 60,
+          "id": "R117"
+        },
+        {
+          "repo": "moleculerjs/moleculer",
+          "file": "dev/stream-caller.js",
+          "line": 43,
+          "id": "R136"
+        },
+        {
+          "repo": "vercel/pkg",
+          "file": "lib/producer.ts",
+          "line": 477,
+          "id": "R235"
+        },
+        {
+          "repo": "chromaui/chromatic-cli",
+          "file": "node-src/lib/compress.ts",
+          "line": 19,
+          "id": "R042"
+        },
+        {
+          "repo": "RocketChat/Rocket.Chat",
+          "file": "apps/meteor/app/importer/server/methods/downloadPublicImportFile.ts",
+          "line": 23,
+          "id": "R199"
+        },
+        {
+          "repo": "chjj/blessed",
+          "file": "lib/program.js",
+          "line": 51,
+          "id": "R041"
+        },
+        {
+          "repo": "googleapis/google-cloud-node",
+          "file": "handwritten/storage/src/file.ts",
+          "line": 2345,
+          "id": "R061"
+        },
+        {
+          "repo": "moleculerjs/moleculer",
+          "file": "dev/duplex-streaming.js",
+          "line": 114,
+          "id": "R135"
+        },
+        {
+          "repo": "webdriverio/webdriverio",
+          "file": "packages/wdio-browserstack-service/src/Percy/Percy.ts",
+          "line": 71,
+          "id": "R239"
+        },
+        {
+          "repo": "googleapis/google-cloud-node",
+          "file": "handwritten/storage/system-test/kitchen.ts",
+          "line": 275,
+          "id": "R062"
+        },
+        {
+          "repo": "GoogleCloudPlatform/cloud-debug-nodejs",
+          "file": "src/agent/io/scanner.ts",
+          "line": 244,
+          "id": "R066"
+        },
+        {
+          "repo": "ladjs/superagent",
+          "file": "src/node/index.js",
+          "line": 259,
+          "id": "R086"
+        },
+        {
+          "repo": "strapi/strapi",
+          "file": "packages/core/admin/server/src/routes/serve-admin-panel.ts",
+          "line": 26,
+          "id": "R226"
+        },
+        {
+          "repo": "sindresorhus/tempy",
+          "file": "index.js",
+          "line": 62,
+          "id": "R209"
+        },
+        {
+          "repo": "usebruno/bruno",
+          "file": "packages/bruno-electron/src/ipc/collection.js",
+          "line": 2242,
+          "id": "R234"
+        },
+        {
+          "repo": "pouchdb/pouchdb",
+          "file": "bin/dev-server.js",
+          "line": 53,
+          "id": "R173"
+        },
+        {
+          "repo": "RocketChat/Rocket.Chat",
+          "file": "apps/meteor/app/webdav/server/lib/webdavClientAdapter.ts",
+          "line": 70,
+          "id": "R200"
+        },
+        {
+          "repo": "aws/aws-sdk-js-v3",
+          "file": "packages-internal/body-checksum-node/src/index.ts",
+          "line": 29,
+          "id": "R012"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/yarnpkg-pnpify/sources/NodeModulesFS.ts",
+          "line": 265,
+          "id": "R258"
+        },
+        {
+          "repo": "serverless/serverless",
+          "file": "packages/serverless/lib/plugins/esbuild/index.js",
+          "line": 768,
+          "id": "R204"
+        },
+        {
+          "repo": "nock/nock",
+          "file": "lib/interceptor.js",
+          "line": 205,
+          "id": "R164"
+        },
+        {
+          "repo": "pnpm/pnpm",
+          "file": "pnpm/artifacts/exe/scripts/build-artifacts.ts",
+          "line": 135,
+          "id": "R172"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "etc/crawfish.mjs",
+          "line": 72,
+          "id": "R153"
+        },
+        {
+          "repo": "chromaui/chromatic-cli",
+          "file": "node-src/lib/log.ts",
+          "line": 125,
+          "id": "R043"
+        },
+        {
+          "repo": "RocketChat/Rocket.Chat",
+          "file": "apps/meteor/app/file/server/file.server.ts",
+          "line": 168,
+          "id": "R198"
+        },
+        {
+          "repo": "sindresorhus/execa",
+          "file": "lib/stdio/handle-async.js",
+          "line": 44,
+          "id": "R208"
+        },
+        {
+          "repo": "directus/directus",
+          "file": "packages/storage-driver-gcs/src/index.ts",
+          "line": 65,
+          "id": "R053"
+        },
+        {
+          "repo": "googleapis/google-cloud-node",
+          "file": "handwritten/storage/system-test/storage.ts",
+          "line": 3958,
+          "id": "R063"
+        },
+        {
+          "repo": "webdriverio/webdriverio",
+          "file": "scripts/updateDocs.ts",
+          "line": 66,
+          "id": "R243"
+        },
+        {
+          "repo": "actionhero/actionhero",
+          "file": "src/initializers/staticFile.ts",
+          "line": 97,
+          "id": "R003"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright/src/worker/testTracing.ts",
+          "line": 393,
+          "id": "R131"
+        },
+        {
+          "repo": "hashicorp/terraform-cdk",
+          "file": "packages/cdktf/lib/private/fs.ts",
+          "line": 67,
+          "id": "R068"
+        },
+        {
+          "repo": "csv/node-csv",
+          "file": "demo/issues-cjs/lib/399.js",
+          "line": 6,
+          "id": "R048"
+        },
+        {
+          "repo": "oclif/oclif",
+          "file": "src/util.ts",
+          "line": 92,
+          "id": "R168"
+        }
+      ]
+    },
+    "D": {
+      "population": 755,
+      "size": 40,
+      "rule": "resource/unclosed-file-handle",
+      "side": "study06",
+      "items": [
+        {
+          "repo": "mholt/PapaParse",
+          "file": "papaparse.min.js",
+          "line": 7,
+          "id": "R115"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/desktop/src/app/accounts/settings.component.ts",
+          "line": 424,
+          "id": "R021"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "libs/angular/src/auth/login-approval/login-approval-dialog.component.ts",
+          "line": 123,
+          "id": "R035"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/2.2/js/jquery.js",
+          "line": 8672,
+          "id": "R137"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/dirt/reports/pages/cipher-report.component.ts",
+          "line": 189,
+          "id": "R027"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/dirt/phishing-detection/services/phishing-indexeddb.service.ts",
+          "line": 25,
+          "id": "R017"
+        },
+        {
+          "repo": "faye/faye",
+          "file": "examples/public/mootools.js",
+          "line": 4115,
+          "id": "R056"
+        },
+        {
+          "repo": "storybook/storybook",
+          "file": "code/core/src/core-server/utils/open-browser/open-in-browser.ts",
+          "line": 26,
+          "id": "R221"
+        },
+        {
+          "repo": "sockjs/sockjs-client",
+          "file": "lib/transport/sender/xdr.js",
+          "line": 61,
+          "id": "R218"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/vault/components/assign-collections/assign-collections-web.component.ts",
+          "line": 34,
+          "id": "R030"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.0/js/jquery.js",
+          "line": 8670,
+          "id": "R138"
+        },
+        {
+          "repo": "winstonjs/winston",
+          "file": "lib/winston/transports/file.js",
+          "line": 95,
+          "id": "R246"
+        },
+        {
+          "repo": "nrwl/nx",
+          "file": "packages/nx/src/command-line/nx-cloud/connect/connect-to-nx-cloud.ts",
+          "line": 143,
+          "id": "R167"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.2/scripts/jquery.min.js",
+          "line": 6,
+          "id": "R142"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/desktop/src/vault/app/vault-v3/vault-orig.component.ts",
+          "line": 472,
+          "id": "R023"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/vault/components/vault-item-dialog/vault-item-dialog.component.ts",
+          "line": 528,
+          "id": "R031"
+        },
+        {
+          "repo": "redwoodjs/redwood",
+          "file": "packages/auth-providers/dbAuth/web/src/webAuthn.ts",
+          "line": 193,
+          "id": "R195"
+        },
+        {
+          "repo": "cypress-io/cypress",
+          "file": "packages/server/lib/open_project.ts",
+          "line": 342,
+          "id": "R049"
+        },
+        {
+          "repo": "amark/gun",
+          "file": "lib/uws.js",
+          "line": 61,
+          "id": "R007"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "libs/vault/src/cipher-form/components/custom-fields/custom-fields.component.ts",
+          "line": 236,
+          "id": "R037"
+        },
+        {
+          "repo": "hasura/graphql-engine",
+          "file": "scripts/ekg/jquery-1.6.4.js",
+          "line": 7914,
+          "id": "R073"
+        },
+        {
+          "repo": "faye/faye",
+          "file": "src/transport/xhr.js",
+          "line": 29,
+          "id": "R059"
+        },
+        {
+          "repo": "hasura/graphql-engine",
+          "file": "scripts/ekg/jquery-1.6.4.min.js",
+          "line": 4,
+          "id": "R074"
+        },
+        {
+          "repo": "pubkey/rxdb",
+          "file": "src/plugins/storage-foundationdb/rx-storage-instance-foundationdb.ts",
+          "line": 372,
+          "id": "R179"
+        },
+        {
+          "repo": "hasura/graphql-engine",
+          "file": "frontend/libs/console/legacy-ce/src/lib/features/SchemaRegistry/hooks/useSlackOAuth.ts",
+          "line": 146,
+          "id": "R071"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/billing/individual/subscription/cloud-hosted-account-subscription.component.ts",
+          "line": 227,
+          "id": "R026"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/admin-console/organizations/members/services/member-dialog-manager/member-dialog-manager.service.ts",
+          "line": 152,
+          "id": "R025"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "bitwarden_license/bit-web/src/app/secrets-manager/projects/projects/projects.component.ts",
+          "line": 206,
+          "id": "R033"
+        },
+        {
+          "repo": "googleapis/google-cloud-node",
+          "file": "core/packages/google-auth-library-nodejs/samples/verifyIdToken.js",
+          "line": 94,
+          "id": "R060"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/tools/send/send.component.ts",
+          "line": 198,
+          "id": "R029"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/admin-console/organizations/members/components/bulk/bulk-remove-dialog.component.ts",
+          "line": 57,
+          "id": "R024"
+        },
+        {
+          "repo": "redwoodjs/redwood",
+          "file": "packages/auth-providers/dbAuth/web/src/webAuthn.ts",
+          "line": 70,
+          "id": "R196"
+        },
+        {
+          "repo": "linode/linode-js-sdk",
+          "file": "packages/manager/src/mocks/indexedDB.ts",
+          "line": 594,
+          "id": "R087"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/key-management/key-rotation/user-key-rotation.service.ts",
+          "line": 508,
+          "id": "R028"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "bitwarden_license/bit-web/src/app/secrets-manager/shared/new-menu.component.ts",
+          "line": 72,
+          "id": "R034"
+        },
+        {
+          "repo": "socketio/socket.io",
+          "file": "packages/socket.io-client/lib/socket.ts",
+          "line": 287,
+          "id": "R215"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "libs/tools/send/send-ui/src/add-edit/send-add-edit-dialog.component.ts",
+          "line": 172,
+          "id": "R036"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/utils/contact_support_sales.ts",
+          "line": 51,
+          "id": "R113"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.7/scripts/jquery.min.js",
+          "line": 6,
+          "id": "R146"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/desktop/src/services/desktop-premium-upgrade-prompt.service.ts",
+          "line": 24,
+          "id": "R022"
+        }
+      ]
+    },
+    "E": {
+      "population": 109,
+      "size": 25,
+      "rule": "memory/missing-timer-cleanup",
+      "side": "core",
+      "items": [
+        {
+          "repo": "Kong/insomnia",
+          "file": "packages/insomnia/bin/yarn-standalone.js",
+          "line": 67064,
+          "id": "R084"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/berry-cli/bin/berry.js",
+          "line": 146,
+          "id": "R250"
+        },
+        {
+          "repo": "Kong/insomnia",
+          "file": "packages/insomnia/bin/yarn-standalone.js",
+          "line": 10403,
+          "id": "R079"
+        },
+        {
+          "repo": "Kong/insomnia",
+          "file": "packages/insomnia/bin/yarn-standalone.js",
+          "line": 2628,
+          "id": "R081"
+        },
+        {
+          "repo": "primus/primus",
+          "file": "index.js",
+          "line": 941,
+          "id": "R174"
+        },
+        {
+          "repo": "AgoraIO/API-Examples-Web",
+          "file": "src/example/framework/react/assets/babel.min.js",
+          "line": 1,
+          "id": "R006"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/yarnpkg-cli/bin/yarn.js",
+          "line": 299,
+          "id": "R254"
+        },
+        {
+          "repo": "cronvel/terminal-kit",
+          "file": "browser/termkit.js",
+          "line": 39695,
+          "id": "R046"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/berry-cli/bin/berry.js",
+          "line": 142,
+          "id": "R249"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/yarnpkg-cli/bin/yarn.js",
+          "line": 141,
+          "id": "R252"
+        },
+        {
+          "repo": "storybook/storybook",
+          "file": "test-storybooks/ember-cli/ember-output/assets/vendor.js",
+          "line": 50926,
+          "id": "R222"
+        },
+        {
+          "repo": "casdoor/casdoor",
+          "file": "swagger/swagger-ui-bundle.js",
+          "line": 2,
+          "id": "R039"
+        },
+        {
+          "repo": "ansible/awx",
+          "file": "docs/docsite/rst/rest_api/_swagger/swagger-ui-bundle.js",
+          "line": 38,
+          "id": "R008"
+        },
+        {
+          "repo": "Kong/insomnia",
+          "file": "packages/insomnia/bin/yarn-standalone.js",
+          "line": 55391,
+          "id": "R083"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/berry-cli/bin/berry.js",
+          "line": 292,
+          "id": "R251"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/yarnpkg-cli/bin/yarn.js",
+          "line": 292,
+          "id": "R253"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/yarnpkg-cli/bin/yarn.js",
+          "line": 7,
+          "id": "R256"
+        },
+        {
+          "repo": "Kong/insomnia",
+          "file": "packages/insomnia/bin/yarn-standalone.js",
+          "line": 125895,
+          "id": "R080"
+        },
+        {
+          "repo": "hasura/graphql-engine",
+          "file": "frontend/libs/console/legacy-ce/src/lib/features/SchemaRegistry/hooks/useSlackOAuth.ts",
+          "line": 184,
+          "id": "R072"
+        },
+        {
+          "repo": "cronvel/terminal-kit",
+          "file": "browser/termkit.js",
+          "line": 41892,
+          "id": "R047"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/berry-cli/bin/berry.js",
+          "line": 140,
+          "id": "R248"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/yarnpkg-cli/bin/yarn.js",
+          "line": 711,
+          "id": "R257"
+        },
+        {
+          "repo": "storybook/storybook",
+          "file": "test-storybooks/ember-cli/ember-output/assets/vendor.js",
+          "line": 58238,
+          "id": "R223"
+        },
+        {
+          "repo": "wiremock/wiremock",
+          "file": "src/main/resources/assets/swagger-ui/swagger-ui-dist/swagger-ui-es-bundle.js",
+          "line": 2,
+          "id": "R247"
+        },
+        {
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/schedulers/TestScheduler-spec.ts",
+          "line": 608,
+          "id": "R184"
+        }
+      ]
+    },
+    "F": {
+      "population": 440,
+      "size": 25,
+      "rule": "memory/missing-timer-cleanup",
+      "side": "study06",
+      "items": [
+        {
+          "repo": "artilleryio/artillery",
+          "file": "packages/artillery/lib/launch-platform.js",
+          "line": 408,
+          "id": "R011"
+        },
+        {
+          "repo": "jestjs/jest",
+          "file": "packages/jest-reporters/src/Status.ts",
+          "line": 108,
+          "id": "R075"
+        },
+        {
+          "repo": "artilleryio/artillery",
+          "file": "packages/artillery/lib/launch-platform.js",
+          "line": 404,
+          "id": "R010"
+        },
+        {
+          "repo": "socketio/socket.io",
+          "file": "packages/socket.io-adapter/lib/cluster-adapter.ts",
+          "line": 502,
+          "id": "R213"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "src/cmap/connection.ts",
+          "line": 463,
+          "id": "R155"
+        },
+        {
+          "repo": "grpc/grpc-node",
+          "file": "packages/grpc-js-xds/src/load-balancer-weighted-target.ts",
+          "line": 216,
+          "id": "R067"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/5.2/assets/main.js",
+          "line": 2,
+          "id": "R148"
+        },
+        {
+          "repo": "apollographql/subscriptions-transport-ws",
+          "file": "src/client.ts",
+          "line": 548,
+          "id": "R009"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/6.7/assets/main.js",
+          "line": 3,
+          "id": "R150"
+        },
+        {
+          "repo": "SGrondin/bottleneck",
+          "file": "light.js",
+          "line": 1204,
+          "id": "R205"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/4.4/assets/main.js",
+          "line": 2,
+          "id": "R147"
+        },
+        {
+          "repo": "baconjs/bacon.js",
+          "file": "src/scheduler.ts",
+          "line": 12,
+          "id": "R013"
+        },
+        {
+          "repo": "keyv/keyv",
+          "file": "storage/postgres/src/index.ts",
+          "line": 669,
+          "id": "R078"
+        },
+        {
+          "repo": "nodejs/undici",
+          "file": "lib/dispatcher/client-h1.js",
+          "line": 564,
+          "id": "R166"
+        },
+        {
+          "repo": "rabbitmq/rabbitmq-server",
+          "file": "deps/rabbitmq_management/priv/www/js/oidc-oauth/oidc-client-ts.js",
+          "line": 1010,
+          "id": "R183"
+        },
+        {
+          "repo": "socketio/socket.io",
+          "file": "packages/socket.io-adapter/lib/cluster-adapter.ts",
+          "line": 761,
+          "id": "R214"
+        },
+        {
+          "repo": "vitejs/vite",
+          "file": "packages/vite/src/node/server/environments/fullBundleEnvironment.ts",
+          "line": 193,
+          "id": "R237"
+        },
+        {
+          "repo": "nats-io/nats.js",
+          "file": "docs/core/assets/main.js",
+          "line": 6,
+          "id": "R158"
+        },
+        {
+          "repo": "deepstreamIO/deepstream.io",
+          "file": "src/services/cluster-state/distributed-state-registry.ts",
+          "line": 331,
+          "id": "R051"
+        },
+        {
+          "repo": "vitest-dev/vitest",
+          "file": "packages/vitest/src/node/reporters/renderers/windowedRenderer.ts",
+          "line": 63,
+          "id": "R238"
+        },
+        {
+          "repo": "loopbackio/loopback-next",
+          "file": "examples/greeting-app/src/caching-service.ts",
+          "line": 121,
+          "id": "R088"
+        },
+        {
+          "repo": "triggerdotdev/trigger.dev",
+          "file": "apps/webapp/app/services/runsReplicationService.server.ts",
+          "line": 1068,
+          "id": "R228"
+        },
+        {
+          "repo": "DataDog/dd-trace-js",
+          "file": "packages/dd-trace/src/runtime_metrics/runtime_metrics.js",
+          "line": 86,
+          "id": "R050"
+        },
+        {
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/src/internal/scheduler/timeoutProvider.ts",
+          "line": 22,
+          "id": "R185"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/5.7/assets/main.js",
+          "line": 3,
+          "id": "R149"
+        }
+      ]
+    },
+    "G": {
+      "population": 59,
+      "size": 25,
+      "rule": "memory/missing-event-removal",
+      "side": "core",
+      "items": [
+        {
+          "repo": "josdejong/workerpool",
+          "file": "src/worker.js",
+          "line": 56,
+          "id": "R076"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.4/lib/highlight/highlight.pack.js",
+          "line": 1,
+          "id": "R144"
+        },
+        {
+          "repo": "puppeteer/puppeteer",
+          "file": "packages/puppeteer-core/src/bidi/DeviceRequestPrompt.ts",
+          "line": 74,
+          "id": "R180"
+        },
+        {
+          "repo": "ably/ably-js",
+          "file": "src/common/lib/transport/connectionmanager.ts",
+          "line": 330,
+          "id": "R002"
+        },
+        {
+          "repo": "wiremock/wiremock",
+          "file": "src/main/resources/assets/swagger-ui/swagger-ui-dist/swagger-ui-es-bundle.js",
+          "line": 2,
+          "id": "R247"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/js/instantclick.min.js",
+          "line": 10,
+          "id": "R151"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.2/lib/highlight/highlight.pack.js",
+          "line": 1,
+          "id": "R141"
+        },
+        {
+          "repo": "AgoraIO/API-Examples-Web",
+          "file": "src/example/extension/virtualBackground/agora-extension-virtual-background/agora-extension-virtual-background.js",
+          "line": 1,
+          "id": "R005"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.0/lib/highlight/highlight.pack.js",
+          "line": 1,
+          "id": "R139"
+        },
+        {
+          "repo": "storybook/storybook",
+          "file": "test-storybooks/ember-cli/ember-output/assets/vendor.js",
+          "line": 8833,
+          "id": "R224"
+        },
+        {
+          "repo": "socketio/socket.io",
+          "file": "packages/socket.io/client-dist/socket.io.min.js",
+          "line": 6,
+          "id": "R216"
+        },
+        {
+          "repo": "pubkey/rxdb",
+          "file": "docs/assets/js/4863.3836d43d.js",
+          "line": 1,
+          "id": "R176"
+        },
+        {
+          "repo": "websockets/ws",
+          "file": "lib/websocket.js",
+          "line": 609,
+          "id": "R245"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/s/lib/highlight/highlight.pack.js",
+          "line": 1,
+          "id": "R152"
+        },
+        {
+          "repo": "RocketChat/Rocket.Chat",
+          "file": "packages/apps-engine/deno-runtime/error-handlers.ts",
+          "line": 32,
+          "id": "R202"
+        },
+        {
+          "repo": "storybook/storybook",
+          "file": "test-storybooks/ember-cli/ember-output/assets/vendor.js",
+          "line": 8839,
+          "id": "R225"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.3/lib/highlight/highlight.pack.js",
+          "line": 1,
+          "id": "R143"
+        },
+        {
+          "repo": "primus/primus",
+          "file": "transformers/engine.io/library.js",
+          "line": 1762,
+          "id": "R175"
+        },
+        {
+          "repo": "Kong/insomnia",
+          "file": "packages/insomnia/bin/yarn-standalone.js",
+          "line": 38841,
+          "id": "R082"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/platform/browser/browser-api.ts",
+          "line": 636,
+          "id": "R018"
+        },
+        {
+          "repo": "ably/ably-js",
+          "file": "src/common/lib/transport/connectionmanager.ts",
+          "line": 296,
+          "id": "R001"
+        },
+        {
+          "repo": "yarnpkg/berry",
+          "file": "packages/yarnpkg-cli/bin/yarn.js",
+          "line": 391,
+          "id": "R255"
+        },
+        {
+          "repo": "socketio/socket.io",
+          "file": "packages/socket.io/client-dist/socket.io.msgpack.min.js",
+          "line": 6,
+          "id": "R217"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.1/lib/highlight/highlight.pack.js",
+          "line": 1,
+          "id": "R140"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.5/lib/highlight/highlight.pack.js",
+          "line": 1,
+          "id": "R145"
+        }
+      ]
+    },
+    "H": {
+      "population": 355,
+      "size": 25,
+      "rule": "memory/missing-event-removal",
+      "side": "study06",
+      "items": [
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/webkit/wkPage.ts",
+          "line": 393,
+          "id": "R127"
+        },
+        {
+          "repo": "trpc/trpc",
+          "file": "packages/client/src/links/wsLink/wsClient/wsClient.ts",
+          "line": 337,
+          "id": "R229"
+        },
+        {
+          "repo": "pubkey/rxdb",
+          "file": "src/plugins/replication-microsoft-onedrive/signaling.ts",
+          "line": 105,
+          "id": "R178"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright/src/runner/dispatcher.ts",
+          "line": 581,
+          "id": "R129"
+        },
+        {
+          "repo": "RocketChat/Rocket.Chat",
+          "file": "packages/livechat/src/components/Popover/index.js",
+          "line": 61,
+          "id": "R203"
+        },
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/4.4/assets/main.js",
+          "line": 2,
+          "id": "R147"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/chromium/crPage.ts",
+          "line": 431,
+          "id": "R121"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/electron/electron.ts",
+          "line": 299,
+          "id": "R122"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/webkit/wkPage.ts",
+          "line": 400,
+          "id": "R128"
+        },
+        {
+          "repo": "casdoor/casdoor",
+          "file": "web/src/BaseListPage.js",
+          "line": 59,
+          "id": "R040"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/autofill/overlay/inline-menu/pages/list/autofill-inline-menu-list.ts",
+          "line": 287,
+          "id": "R014"
+        },
+        {
+          "repo": "payloadcms/payload",
+          "file": "templates/ecommerce/src/utilities/useClickableCard.ts",
+          "line": 83,
+          "id": "R171"
+        },
+        {
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/autofill/overlay/inline-menu/pages/list/autofill-inline-menu-list.ts",
+          "line": 291,
+          "id": "R015"
+        },
+        {
+          "repo": "open-telemetry/opentelemetry-js",
+          "file": "packages/opentelemetry-sdk-trace-base/src/platform/browser/export/BatchSpanProcessor.ts",
+          "line": 40,
+          "id": "R169"
+        },
+        {
+          "repo": "payloadcms/payload",
+          "file": "templates/ecommerce/src/utilities/useClickableCard.ts",
+          "line": 82,
+          "id": "R170"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/firefox/ffPage.ts",
+          "line": 88,
+          "id": "R123"
+        },
+        {
+          "repo": "pubkey/rxdb",
+          "file": "src/plugins/replication-google-drive/signaling.ts",
+          "line": 106,
+          "id": "R177"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/chromium/crNetworkManager.ts",
+          "line": 69,
+          "id": "R120"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/bidi/bidiPage.ts",
+          "line": 80,
+          "id": "R118"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/bidi/bidiPage.ts",
+          "line": 81,
+          "id": "R119"
+        },
+        {
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/utils/a11y_controller.ts",
+          "line": 438,
+          "id": "R112"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright/src/runner/watchMode.ts",
+          "line": 283,
+          "id": "R130"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/webkit/wkPage.ts",
+          "line": 385,
+          "id": "R126"
+        },
+        {
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/har/harTracer.ts",
+          "line": 103,
+          "id": "R124"
+        },
+        {
+          "repo": "directus/directus",
+          "file": "app/src/utils/geometry/controls.ts",
+          "line": 154,
+          "id": "R052"
+        }
+      ]
+    }
+  }
+}

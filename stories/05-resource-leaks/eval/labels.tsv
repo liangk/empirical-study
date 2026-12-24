@@ -1,0 +1,259 @@
+id	label	note
+R001	tp	window 'beforeunload' listener added in ConnectionManager constructor, once per Realtime client; never removed (no removeEventListener in the file); each closed client stays reachable from window. Repeats: public client constructor.
+R002	tp	window 'offline' listener, same constructor as R001; never removed. Repeats: per Realtime client.
+R003	fp-released	stream returned to the caller with the connection (sendFile returns { fileStream }); actionhero's static file server pipes it to the response.
+R004	fp-tooling	entry: path. Minified vendor bundle inside an examples repository (src/example/...).
+R005	fp-tooling	entry: path. Minified vendor bundle inside an examples repository (src/example/...).
+R006	fp-tooling	entry: path. babel.min.js vendored into a React example.
+R007	fp-lifetime	user-defined open(peer) creates a websocket per peer and caches it on peer.wire; reused for the peer's lifetime, not re-acquired per send.
+R008	fp-tooling	entry: path. Vendored swagger-ui bundle under docs/.
+R009	fp-released	one-shot connect timeout stored on this.maxConnectTimeoutId and cleared by clearMaxConnectTimeout(), called first in the same function and on connect/close.
+R010	fp-tooling	artillery CLI launcher (artillery run); interval is unref()ed and cleared at line 239.
+R011	fp-tooling	artillery CLI launcher; workerExitWatcher runs for the duration of a CLI run.
+R012	fp-released	read stream consumed to its end by streamReader(); autoClose frees the descriptor.
+R013	fp-released	scheduler wrapper returns the interval id to the caller, which owns the clear (clearInterval is the next method).
+R014	fp-owned	listener on a button created in the same function (fillGeneratedPasswordButton); dies with the element.
+R015	fp-owned	same button as R014.
+R016	fp-lifetime	native messaging port opened once and reused: connect() only when !this.connected; NativeMessagingBackground is a background singleton.
+R017	fp-released	every caller of openDatabase() closes the IDBDatabase in finally (db?.close(), lines 69, 92, 139, 171, 218).
+R018	tp	BrowserApi.addListener() calls setupUnloadListeners() on every call in a Safari popup, adding another 'pagehide' listener to self each time; none is removed. Bounded by the popup's life, but repeats per addListener call.
+R019	fp-lifetime	chrome.runtime.connect in the constructor of a DI service created once per popup; the port lives with the service.
+R020	fp-lifetime	chrome.runtime.connect in the constructor of ForegroundMemoryStorageService, one per storage partition, created once by DI.
+R021	fp-not-resource	SetPinComponent.open() opens a dialog.
+R022	fp-not-resource	PremiumUpgradeDialogComponent.open() opens a dialog.
+R023	fp-not-resource	DecryptionFailureDialogComponent.open() opens a dialog.
+R024	fp-not-resource	dialogService.open() opens a dialog.
+R025	fp-not-resource	BulkDeleteDialogComponent.open() opens a dialog.
+R026	fp-not-resource	window.open() of a support URL.
+R027	fp-not-resource	VaultItemDialogComponent.open() opens a dialog.
+R028	fp-not-resource	AccountRecoveryTrustComponent.open() opens a dialog.
+R029	fp-not-resource	SendAddEditDialogComponent.open() opens a dialog.
+R030	fp-not-resource	dialogService.open() opens a dialog.
+R031	fp-not-resource	dialogService.open() opens a dialog.
+R032	fp-not-resource	Angular CDK TableDataSource.connect() returns an observable of rows; no connection is opened.
+R033	fp-not-resource	dialogService.open() opens a dialog.
+R034	fp-not-resource	dialogService.open() opens a dialog.
+R035	fp-not-resource	dialogService.open() opens a dialog.
+R036	fp-not-resource	dialogService.open() opens a dialog.
+R037	fp-not-resource	dialogService.open() opens a dialog.
+R038	fp-not-resource	outlookService.connect() builds an OAuth authorisation URL for a calendar; no connection is held.
+R039	fp-tooling	entry: path. Vendored swagger-ui bundle.
+R040	fp-released	window listeners removed in componentWillUnmount (lines 70-71).
+R041	tp	debug log write stream opened per Program instance (public constructor) when options.log is set; Program.destroy() never ends it (no other use of _logger than write).
+R042	fp-tooling	chromatic-cli: zip for an upload, CLI process.
+R043	fp-tooling	chromatic-cli log file, CLI process.
+R044	fp-not-resource	react-redux connect(mapStateToProps, mapDispatchToProps).
+R045	fp-tooling	conventional-changelog CLI (src/cli/cli.ts).
+R046	fp-oneshot	setImmediate polyfill: setTimeout(fn, 0) fires once per scheduled handle.
+R047	fp-oneshot	debounce helper: one setTimeout per scheduled update, fires once.
+R048	fp-tooling	entry: path. demo/ script.
+R049	fp-not-resource	ProjectBase.open(), a Cypress method that opens a project (config, server); not a file or connection handle.
+R051	fp-oneshot	one-shot timer resetting a flag after the reconciliation timeout.
+R050	fp-released	runtime metrics interval is unref()ed and cleared in stop() (line 109).
+R052	fp-released	document pointermove/pointerup listeners added on pointerdown are removed in reset() (lines 191-192), called on pointerup.
+R053	fp-released	read stream returned to the caller (storage driver read()).
+R054	fp-released	socket returned to RawConnection, which owns it and destroys it in _abort()/close.
+R055	fp-tooling	entry: path. examples/ script.
+R056	fp-not-resource	XMLHttpRequest.open() in a vendored MooTools copy under examples/; initialises a request object owned by the Request instance.
+R057	fp-tooling	entry: path. spec/ test file.
+R058	fp-released	faye Connection objects are kept per client in this._connections and deleted by closeConnection() (line 56-62), called on disconnect/timeout (line 93).
+R059	fp-not-resource	XMLHttpRequest.open() on a request created in the same function.
+R060	fp-tooling	entry: path. samples/ script; open() launches a browser.
+R061	fp-released	write stream is the destination of fileStream.pipe() and ends on finish. pipe-no-error: on a source error the write stream is not destroyed.
+R062	fp-tooling	entry: path. system-test/.
+R063	fp-tooling	entry: path. system-test/.
+R064	fp-not-resource	getConnection() is a generated API call that fetches a Connection resource's metadata.
+R065	fp-tooling	entry: path. system-test/.
+R066	fp-released	read stream consumed to its end (data/end handlers resolve the promise); autoClose frees it, and an error rejects after autoDestroy.
+R067	fp-released	one-shot deactivation timer cleared in destroy() (line 211) and in maybeReactivate().
+R068	fp-tooling	cdktf synth helper (archiving assets), runs inside the cdktf CLI; output is piped from archiver and resolves on close.
+R069	fp-not-resource	react-redux connect(mapStateToProps).
+R070	fp-not-resource	react-redux connect(mapStateToProps).
+R071	fp-not-resource	window.open() of an OAuth popup.
+R072	fp-oneshot	one-shot setTimeout after the popup closes; checks isUnmounted() first.
+R073	fp-not-resource	XMLHttpRequest.open() in a vendored jQuery 1.6.4 (scripts/ekg).
+R074	fp-not-resource	XMLHttpRequest.open() in vendored minified jQuery 1.6.4 (scripts/ekg).
+R075	fp-tooling	Jest reporter status ticker (test runner); also cleared in runFinished().
+R076	fp-lifetime	browser-worker shim for worker.on(); called at module top level of the worker script (lines 92, 260), once per worker.
+R077	fp-tooling	entry: path. examples/ script.
+R078	fp-released	expiry interval stopped by stopClearExpiredTimer(), called on restart (667) and in disconnect (613).
+R079	fp-tooling	entry: path. Vendored yarn standalone bundle under bin/ (a package-manager CLI).
+R080	fp-tooling	entry: path. Vendored yarn standalone bundle under bin/.
+R081	fp-tooling	entry: path. Vendored yarn standalone bundle under bin/.
+R082	fp-tooling	entry: path. Vendored yarn standalone bundle under bin/.
+R083	fp-tooling	entry: path. Vendored yarn standalone bundle under bin/.
+R084	fp-tooling	entry: path. Vendored yarn standalone bundle under bin/.
+R085	fp-tooling	entry: path. *_test.ts file; fakeWebSocket is a mock.
+R086	fp-released	read stream handed to form-data as an attachment; consumed to its end when the multipart body is piped to the request.
+R087	fp-tooling	entry: path. src/mocks/: MSW mock database for development.
+R088	fp-tooling	entry: path. examples/ app.
+R089	fp-not-resource	react-redux connect().
+R090	fp-not-resource	react-redux connect().
+R091	fp-not-resource	react-redux connect().
+R092	fp-not-resource	react-redux connect().
+R093	fp-not-resource	react-redux connect().
+R094	fp-not-resource	react-redux connect().
+R095	fp-not-resource	react-redux connect().
+R096	fp-not-resource	react-redux connect().
+R097	fp-not-resource	react-redux connect().
+R098	fp-not-resource	react-redux connect().
+R099	fp-not-resource	react-redux connect().
+R100	fp-not-resource	react-redux connect().
+R101	fp-not-resource	react-redux connect().
+R102	fp-not-resource	react-redux connect().
+R103	fp-not-resource	react-redux connect().
+R104	fp-not-resource	react-redux connect().
+R105	fp-not-resource	react-redux connect().
+R106	fp-not-resource	react-redux connect().
+R107	fp-not-resource	react-redux connect().
+R108	fp-not-resource	react-redux connect().
+R109	fp-not-resource	react-redux connect().
+R110	fp-not-resource	react-redux connect().
+R111	fp-not-resource	react-redux connect().
+R112	fp-released	listener on the current active region is removed in clearActiveRegion() (line 574), called before each new region is set (line 434).
+R113	fp-not-resource	window.open() of a support URL.
+R114	fp-tooling	medusa CLI command (commands/db/create.ts); client.connect() in a one-off db creation command.
+R115	fp-not-resource	XMLHttpRequest.open() in papaparse.min.js, the build of papaparse.js line 669 (ChunkStreamer); not an acquisition.
+R116	fp-released	JSON pipe stored on this._pipe and closed in close() (line 137).
+R117	fp-released	read stream returned to the caller (Download.createReadStream()).
+R118	fp-released	session listeners kept in this._sessionListeners and removed in dispose (line 108).
+R119	fp-released	same as R118.
+R120	fp-released	per-session listeners kept in sessionInfo.eventListeners and removed when the session is removed (line 98).
+R121	fp-released	listeners pushed to this._eventListeners, removed in didClose (line 551).
+R122	fp-released	launch listeners collected in an array and removed after launch (line 315).
+R123	fp-released	listeners kept in this._eventListeners, removed in didClose (line 319).
+R124	fp-released	listeners kept in this._eventListeners, removed in stop() (line 532).
+R125	fp-released	socket resolved to the caller on secureConnect; an error rejects and the socket is destroyed by Node on error.
+R126	fp-released	session listeners kept in this._sessionListeners, removed on session swap and close (lines 135, 257, 270).
+R127	fp-released	same as R126.
+R128	fp-released	same as R126.
+R129	fp-tooling	Playwright test runner dispatcher (test runner process); listeners also removed at line 558.
+R130	fp-tooling	Playwright test runner watch mode (CLI); the keypress listener is removed in dispose().
+R131	fp-tooling	Playwright test worker writing a trace zip (test runner process).
+R132	fp-not-resource	MikroORM getConnection('read') returns the driver's existing Connection wrapper; nothing is acquired.
+R133	fp-not-resource	same accessor as R132.
+R134	fp-released	pool factory handed to the Kysely MysqlDialect, which creates the pool once and ends it on destroy().
+R135	fp-tooling	entry: path. dev/ script.
+R136	fp-tooling	entry: path. dev/ script.
+R137	fp-not-resource	XMLHttpRequest.open() in a vendored jQuery under docs/.
+R138	fp-not-resource	XMLHttpRequest.open() in a vendored jQuery under docs/.
+R139	fp-tooling	entry: path. highlight.js pack under docs/ (documentation site asset).
+R140	fp-tooling	entry: path. highlight.js pack under docs/ (documentation site asset).
+R141	fp-tooling	entry: path. highlight.js pack under docs/ (documentation site asset).
+R142	fp-tooling	entry: path. Vendored jquery.min.js under docs/.
+R143	fp-tooling	entry: path. highlight.js pack under docs/ (documentation site asset).
+R144	fp-tooling	entry: path. highlight.js pack under docs/ (documentation site asset).
+R145	fp-tooling	entry: path. highlight.js pack under docs/ (documentation site asset).
+R146	fp-tooling	entry: path. Vendored jquery.min.js under docs/.
+R147	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+R148	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+R149	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+R150	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+R151	fp-tooling	entry: path. Vendored instantclick.min.js under docs/.
+R152	fp-tooling	entry: path. highlight.js pack under docs/ (documentation site asset).
+R153	fp-tooling	entry: path. etc/ maintenance script.
+R154	fp-released	connection created for minPoolSize and pushed into the pool (line 704); the pool closes it.
+R155	fp-not-resource	socket.setTimeout(timeout) sets the socket's idle timeout; no timer handle is created.
+R156	fp-tooling	entry: path. benchmarks/.
+R157	fp-tooling	entry: path. examples/.
+R158	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+R159	fp-tooling	entry: path. examples/.
+R160	fp-tooling	entry: path. examples/.
+R161	fp-tooling	entry: path. services/examples/.
+R162	fp-released	NatsConnectionImpl.connect() result returned to the caller of connect().
+R163	fp-tooling	entry: path. examples/.
+R164	fp-tooling	nock is an HTTP mocking library for tests; the read stream is the mocked reply body, returned for playback.
+R165	fp-lifetime	PubSub subscriber connection opened in the constructor; the module exports a single instance (module.exports = new PubSub(), line 44).
+R166	fp-released	Parser.setTimeout() is the parser's own timer method; it clears the previous timer before setting one (line 250) and on destroy (line 376).
+R167	fp-not-resource	open() launches a browser at the Nx Cloud URL (nx CLI).
+R168	fp-tooling	oclif CLI tooling (packaging); the stream is also consumed to its end.
+R169	fp-released	document listeners removed in onShutdown (lines 53, 59).
+R170	fp-tooling	entry: path. templates/ecommerce starter template.
+R171	fp-tooling	entry: path. templates/ecommerce starter template.
+R172	fp-tooling	entry: path. build script (artifacts/exe/scripts).
+R173	fp-tooling	entry: path. bin/dev-server.js.
+R174	fp-oneshot	one-shot setTimeout in destroy() that closes the transformer.
+R175	fp-released	window 'offline' listener removed in onClose (line 2229) of the bundled engine.io client.
+R176	fp-tooling	entry: path. Docusaurus build output under docs/assets.
+R177	tp	'visibilitychange' is added to document (line 106) but removed from window (line 244), so the document listener is never removed; added once per SignalingState (per replication). Holds resetReaderFn and the state.
+R178	tp	same bug as R177 in the OneDrive plugin: added to document (line 105), removed from window (line 252).
+R179	fp-released	FoundationDB connection opened per storage instance; close() closes it through dbs.root (line 349), which is the same connection.
+R180	fp-released	abort listener with { once: true }.
+R181	fp-tooling	entry: path. spec/ test.
+R182	fp-tooling	entry: path. spec/ test.
+R183	fp-released	vendored oidc-client-ts CheckSessionIFrame: interval cleared in stop() (line 1016).
+R184	fp-tooling	entry: path. spec/ test.
+R185	fp-released	timeoutProvider.setTimeout() returns the handle to the caller, which owns the clear.
+R186	fp-tooling	entry: path. doctests/.
+R187	fp-tooling	entry: path. doctests/.
+R188	fp-tooling	entry: path. doctests/.
+R189	fp-tooling	entry: path. examples/.
+R190	fp-tooling	entry: path. examples/.
+R191	fp-tooling	entry: path. examples/.
+R192	fp-tooling	entry: path. examples/.
+R193	fp-released	socket returned to RedisSocket, which stores it and destroys it on disconnect.
+R194	fp-released	cluster slot connections are owned by the cluster client and closed by its close()/disconnect().
+R195	fp-not-resource	XMLHttpRequest.open() on a request created in the same function.
+R196	fp-not-resource	XMLHttpRequest.open() on a request created in the same function.
+R197	fp-released	write stream is the destination of rs.pipe(ws) (line 279) and ends with it. pipe-no-error.
+R198	fp-released	read stream returned to the caller (getFileWithReadStream).
+R199	fp-released	read stream piped into the write stream (line 24) and closes on end. pipe-no-error.
+R200	fp-released	read stream returned to the caller (webdav adapter).
+R201	fp-released	second labeller right: Connection.ts creates the ldapjs client with idleTimeout (LDAP_Idle_Timeout, default 1000 ms) and its idle handler calls this.disconnect() (lines 789-791); the first pass missed it. (first pass: tp)
+R202	fp-lifetime	global error listeners registered once when the Deno runtime starts.
+R203	fp-released	window keydown listener removed in componentWillUnmount (line 66).
+R204	fp-tooling	serverless CLI esbuild packaging plugin (deploy/package command).
+R205	fp-released	job expiration timer cleared when the job is freed (line 1172).
+R206	fp-tooling	entry: path. examples/.
+R207	fp-tooling	entry: path. tools/.
+R208	fp-released	write stream is the destination for a subprocess's stdio and ended with it by execa.
+R209	fp-released	write stream used in pipeline(), which closes it on end and on error.
+R210	fp-tooling	entry: path. packages/benchmark/.
+R211	fp-tooling	entry: path. packages/benchmark/.
+R212	fp-tooling	entry: path. helpers.test/ test suite.
+R213	fp-oneshot	one-shot setTimeout that drops an ack request after the timeout.
+R214	fp-released	cleanupTimer cleared in close() (line 797).
+R215	fp-released	socket.io-client Socket opens through its Manager on construction; closed by disconnect()/close(), the client's teardown API.
+R216	unsure	socket.io.min.js, the project's own client build: line 6 holds the whole bundle and several addEventListener calls, so the finding cannot be tied to one call.
+R217	unsure	socket.io.msgpack.min.js: same as R216.
+R218	fp-not-resource	XDomainRequest.open() on a request object created in the same class.
+R219	fp-not-resource	ConsumerGroup.connect() rejoins the group over the existing client after a topic change; no new connection handle.
+R220	fp-tooling	entry: path. examples/.
+R221	fp-not-resource	open() launches a browser at the dev server address.
+R222	fp-tooling	entry: path. test-storybooks/ build output (Ember vendor.js).
+R223	fp-tooling	entry: path. test-storybooks/ build output (Ember vendor.js).
+R224	fp-tooling	entry: path. test-storybooks/ build output (Ember vendor.js).
+R225	fp-tooling	entry: path. test-storybooks/ build output (Ember vendor.js).
+R226	fp-released	read stream assigned to ctx.body; Koa pipes it to the response.
+R227	fp-not-resource	db.getConnection() returns the knex instance to build a query; nothing is acquired.
+R228	fp-released	flush interval cleared in #clearTimer() (line 1074), called from shutdown().
+R229	fp-owned	'close' listener on the WebSocket created for this connection; dies with it.
+R230	fp-not-resource	not in the blind set; same class (CordovaQueryRunner extends AbstractSqliteQueryRunner) as R231, corrected with it. (first pass: fp-released)
+R231	fp-not-resource	second labeller right: AbstractSqliteQueryRunner.connect() returns this.driver.databaseConnection (line 57); nothing is acquired. (first pass: fp-released)
+R232	fp-released	same as R230 (Oracle query runner).
+R233	fp-released	replica pools created in PostgresDriver.connect() and ended in disconnect().
+R234	fp-released	write stream is archiver's destination and resolves on close.
+R235	fp-tooling	vercel/pkg packager (CLI).
+R236	fp-tooling	vite CLI --profile: inspector session for a CPU profile.
+R237	fp-tooling	Vite dev server environment (dev tooling); await setTimeout(10) from timers/promises is a one-shot delay.
+R238	fp-tooling	Vitest reporter (test runner); interval unref()ed.
+R239	fp-tooling	WebdriverIO BrowserStack service (test runner); Percy log file.
+R240	fp-tooling	WebdriverIO BrowserStack service (test runner).
+R241	fp-tooling	WebdriverIO: driver log file when starting a WebDriver for tests.
+R242	fp-tooling	entry: path. scripts/.
+R243	fp-tooling	entry: path. scripts/.
+R244	fp-not-resource	moduleGraph.getConnection() looks up a webpack module graph edge.
+R245	fp-released	onX property setter removes the previous on-attribute listener before adding (lines 599-603).
+R246	fp-released	File transport opens its stream once per transport and ends it in close() (line 127).
+R247	fp-tooling	entry: path. Vendored swagger-ui bundle under resources/assets.
+R248	fp-tooling	entry: path. Yarn Berry CLI bundle (bin/), the build of a package-manager CLI.
+R249	fp-tooling	entry: path. Yarn Berry CLI bundle (bin/), the build of a package-manager CLI.
+R250	fp-tooling	entry: path. Yarn Berry CLI bundle (bin/), the build of a package-manager CLI.
+R251	fp-tooling	entry: path. Yarn Berry CLI bundle (bin/), the build of a package-manager CLI.
+R252	fp-tooling	entry: path. Yarn Berry CLI bundle (bin/), the build of a package-manager CLI.
+R253	fp-tooling	entry: path. Yarn Berry CLI bundle (bin/), the build of a package-manager CLI.
+R254	fp-tooling	entry: path. Yarn Berry CLI bundle (bin/), the build of a package-manager CLI.
+R255	fp-tooling	entry: path. Yarn Berry CLI bundle (bin/), the build of a package-manager CLI.
+R256	fp-tooling	entry: path. Yarn Berry CLI bundle (bin/), the build of a package-manager CLI.
+R257	fp-tooling	entry: path. Yarn Berry CLI bundle (bin/), the build of a package-manager CLI.
+R258	fp-tooling	pnpify is Yarn tooling (node_modules emulation for editors and tools); the stream is also returned to the caller.

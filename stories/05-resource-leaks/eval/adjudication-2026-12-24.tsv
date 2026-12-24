@@ -1,0 +1,6 @@
+id	first	second	final	reason
+R201	tp	fp-released	fp-released	second labeller right: Connection.ts creates the ldapjs client with idleTimeout (LDAP_Idle_Timeout, default 1000 ms) and its idle handler calls this.disconnect() (lines 789-791); the first pass missed it.
+R231	fp-released	fp-not-resource	fp-not-resource	second labeller right: AbstractSqliteQueryRunner.connect() returns this.driver.databaseConnection (line 57); nothing is acquired.
+R230	fp-released	-	fp-not-resource	not in the blind set; same class (CordovaQueryRunner extends AbstractSqliteQueryRunner) as R231, corrected with it.
+R167	fp-not-resource	fp-tooling	fp-not-resource	both fit; the order of questions takes not-a-resource first.
+R258	fp-tooling	fp-released	fp-tooling	both fit; the order of questions takes tooling before released.

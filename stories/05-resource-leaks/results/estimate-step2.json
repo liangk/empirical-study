@@ -1,0 +1,182 @@
+{
+  "A": {
+    "rule": "resource/unclosed-connection",
+    "side": "core",
+    "population": 520,
+    "size": 40,
+    "counts": {
+      "fp-tooling": 14,
+      "fp-not-resource": 26
+    },
+    "tp": 0,
+    "tpShare": 0,
+    "ci95": [
+      0,
+      0.08762453925039232
+    ],
+    "tpInPopulation": 0,
+    "tpInPopulationCi95": [
+      0,
+      46
+    ]
+  },
+  "B": {
+    "rule": "resource/unclosed-connection",
+    "side": "core",
+    "population": 1177,
+    "size": 40,
+    "counts": {
+      "fp-released": 12,
+      "fp-tooling": 14,
+      "fp-not-resource": 10,
+      "fp-lifetime": 4
+    },
+    "tp": 0,
+    "tpShare": 0,
+    "ci95": [
+      0,
+      0.08762453925039232
+    ],
+    "tpInPopulation": 0,
+    "tpInPopulationCi95": [
+      0,
+      103
+    ]
+  },
+  "C": {
+    "rule": "resource/unclosed-stream",
+    "side": "core",
+    "population": 369,
+    "size": 40,
+    "counts": {
+      "fp-tooling": 24,
+      "fp-released": 15,
+      "tp": 1
+    },
+    "tp": 1,
+    "tpShare": 0.025,
+    "ci95": [
+      0.0044267174077949195,
+      0.1288165948800778
+    ],
+    "tpInPopulation": 9,
+    "tpInPopulationCi95": [
+      2,
+      48
+    ]
+  },
+  "D": {
+    "rule": "resource/unclosed-file-handle",
+    "side": "study06",
+    "population": 755,
+    "size": 40,
+    "counts": {
+      "fp-not-resource": 31,
+      "fp-released": 4,
+      "fp-tooling": 4,
+      "fp-lifetime": 1
+    },
+    "tp": 0,
+    "tpShare": 0,
+    "ci95": [
+      0,
+      0.08762453925039232
+    ],
+    "tpInPopulation": 0,
+    "tpInPopulationCi95": [
+      0,
+      66
+    ]
+  },
+  "E": {
+    "rule": "memory/missing-timer-cleanup",
+    "side": "core",
+    "population": 109,
+    "size": 25,
+    "counts": {
+      "fp-tooling": 21,
+      "fp-oneshot": 4
+    },
+    "tp": 0,
+    "tpShare": 0,
+    "ci95": [
+      0,
+      0.13319649395317873
+    ],
+    "tpInPopulation": 0,
+    "tpInPopulationCi95": [
+      0,
+      15
+    ]
+  },
+  "F": {
+    "rule": "memory/missing-timer-cleanup",
+    "side": "study06",
+    "population": 440,
+    "size": 25,
+    "counts": {
+      "fp-tooling": 11,
+      "fp-oneshot": 2,
+      "fp-not-resource": 1,
+      "fp-released": 11
+    },
+    "tp": 0,
+    "tpShare": 0,
+    "ci95": [
+      0,
+      0.13319649395317873
+    ],
+    "tpInPopulation": 0,
+    "tpInPopulationCi95": [
+      0,
+      59
+    ]
+  },
+  "G": {
+    "rule": "memory/missing-event-removal",
+    "side": "core",
+    "population": 59,
+    "size": 25,
+    "counts": {
+      "fp-lifetime": 2,
+      "fp-tooling": 15,
+      "fp-released": 3,
+      "tp": 3,
+      "unsure": 2
+    },
+    "tp": 3,
+    "tpShare": 0.12,
+    "ci95": [
+      0.04166741357068093,
+      0.2995619218337349
+    ],
+    "tpInPopulation": 7,
+    "tpInPopulationCi95": [
+      2,
+      18
+    ]
+  },
+  "H": {
+    "rule": "memory/missing-event-removal",
+    "side": "study06",
+    "population": 355,
+    "size": 25,
+    "counts": {
+      "fp-released": 15,
+      "fp-owned": 3,
+      "tp": 2,
+      "fp-tooling": 5
+    },
+    "tp": 2,
+    "tpShare": 0.08,
+    "ci95": [
+      0.02221993369109193,
+      0.24966512122957818
+    ],
+    "tpInPopulation": 28,
+    "tpInPopulationCi95": [
+      8,
+      89
+    ]
+  }
+}
