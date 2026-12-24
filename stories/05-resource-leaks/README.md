@@ -10,7 +10,7 @@ every fix against the labels.
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 done 2026-12-24 (all 364 clones reproduce; 33,195 of 33,195 findings) |
+| 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 done 2026-12-24 (all 364 clones reproduce; 33,195 of 33,195 findings); Step 2 item 1 (round 0 split) done 2026-12-24 |
 | 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Not started |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
@@ -314,7 +314,14 @@ Line search (`find.js`, not committed: a one-off) looked for commits where
 every published finding's line still holds its method, then scanned the last
 state before that file next changed.
 
-**core-engine round 0 on the 359:** 15,621 findings in 306 repositories, of
+**Superseded: this was not 1.5.1.** The Windows run's `CORE_ENGINE` was the
+local `packages/core-engine/dist`, built 2026-10-01, before 1.5.0's walker
+started skipping `tests/`, `fixtures/`, `cypress/` and the rest (source
+changed 2026-10-19, dist never rebuilt). Round 0 with the published 1.5.1 is
+9,847 findings: see Step 2. The figures below are kept as the record of what
+ran.
+
+**core-engine (stale build) on the 359:** 15,621 findings in 306 repositories, of
 which 2,090 repeat a rule + file + line already reported (event removal
 1,401, timer 638, stream 31, connection 20).
 
@@ -340,6 +347,77 @@ module-level calls. Splitting round 0 by that, and by walker (core-engine
 also scans `.jsx`/`.tsx` and skips a different directory list), is the first
 job of Step 2.
 
+## Step 2 — Split round 0 against Study 06 (item 1 done 2026-12-24)
+
+Before labelling, every round 0 finding is put next to Study 06's, so the
+labels go where the two detectors disagree.
+
+**Trees.** `scripts/usable.js` writes `results/raw/_usable.json` (359
+repositories, each Step 1 commit, Study 06's findings there).
+`scripts/keep-trees.js` checks each one out in the cloud workspace and
+prunes it to JS/TS (`.js .ts .jsx .tsx .mjs .cjs .mts .cts`) and
+`package.json`: 4.0 GB for 359.
+
+**Check.** `scripts/split-round0.js` reruns Study 06's detector and walker on
+every pruned tree: all 359 reproduce Step 1's findings exactly. Three file
+counts are one off with identical findings (sails 126 vs 127, vite 1,023 vs
+1,024, ava 288 vs 287): symbolic links and names that Windows and Linux check
+out differently. Its reimplementation of core-engine's walker matches
+`filesScanned` in all 359.
+
+**Round 0 is core-engine 1.5.1 from npm** (`results/round0.json`):
+**9,847 findings in 283 repositories, 177,844 files.** Step 1's stale build
+gave 15,621 on 247,458 files; every 1.5.1 finding is among them (0 extra), so
+the 5,774 difference is the 1.5.0 walker alone.
+
+**Split** (`results/split-round0.json`, with up to 25 examples per bucket for
+labelling). Each core-engine finding goes to the first bucket that applies:
+Study 06 reports the same call (`both`); the file is outside Study 06's file
+set (`walker`); every matching call on the line is outside any function
+(`module`; Study 06 never reports those); otherwise `logic`.
+
+| core-engine 1.5.1 | Round 0 | both | module | walker | logic |
+|---|---|---|---|---|---|
+| `resource/unclosed-connection` | 1,901 | 1,191 | 521 | 166 (.jsx/.tsx) | 23 |
+| `resource/unclosed-stream` | 504 | 370 | 65 | 6 | 63 |
+| `resource/unclosed-file-handle` | 14 | 10 | 2 | 0 | 2 |
+| `memory/missing-timer-cleanup` | 4,508 | 3,588 | 213 | 455 (444 .jsx/.tsx) | 252 |
+| `memory/missing-event-removal` | 2,920 | 2,397 | 270 | 96 (83 .jsx/.tsx) | 157 |
+| **Total** | **9,847** | **7,556** | **1,071** | **723** | **497** |
+
+And Study 06's findings for the methods a core-engine rule covers (10,811 of
+its 33,195), split the same way from the other side:
+
+| Study 06, mapped to | Findings | both | walker (core-engine skips) | logic |
+|---|---|---|---|---|
+| connection (connect, getConnection, createConnection, createPool) | 1,297 | 1,191 | 106 (tests/ 102) | 0 |
+| stream (createReadStream, createWriteStream) | 414 | 370 | 44 (tests/) | 0 |
+| file handle (`openSync`, and `open` that Study 06 called a connection) | 1,005 | 10 | 97 | 898 |
+| timer (setTimeout, setInterval) | 4,746 | 3,588 | 625 (tests/ 418) | 533 |
+| event removal (addEventListener) | 3,349 | 2,397 | 173 (cypress/ 89, tests/ 73) | 779 |
+| **Total** | **10,811** | **7,556** | **1,045** | **2,210** |
+
+What the split says before any labelling:
+
+- **Inside the same files and functions, the connection and stream rules
+  agree with Study 06 almost completely.** Study 06 has no connection or
+  stream finding core-engine misses there (logic 0 and 0); core-engine's extra
+  findings are mostly calls outside a function (521 connections, 65 streams)
+  and `.jsx`/`.tsx` files Study 06 never read.
+- **Module-level calls are the largest disagreement: 1,071 findings.** A
+  connection or pool opened at module level usually lives as long as the
+  process. Whether those are leaks is the first labelling question.
+- **Study 06's 898 file-handle "logic" findings are its `open` rule**:
+  any `.open()` call (`window.open`, `indexedDB.open`, dialogs) counted as
+  an unclosed connection. core-engine only takes `fs.open` and
+  `fs.promises.open`. Labelling a sample settles which side is right.
+- **Timer and listener "logic" runs both ways** (core-engine only 252 + 157,
+  Study 06 only 533 + 779): the two rules test for cleanup differently
+  (core-engine by substring over the enclosing function's source, Study 06 by
+  the calls made in it). Labels decide.
+- **1,045 Study 06 findings sit in directories 1.5.0 now skips**, mostly
+  `tests/`: the walker change, as decided 2026-10-12.
+
 ## Reproduce
 
 PowerShell, from `empirical-study/`:
@@ -364,6 +442,17 @@ node scripts\summarize.js                          # results/summary-step1.json
 # after data/pin-overrides.tsv: rescan the 10, then summarise again
 node scripts\scan-all.js --redo --only tj/commander.js,sindresorhus/p-retry,prisma/prisma,pm2/pm2,lovell/sharp,NodeBB/NodeBB,livekit/server-sdk-js,privatenumber/tsx,hoppscotch/hoppscotch,isaacs/node-lru-cache
 node scripts\summarize.js
+```
+
+Step 2, in a cloud workspace (bash), with `_usable.json` copied over,
+Study 06's detector built as above, and core-engine 1.5.1 from npm:
+
+```bash
+node scripts/usable.js                                   # results/raw/_usable.json (run where results/raw is)
+KEEP=/work/keep node scripts/keep-trees.js --parallel 3   # 359 pruned trees, 4.0 GB
+KEEP=/work/keep OLD_JS=<s06>/node_modules/.old-js \
+  CORE_ENGINE=<dir>/node_modules/@code-evolution/core-engine \
+  node scripts/split-round0.js --parallel 2               # results/round0.json, results/split-round0.json
 ```
 
 A clone that does not reproduce at its candidate can be retried on older
