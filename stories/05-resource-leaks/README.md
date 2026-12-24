@@ -149,7 +149,7 @@ check catches that.
 A candidate becomes a pin only in Step 1, when Study 06's detector reproduces
 that clone's findings exactly.
 
-## Step 1 — Reproduce Study 06 exactly, then reconcile its numbers (next)
+## Step 1 — Reproduce Study 06 exactly, then reconcile its numbers (tooling ready 2026-11-09; full run on Windows)
 
 `scan-repo.js` will check out the candidate and run Study 06's own
 `resource-leak-detector.ts` (as committed in `0d5d98c`) with Study 06's own
@@ -201,10 +201,77 @@ Decisions before Step 1 runs:
    least one JavaScript/TypeScript file scanned (Go, Python and Dart projects
    such as rancher, localstack, locust and dart-sass fall out of the second).
 
+### Step 1 tooling (2026-11-09)
+
+- `scripts/scan-repo.js <index>` checks out one clone's candidate at
+  `studies/06-resource-leaks/.repos/<label>` (the directory Study 06 cloned
+  into) and runs Study 06's detector, compiled unchanged from `0d5d98c`, with
+  Study 06's walker: glob 10 from the lockfile, the same pattern and ignore
+  list, glob's own file order, and the "Duplicate declaration" `break`. It
+  also counts what the detector skips silently (files over 1 MB, files that
+  fail to parse) and records a partial checkout instead of failing. Rows that
+  share a label are one clone; the second row is checked against the same scan
+  under its own domain (`sharedMatch`). Then core-engine round 0 on the same
+  checkout: the three `resource/*` rules plus the two measured `memory/*`
+  rules. Writes `results/raw/<label>.json`.
+- `scripts/scan-all.js` runs it over the 364 clones, resumable.
+- `scripts/summarize.js` writes `results/summary-step1.json`: reproduction
+  status, the reconciliation of the published 33,625, prevalence over usable
+  repositories with and without the zero-file ones, Study 06's silent skips,
+  and core-engine round 0 by rule with repeated file + line counts.
+
+**The working directory matters.** glob 10 matches the relative ignore
+patterns (`**/test/**`, `**/*.test.*`, `**/fixtures/**` ...) against paths
+relative to the process's working directory. Study 06 ran from
+`studies/06-resource-leaks` with its clones in `.repos/` below it, so the
+ignores applied. Run from anywhere else, with the clone outside that
+directory, none of them apply: the first trial (clones in a scratch directory)
+gave express 18 findings for 11, fastify 260 for 29, feathers 49 for 11, every
+extra one under `test/`. `scan-repo.js` now runs the glob from
+`studies/06-resource-leaks` and clones into its `.repos/`; leave `WORK`
+unset.
+
+**Trial on Linux (2026-11-09), 12 clones, all at the candidate:**
+
+| Clone | Published | Study 06 detector now | Result | core-engine round 0 |
+|---|---|---|---|---|
+| expressjs/express | 11 | 11 | pinned | 5 |
+| fastify/fastify | 29 | 29 | pinned | 8 |
+| feathersjs/feathers (rows 7 and 236) | 11 + 11 | 11 | pinned, second row matches | 0 |
+| semantic-release/semantic-release | 0 | 0 (27 files) | empty | 1 |
+| timgit/pg-promise, vitaly-t/pg-promise | 6, 6 | 6, 6 | pinned | 11, 11 |
+| redis/node-redis (rows 114 and 390) | 132 + 132 | 132 | pinned | 110 |
+| taskforcesh/bullmq, BullMQ/BullMQ | 13, 13 | 13, 13 | pinned | 4, 4 |
+| mongodb/node-mongodb-native | 3,629 | 3,629 | pinned | 1,739 |
+| ReactiveX/rxjs | 2,988 | 2,988 | pinned | 57 |
+| cypress-io/cypress | 2,649 | 2,649 | pinned | 154 |
+
+None of the 12 hit the "Duplicate declaration" stop, the one place where
+glob's file order (which differs between NTFS and ext4) changes the result.
+The full run is on Windows, as Study 06 was.
+
 ## Reproduce
 
-```bash
-# from stories/05-resource-leaks/
-node scripts/build-corpus.js
-PIN_WORK=/path/to/cache node scripts/pin-commits.js --parallel 8
+PowerShell, from `empirical-study/`:
+
+```powershell
+# once: Study 06's detector as CommonJS, from Study 06's own lockfile
+cd studies\06-resource-leaks; npm ci
+npx tsc src/step4-static-analysis/detector/resource-leak-detector.ts --outDir node_modules/.old-js --module commonjs --target es2020 --esModuleInterop --skipLibCheck
+cd ..\..\stories\05-resource-leaks
+
+$env:OLD_JS = (Resolve-Path ..\..\studies\06-resource-leaks\node_modules\.old-js).Path
+$env:CORE_ENGINE = "C:\Users\liang\Projects\github\code-evolution-lab\packages\core-engine\dist\index.js"
+$env:PIN_WORK = "$env:TEMP\r06-pin"          # only used with NEIGHBOURS
+Remove-Item Env:WORK -ErrorAction SilentlyContinue
+
+node scripts\build-corpus.js                       # data/corpus.tsv
+node scripts\pin-commits.js --parallel 8           # data/study06-commits.tsv
+node scripts\scan-all.js --only expressjs/express  # smoke test: expect "pinned (candidate) old=11/11"
+node scripts\scan-all.js --parallel 2              # results/raw/*.json
+node scripts\summarize.js                          # results/summary-step1.json
 ```
+
+A clone that does not reproduce at its candidate can be retried on older
+commits: `$env:NEIGHBOURS = 5; node scripts\scan-all.js --only owner/name --redo`
+(needs the bare clones from `pin-commits.js` in `PIN_WORK`).

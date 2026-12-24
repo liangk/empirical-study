@@ -1,0 +1,111 @@
+{
+  "clones": 364,
+  "status": {
+    "pinned": 313,
+    "empty": 41,
+    "not_reproduced": 9,
+    "error": 1
+  },
+  "reconciliation": {
+    "published": 33625,
+    "inDuplicateRows": 430,
+    "inClonesNotUsable": 1365,
+    "left": 31830,
+    "reproducedOnUsable": 31830
+  },
+  "prevalence": {
+    "published": "323 / 368 (87.8%)",
+    "usable": {
+      "repos": 349,
+      "withFinding": 308,
+      "rate": "88.3%"
+    },
+    "usableWithFiles": {
+      "repos": 349,
+      "withFinding": 308,
+      "rate": "88.3%"
+    }
+  },
+  "study06OnUsable": {
+    "findings": 31830,
+    "files": 154731,
+    "oversize": 271,
+    "parseFailed": 724,
+    "stoppedEarly": []
+  },
+  "coreEngineRound0": {
+    "findings": 15019,
+    "byRule": {
+      "resource/unclosed-connection": 2858,
+      "memory/missing-event-removal": 3203,
+      "memory/missing-timer-cleanup": 7974,
+      "resource/unclosed-stream": 941,
+      "resource/unclosed-file-handle": 43
+    },
+    "repeatedFileLine": 2090,
+    "repos": 296
+  },
+  "notUsable": [
+    {
+      "index": "51",
+      "repo": "tj/commander.js",
+      "status": "not_reproduced",
+      "published": 8
+    },
+    {
+      "index": "83",
+      "repo": "sindresorhus/p-retry",
+      "status": "not_reproduced",
+      "published": 1
+    },
+    {
+      "index": "101",
+      "repo": "prisma/prisma",
+      "status": "not_reproduced",
+      "published": 95
+    },
+    {
+      "index": "175",
+      "repo": "pm2/pm2",
+      "status": "not_reproduced",
+      "published": 177
+    },
+    {
+      "index": "190",
+      "repo": "lovell/sharp",
+      "status": "not_reproduced",
+      "published": 8
+    },
+    {
+      "index": "217",
+      "repo": "NodeBB/NodeBB",
+      "status": "not_reproduced",
+      "published": 717
+    },
+    {
+      "index": "240",
+      "repo": "livekit/server-sdk-js",
+      "status": "error",
+      "published": 18
+    },
+    {
+      "index": "318",
+      "repo": "privatenumber/tsx",
+      "status": "not_reproduced",
+      "published": 26
+    },
+    {
+      "index": "328",
+      "repo": "hoppscotch/hoppscotch",
+      "status": "not_reproduced",
+      "published": 312
+    },
+    {
+      "index": "400",
+      "repo": "isaacs/node-lru-cache",
+      "status": "not_reproduced",
+      "published": 3
+    }
+  ],
+  "sharedMismatch": []
+}
