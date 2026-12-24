@@ -10,7 +10,7 @@ every fix against the labels.
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 run 2026-12-24 (354 of 364 clones; the other 10 located, Windows rerun pending) |
+| 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 done 2026-12-24 (all 364 clones reproduce; 33,195 of 33,195 findings) |
 | 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Not started |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
@@ -149,7 +149,7 @@ check catches that.
 A candidate becomes a pin only in Step 1, when Study 06's detector reproduces
 that clone's findings exactly.
 
-## Step 1 — Reproduce Study 06 exactly, then reconcile its numbers (tooling ready 2026-11-09; full run on Windows)
+## Step 1 — Reproduce Study 06 exactly, then reconcile its numbers (done 2026-12-24)
 
 `scan-repo.js` will check out the candidate and run Study 06's own
 `resource-leak-detector.ts` (as committed in `0d5d98c`) with Study 06's own
@@ -202,7 +202,7 @@ Decisions before Step 1 runs:
    such as rancher, localstack, locust and dart-sass fall out of the second).
    Step 1 shows they do not: Study 06's walker picks up JavaScript in every
    usable repository (rancher 2 files, localstack 32, locust 49, dart-sass
-   97), so the two figures are the same. See Step 1 results.
+   97), so the two figures are the same: 318 of 359 (88.6%).
 
 ### Step 1 tooling (2026-11-09)
 
@@ -253,14 +253,13 @@ None of the 12 hit the "Duplicate declaration" stop, the one place where
 glob's file order (which differs between NTFS and ext4) changes the result.
 The full run is on Windows, as Study 06 was.
 
-### Step 1 results (Windows, 2026-12-24)
+### Step 1 results (Windows, 2026-12-24): all 364 clones reproduce
 
 | Clones | Count |
 |---|---|
-| Pinned: Study 06's findings reproduced exactly at the candidate | 313 |
+| Pinned: Study 06's findings reproduced exactly | 323 (313 at the candidate, 10 through `data/pin-overrides.tsv`) |
 | Empty: zero findings published and zero now (pins nothing) | 41 |
-| Not reproduced at the candidate | 9 |
-| Error (network reset during fetch: livekit/server-sdk-js) | 1 |
+| Not reproduced / error | 0 |
 | **Total** | **364** |
 
 No clone hit the "Duplicate declaration" stop, and no row sharing a clone
@@ -273,25 +272,28 @@ are the same findings counted twice under two domains.
 |---|---|
 | Published (runs 5 and 6) | 33,625 |
 | In the 9 duplicate rows | −430 |
-| In the 10 clones not pinned on 2026-12-24 | −1,365 |
-| Left | 31,830 |
-| Reproduced exactly on the 349 usable repositories | 31,830 |
+| Left | 33,195 |
+| Reproduced exactly on the 359 distinct repositories | 33,195 |
 
-**Prevalence:** 308 of 349 usable distinct repositories have a finding
-(88.3%), against the published 323 of 368 (87.8%). Every usable repository has
-at least one file the walker picks up, so the figure without zero-file
-repositories is the same 308 of 349. When the 10 overrides below reproduce on
-Windows the denominator becomes all 359 distinct repositories, and the
-expected figure is 318 of 359 (88.6%), the deduplicated number from "What is
-known going in".
+Every published finding outside the duplicate rows is accounted for, at a
+known commit.
 
-**What Study 06's detector skipped without saying so,** on the 349: 154,731
-files picked up, 271 over 1 MB (0.18%) and 724 that failed to parse (0.47%),
-both returned as zero findings.
+**Prevalence:** 318 of 359 distinct repositories have a finding (88.6%),
+against the published 323 of 368 (87.8%). The 0.8-point gap is the
+duplicate rows alone: they add 9 to the denominator and 5 to the numerator
+(the five repositories listed under a second label; the four same-label rows
+were one label to begin with). Every repository
+has at least one file the walker picks up (rancher 2, localstack 32, locust
+49, dart-sass 97), so the figure without zero-file repositories is the same
+318 of 359.
 
-**The 10 clones not pinned, located on Linux the same day** (`data/pin-overrides.tsv`;
-each one reproduced exactly with Study 06's detector, except livekit, which
-only needed the fetch to succeed):
+**What Study 06's detector skipped without saying so:** of 158,798 files
+picked up, 271 over 1 MB (0.17%) and 809 that failed to parse (0.51%), both
+returned as zero findings.
+
+**The 10 clones the candidate missed** (first Windows run: 9 not reproduced,
+1 network error). Located on Linux, recorded in `data/pin-overrides.tsv`,
+then reproduced exactly on Windows at those commits:
 
 | Clone | Published | Why the candidate missed | Pin |
 |---|---|---|---|
@@ -312,21 +314,24 @@ Line search (`find.js`, not committed: a one-off) looked for commits where
 every published finding's line still holds its method, then scanned the last
 state before that file next changed.
 
-**core-engine round 0 on the 349:** 15,019 findings in 296 repositories, of
+**core-engine round 0 on the 359:** 15,621 findings in 306 repositories, of
 which 2,090 repeat a rule + file + line already reported (event removal
 1,401, timer 638, stream 31, connection 20).
 
-| core-engine rule | Round 0 | Study 06, same methods, same 349 |
+| core-engine rule | Round 0 | Study 06, same methods, same 359 |
 |---|---|---|
-| `resource/unclosed-connection` | 2,858 | 1,262 (connect, createConnection, createPool, getConnection) |
-| `resource/unclosed-stream` | 941 | 404 (createReadStream, createWriteStream) |
-| `resource/unclosed-file-handle` | 43 | 100 (`openSync`: 29 as file handle, 71 as stream) |
-| `memory/missing-timer-cleanup` (measured only) | 7,974 | 4,582 (setTimeout, setInterval) |
-| `memory/missing-event-removal` (measured only) | 3,203 | 3,307 (addEventListener) |
-| Not covered by core-engine | — | 22,175 (listed below) |
+| `resource/unclosed-connection` | 2,928 | 1,297 (connect 965, getConnection 190, createConnection 95, createPool 47) |
+| `resource/unclosed-stream` | 993 | 414 (createReadStream 252, createWriteStream 162) |
+| `resource/unclosed-file-handle` | 44 | 116 (`openSync`, reported as file handle or as stream) |
+| `memory/missing-timer-cleanup` (measured only) | 8,401 | 4,746 (setTimeout 4,355, setInterval 391) |
+| `memory/missing-event-removal` (measured only) | 3,255 | 3,349 (addEventListener) |
+| Not covered by core-engine | — | 23,273 |
+| **Total** | **15,621** | **33,195** |
 
-Not covered, on the 349: `.on()` 14,669, `addListener` 289, `pipe` 6,156,
-`open` as a connection 869, `resource_without_cleanup` 192.
+Not covered: `.on()` 15,475, `addListener` 289, `pipe` 6,426, `open` as a
+connection 889, `resource_without_cleanup` 194 (AbortController 83,
+Worker 37, MessageChannel 33, WebSocket 32, BroadcastChannel 5,
+EventSource 4).
 
 One difference visible in the code, not yet measured: Study 06 only reports
 a call inside a function (`getFunctionParent()`, no finding without one),
