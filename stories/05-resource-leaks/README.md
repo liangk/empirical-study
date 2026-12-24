@@ -10,7 +10,7 @@ every fix against the labels.
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20 |
+| 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 run 2026-12-24 (354 of 364 clones; the other 10 located, Windows rerun pending) |
 | 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Not started |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
@@ -200,6 +200,9 @@ Decisions before Step 1 runs:
    repositories twice: over all usable repositories, and over those with at
    least one JavaScript/TypeScript file scanned (Go, Python and Dart projects
    such as rancher, localstack, locust and dart-sass fall out of the second).
+   Step 1 shows they do not: Study 06's walker picks up JavaScript in every
+   usable repository (rancher 2 files, localstack 32, locust 49, dart-sass
+   97), so the two figures are the same. See Step 1 results.
 
 ### Step 1 tooling (2026-11-09)
 
@@ -250,6 +253,88 @@ None of the 12 hit the "Duplicate declaration" stop, the one place where
 glob's file order (which differs between NTFS and ext4) changes the result.
 The full run is on Windows, as Study 06 was.
 
+### Step 1 results (Windows, 2026-12-24)
+
+| Clones | Count |
+|---|---|
+| Pinned: Study 06's findings reproduced exactly at the candidate | 313 |
+| Empty: zero findings published and zero now (pins nothing) | 41 |
+| Not reproduced at the candidate | 9 |
+| Error (network reset during fetch: livekit/server-sdk-js) | 1 |
+| **Total** | **364** |
+
+No clone hit the "Duplicate declaration" stop, and no row sharing a clone
+disagreed with its pair (`sharedMismatch` empty), so the four same-label rows
+are the same findings counted twice under two domains.
+
+**Reconciliation of the published 33,625:**
+
+| | Findings |
+|---|---|
+| Published (runs 5 and 6) | 33,625 |
+| In the 9 duplicate rows | −430 |
+| In the 10 clones not pinned on 2026-12-24 | −1,365 |
+| Left | 31,830 |
+| Reproduced exactly on the 349 usable repositories | 31,830 |
+
+**Prevalence:** 308 of 349 usable distinct repositories have a finding
+(88.3%), against the published 323 of 368 (87.8%). Every usable repository has
+at least one file the walker picks up, so the figure without zero-file
+repositories is the same 308 of 349. When the 10 overrides below reproduce on
+Windows the denominator becomes all 359 distinct repositories, and the
+expected figure is 318 of 359 (88.6%), the deduplicated number from "What is
+known going in".
+
+**What Study 06's detector skipped without saying so,** on the 349: 154,731
+files picked up, 271 over 1 MB (0.18%) and 724 that failed to parse (0.47%),
+both returned as zero findings.
+
+**The 10 clones not pinned, located on Linux the same day** (`data/pin-overrides.tsv`;
+each one reproduced exactly with Study 06's detector, except livekit, which
+only needed the fetch to succeed):
+
+| Clone | Published | Why the candidate missed | Pin |
+|---|---|---|---|
+| prisma/prisma | 95 | `main` now holds a different history (5,336 commits since the cutoff, new package layout); March's main is the `v7` branch | `33667c3` on v7, 2026-03-17 |
+| pm2/pm2 | 177 | four commits dated 2026-02-08 ("v7 refactor") were pushed after the clone; the candidate picked them by date | `5b2b295`, 2026-02-06 |
+| NodeBB/NodeBB | 717 | same count, three lines shifted in `admin/federation` | `5ed7eb6`, 2026-03-20 |
+| hoppscotch/hoppscotch | 312 | one `pipe` missing in `sh-admin/src/main.ts`: a 2026-03-19 change not yet in the clone | `0892178`, 2026-03-18 |
+| tj/commander.js | 8 | same count, lines shifted; the matching file is on a side line merged into master later, never on its first-parent line | `ff1d2ce`, 2025-09-27 |
+| privatenumber/tsx | 26 | lines shifted in 10 files | `938e46c`, 2026-02-14 |
+| livekit/server-sdk-js | 18 | network reset on the Windows run | candidate `e230829` |
+| lovell/sharp | 8 | same count, lines shifted | `f6cdd36`, 2025-12-18 |
+| sindresorhus/p-retry | 1 | line shifted | `0b1e298`, 4 states before the candidate |
+| isaacs/node-lru-cache | 3 | lines shifted | `e787b9f`, 1 state before the candidate |
+
+Commits dated before the cutoff but pushed after it (pm2, hoppscotch) are
+the case `rev-list --before` cannot see: committer dates are not push dates.
+Line search (`find.js`, not committed: a one-off) looked for commits where
+every published finding's line still holds its method, then scanned the last
+state before that file next changed.
+
+**core-engine round 0 on the 349:** 15,019 findings in 296 repositories, of
+which 2,090 repeat a rule + file + line already reported (event removal
+1,401, timer 638, stream 31, connection 20).
+
+| core-engine rule | Round 0 | Study 06, same methods, same 349 |
+|---|---|---|
+| `resource/unclosed-connection` | 2,858 | 1,262 (connect, createConnection, createPool, getConnection) |
+| `resource/unclosed-stream` | 941 | 404 (createReadStream, createWriteStream) |
+| `resource/unclosed-file-handle` | 43 | 100 (`openSync`: 29 as file handle, 71 as stream) |
+| `memory/missing-timer-cleanup` (measured only) | 7,974 | 4,582 (setTimeout, setInterval) |
+| `memory/missing-event-removal` (measured only) | 3,203 | 3,307 (addEventListener) |
+| Not covered by core-engine | — | 22,175 (listed below) |
+
+Not covered, on the 349: `.on()` 14,669, `addListener` 289, `pipe` 6,156,
+`open` as a connection 869, `resource_without_cleanup` 192.
+
+One difference visible in the code, not yet measured: Study 06 only reports
+a call inside a function (`getFunctionParent()`, no finding without one),
+while core-engine's resource rules and both memory rules also report
+module-level calls. Splitting round 0 by that, and by walker (core-engine
+also scans `.jsx`/`.tsx` and skips a different directory list), is the first
+job of Step 2.
+
 ## Reproduce
 
 PowerShell, from `empirical-study/`:
@@ -270,6 +355,10 @@ node scripts\pin-commits.js --parallel 8           # data/study06-commits.tsv
 node scripts\scan-all.js --only expressjs/express  # smoke test: expect "pinned (candidate) old=11/11"
 node scripts\scan-all.js --parallel 2              # results/raw/*.json
 node scripts\summarize.js                          # results/summary-step1.json
+
+# after data/pin-overrides.tsv: rescan the 10, then summarise again
+node scripts\scan-all.js --redo --only tj/commander.js,sindresorhus/p-retry,prisma/prisma,pm2/pm2,lovell/sharp,NodeBB/NodeBB,livekit/server-sdk-js,privatenumber/tsx,hoppscotch/hoppscotch,isaacs/node-lru-cache
+node scripts\summarize.js
 ```
 
 A clone that does not reproduce at its candidate can be retried on older

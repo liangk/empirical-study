@@ -1,0 +1,11 @@
+index	repo	commit	committed_at	found_by
+51	tj/commander.js	ff1d2ce86ef5dc50213bb25f97a6b0de808af64d	2025-09-27T08:39:56+12:00	line search; a commit on a side line merged into master later, not on its first-parent line (c635fad also reproduces)
+83	sindresorhus/p-retry	0b1e29877422c40b59cad4a4c938dcf44fe512ce	2025-12-09T22:14:46+01:00	NEIGHBOURS, 4 states before the candidate
+101	prisma/prisma	33667c373c0ae84ad37c7aed2497b99452da589c	2026-03-17T16:53:49+00:00	branch v7: main now holds a different history (5,336 commits since the cutoff); v7 is the March main
+175	pm2/pm2	5b2b295f0eaa533df63d3414747ff7c61a03c59f	2026-02-06T14:09:43+01:00	the commit before "v7 refactor"; the four commits dated 2026-02-08 were not in the March clone (7b93b31 also reproduces)
+190	lovell/sharp	f6cdd36559fa00de675f34fae7d3d16e81c9d041	2025-12-18T22:47:14+00:00	line search; last state before lib/input.js changed on 2025-12-19 (084a30f also reproduces)
+217	NodeBB/NodeBB	5ed7eb6461163cef47f6cece7f489793dff1e602	2026-03-20T09:07:39+00:00	line search on admin/federation; parent of f5e2a0f4
+240	livekit/server-sdk-js	e2308296800124a3b297b00f5fc2ffcd770a6e06	2026-03-20T16:53:04-07:00	the candidate; the Windows run failed on a network reset
+318	privatenumber/tsx	938e46c21e2f1a5d654f8b7fb0d0a9a6390834ea	2026-02-14T03:04:15+09:00	line search across all 10 files
+328	hoppscotch/hoppscotch	08921786e7351fd5a05b5ce9092197483d95dbea	2026-03-18T15:11:15+05:30	line search; parent of 4a61e34, which changed sh-admin/src/main.ts
+400	isaacs/node-lru-cache	e787b9f77770d696328dca3e964b85e7f8e8aac1	2026-03-13T08:44:04-07:00	NEIGHBOURS, 1 state before the candidate

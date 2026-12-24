@@ -73,7 +73,14 @@ if (!row || !pin) { console.error(`no corpus/commit row for index ${index}`); pr
 if (row.shared_clone === 'yes') { console.error(`row ${index} shares row ${row.duplicate_of}'s clone; scan that row`); process.exit(2); }
 
 const { repo: label, url } = row;
-const candidate = pin.candidate_commit;
+// data/pin-overrides.tsv: commits found by hand for clones whose candidate
+// does not reproduce (a moved default branch, commits pushed after the clone
+// with older dates). An override is still only a pin if it reproduces here.
+const OVERRIDES = path.join(ROOT, 'data', 'pin-overrides.tsv');
+const override = fs.existsSync(OVERRIDES)
+  ? fs.readFileSync(OVERRIDES, 'utf8').trim().split(/\r?\n/).slice(1).map((l) => l.split('\t')).find((c) => c[0] === index)
+  : null;
+const candidate = override ? override[2] : pin.candidate_commit;
 const slug = label.replace(/\//g, '__');
 const WORK = process.env.WORK || path.join(STUDY, '.repos');
 const PIN_WORK = process.env.PIN_WORK || path.join(require('os').tmpdir(), 'r06-pin');
@@ -224,7 +231,7 @@ function runNew() {
 const started = Date.now();
 const expected = expectedFor(row);
 const result = {
-  index: row.index, repo: label, url, domain: row.domain, candidate,
+  index: row.index, repo: label, url, domain: row.domain, candidate, override: override ? override[4] : undefined,
   sharedRows: rows.slice(1).map((r) => r.index),
   scannedAt: new Date().toISOString(), expectedFindings: expected.length, attempts: [],
 };
