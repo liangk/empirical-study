@@ -1,0 +1,81 @@
+id	label	note
+S3001	fp-not-resource	Web Audio AudioNode.connect(gainNode) wires an audio graph; no handle is opened.
+S3002	fp-released	mysql connection for a credentials check, closed in finally (await client?.end()).
+S3003	fp-released	read stream returned to the caller.
+S3004	fp-lifetime	redis client created once in redisModule.init() at startup and kept on the module.
+S3005	fp-released	read stream returned to the caller (FileSystem.createReadStream).
+S3006	fp-released	IMAP connection owned by IMAPInterceptor; closed in stop() (this.imap.end(), line 125).
+S3007	fp-not-resource	ConsumerGroup.connect() rejoins the group over the existing client after a topic change.
+S3008	fp-released	fd closed in finally (closeSync(fd)), vendored Node internals copy.
+S3009	fp-lifetime	resque scheduler connected once in the initializer's startQueue; stopQueue ends it.
+S3010	fp-tooling	artillery CLI cloud plugin uploading an asset; the stream is the request body.
+S3011	fp-lifetime	port opened once per popup by initPopupClosedListener(); held open on purpose so the background sees the popup close.
+S3012	fp-not-resource	Angular CDK dataSource.connect() returns an observable of rows.
+S3013	fp-released	pg cancel request on a throwaway client: the server closes the connection after a CancelRequest.
+S3014	fp-tooling	chromatic-cli reading a stats file (CLI).
+S3015	fp-released	colyseus Connection owns its transport and closes it in close() (line 80).
+S3016	fp-tooling	Cypress server CDP client (test runner).
+S3017	fp-released	Dexie.Syncable connect() of a sync node; Syncable keeps the nodes and disconnects them via db.syncable.disconnect().
+S3018	fp-released	socket returned to RawConnection, which destroys it on abort/close.
+S3019	fp-not-resource	faye Client.connect() sends a /meta/connect message over the existing transport.
+S3020	fp-not-resource	faye reconnect: Client.connect() after advice interval, over the existing transport.
+S3021	fp-released	read stream piped into the job's write stream and read to the end. pipe-no-error.
+S3022	fp-released	read stream piped to the destination (download). pipe-no-error.
+S3023	fp-not-resource	generated API call getConnection() fetching a Connection resource's metadata.
+S3024	fp-not-resource	generated API call getConnection() fetching a Connection resource's metadata.
+S3025	fp-released	subchannel's transport from connector.connect() is kept by the Subchannel and closed when it shuts down.
+S3026	fp-released	seed broker connection owned by BrokerPool and closed in its disconnect().
+S3027	fp-released	consumer.connect() is the public API; consumer.disconnect() beside it closes the cluster.
+S3028	fp-released	reconnect of the shared cluster object, which the producer disconnects.
+S3029	fp-tooling	entry: path. testHelpers/.
+S3030	fp-lifetime	KeyvMongo connects once in the constructor (this.connect = this.initConnection(), line 213); disconnect() closes it (line 698).
+S3031	fp-tooling	entry: path. e2e-utils fixture debug log.
+S3032	fp-lifetime	medusa module loader connects once at startup; the connection is registered in the container.
+S3033	fp-lifetime	medusa module loader connects once at startup and returns the connection.
+S3034	fp-released	write stream used in pipeline(), closed on end and error.
+S3035	fp-released	write stream is the destination of .pipe() and ends with it. pipe-no-error.
+S3036	fp-lifetime	debug log file stream opened once when DEBUG_FILE is set, for the life of the process.
+S3037	fp-released	socket returned to the HTTP agent, which owns it.
+S3038	fp-released	socket resolved to the caller on connect.
+S3039	fp-tooling	Playwright MCP server (dev tooling); the transport is closed by its onclose handler.
+S3040	fp-released	LibSqlConnection.connect() is the owner's own connect; close() releases it.
+S3041	fp-not-resource	driver.getConnection() returns the driver's existing Connection wrapper.
+S3042	fp-not-resource	em.getConnection() returns the existing Connection wrapper.
+S3043	fp-released	connection created for a waiting request and pushed into the pool (line 788) or handed to the waiter.
+S3044	fp-released	retry passes the caller's callback on; the callback's caller owns and releases the connection.
+S3045	fp-tooling	entry: path. test_helpers/.
+S3046	fp-released	connection holder hands out its connection and releases it itself (releaseConnection).
+S3047	fp-released	connection holder hands out its connection and releases it itself (releaseConnection).
+S3048	fp-tooling	entry: path. integration/ test app; also closed in onModuleDestroy.
+S3049	fp-released	ClientKafka connects itself lazily (idempotent) and close() closes it.
+S3050	fp-not-resource	New Relic CollectorAPI.connect() is a handshake with the collector over HTTP requests.
+S3051	fp-released	PersistentFile's write stream ended in end() (line 73) and destroyed in destroy() (line 80).
+S3052	fp-tooling	npm mock-registry for tests.
+S3053	fp-tooling	node-gyp build tool (CLI); the fd is also closed after the check.
+S3054	fp-tooling	nx daemon client (CLI tooling).
+S3055	fp-released	read stream passed as the S3 upload Body (lines 49, 60) and consumed there.
+S3056	tp	pm2 daemon profile(): a new inspector Session per profileCPU/profileMEM RPC (Daemon.js:218-219) is connected and never disconnected on any path; the daemon is long-lived.
+S3057	fp-released	log streams kept in stds and destroyed on log:reload (ProcessContainer.js:124-128).
+S3058	fp-tooling	pnpm (package manager CLI); the stream is consumed by ssri.checkStream.
+S3059	fp-tooling	@puppeteer/browsers browser download tooling; the stream is piped to tar extract.
+S3060	fp-lifetime	RedisClient connects lazily once (only if !this.client) and keeps the client.
+S3061	fp-released	revolt Client connects its websocket on login; logout/disconnect closes it.
+S3062	fp-not-resource	transaction.getConnection() accessor in a comparison.
+S3063	fp-tooling	serverless CLI dev packaging.
+S3064	fp-released	slonik's createConnection() helper takes a pool connection, runs the handler and releases it.
+S3065	fp-released	socket.io-client Manager reconnecting a socket it owns and closes.
+S3066	fp-lifetime	NATS adapter connects once in init() at server start.
+S3067	fp-released	read stream returned to the caller.
+S3068	fp-not-resource	db.getConnection() returns the knex instance to build a query.
+S3069	fp-not-resource	db.getConnection(tableName) returns the knex instance to build a query.
+S3070	fp-not-resource	Docker API network.connect() attaches a container to a network.
+S3071	fp-released	pg-promise task context records the pooled connection; the task releases it when done.
+S3072	fp-not-resource	authenticatedWorker.connect() records worker metadata (a database update).
+S3073	fp-released	pool connection resolved to the query runner, which releases it.
+S3074	fp-released	pool.connect() test connection released in the callback (release(), line 1759).
+S3075	fp-tooling	WebdriverIO browser runner (test runner).
+S3076	fp-tooling	WebdriverIO smoke-test service (test tooling).
+S3077	fp-tooling	WebdriverIO BiDi handler (test automation).
+S3078	fp-not-resource	ModuleGraph.getConnection() looks up a webpack module graph edge.
+S3079	fp-not-resource	moduleGraph.getConnection() looks up a webpack module graph edge.
+S3080	fp-tooling	Yarn fslib wrapper (Yarn tooling); returns the stream to the caller.

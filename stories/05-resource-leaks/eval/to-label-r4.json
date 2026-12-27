@@ -1,0 +1,660 @@
+[
+  {
+    "id": "C001",
+    "repo": "RocketChat/Rocket.Chat",
+    "file": "packages/core-services/src/lib/mongo.ts",
+    "line": 15,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C002",
+    "repo": "SOHU-Co/kafka-node",
+    "file": "lib/kafkaClient.js",
+    "line": 719,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C003",
+    "repo": "agenda/agenda",
+    "file": "packages/mongo-backend/src/MongoJobRepository.ts",
+    "line": 550,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C004",
+    "repo": "brianc/node-postgres",
+    "file": "packages/pg-cloudflare/src/index.ts",
+    "line": 42,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C005",
+    "repo": "chromaui/chromatic-cli",
+    "file": "node-src/lib/fileReaderBlob.ts",
+    "line": 13,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C006",
+    "repo": "commitizen/cz-cli",
+    "file": "src/git/commit.js",
+    "line": 59,
+    "call": "open / openSync"
+  },
+  {
+    "id": "C007",
+    "repo": "commitizen/cz-cli",
+    "file": "src/git/commit.js",
+    "line": 72,
+    "call": "open / openSync"
+  },
+  {
+    "id": "C008",
+    "repo": "cypress-io/cypress",
+    "file": "packages/server/lib/cloud/api/cy-prompt/get_cy_prompt_bundle.ts",
+    "line": 45,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C009",
+    "repo": "drizzle-team/drizzle-orm",
+    "file": "drizzle-kit/src/cli/connections.ts",
+    "line": 774,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C010",
+    "repo": "geckosio/geckos.io",
+    "file": "packages/server/src/httpServer/routes.ts",
+    "line": 105,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C011",
+    "repo": "geckosio/geckos.io",
+    "file": "packages/server/src/httpServer/routes.ts",
+    "line": 51,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C012",
+    "repo": "geckosio/geckos.io",
+    "file": "packages/server/src/httpServer/routes.ts",
+    "line": 80,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C013",
+    "repo": "googleapis/google-cloud-node",
+    "file": "handwritten/spanner/observability-test/transaction.ts",
+    "line": 518,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C014",
+    "repo": "googleapis/google-cloud-node",
+    "file": "handwritten/storage/src/transfer-manager.ts",
+    "line": 814,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C015",
+    "repo": "hasura/graphql-engine",
+    "file": "rfcs/nosql-schema-sampling/schema_sampler/variety.js",
+    "line": 356,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C016",
+    "repo": "knex/knex",
+    "file": "lib/dialects/mssql/index.js",
+    "line": 149,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C017",
+    "repo": "knex/knex",
+    "file": "lib/dialects/mysql/index.js",
+    "line": 67,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C018",
+    "repo": "log4js-node/log4js-node",
+    "file": "lib/appenders/multiprocess.js",
+    "line": 115,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C019",
+    "repo": "loopbackio/loopback-next",
+    "file": "extensions/typeorm/src/typeorm.decorators.ts",
+    "line": 19,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C020",
+    "repo": "luin/ioredis",
+    "file": "lib/connectors/SentinelConnector/index.ts",
+    "line": 181,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C021",
+    "repo": "luin/ioredis",
+    "file": "lib/connectors/StandaloneConnector.ts",
+    "line": 64,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C022",
+    "repo": "mafintosh/tar-fs",
+    "file": "index.js",
+    "line": 243,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C023",
+    "repo": "medusajs/medusa",
+    "file": "packages/modules/index/src/services/postgres-provider.ts",
+    "line": 266,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C024",
+    "repo": "medusajs/medusa",
+    "file": "packages/modules/providers/locking-redis/src/loaders/index.ts",
+    "line": 29,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C025",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/client/artifact.ts",
+    "line": 62,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C026",
+    "repo": "mikro-orm/mikro-orm",
+    "file": "packages/core/src/utils/AbstractSchemaGenerator.ts",
+    "line": 31,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C027",
+    "repo": "mikro-orm/mikro-orm",
+    "file": "packages/entity-generator/src/EntityGenerator.ts",
+    "line": 47,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C028",
+    "repo": "mikro-orm/mikro-orm",
+    "file": "packages/migrations/src/MigrationRunner.ts",
+    "line": 16,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C029",
+    "repo": "mikro-orm/mikro-orm",
+    "file": "packages/migrations/src/MigrationStorage.ts",
+    "line": 23,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C030",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "src/cmap/connect.ts",
+    "line": 513,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C031",
+    "repo": "nightwatchjs/nightwatch",
+    "file": "lib/transport/selenium-webdriver/method-mappings.js",
+    "line": 1136,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C032",
+    "repo": "nightwatchjs/nightwatch",
+    "file": "lib/transport/selenium-webdriver/method-mappings.js",
+    "line": 1154,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C033",
+    "repo": "nightwatchjs/nightwatch",
+    "file": "lib/transport/selenium-webdriver/method-mappings.js",
+    "line": 1167,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C034",
+    "repo": "nightwatchjs/nightwatch",
+    "file": "lib/transport/selenium-webdriver/method-mappings.js",
+    "line": 1193,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C035",
+    "repo": "nightwatchjs/nightwatch",
+    "file": "lib/transport/selenium-webdriver/method-mappings.js",
+    "line": 1206,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C036",
+    "repo": "nightwatchjs/nightwatch",
+    "file": "lib/transport/selenium-webdriver/method-mappings.js",
+    "line": 1228,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C037",
+    "repo": "nightwatchjs/nightwatch",
+    "file": "lib/transport/selenium-webdriver/method-mappings.js",
+    "line": 1283,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C038",
+    "repo": "node-formidable/formidable",
+    "file": "tool/record.js",
+    "line": 39,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C039",
+    "repo": "nrwl/nx",
+    "file": "packages/nx/src/daemon/client/client.ts",
+    "line": 1065,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C040",
+    "repo": "oclif/oclif",
+    "file": "src/aws.ts",
+    "line": 183,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C041",
+    "repo": "payloadcms/payload",
+    "file": "packages/db-mongodb/src/init.ts",
+    "line": 24,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C042",
+    "repo": "pm2/pm2",
+    "file": "lib/API/Log.js",
+    "line": 37,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C043",
+    "repo": "pnpm/pnpm",
+    "file": "modules-mounter/daemon/src/createFuseHandlers.ts",
+    "line": 60,
+    "call": "open / openSync"
+  },
+  {
+    "id": "C044",
+    "repo": "prisma/prisma",
+    "file": "packages/adapter-mariadb/src/mariadb.ts",
+    "line": 222,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C045",
+    "repo": "prisma/prisma",
+    "file": "packages/adapter-mssql/src/mssql.ts",
+    "line": 216,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C046",
+    "repo": "prisma/prisma",
+    "file": "packages/cli/src/mcp/MCP.ts",
+    "line": 123,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C047",
+    "repo": "prisma/prisma",
+    "file": "packages/fetch-engine/src/getHash.ts",
+    "line": 6,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C048",
+    "repo": "privatenumber/tsx",
+    "file": "src/utils/ipc/client.ts",
+    "line": 12,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C049",
+    "repo": "quirrel-dev/quirrel",
+    "file": "development-ui/src/hooks/useQuirrel.tsx",
+    "line": 473,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C050",
+    "repo": "release-it/release-it",
+    "file": "lib/util.js",
+    "line": 150,
+    "call": "open / openSync"
+  },
+  {
+    "id": "C051",
+    "repo": "sequelize/sequelize",
+    "file": "packages/db2/src/query-interface-typescript.internal.ts",
+    "line": 100,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C052",
+    "repo": "sequelize/sequelize",
+    "file": "packages/db2/src/query-interface-typescript.internal.ts",
+    "line": 112,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C053",
+    "repo": "sequelize/sequelize",
+    "file": "packages/db2/src/query-interface-typescript.internal.ts",
+    "line": 127,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C054",
+    "repo": "sequelize/sequelize",
+    "file": "packages/ibmi/src/query-interface.ts",
+    "line": 44,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C055",
+    "repo": "sequelize/sequelize",
+    "file": "packages/ibmi/src/query-interface.ts",
+    "line": 59,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C056",
+    "repo": "sequelize/sequelize",
+    "file": "packages/ibmi/src/query-interface.ts",
+    "line": 71,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C057",
+    "repo": "sequelize/sequelize",
+    "file": "packages/ibmi/src/query-interface.ts",
+    "line": 86,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C058",
+    "repo": "sequelize/sequelize",
+    "file": "packages/mssql/src/query-interface-typescript.internal.ts",
+    "line": 36,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C059",
+    "repo": "sequelize/sequelize",
+    "file": "packages/mssql/src/query-interface-typescript.internal.ts",
+    "line": 50,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C060",
+    "repo": "sequelize/sequelize",
+    "file": "packages/mssql/src/query-interface-typescript.internal.ts",
+    "line": 70,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C061",
+    "repo": "sequelize/sequelize",
+    "file": "packages/mssql/src/query-interface-typescript.internal.ts",
+    "line": 90,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C062",
+    "repo": "serverless/serverless",
+    "file": "packages/serverless/lib/plugins/aws/package/compile/functions.js",
+    "line": 1341,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C063",
+    "repo": "sidorares/node-mysql2",
+    "file": "promise.js",
+    "line": 18,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C064",
+    "repo": "sidorares/node-mysql2",
+    "file": "promise.js",
+    "line": 46,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C065",
+    "repo": "socketio/socket.io",
+    "file": "packages/socket.io/lib/index.ts",
+    "line": 746,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C066",
+    "repo": "strapi/strapi",
+    "file": "packages/core/database/src/entity-manager/regular-relations.ts",
+    "line": 114,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C067",
+    "repo": "tapjs/tap",
+    "file": "src/core/src/tap-file.ts",
+    "line": 71,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C068",
+    "repo": "triggerdotdev/trigger.dev",
+    "file": "packages/cli-v3/src/commands/mcp.ts",
+    "line": 125,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C069",
+    "repo": "typeorm/typeorm",
+    "file": "src/driver/sqlserver/SqlServerDriver.ts",
+    "line": 1223,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C070",
+    "repo": "usebruno/bruno",
+    "file": "packages/bruno-electron/src/ipc/network/prepare-request.js",
+    "line": 416,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C071",
+    "repo": "vitest-dev/vitest",
+    "file": "packages/vitest/src/node/core.ts",
+    "line": 1060,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C072",
+    "repo": "vitest-dev/vitest",
+    "file": "packages/vitest/src/node/reporters/junit.ts",
+    "line": 147,
+    "call": "open / openSync"
+  },
+  {
+    "id": "C073",
+    "repo": "vitest-dev/vitest",
+    "file": "packages/vitest/src/node/reporters/junit.ts",
+    "line": 152,
+    "call": "open / openSync"
+  },
+  {
+    "id": "C074",
+    "repo": "webdriverio/webdriverio",
+    "file": "packages/wdio-logger/src/index.ts",
+    "line": 84,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C075",
+    "repo": "webdriverio/webdriverio",
+    "file": "packages/wdio-smoke-test-cjs-service/src/launcher.ts",
+    "line": 7,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C076",
+    "repo": "webdriverio/webdriverio",
+    "file": "packages/wdio-smoke-test-cjs-service/src/service.ts",
+    "line": 7,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C077",
+    "repo": "webdriverio/webdriverio",
+    "file": "packages/wdio-smoke-test-service/src/index.ts",
+    "line": 10,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "C078",
+    "repo": "webpack/webpack",
+    "file": "lib/FlagDependencyUsagePlugin.js",
+    "line": 196,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C079",
+    "repo": "webpack/webpack",
+    "file": "lib/ModuleGraph.js",
+    "line": 370,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C080",
+    "repo": "webpack/webpack",
+    "file": "lib/ModuleGraph.js",
+    "line": 389,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C081",
+    "repo": "webpack/webpack",
+    "file": "lib/ModuleGraph.js",
+    "line": 515,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C082",
+    "repo": "webpack/webpack",
+    "file": "lib/ModuleGraph.js",
+    "line": 561,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C083",
+    "repo": "webpack/webpack",
+    "file": "lib/ModuleGraph.js",
+    "line": 570,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C084",
+    "repo": "webpack/webpack",
+    "file": "lib/ModuleGraph.js",
+    "line": 579,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C085",
+    "repo": "webpack/webpack",
+    "file": "lib/dependencies/HarmonyAcceptDependency.js",
+    "line": 154,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C086",
+    "repo": "webpack/webpack",
+    "file": "lib/dependencies/HarmonyEvaluatedImportSpecifierDependency.js",
+    "line": 98,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C087",
+    "repo": "webpack/webpack",
+    "file": "lib/dependencies/HarmonyExportImportedSpecifierDependency.js",
+    "line": 1200,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C088",
+    "repo": "webpack/webpack",
+    "file": "lib/dependencies/HarmonyImportDependency.js",
+    "line": 358,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C089",
+    "repo": "webpack/webpack",
+    "file": "lib/dependencies/HarmonyImportSpecifierDependency.js",
+    "line": 355,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C090",
+    "repo": "webpack/webpack",
+    "file": "lib/dependencies/HarmonyImportSpecifierDependency.js",
+    "line": 460,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C091",
+    "repo": "webpack/webpack",
+    "file": "lib/dependencies/ProvidedDependency.js",
+    "line": 132,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C092",
+    "repo": "webpack/webpack",
+    "file": "lib/dependencies/URLDependency.js",
+    "line": 117,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C093",
+    "repo": "webpack/webpack",
+    "file": "lib/dependencies/WebpackIsIncludedDependency.js",
+    "line": 64,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "C094",
+    "repo": "webpack/webpack",
+    "file": "lib/optimize/ModuleConcatenationPlugin.js",
+    "line": 537,
+    "call": "connect / createConnection / createPool / getConnection"
+  }
+]

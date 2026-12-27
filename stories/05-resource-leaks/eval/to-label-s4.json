@@ -1,0 +1,520 @@
+[
+  {
+    "id": "S4001",
+    "repo": "Automattic/mongoose",
+    "file": "lib/drivers/node-mongodb-native/connection.js",
+    "line": 342,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4002",
+    "repo": "Automattic/mongoose",
+    "file": "lib/mongoose.js",
+    "line": 1416,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4003",
+    "repo": "Kong/insomnia",
+    "file": "packages/insomnia/src/main/network/curl.ts",
+    "line": 142,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4004",
+    "repo": "Kong/insomnia",
+    "file": "packages/insomnia/src/main/network/mcp.ts",
+    "line": 240,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4005",
+    "repo": "NodeBB/NodeBB",
+    "file": "src/database/postgres.js",
+    "line": 379,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4006",
+    "repo": "NodeBB/NodeBB",
+    "file": "src/database/redis.js",
+    "line": 43,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4007",
+    "repo": "NodeBB/NodeBB",
+    "file": "src/webserver.js",
+    "line": 357,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4008",
+    "repo": "ReactiveX/rxjs",
+    "file": "apps/rxjs.dev/src/app/navigation/navigation.service.ts",
+    "line": 82,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4009",
+    "repo": "ReactiveX/rxjs",
+    "file": "apps/rxjs.dev/src/app/search/search.service.ts",
+    "line": 40,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4010",
+    "repo": "RocketChat/Rocket.Chat",
+    "file": "packages/agenda/src/Agenda.ts",
+    "line": 181,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4011",
+    "repo": "RocketChat/Rocket.Chat",
+    "file": "packages/ddp-client/src/Connection.ts",
+    "line": 161,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4012",
+    "repo": "SOHU-Co/kafka-node",
+    "file": "lib/consumer.js",
+    "line": 44,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4013",
+    "repo": "SOHU-Co/kafka-node",
+    "file": "lib/consumerStream.js",
+    "line": 41,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4014",
+    "repo": "ZJONSSON/node-unzipper",
+    "file": "lib/Open/directory.js",
+    "line": 172,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4015",
+    "repo": "ZJONSSON/node-unzipper",
+    "file": "lib/Open/index.js",
+    "line": 90,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4016",
+    "repo": "brianc/node-postgres",
+    "file": "packages/pg/lib/client.js",
+    "line": 548,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4017",
+    "repo": "calcom/cal.com",
+    "file": "packages/embeds/embed-core/src/embed.ts",
+    "line": 1207,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4018",
+    "repo": "cockroachdb/cockroach",
+    "file": "pkg/acceptance/testdata/node/client.js",
+    "line": 27,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4019",
+    "repo": "cypress-io/cypress",
+    "file": "packages/electron/src/install.ts",
+    "line": 57,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4020",
+    "repo": "davidmarkclements/0x",
+    "file": "lib/v8-log-to-ticks.js",
+    "line": 83,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4021",
+    "repo": "directus/directus",
+    "file": "api/src/extensions/lib/sync/sync.ts",
+    "line": 99,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4022",
+    "repo": "directus/directus",
+    "file": "sdk/src/realtime/composable.ts",
+    "line": 414,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4023",
+    "repo": "drizzle-team/drizzle-orm",
+    "file": "drizzle-kit/src/cli/connections.ts",
+    "line": 760,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4024",
+    "repo": "googleapis/google-cloud-node",
+    "file": "handwritten/storage/src/bucket.ts",
+    "line": 4386,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4025",
+    "repo": "hoppscotch/hoppscotch",
+    "file": "packages/hoppscotch-common/src/helpers/graphql/connection.ts",
+    "line": 339,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4026",
+    "repo": "inngest/inngest-js",
+    "file": "packages/realtime/src/subscribe/helpers.ts",
+    "line": 73,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4027",
+    "repo": "kafkajs/kafkajs",
+    "file": "src/admin/index.js",
+    "line": 87,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4028",
+    "repo": "kafkajs/kafkajs",
+    "file": "src/network/connectionPool.js",
+    "line": 56,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4029",
+    "repo": "kafkajs/kafkajs",
+    "file": "src/network/socketFactory.js",
+    "line": 12,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4030",
+    "repo": "kafkajs/kafkajs",
+    "file": "src/network/socketFactory.js",
+    "line": 16,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4031",
+    "repo": "keyv/keyv",
+    "file": "storage/mysql/src/pool.ts",
+    "line": 42,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4032",
+    "repo": "liveblocks/liveblocks",
+    "file": "packages/liveblocks-react/src/room.tsx",
+    "line": 541,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4033",
+    "repo": "log4js-node/log4js-node",
+    "file": "lib/appenders/tcp.js",
+    "line": 31,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4034",
+    "repo": "loopbackio/loopback-next",
+    "file": "extensions/pooling/src/pooling.ts",
+    "line": 156,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4035",
+    "repo": "microsoft/playwright",
+    "file": "browser_patches/firefox/juggler/content/PageAgent.js",
+    "line": 57,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4036",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/socksClientCertificatesInterceptor.ts",
+    "line": 295,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4037",
+    "repo": "mikro-orm/mikro-orm",
+    "file": "packages/migrations/src/Migrator.ts",
+    "line": 180,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4038",
+    "repo": "mysqljs/mysql",
+    "file": "lib/protocol/sequences/Query.js",
+    "line": 164,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4039",
+    "repo": "neo4j/neo4j-javascript-driver",
+    "file": "packages/bolt-connection/src/connection/connection-delegate.js",
+    "line": 117,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4040",
+    "repo": "neo4j/neo4j-javascript-driver",
+    "file": "packages/core/src/session.ts",
+    "line": 282,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4041",
+    "repo": "neo4j/neo4j-javascript-driver",
+    "file": "packages/core/src/transaction.ts",
+    "line": 421,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4042",
+    "repo": "neo4j/neo4j-javascript-driver",
+    "file": "packages/neo4j-driver-deno/lib/bolt-connection/connection/connection-delegate.js",
+    "line": 117,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4043",
+    "repo": "neo4j/neo4j-javascript-driver",
+    "file": "packages/neo4j-driver-deno/lib/core/internal/connection-holder.ts",
+    "line": 299,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4044",
+    "repo": "nestjs/nest",
+    "file": "integration/microservices/src/mqtt/mqtt.controller.ts",
+    "line": 123,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4045",
+    "repo": "nightwatchjs/nightwatch",
+    "file": "lib/transport/selenium-webdriver/method-mappings.js",
+    "line": 1145,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4046",
+    "repo": "nightwatchjs/nightwatch",
+    "file": "lib/transport/selenium-webdriver/method-mappings.js",
+    "line": 1180,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4047",
+    "repo": "nrwl/nx",
+    "file": "packages/rspack/src/executors/ssr-dev-server/lib/wait-until-server-is-listening.ts",
+    "line": 34,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4048",
+    "repo": "parcel-bundler/parcel",
+    "file": "packages/core/fs/src/index.js",
+    "line": 34,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4049",
+    "repo": "parcel-bundler/parcel",
+    "file": "packages/core/fs/src/index.js",
+    "line": 35,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4050",
+    "repo": "prisma/prisma",
+    "file": "packages/fetch-engine/src/downloadZip.ts",
+    "line": 93,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4051",
+    "repo": "pubkey/rxdb",
+    "file": "src/plugins/storage-sqlite/sqlite-basics-helpers.ts",
+    "line": 237,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4052",
+    "repo": "redis/node-redis",
+    "file": "packages/client/lib/sentinel/index.ts",
+    "line": 412,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4053",
+    "repo": "redwoodjs/redwood",
+    "file": "packages/api/src/cache/clients/MemcachedClient.ts",
+    "line": 28,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4054",
+    "repo": "redwoodjs/redwood",
+    "file": "packages/api/src/cache/clients/MemcachedClient.ts",
+    "line": 42,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4055",
+    "repo": "redwoodjs/redwood",
+    "file": "packages/api/src/cache/clients/RedisClient.ts",
+    "line": 71,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4056",
+    "repo": "sequelize/sequelize",
+    "file": "packages/db2/src/query-interface-typescript.internal.ts",
+    "line": 149,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4057",
+    "repo": "sequelize/sequelize",
+    "file": "packages/mssql/src/query-interface-typescript.internal.ts",
+    "line": 117,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4058",
+    "repo": "sidorares/node-mysql2",
+    "file": "lib/base/connection.js",
+    "line": 398,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4059",
+    "repo": "sindresorhus/execa",
+    "file": "lib/stdio/handle-async.js",
+    "line": 45,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4060",
+    "repo": "sindresorhus/file-type",
+    "file": "test.js",
+    "line": 499,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4061",
+    "repo": "slonik/slonik",
+    "file": "packages/slonik/src/binders/bindPool.ts",
+    "line": 112,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4062",
+    "repo": "strapi/strapi",
+    "file": "packages/core/upload/server/src/services/image-manipulation.ts",
+    "line": 167,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4063",
+    "repo": "strapi/strapi",
+    "file": "packages/core/upload/server/src/services/image-manipulation.ts",
+    "line": 96,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4064",
+    "repo": "testcontainers/testcontainers-node",
+    "file": "packages/testcontainers/src/reaper/reaper.ts",
+    "line": 128,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4065",
+    "repo": "thelounge/thelounge",
+    "file": "server/server.ts",
+    "line": 991,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4066",
+    "repo": "timgit/pg-promise",
+    "file": "lib/database.js",
+    "line": 1594,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4067",
+    "repo": "typeorm/typeorm",
+    "file": "src/driver/capacitor/CapacitorDriver.ts",
+    "line": 74,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4068",
+    "repo": "typeorm/typeorm",
+    "file": "src/driver/cockroachdb/CockroachDriver.ts",
+    "line": 295,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4069",
+    "repo": "typeorm/typeorm",
+    "file": "src/driver/oracle/OracleQueryRunner.ts",
+    "line": 331,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4070",
+    "repo": "usebruno/bruno",
+    "file": "packages/bruno-cli/src/runner/prepare-request.js",
+    "line": 347,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4071",
+    "repo": "versatica/mediasoup",
+    "file": "npm-scripts.mjs",
+    "line": 594,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4072",
+    "repo": "webdriverio/webdriverio",
+    "file": "packages/wdio-browserstack-service/src/bstackLogger.ts",
+    "line": 21,
+    "call": "createReadStream / createWriteStream"
+  },
+  {
+    "id": "S4073",
+    "repo": "websockets/ws",
+    "file": "lib/websocket.js",
+    "line": 1076,
+    "call": "connect / createConnection / createPool / getConnection"
+  },
+  {
+    "id": "S4074",
+    "repo": "yarnpkg/berry",
+    "file": "packages/yarnpkg-core/sources/Configuration.ts",
+    "line": 1742,
+    "call": "createReadStream / createWriteStream"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "byRule": {
+    "resource/unclosed-connection": {
+      "round0": 1901,
+      "now": 1901,
+      "gone": 0,
+      "added": 0
+    },
+    "resource/unclosed-stream": {
+      "round0": 504,
+      "now": 504,
+      "gone": 0,
+      "added": 0
+    },
+    "resource/unclosed-file-handle": {
+      "round0": 14,
+      "now": 14,
+      "gone": 0,
+      "added": 0
+    }
+  },
+  "labels": {
+    "fp-released": {
+      "labelled": 31,
+      "round0": 27,
+      "now": 27
+    },
+    "fp-tooling": {
+      "labelled": 56,
+      "round0": 52,
+      "now": 52
+    },
+    "fp-lifetime": {
+      "labelled": 5,
+      "round0": 4,
+      "now": 4
+    },
+    "fp-not-resource": {
+      "labelled": 67,
+      "round0": 36,
+      "now": 36
+    },
+    "tp": {
+      "labelled": 1,
+      "round0": 1,
+      "now": 1
+    }
+  },
+  "lostTp": []
+}

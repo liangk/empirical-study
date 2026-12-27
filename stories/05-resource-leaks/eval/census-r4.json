@@ -1,0 +1,298 @@
+{
+  "round": "r4-strict",
+  "locations": 122,
+  "reused": [
+    {
+      "id": "S4002",
+      "repo": "Automattic/mongoose",
+      "file": "lib/mongoose.js",
+      "line": 1416,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S3002",
+      "repo": "Infisical/infisical",
+      "file": "backend/src/ee/services/pam-resource/shared/sql/sql-resource-factory.ts",
+      "line": 143,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S4007",
+      "repo": "NodeBB/NodeBB",
+      "file": "src/webserver.js",
+      "line": 357,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "R201",
+      "repo": "RocketChat/Rocket.Chat",
+      "file": "apps/meteor/server/lib/ldap/Manager.ts",
+      "line": 122,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S3008",
+      "repo": "TypeStrong/ts-node",
+      "file": "raw/node-internal-modules-esm-resolve-v13.12.0.js",
+      "line": 62,
+      "rule": "resource/unclosed-file-handle"
+    },
+    {
+      "id": "R041",
+      "repo": "chjj/blessed",
+      "file": "lib/program.js",
+      "line": 51,
+      "rule": "resource/unclosed-stream"
+    },
+    {
+      "id": "R043",
+      "repo": "chromaui/chromatic-cli",
+      "file": "node-src/lib/log.ts",
+      "line": 125,
+      "rule": "resource/unclosed-stream"
+    },
+    {
+      "id": "S4026",
+      "repo": "inngest/inngest-js",
+      "file": "packages/realtime/src/subscribe/helpers.ts",
+      "line": 73,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S4031",
+      "repo": "keyv/keyv",
+      "file": "storage/mysql/src/pool.ts",
+      "line": 42,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "R086",
+      "repo": "ladjs/superagent",
+      "file": "src/node/index.js",
+      "line": 259,
+      "rule": "resource/unclosed-stream"
+    },
+    {
+      "id": "S4033",
+      "repo": "log4js-node/log4js-node",
+      "file": "lib/appenders/tcp.js",
+      "line": 31,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S3032",
+      "repo": "medusajs/medusa",
+      "file": "packages/modules/cache-redis/src/loaders/index.ts",
+      "line": 26,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S3036",
+      "repo": "microsoft/playwright",
+      "file": "packages/playwright-core/src/server/utils/debugLogger.ts",
+      "line": 47,
+      "rule": "resource/unclosed-stream"
+    },
+    {
+      "id": "S3041",
+      "repo": "mikro-orm/mikro-orm",
+      "file": "packages/migrations-mongodb/src/MigrationRunner.ts",
+      "line": 14,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S4038",
+      "repo": "mysqljs/mysql",
+      "file": "lib/protocol/sequences/Query.js",
+      "line": 164,
+      "rule": "resource/unclosed-stream"
+    },
+    {
+      "id": "S4045",
+      "repo": "nightwatchjs/nightwatch",
+      "file": "lib/transport/selenium-webdriver/method-mappings.js",
+      "line": 1145,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S4046",
+      "repo": "nightwatchjs/nightwatch",
+      "file": "lib/transport/selenium-webdriver/method-mappings.js",
+      "line": 1180,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S3053",
+      "repo": "npm/node-gyp",
+      "file": "lib/util.js",
+      "line": 62,
+      "rule": "resource/unclosed-file-handle"
+    },
+    {
+      "id": "R168",
+      "repo": "oclif/oclif",
+      "file": "src/util.ts",
+      "line": 92,
+      "rule": "resource/unclosed-stream"
+    },
+    {
+      "id": "S3056",
+      "repo": "pm2/pm2",
+      "file": "lib/Daemon.js",
+      "line": 187,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S4056",
+      "repo": "sequelize/sequelize",
+      "file": "packages/db2/src/query-interface-typescript.internal.ts",
+      "line": 149,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S4057",
+      "repo": "sequelize/sequelize",
+      "file": "packages/mssql/src/query-interface-typescript.internal.ts",
+      "line": 117,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S3068",
+      "repo": "strapi/strapi",
+      "file": "packages/core/database/src/entity-manager/regular-relations.ts",
+      "line": 81,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S3069",
+      "repo": "strapi/strapi",
+      "file": "packages/core/database/src/query/query-builder.ts",
+      "line": 421,
+      "rule": "resource/unclosed-connection"
+    },
+    {
+      "id": "S4070",
+      "repo": "usebruno/bruno",
+      "file": "packages/bruno-cli/src/runner/prepare-request.js",
+      "line": 347,
+      "rule": "resource/unclosed-stream"
+    },
+    {
+      "id": "S3076",
+      "repo": "webdriverio/webdriverio",
+      "file": "packages/wdio-smoke-test-service/src/index.ts",
+      "line": 31,
+      "rule": "resource/unclosed-stream"
+    },
+    {
+      "id": "R241",
+      "repo": "webdriverio/webdriverio",
+      "file": "packages/wdio-utils/src/node/startWebDriver.ts",
+      "line": 199,
+      "rule": "resource/unclosed-stream"
+    },
+    {
+      "id": "S3078",
+      "repo": "webpack/webpack",
+      "file": "lib/ModuleGraph.js",
+      "line": 281,
+      "rule": "resource/unclosed-connection"
+    }
+  ],
+  "new": [
+    "C001",
+    "C002",
+    "C003",
+    "C004",
+    "C005",
+    "C006",
+    "C007",
+    "C008",
+    "C009",
+    "C010",
+    "C011",
+    "C012",
+    "C013",
+    "C014",
+    "C015",
+    "C016",
+    "C017",
+    "C018",
+    "C019",
+    "C020",
+    "C021",
+    "C022",
+    "C023",
+    "C024",
+    "C025",
+    "C026",
+    "C027",
+    "C028",
+    "C029",
+    "C030",
+    "C031",
+    "C032",
+    "C033",
+    "C034",
+    "C035",
+    "C036",
+    "C037",
+    "C038",
+    "C039",
+    "C040",
+    "C041",
+    "C042",
+    "C043",
+    "C044",
+    "C045",
+    "C046",
+    "C047",
+    "C048",
+    "C049",
+    "C050",
+    "C051",
+    "C052",
+    "C053",
+    "C054",
+    "C055",
+    "C056",
+    "C057",
+    "C058",
+    "C059",
+    "C060",
+    "C061",
+    "C062",
+    "C063",
+    "C064",
+    "C065",
+    "C066",
+    "C067",
+    "C068",
+    "C069",
+    "C070",
+    "C071",
+    "C072",
+    "C073",
+    "C074",
+    "C075",
+    "C076",
+    "C077",
+    "C078",
+    "C079",
+    "C080",
+    "C081",
+    "C082",
+    "C083",
+    "C084",
+    "C085",
+    "C086",
+    "C087",
+    "C088",
+    "C089",
+    "C090",
+    "C091",
+    "C092",
+    "C093",
+    "C094"
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "seed": 20261390,
+  "before": "r2-acquisition",
+  "after": "r3-ownership",
+  "removed": {
+    "population": 703,
+    "items": [
+      {
+        "id": "S3059",
+        "repo": "puppeteer/puppeteer",
+        "file": "packages/browsers/src/fileUtil.ts",
+        "line": 148,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3022",
+        "repo": "googleapis/google-cloud-node",
+        "file": "handwritten/storage/src/file.ts",
+        "line": 2336,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3069",
+        "repo": "strapi/strapi",
+        "file": "packages/core/database/src/query/query-builder.ts",
+        "line": 421,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3026",
+        "repo": "kafkajs/kafkajs",
+        "file": "src/cluster/brokerPool.js",
+        "line": 93,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3034",
+        "repo": "microsoft/playwright",
+        "file": "packages/playwright-core/bundles/zip/src/third_party/extract-zip.js",
+        "line": 158,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3064",
+        "repo": "slonik/slonik",
+        "file": "packages/slonik/src/binders/bindPool.ts",
+        "line": 34,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3010",
+        "repo": "artilleryio/artillery",
+        "file": "packages/artillery/lib/platform/cloud/cloud.js",
+        "line": 331,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3051",
+        "repo": "node-formidable/formidable",
+        "file": "src/PersistentFile.js",
+        "line": 25,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3049",
+        "repo": "nestjs/nest",
+        "file": "packages/microservices/client/client-kafka.ts",
+        "line": 269,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3035",
+        "repo": "microsoft/playwright",
+        "file": "packages/playwright-core/src/client/artifact.ts",
+        "line": 45,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3002",
+        "repo": "Infisical/infisical",
+        "file": "backend/src/ee/services/pam-resource/shared/sql/sql-resource-factory.ts",
+        "line": 143,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3015",
+        "repo": "colyseus/colyseus",
+        "file": "packages/sdk/src/Connection.ts",
+        "line": 57,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3068",
+        "repo": "strapi/strapi",
+        "file": "packages/core/database/src/entity-manager/regular-relations.ts",
+        "line": 81,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3004",
+        "repo": "NodeBB/NodeBB",
+        "file": "src/database/redis.js",
+        "line": 37,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3052",
+        "repo": "npm/cli",
+        "file": "mock-registry/lib/index.js",
+        "line": 593,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3006",
+        "repo": "RocketChat/Rocket.Chat",
+        "file": "apps/meteor/server/email/IMAPInterceptor.ts",
+        "line": 103,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3080",
+        "repo": "yarnpkg/berry",
+        "file": "packages/yarnpkg-fslib/sources/NodeFS.ts",
+        "line": 159,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3014",
+        "repo": "chromaui/chromatic-cli",
+        "file": "node-src/tasks/readStatsFile.ts",
+        "line": 7,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3016",
+        "repo": "cypress-io/cypress",
+        "file": "packages/server/lib/browsers/cri-client.ts",
+        "line": 235,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3079",
+        "repo": "webpack/webpack",
+        "file": "lib/dependencies/CommonJsExportRequireDependency.js",
+        "line": 190,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3061",
+        "repo": "revoltchat/revolt.js",
+        "file": "src/Client.ts",
+        "line": 395,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3021",
+        "repo": "googleapis/google-cloud-node",
+        "file": "handwritten/bigquery/src/table.ts",
+        "line": 1407,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3019",
+        "repo": "faye/faye",
+        "file": "src/protocol/client.js",
+        "line": 228,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3036",
+        "repo": "microsoft/playwright",
+        "file": "packages/playwright-core/src/server/utils/debugLogger.ts",
+        "line": 47,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3058",
+        "repo": "pnpm/pnpm",
+        "file": "installing/package-requester/src/packageRequester.ts",
+        "line": 629,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3018",
+        "repo": "edgedb/edgedb-js",
+        "file": "packages/gel/src/rawConn.ts",
+        "line": 233,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3005",
+        "repo": "RocketChat/Rocket.Chat",
+        "file": "apps/meteor/app/file/server/file.server.ts",
+        "line": 154,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3025",
+        "repo": "grpc/grpc-node",
+        "file": "packages/grpc-js/src/subchannel.ts",
+        "line": 247,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3012",
+        "repo": "bitwarden/clients",
+        "file": "libs/components/src/table/table.component.ts",
+        "line": 57,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3078",
+        "repo": "webpack/webpack",
+        "file": "lib/ModuleGraph.js",
+        "line": 281,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3045",
+        "repo": "nats-io/nats.js",
+        "file": "test_helpers/launcher.ts",
+        "line": 706,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3063",
+        "repo": "serverless/serverless",
+        "file": "packages/serverless/lib/plugins/aws/dev/index.js",
+        "line": 506,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3060",
+        "repo": "redwoodjs/redwood",
+        "file": "packages/api/src/cache/clients/RedisClient.ts",
+        "line": 59,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3038",
+        "repo": "microsoft/playwright",
+        "file": "packages/playwright-core/src/server/utils/happyEyeballs.ts",
+        "line": 61,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3033",
+        "repo": "medusajs/medusa",
+        "file": "packages/modules/workflow-engine-redis/src/loaders/redis.ts",
+        "line": 151,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3003",
+        "repo": "Kong/insomnia",
+        "file": "packages/insomnia/src/models/helpers/response-operations.ts",
+        "line": 87,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3037",
+        "repo": "microsoft/playwright",
+        "file": "packages/playwright-core/src/server/utils/happyEyeballs.ts",
+        "line": 49,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3067",
+        "repo": "strapi/strapi",
+        "file": "packages/core/data-transfer/src/strapi/providers/local-source/assets.ts",
+        "line": 16,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3007",
+        "repo": "SOHU-Co/kafka-node",
+        "file": "lib/consumerGroup.js",
+        "line": 709,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3048",
+        "repo": "nestjs/nest",
+        "file": "integration/microservices/src/kafka/kafka.controller.ts",
+        "line": 47,
+        "rule": "resource/unclosed-connection"
+      }
+    ]
+  },
+  "kept": {
+    "population": 291,
+    "items": [
+      {
+        "id": "S3027",
+        "repo": "kafkajs/kafkajs",
+        "file": "src/consumer/index.js",
+        "line": 91,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3017",
+        "repo": "dexie/Dexie.js",
+        "file": "addons/Dexie.Syncable/src/Dexie.Syncable.js",
+        "line": 84,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3054",
+        "repo": "nrwl/nx",
+        "file": "packages/nx/src/daemon/client/client.ts",
+        "line": 612,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3077",
+        "repo": "webdriverio/webdriverio",
+        "file": "packages/webdriver/src/utils.ts",
+        "line": 493,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3008",
+        "repo": "TypeStrong/ts-node",
+        "file": "raw/node-internal-modules-esm-resolve-v13.12.0.js",
+        "line": 62,
+        "rule": "resource/unclosed-file-handle"
+      },
+      {
+        "id": "S3031",
+        "repo": "lerna/lerna",
+        "file": "libs/e2e-utils/src/lib/fixture.ts",
+        "line": 62,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3009",
+        "repo": "actionhero/actionhero",
+        "file": "src/initializers/resque.ts",
+        "line": 64,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3044",
+        "repo": "mysqljs/mysql",
+        "file": "lib/PoolNamespace.js",
+        "line": 45,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3024",
+        "repo": "googleapis/google-cloud-node",
+        "file": "packages/google-cloud-developerconnect/src/v1/developer_connect_client.ts",
+        "line": 568,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3074",
+        "repo": "typeorm/typeorm",
+        "file": "src/driver/postgres/PostgresDriver.ts",
+        "line": 1741,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3032",
+        "repo": "medusajs/medusa",
+        "file": "packages/modules/cache-redis/src/loaders/index.ts",
+        "line": 26,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3062",
+        "repo": "sequelize/sequelize",
+        "file": "packages/core/src/model-internals.ts",
+        "line": 165,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3039",
+        "repo": "microsoft/playwright",
+        "file": "packages/playwright-core/src/tools/utils/mcp/http.ts",
+        "line": 146,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3043",
+        "repo": "mongodb/node-mongodb-native",
+        "file": "src/cmap/connection_pool.ts",
+        "line": 785,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3020",
+        "repo": "faye/faye",
+        "file": "src/protocol/client.js",
+        "line": 376,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3055",
+        "repo": "payloadcms/payload",
+        "file": "packages/payload-cloud/src/hooks/beforeChange.ts",
+        "line": 39,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3001",
+        "repo": "AgoraIO/API-Examples-Web",
+        "file": "ExtensionDemo/src/audio-extension.ts",
+        "line": 20,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3070",
+        "repo": "testcontainers/testcontainers-node",
+        "file": "packages/testcontainers/src/container-runtime/clients/container/docker-container-client.ts",
+        "line": 349,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3047",
+        "repo": "neo4j/neo4j-javascript-driver",
+        "file": "packages/neo4j-driver-deno/lib/core/result.ts",
+        "line": 583,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3066",
+        "repo": "soketi/soketi",
+        "file": "src/adapters/nats-adapter.ts",
+        "line": 52,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3065",
+        "repo": "socketio/socket.io",
+        "file": "packages/socket.io-client/lib/manager.ts",
+        "line": 471,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3072",
+        "repo": "triggerdotdev/trigger.dev",
+        "file": "apps/webapp/app/routes/engine.v1.worker-actions.connect.ts",
+        "line": 10,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3013",
+        "repo": "brianc/node-postgres",
+        "file": "packages/pg/lib/client.js",
+        "line": 546,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3073",
+        "repo": "typeorm/typeorm",
+        "file": "src/driver/oracle/OracleDriver.ts",
+        "line": 772,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3075",
+        "repo": "webdriverio/webdriverio",
+        "file": "packages/wdio-browser-runner/src/browser/driver.ts",
+        "line": 143,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3057",
+        "repo": "pm2/pm2",
+        "file": "lib/Utility.js",
+        "line": 177,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3046",
+        "repo": "neo4j/neo4j-javascript-driver",
+        "file": "packages/neo4j-driver-deno/lib/core/internal/connection-holder.ts",
+        "line": 315,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3076",
+        "repo": "webdriverio/webdriverio",
+        "file": "packages/wdio-smoke-test-service/src/index.ts",
+        "line": 31,
+        "rule": "resource/unclosed-stream"
+      },
+      {
+        "id": "S3023",
+        "repo": "googleapis/google-cloud-node",
+        "file": "packages/google-cloud-bigquery-connection/src/v1beta1/connection_service_client.ts",
+        "line": 512,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3011",
+        "repo": "bitwarden/clients",
+        "file": "apps/browser/src/platform/services/popup-view-cache-background.service.ts",
+        "line": 208,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3042",
+        "repo": "mikro-orm/mikro-orm",
+        "file": "packages/migrations/src/Migrator.ts",
+        "line": 148,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3050",
+        "repo": "newrelic/node-newrelic",
+        "file": "lib/collector/api.js",
+        "line": 511,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3056",
+        "repo": "pm2/pm2",
+        "file": "lib/Daemon.js",
+        "line": 187,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3071",
+        "repo": "timgit/pg-promise",
+        "file": "lib/database.js",
+        "line": 1547,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3040",
+        "repo": "mikro-orm/mikro-orm",
+        "file": "packages/libsql/src/LibSqlConnection.ts",
+        "line": 11,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3053",
+        "repo": "npm/node-gyp",
+        "file": "lib/util.js",
+        "line": 62,
+        "rule": "resource/unclosed-file-handle"
+      },
+      {
+        "id": "S3030",
+        "repo": "keyv/keyv",
+        "file": "storage/mongo/src/index.ts",
+        "line": 757,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3029",
+        "repo": "kafkajs/kafkajs",
+        "file": "testHelpers/index.js",
+        "line": 270,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3041",
+        "repo": "mikro-orm/mikro-orm",
+        "file": "packages/migrations-mongodb/src/MigrationRunner.ts",
+        "line": 14,
+        "rule": "resource/unclosed-connection"
+      },
+      {
+        "id": "S3028",
+        "repo": "kafkajs/kafkajs",
+        "file": "src/producer/sendMessages.js",
+        "line": 145,
+        "rule": "resource/unclosed-connection"
+      }
+    ]
+  },
+  "note": "Drawn from an r3 build with a traversal bug (fn.traverse() without a scope threw, dropping the rest of a file). Superseded by eval/sample-s4.json for the removed/kept estimates; its labels (eval/labels-s3.tsv) are reused there."
+}

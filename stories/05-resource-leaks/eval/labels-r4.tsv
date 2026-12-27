@@ -1,0 +1,95 @@
+id	label	note
+C001	fp-released	MongoClient made in connectDb() and returned through the connect() promise to the caller, which keeps it.
+C002	fp-released	broker socket stored on the broker that createBroker() returns; the client closes brokers on close().
+C003	fp-released	MongoJobRepository keeps the connection on this._db for its lifetime; connect() is its own lifecycle.
+C004	fp-released	CloudflareSocket owns this._cfSocket and closes it in end()/destroy().
+C005	fp-tooling	chromatic-cli upload helper (CLI).
+C006	fp-tooling	commitizen CLI; the fd is also closed in finally (closeSync(fd), a bare call the rule does not see).
+C007	fp-tooling	commitizen CLI; the fd is also closed in finally (closeSync(fd)).
+C008	fp-tooling	Cypress server (test runner) downloading a bundle.
+C009	fp-tooling	drizzle-kit CLI connection for a migration command.
+C010	fp-not-resource	connectionsManager.getConnection(id) looks up an existing WebRTC connection by id.
+C011	fp-not-resource	same lookup as C010.
+C012	fp-not-resource	same lookup as C010.
+C013	fp-tooling	entry: path. observability-test/.
+C014	fp-released	read stream consumed with for await to its end.
+C015	fp-tooling	entry: path. rfcs/ prototype script.
+C016	fp-released	knex acquireRawConnection(): the connection is resolved to the pool, which owns it.
+C017	fp-released	knex acquireRawConnection(): the connection is resolved to the pool, which owns it.
+C018	fp-released	worker appender socket, recreated on close and ended in shutdown.
+C019	fp-not-resource	getConnection(ctx, name) looks up a registered TypeORM DataSource.
+C020	fp-released	ioredis connector keeps this.stream and ends it in disconnect().
+C021	fp-released	ioredis connector keeps this.stream and ends it in disconnect().
+C022	fp-released	fallback read stream consumed by onfile() (piped to the file).
+C023	fp-not-resource	manager.getConnection() returns the entity manager's existing connection wrapper.
+C024	fp-lifetime	medusa provider loader connects once at startup.
+C025	fp-released	read stream read to its end into a buffer.
+C026	fp-not-resource	driver.getConnection() returns the driver's existing Connection wrapper.
+C027	fp-not-resource	driver.getConnection() returns the driver's existing Connection wrapper.
+C028	fp-not-resource	driver.getConnection() returns the driver's existing Connection wrapper.
+C029	fp-not-resource	driver.getConnection() returns the driver's existing Connection wrapper.
+C030	fp-released	SOCKS connection's socket returned to the caller.
+C031	fp-tooling	Nightwatch test runner CDP connection.
+C032	fp-tooling	Nightwatch test runner CDP connection.
+C033	fp-tooling	Nightwatch test runner CDP connection.
+C034	fp-tooling	Nightwatch test runner CDP connection.
+C035	fp-tooling	Nightwatch test runner CDP connection.
+C036	fp-tooling	Nightwatch test runner CDP connection.
+C037	fp-tooling	Nightwatch test runner CDP connection.
+C038	fp-tooling	entry: path. tool/record.js.
+C039	fp-tooling	nx daemon client (CLI tooling).
+C040	fp-tooling	oclif packaging (CLI); the stream is the upload Body.
+C041	fp-lifetime	mongoose connection created once per adapter init (this.connection ??=).
+C042	fp-released	read stream for the last lines of a log, read to its end.
+C043	fp-released	fd handed to the FUSE callback; FUSE's release handler closes it.
+C044	fp-released	pool wrapped in the adapter returned by connect(); the adapter's dispose() ends it.
+C045	fp-released	connected pool handed to the PrismaMssqlAdapter it returns.
+C046	fp-tooling	prisma CLI MCP server.
+C047	fp-tooling	prisma fetch-engine (install tooling); stream read to its end for a hash.
+C048	fp-tooling	tsx CLI IPC client.
+C049	fp-tooling	quirrel development-ui (dev tooling).
+C050	fp-tooling	release-it CLI.
+C051	fp-not-resource	transaction.getConnection() accessor.
+C052	fp-not-resource	transaction.getConnection() accessor.
+C053	fp-not-resource	transaction.getConnection() accessor.
+C054	fp-not-resource	transaction.getConnection() accessor.
+C055	fp-not-resource	transaction.getConnection() accessor.
+C056	fp-not-resource	transaction.getConnection() accessor.
+C057	fp-not-resource	transaction.getConnection() accessor.
+C058	fp-not-resource	transaction.getConnection() accessor.
+C059	fp-not-resource	transaction.getConnection() accessor.
+C060	fp-not-resource	transaction.getConnection() accessor.
+C061	fp-not-resource	transaction.getConnection() accessor.
+C062	fp-tooling	serverless CLI packaging.
+C063	fp-released	mysql2 promise wrapper: the core connection is wrapped in a PromiseConnection returned to the caller.
+C064	fp-released	mysql2 promise wrapper: the core pool is wrapped in a PromisePool returned to the caller.
+C065	fp-not-resource	socket.io Client.connect('/') joins the default namespace; no handle is opened.
+C066	fp-not-resource	db.getConnection() returns the knex instance.
+C067	fp-tooling	tap test runner.
+C068	fp-tooling	trigger.dev CLI MCP server.
+C069	fp-released	pool connection resolved through ok(connection).
+C070	fp-released	read stream assigned as the request body (axiosRequest.data) and consumed by the request.
+C071	fp-tooling	Vitest (test runner) worker pool.
+C072	fp-tooling	Vitest JUnit reporter (test runner).
+C073	fp-tooling	Vitest JUnit reporter (test runner).
+C074	fp-tooling	WebdriverIO logger (test tooling).
+C075	fp-tooling	WebdriverIO smoke-test service (test tooling).
+C076	fp-tooling	WebdriverIO smoke-test service (test tooling).
+C077	fp-tooling	WebdriverIO smoke-test service (test tooling).
+C078	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C079	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C080	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C081	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C082	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C083	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C084	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C085	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C086	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C087	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C088	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C089	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C090	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C091	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C092	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C093	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.
+C094	fp-not-resource	webpack ModuleGraph.getConnection() looks up a module graph edge.

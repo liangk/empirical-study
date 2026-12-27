@@ -1,0 +1,75 @@
+id	label	note
+S4001	fp-released	mongoose Connection stores the connected MongoClient and closes it in close().
+S4002	fp-lifetime	mongoose's default connection, created once in the Mongoose constructor.
+S4003	fp-released	event log stream kept in eventLogFileStreams and ended and deleted when the request finishes (lines 367-368).
+S4004	fp-released	MCP client closed on disconnect (lines 331, 455).
+S4005	fp-lifetime	postgres pool connected once in db init at startup.
+S4006	fp-lifetime	session store client created once at startup.
+S4007	fp-lifetime	startup check for a stale socket file; runs once before the server listens.
+S4008	fp-not-resource	RxJS ConnectableObservable.connect(), in the docs app.
+S4009	fp-not-resource	RxJS ConnectableObservable.connect(), in the docs app.
+S4010	fp-lifetime	Agenda connects its MongoClient once per Agenda instance (one per server) and keeps it.
+S4011	fp-released	DDP client's own socket client, reconnected by the Connection that owns it.
+S4012	fp-released	kafka-node Consumer connects itself in the constructor; close() closes the client.
+S4013	fp-released	kafka-node ConsumerStream connects itself; close() closes the client.
+S4014	fp-released	write stream is the destination of entry.stream().pipe(writer), resolved on close. pipe-no-error.
+S4015	fp-released	read stream returned to the caller.
+S4016	fp-released	pg cancel request on a throwaway client; the server closes the connection after a CancelRequest.
+S4017	fp-not-resource	cal.com embed this.cal.connect() configures the iframe over postMessage.
+S4018	fp-tooling	entry: path. pkg/acceptance/testdata/.
+S4019	fp-tooling	Cypress Electron install step (tooling).
+S4020	fp-tooling	0x profiler CLI.
+S4021	fp-released	write stream used in pipeline(readStream, writeStream) inside the queue task.
+S4022	fp-released	directus SDK realtime client reconnecting its own socket; disconnect() closes it.
+S4023	fp-tooling	drizzle-kit CLI.
+S4024	fp-released	write stream is the destination of a read stream's .pipe(). pipe-no-error.
+S4025	fp-not-resource	hoppscotch's own connect() fetches the GraphQL schema and sets connection state; no handle is held.
+S4026	fp-released	subscription returned to the caller as its stream; cancelling the stream closes it.
+S4027	fp-released	kafkajs admin.connect() is the public API; admin.disconnect() closes the cluster.
+S4028	fp-released	connection kept in the pool that connected it and closed by the pool.
+S4029	fp-released	socket returned to the caller (socketFactory), which owns it.
+S4030	fp-released	socket returned to the caller (socketFactory), which owns it.
+S4031	fp-lifetime	module-wide pool created once (mysqlPool ??=) and ended by endPool().
+S4032	fp-released	room.connect() in a useEffect whose cleanup calls leave().
+S4033	fp-released	log4js TCP appender socket, ended in shutdown() (line 75).
+S4034	fp-released	pool created in start() and drained and cleared in stop() (lines 180-181).
+S4035	fp-tooling	entry: path. browser_patches/: Playwright's patched Firefox for test automation.
+S4036	fp-released	SOCKS proxy connection kept in this._connections and closed when the socket closes.
+S4037	fp-not-resource	em.getConnection() returns the existing Connection wrapper.
+S4038	fp-released	LOAD DATA LOCAL stream read to its end (data/end handlers), autoClose true.
+S4039	fp-released	connection delegate forwards connect() to the connection it wraps and returns the result.
+S4040	fp-released	connection holder hands out its connection and releases it itself.
+S4041	fp-released	connection holder hands out its connection and releases it itself.
+S4042	fp-released	connection delegate forwards connect() and returns the result.
+S4043	fp-released	connection holder hands out its connection and releases it itself.
+S4044	fp-tooling	entry: path. integration/ test app.
+S4045	fp-tooling	Nightwatch test runner CDP connection.
+S4046	fp-tooling	Nightwatch test runner CDP connection.
+S4047	fp-tooling	Nx rspack SSR dev-server helper (dev tooling).
+S4048	fp-tooling	Parcel bundler fs copy (build tooling).
+S4049	fp-tooling	Parcel bundler fs copy (build tooling).
+S4050	fp-tooling	prisma fetch-engine download at install time (tooling).
+S4051	fp-released	capacitor connection cached per database name and closed by the basics' close().
+S4052	fp-released	sentinel client connecting its own internal client; close()/destroy() closes it.
+S4053	fp-lifetime	Memcached cache client connects lazily once and keeps the client.
+S4054	fp-lifetime	Memcached cache client connects lazily once and keeps the client.
+S4055	fp-lifetime	Redis cache client connects lazily once (if !this.client) and keeps the client.
+S4056	fp-not-resource	transaction.getConnection() accessor.
+S4057	fp-not-resource	transaction.getConnection() accessor.
+S4058	fp-released	TLS upgrade socket replaces the connection's stream; the connection owns and ends it.
+S4059	fp-released	write stream is the destination for a subprocess's stdio, ended by execa.
+S4060	fp-tooling	entry: path. test.js.
+S4061	fp-released	slonik's createConnection() helper takes a pool connection, runs the handler and releases it.
+S4062	fp-released	getStream factory returns a new stream to the caller each time.
+S4063	fp-released	getStream factory returns a new stream to the caller each time.
+S4064	fp-tooling	testcontainers reaper socket (test tooling).
+S4065	fp-released	public-mode Client per socket; the socket's disconnect handler quits it.
+S4066	fp-not-resource	npm.connect(config) builds pg-promise's connect module, not a connection.
+S4067	fp-released	TypeORM Capacitor driver connection, closed in disconnect().
+S4068	fp-released	replica pools created in connect() and ended in disconnect().
+S4069	fp-released	query runner connect(): released in release().
+S4070	fp-tooling	Bruno CLI request runner.
+S4071	fp-tooling	entry: path. npm-scripts.mjs build script.
+S4072	fp-tooling	WebdriverIO BrowserStack service logger (test tooling).
+S4073	fp-released	socket returned to the caller (ws tlsConnect).
+S4074	fp-tooling	Yarn configuration log stream (CLI).

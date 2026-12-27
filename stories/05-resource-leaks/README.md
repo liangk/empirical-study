@@ -11,7 +11,7 @@ every fix against the labels.
 | Stage | Goal | Status |
 |---|---|---|
 | 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 done 2026-12-24 (all 364 clones reproduce; 33,195 of 33,195 findings); Step 2 item 1 (round 0 split) and item 2 (labelling: 258 locations, blind second labeller on 100, kappa 0.92 on tp) done 2026-12-24 |
-| 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Not started |
+| 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Items 1–4 (2026-12-24/27): resource rules 2,419 → 122 findings, no tp lost; census of all 122: 2 tp (1.6%); decision pending |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
 ## What is known going in
@@ -519,6 +519,111 @@ as idle timeouts, a project's bundle that includes dependencies, dev
 processes, two labels that both fit). They are settled in the criteria's
 amendment "after the blind second labeller"; only R201 depended on one.
 
+
+# Stage 2 — Calibrate the resource rules
+
+Decided 2026-12-24: change the three `resource/*` rules only. The shared
+walker (`engine.ts`) is not touched, because a walker change moves every
+category's published figures. **Open item: once all detectors have been
+updated, revisit moving the non-product path list into the walker.**
+
+The changes are in `code-evolution-lab/packages/core-engine/src/rules/resource-rules.ts`
+with tests in `src/__tests__/resource-stage2.test.ts` (460 of 460 tests pass).
+`scripts/eval-round.js` rescans the 359 kept trees with a build and scores it
+against round 0 and the labels; `results/rounds/` holds each round.
+`r0-check` (npm 1.5.1) reproduces round 0 exactly: 2,419 resource findings.
+
+| Round | Change | connection | stream | file handle | Total |
+|---|---|---|---|---|---|
+| 0 | core-engine 1.5.1 | 1,901 | 504 | 14 | 2,419 |
+| r1-paths | skip tests, specs, examples, samples, benchmarks, demos, docs, `scripts/`, `bin/`, top-level `tools/` `etc/` `dev/`, vendor, `*.min.js`, minified files | 1,317 | 305 | 9 | 1,631 |
+| r2-acquisition | also skip module-level calls; react-redux `connect` (imported, or `connect(x)(Y)`); `x.getConnection().query(...)` used on the spot | 744 | 295 | 8 | 1,047 |
+| r3-ownership | also skip a handle that leaves the function: returned, resolved, pushed into a pool, stored on an owner that closes it, a stream piped, given to `pipeline()` or any call, a response body; and `this.connect()` | 372 | 51 | 8 | 431 |
+
+Against the first-pass labels (resource calls only), reported in round 0 →
+r3: fp-tooling 52 → 5, fp-not-resource 36 → 1, fp-released 27 → 4,
+fp-lifetime 4 → 3, tp 1 → 1.
+
+**r3 was checked with two new samples** (`scripts/sample-round.js`, then a
+redraw after a bug below; `eval/sample-s4.json`, labels in
+`eval/labels-s3.tsv` and `eval/labels-s4.tsv`, 154 new locations):
+
+| Sample | Population | tp | 95% CI |
+|---|---|---|---|
+| Removed by r3 (r2 → r3) | 577 locations | 0 of 40 | 0–8.8% |
+| Still reported by r3 | 417 locations | 0 of 40 | 0–8.8% |
+
+The second sample's labels: released 17, tooling 11, not a resource 7,
+lifetime 5. Both known resource `tp` are still reported: blessed's
+`Program._logger` (R041) and a new one, pm2's daemon opening an inspector
+`Session` per `profileCPU`/`profileMEM` RPC and never disconnecting it
+(`lib/Daemon.js:187`, S3056).
+
+**Bug found on the way.** The first r3 build called `fn.traverse()` inside a
+traversal with no scope; Babel throws there, and the rule's `try/catch`
+turned that into "no findings for the rest of the file". That build reported
+302 findings. Fixed (`traverse(fn.node, { noScope: true })`) and rerun: 431.
+The first r3 sample (`eval/sample-s3.json`) was drawn from the broken build;
+its labels are reused, its estimates are not.
+
+**What this says.** The three changes remove 82% of the findings with no
+sign of a lost leak, but what is left is still almost all false positives.
+The rules recognise a connection or stream by the method name alone
+(`connect`, `getConnection`, `createConnection`, `createReadStream`), and
+in real code most of those calls are an owner's own lifecycle (a client's
+`connect()`, a pool's `getConnection()` that a holder releases), an API
+call named `getConnection`, or a handle a class keeps and closes elsewhere.
+Two resource leaks (connection, stream or file handle) were found in about
+400 labelled locations.
+
+## Item 4: report only what is held (2026-12-27)
+
+Decided 2026-12-27: report few, report true. Both leaks found so far keep
+the handle under a name and never close it (blessed's `this._logger` write
+stream; pm2's `new inspector.Session()` connected and never disconnected).
+r4-strict therefore reports a connection or stream only if it is held:
+
+- `x.connect()` only when `x` was made with `new` in the same function
+  (a client connected elsewhere is its owner's); a bare `connect()` (nats)
+  only when its result is kept;
+- `createConnection`, `getConnection`, `createPool` and streams only when the
+  result is kept in a local name or a member;
+- everything from items 1–3 still applies.
+
+| Round | connection | stream | file handle | Total |
+|---|---|---|---|---|
+| r3-ownership | 372 | 51 | 8 | 431 |
+| r4-strict | 88 | 26 | 8 | 122 |
+
+**Census, not a sample.** All 122 locations are labelled (`eval/census-r4.json`:
+28 reuse earlier labels, 94 new in `eval/labels-r4.tsv`).
+
+| r4-strict | Findings | tp | not a resource | tooling | released | lifetime |
+|---|---|---|---|---|---|---|
+| connection | 88 | 1 (pm2) | 45 | 17 | 19 | 6 |
+| stream | 26 | 1 (blessed) | 0 | 17 | 7 | 1 |
+| file handle | 8 | 0 | 0 | 6 | 2 | 0 |
+| **Total** | **122** | **2 (1.6%)** | **45** | **40** | **28** | **7** |
+
+- **`getConnection` is an accessor far more often than a pool checkout**: 45
+  of 88 connection findings are `moduleGraph.getConnection(dep)` (webpack,
+  17), `transaction.getConnection()` (sequelize, 11), a CDP or
+  WebRTC lookup, or an ORM driver handing back its wrapper. The name does not
+  say which.
+- **Tooling that paths cannot see**: 40 are CLIs and test runners (Vitest,
+  WebdriverIO, Nightwatch, drizzle-kit, the Prisma and trigger.dev CLIs)
+  whose source lives in ordinary `src/` and `packages/` directories.
+- **Ownership elsewhere** is still 28: a pool's `acquireRawConnection` that
+  resolves the connection to the pool, a wrapper returned to the caller.
+- One rule bug seen: the close check matches `x.closeSync()` but not a bare
+  `closeSync(fd)` (commitizen, C006 and C007).
+
+**What the census says.** In 359 widely used repositories, the three resource
+rules at their strictest find 2 real leaks among 122 reports. Every round
+kept both, and no sampled removal was a leak (0 of 40 per round), so the
+rules are not losing leaks; the corpus has very few for them to find, and the
+call names they key on (`connect`, `getConnection`, `createReadStream`)
+belong mostly to code that manages its handles correctly.
 
 ## Reproduce
 
