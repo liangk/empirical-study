@@ -36,7 +36,8 @@ function scanShard(shard, of) {
   USABLE.forEach((e, i) => {
     if (i % of !== shard) return;
     const dir = path.join(process.env.KEEP, slugOf(e.repo));
-    const report = ce.analyzeDirectory({ targetPath: dir }, registry);
+    // The resource rules are experimental from Stage 2 item 5: off unless asked for.
+    const report = ce.analyzeDirectory({ targetPath: dir, includeExperimental: true }, registry);
     out[e.repo] = {
       files: report.summary.filesScanned,
       findings: report.issues.map((x) => ({ rule: x.rule, file: x.file.replace(/\\/g, '/'), line: x.line, severity: x.severity, title: x.title })),

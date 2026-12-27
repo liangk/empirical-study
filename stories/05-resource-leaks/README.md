@@ -11,7 +11,7 @@ every fix against the labels.
 | Stage | Goal | Status |
 |---|---|---|
 | 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 done 2026-12-24 (all 364 clones reproduce; 33,195 of 33,195 findings); Step 2 item 1 (round 0 split) and item 2 (labelling: 258 locations, blind second labeller on 100, kappa 0.92 on tp) done 2026-12-24 |
-| 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Items 1–4 (2026-12-24/27): resource rules 2,419 → 122 findings, no tp lost; census of all 122: 2 tp (1.6%); decision pending |
+| 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Done 2026-12-27: rules recalibrated (2,419 → 117 findings, both leaks kept, census 2 tp), then made experimental: off by default, severity low. Unreleased in core-engine |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
 ## What is known going in
@@ -624,6 +624,30 @@ kept both, and no sampled removal was a leak (0 of 40 per round), so the
 rules are not losing leaks; the corpus has very few for them to find, and the
 call names they key on (`connect`, `getConnection`, `createReadStream`)
 belong mostly to code that manages its handles correctly.
+
+## Item 5: experimental, off by default (2026-12-27)
+
+Decided 2026-12-27, on the census: keep the item 1–4 logic, and make the
+three resource rules **experimental**. A default scan no longer runs them;
+they run only when named (`--category resource`, a rule id in `rules`, or
+`includeExperimental: true`), and their severity is `low` (was `high`).
+The alternative, removing them, was set aside: the census shows they find
+real leaks (both of them), only very rarely.
+
+In core-engine (unreleased, `packages/cli/CHANGELOG.md` [Unreleased]):
+
+- `RuleDefinition.experimental` and `ScanOptions.includeExperimental`;
+  `analyzeDirectory` drops an experimental rule unless its category or id is
+  named or `includeExperimental` is set. The CLI's `analyze` and `baseline`
+  and the GitHub Action all go through it.
+- The close check counts a bare `closeSync(fd)`.
+- 466 of 466 tests pass, including new ones for the default-off selection.
+
+**r5-final** (the released logic, with `includeExperimental`): 117
+findings, connection 88, stream 26, file handle 3. The five file-handle
+findings gone since r4 are all labelled false positives (commitizen C006
+and C007, release-it C050, a vendored ts-node copy S3008, node-gyp S3053).
+Both leaks are still reported: **2 of 117 (1.7%)**.
 
 ## Reproduce
 
