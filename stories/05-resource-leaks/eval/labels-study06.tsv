@@ -1,0 +1,186 @@
+id	label	note
+T001	fp-owned	error listener on the query stream created for this query.
+T002	fp-owned	busboy instance created per request; dies with it.
+T003	fp-owned	TcpSocket wraps this.socket and listens on its own socket.
+T004	fp-tooling	Vitest browser mode RPC (test runner).
+T005	fp-owned	click handler on the invite button of the page being rendered; NodeBB replaces the page's DOM on navigation.
+T006	fp-owned	listeners on the per-call request stream, forwarding to the retry stream created with it.
+T007	fp-tooling	WebdriverIO Cucumber framework (test runner).
+T008	unsure	termkit.min.js line 1 holds the whole bundle and many .on() calls; the finding cannot be tied to one call.
+T009	fp-not-resource	drizzle unique().on(columns) declares an index; also under integration-tests/.
+T010	fp-owned	listener on the webContents of a window created in the same function.
+T011	fp-owned	keyup listener on an element of the modal created for this dialog.
+T012	fp-tooling	entry: path. Bootstrap bundle under docs/.
+T013	fp-tooling	dprint development trace analyzer (dev tooling).
+T014	fp-tooling	entry: path. tasks/framework-tools/ watcher script.
+T015	fp-tooling	Cypress test (*.cy.js).
+T016	fp-tooling	entry: path. integration-tests/.
+T017	fp-tooling	Strapi Cloud CLI notification listener.
+T018	fp-tooling	entry: path. tasks/framework-tools/ script.
+T019	fp-tooling	testcontainers helper (test tooling).
+T020	fp-tooling	actionhero CLI entry (src/bin/).
+T021	tp	NativeMessagingMain.listen() adds an ipcMain 'nativeMessagingReply' listener every time it runs; it runs on each enable of browser integration (ipcMain.handle 'nativeMessaging.manifests' / 'ddgManifests', lines 32 and 56) and restarts the IPC server, but stop() never removes the listener, so each reply is sent once per earlier enable. Electron main process.
+T022	fp-lifetime	Gun.on('opt') registered once at module load to hook every instance.
+T023	fp-tooling	Cypress test.
+T024	fp-tooling	eslint CLI entry (bin/eslint.js).
+T025	fp-tooling	entry: path. examples/.
+T026	fp-tooling	Cypress test.
+T027	fp-owned	stderr listener on the child process forked here; dies with the child.
+T028	fp-tooling	entry: path. tests/.
+T029	fp-owned	exit listener on the child process this class spawned.
+T030	fp-owned	RegisteredHandler listening to its own events in its constructor.
+T031	fp-tooling	entry: path. bootstrap-select bundle under docs/.
+T032	fp-owned	error listener on the worker this class created.
+T033	fp-tooling	entry: path. Bootstrap bundle under docs/.
+T034	fp-owned	data listener on the stream created for this artifact read.
+T035	fp-owned	error listener on the readable created for this call.
+T036	fp-owned	FFPage listens on its own Page; they are created and closed together.
+T037	fp-owned	listeners on the database's own session pool, set up in its constructor.
+T038	fp-owned	listener on a scrollbar slider the TextBox created.
+T039	fp-tooling	entry: path. Bootstrap source under docs/.
+T040	fp-tooling	arborist CLI (bin/lib/logging.js).
+T041	fp-owned	secureConnect listener on the socket created in the same function.
+T042	fp-owned	listeners on the load job created for this call.
+T043	fp-owned	method handlers on a connection's socket, added once per connection; die with it.
+T044	fp-tooling	entry: path. tests/config/testserver.
+T045	fp-tooling	entry: path. samples/generated/.
+T046	fp-owned	error listener on the stdin of the child process this class spawned.
+T047	fp-tooling	entry: path. Bootstrap bundle under docs/.
+T048	fp-owned	error listener on the request body stream created for this fetch.
+T049	fp-owned	the provider listening to its own events, once (guarded by this._whenLoaded).
+T050	fp-tooling	trigger.dev CLI dev supervisor.
+T051	fp-tooling	Nx rspack build-coordination plugin (dev tooling); piping a build child's stdout.
+T052	fp-not-resource	RxJS pipe() on router events.
+T053	fp-not-resource	RxJS pipe().
+T054	fp-not-resource	RxJS pipe().
+T055	fp-not-resource	RxJS pipe().
+T056	fp-not-resource	RxJS pipe() in a type test (spec-dtslint).
+T057	fp-not-resource	RxJS pipe() in a spec.
+T058	fp-not-resource	RxJS pipe() in a spec.
+T059	fp-tooling	entry: path. dev/ script.
+T060	fp-not-resource	RxJS pipe() in a spec.
+T061	fp-not-resource	RxJS pipe().
+T062	fp-not-resource	RxJS pipe() in a type test.
+T063	fp-not-resource	fp-ts pipe() function composition.
+T064	fp-not-resource	RxJS pipe() in a spec.
+T065	fp-not-resource	RxJS pipe().
+T066	fp-not-resource	RxJS pipe() in a spec.
+T067	fp-not-resource	RxJS pipe() in a spec.
+T068	fp-not-resource	RxJS pipe() in a spec.
+T069	fp-tooling	entry: path. system-test/.
+T070	fp-not-resource	RxJS pipe() in a type test.
+T071	fp-not-resource	RxJS pipe().
+T072	unsure	minified codegen bundle served as a console asset; the line holds many pipe calls and the finding cannot be tied to one.
+T073	fp-not-resource	RxJS pipe().
+T074	fp-not-resource	RxJS pipe() in a type test.
+T075	fp-not-resource	RxJS pipe().
+T076	fp-not-resource	RxJS pipe().
+T077	fp-tooling	Cypress (test runner) piping a child's stdout.
+T078	fp-not-resource	RxJS pipe() in a spec.
+T079	fp-not-resource	RxJS pipe() in a spec.
+T080	fp-not-resource	fp-ts pipe() function composition.
+T081	fp-not-resource	RxJS pipe() in a type test.
+T082	fp-not-resource	RxJS pipe() in a spec.
+T083	fp-not-resource	RxJS pipe() in a spec.
+T084	fp-not-resource	RxJS pipe() in a type test.
+T085	fp-not-resource	RxJS pipe().
+T086	fp-not-resource	RxJS pipe() in a spec.
+T087	fp-not-resource	RxJS pipe() in a spec.
+T088	fp-not-resource	RxJS pipe().
+T089	fp-not-resource	RxJS Observable pipe() on a handler result.
+T090	fp-not-resource	fp-ts pipe() function composition.
+T091	fp-oneshot	one-shot request timeout.
+T092	fp-tooling	entry: path. Vendored swagger-ui bundle.
+T093	fp-tooling	entry: path. scripts/ sleep helper.
+T094	fp-tooling	entry: path. examples/.
+T095	fp-oneshot	one-shot debounced flush to localStorage, re-armed only when new data arrives.
+T096	fp-released	EagerTimer keeps this._timer and clears it in stop() and when rescheduled.
+T097	fp-tooling	entry: path. tests/.
+T098	fp-tooling	entry: path. Docusaurus build output under docs/assets.
+T099	fp-tooling	entry: path. references/ sample project.
+T100	fp-oneshot	one-shot timer in a module run block.
+T101	fp-tooling	ora example script.
+T102	fp-tooling	entry: path. Vendored jQuery under scripts/ekg.
+T103	fp-tooling	entry: path. example/.
+T104	fp-oneshot	one-shot timer.
+T105	fp-oneshot	one-shot timer in a vendored SockJS client.
+T106	fp-oneshot	one-shot delay for an injected fault.
+T107	fp-tooling	entry: path. examples/.
+T108	fp-tooling	Vitest UI client (test tooling).
+T109	fp-tooling	entry: path. underscore bundle under docs/.
+T110	fp-oneshot	one-shot timeout racing the schema sync.
+T111	fp-tooling	entry: path. Bootstrap bundle under docs/.
+T112	fp-tooling	entry: path. test.js.
+T113	fp-tooling	entry: path. test-e2e/.
+T114	fp-released	deactivation timer cleared when the child is reactivated (line 273) and on destroy.
+T115	fp-oneshot	one-shot timer saying goodbye to a peer.
+T116	fp-oneshot	one-shot timer waiting for animations.
+T117	fp-not-resource	socket.setTimeout() sets the socket's idle timeout; no timer handle.
+T118	fp-tooling	Cypress test.
+T119	fp-oneshot	one-shot timer clearing a typing indicator.
+T120	fp-tooling	entry: path. tests/.
+T121	fp-tooling	entry: path. docs site navbar script.
+T122	fp-released	listener kept in this._eventListeners and removed in didClose.
+T123	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T124	fp-tooling	entry: path. jQuery under docs/.
+T125	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T126	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T127	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T128	fp-owned	listener on the XMLHttpRequest created for this ajax call.
+T129	unsure	vendored Pendo snippet (minified) served by the app; the line holds many calls and the finding cannot be tied to one.
+T130	fp-tooling	Cypress test (service worker fixture).
+T131	fp-released	the form field's previous handler is removed before the new one is added (line 415).
+T132	tp	sseStreamConsumer adds an 'abort' listener to the caller's signal each time it creates a stream; recreate() makes a new stream on every inactivity reconnect (lines 400-403) and the old listener is never removed, so a long-lived subscription gains one per reconnect, each holding its closed EventSource and controller.
+T133	fp-released	listener kept per session and removed when the session goes (crNetworkManager).
+T134	fp-released	launch listeners removed after launch (line 315).
+T135	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T136	fp-tooling	entry: path. tests/assets/.
+T137	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T138	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T139	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T140	fp-owned	listener on the iframe this call object created.
+T141	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T142	fp-lifetime	inside socket.once('configuration'): added once per page load.
+T143	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T144	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T145	fp-tooling	entry: path. typedoc assets/main.js under docs/.
+T146	fp-tooling	entry: path. *_test.ts.
+T147	fp-tooling	Redwood language server (editor tooling).
+T148	fp-not-resource	strapi.db.getConnection() returns the knex instance for a count query.
+T149	fp-tooling	drizzle-kit CLI.
+T150	fp-released	connection returned to the caller (Kysely driver).
+T151	fp-not-resource	react-redux connect().
+T152	fp-released	zeromq Socket.connect() is the socket's own API; the socket's close() releases it.
+T153	fp-released	socket returned to the caller (ws netConnect).
+T154	fp-not-resource	react-redux connect().
+T155	fp-tooling	entry: path. examples/.
+T156	fp-tooling	entry: path. spec/.
+T157	fp-tooling	entry: path. helpers.test/.
+T158	unsure	termkit.min.js line 1 holds the whole bundle; the finding cannot be tied to one call.
+T159	fp-not-resource	dialogService.open() opens a dialog.
+T160	fp-not-resource	ModalBox.open() shows the modal.
+T161	fp-tooling	Cypress CLI (cli/lib/exec/open.ts) launching the app.
+T162	fp-not-resource	open(uri) launches a browser (Bitwarden CLI).
+T163	fp-not-resource	dialog open().
+T164	fp-tooling	Cypress CLI (cli/lib/exec/open.ts) launching the app.
+T165	fp-not-resource	dialogService.open() opens a dialog.
+T166	fp-not-resource	dialog open().
+T167	fp-not-resource	dialog open().
+T168	fp-tooling	entry: path. examples/.
+T169	fp-released	read stream given to pipelineAsync(), closed on end and error.
+T170	fp-tooling	Nx Cloud client update manager (CLI tooling).
+T171	fp-not-resource	BigQuery Storage API createWriteStream() is an RPC that creates a server-side write stream, not a local stream.
+T172	fp-released	factory returns a new stream to the caller each time.
+T173	fp-released	stats interval cleared in destroy (line 461).
+T174	fp-tooling	Vitest summary reporter (test runner).
+T175	fp-released	cleanup interval cleared on terminate (line 297).
+T176	fp-released	heartbeat interval cleared on disconnect (line 220).
+T177	fp-tooling	entry: path. Vendored jQuery under docs/.
+T178	fp-released	active-speaker interval cleared when the call is left (line 618).
+T179	fp-tooling	Cypress proxy (test runner).
+T180	fp-released	flush interval cleared in stop() (line 78).
+T181	fp-tooling	entry: path. test_helpers/.
+T182	unsure	termkit.min.js line 1 holds the whole bundle; the finding cannot be tied to one call.
+T183	fp-not-resource	new AbortController() holds no resource.
+T184	fp-tooling	entry: path. tests/integration/deps/.
+T185	fp-tooling	serverless CLI AWS config writer.

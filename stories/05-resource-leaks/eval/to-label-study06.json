@@ -1,0 +1,1297 @@
+[
+  {
+    "id": "T001",
+    "repo": "knex/knex",
+    "file": "lib/dialects/postgres/index.js",
+    "line": 216,
+    "call": "on"
+  },
+  {
+    "id": "T002",
+    "repo": "expressjs/multer",
+    "file": "lib/make-middleware.js",
+    "line": 238,
+    "call": "on"
+  },
+  {
+    "id": "T003",
+    "repo": "nestjs/nest",
+    "file": "packages/microservices/helpers/tcp-socket.ts",
+    "line": 17,
+    "call": "on"
+  },
+  {
+    "id": "T004",
+    "repo": "vitest-dev/vitest",
+    "file": "packages/browser/src/node/rpc.ts",
+    "line": 94,
+    "call": "on"
+  },
+  {
+    "id": "T005",
+    "repo": "NodeBB/NodeBB",
+    "file": "public/src/modules/accounts/invite.js",
+    "line": 11,
+    "call": "on"
+  },
+  {
+    "id": "T006",
+    "repo": "googleapis/google-cloud-node",
+    "file": "core/packages/gax/src/streamingCalls/streaming.ts",
+    "line": 430,
+    "call": "on"
+  },
+  {
+    "id": "T007",
+    "repo": "webdriverio/webdriverio",
+    "file": "packages/wdio-cucumber-framework/src/index.ts",
+    "line": 448,
+    "call": "on"
+  },
+  {
+    "id": "T008",
+    "repo": "cronvel/terminal-kit",
+    "file": "browser/termkit.min.js",
+    "line": 1,
+    "call": "on"
+  },
+  {
+    "id": "T009",
+    "repo": "drizzle-team/drizzle-orm",
+    "file": "integration-tests/tests/pg/pg-common.ts",
+    "line": 612,
+    "call": "on"
+  },
+  {
+    "id": "T010",
+    "repo": "Kong/insomnia",
+    "file": "packages/insomnia/src/main/ipc/main.ts",
+    "line": 397,
+    "call": "on"
+  },
+  {
+    "id": "T011",
+    "repo": "NodeBB/NodeBB",
+    "file": "public/src/client/topic/change-owner.js",
+    "line": 27,
+    "call": "on"
+  },
+  {
+    "id": "T012",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.4/scripts/bootstrap.min.js",
+    "line": 7,
+    "call": "on"
+  },
+  {
+    "id": "T013",
+    "repo": "dprint/dprint",
+    "file": "crates/development/trace_analyzer/app.js",
+    "line": 333,
+    "call": "on"
+  },
+  {
+    "id": "T014",
+    "repo": "redwoodjs/redwood",
+    "file": "tasks/framework-tools/tarsync/bin.mts",
+    "line": 33,
+    "call": "on"
+  },
+  {
+    "id": "T015",
+    "repo": "cypress-io/cypress",
+    "file": "packages/driver/cypress/e2e/commands/location.cy.js",
+    "line": 27,
+    "call": "on"
+  },
+  {
+    "id": "T016",
+    "repo": "DataDog/dd-trace-js",
+    "file": "integration-tests/bun/http-instrumentation.js",
+    "line": 23,
+    "call": "on"
+  },
+  {
+    "id": "T017",
+    "repo": "strapi/strapi",
+    "file": "packages/cli/cloud/src/services/notification.ts",
+    "line": 84,
+    "call": "on"
+  },
+  {
+    "id": "T018",
+    "repo": "redwoodjs/redwood",
+    "file": "tasks/framework-tools/frameworkSyncToProject.mjs",
+    "line": 235,
+    "call": "on"
+  },
+  {
+    "id": "T019",
+    "repo": "triggerdotdev/trigger.dev",
+    "file": "internal-packages/testcontainers/src/utils.ts",
+    "line": 127,
+    "call": "on"
+  },
+  {
+    "id": "T020",
+    "repo": "actionhero/actionhero",
+    "file": "src/bin/actionhero.ts",
+    "line": 94,
+    "call": "on"
+  },
+  {
+    "id": "T021",
+    "repo": "bitwarden/clients",
+    "file": "apps/desktop/src/main/native-messaging.main.ts",
+    "line": 115,
+    "call": "on"
+  },
+  {
+    "id": "T022",
+    "repo": "amark/gun",
+    "file": "lib/forget.js",
+    "line": 4,
+    "call": "on"
+  },
+  {
+    "id": "T023",
+    "repo": "cypress-io/cypress",
+    "file": "packages/driver/cypress/e2e/e2e/origin/commands/navigation.cy.ts",
+    "line": 264,
+    "call": "on"
+  },
+  {
+    "id": "T024",
+    "repo": "eslint/eslint",
+    "file": "bin/eslint.js",
+    "line": 52,
+    "call": "on"
+  },
+  {
+    "id": "T025",
+    "repo": "open-telemetry/opentelemetry-js",
+    "file": "examples/http/client.js",
+    "line": 19,
+    "call": "on"
+  },
+  {
+    "id": "T026",
+    "repo": "cypress-io/cypress",
+    "file": "packages/driver/cypress/e2e/commands/actions/submit.cy.ts",
+    "line": 256,
+    "call": "on"
+  },
+  {
+    "id": "T027",
+    "repo": "pm2/pm2",
+    "file": "lib/God/ForkMode.js",
+    "line": 153,
+    "call": "on"
+  },
+  {
+    "id": "T028",
+    "repo": "nock/nock",
+    "file": "tests/got/test_define.js",
+    "line": 189,
+    "call": "on"
+  },
+  {
+    "id": "T029",
+    "repo": "prisma/prisma",
+    "file": "packages/migrate/src/SchemaEngineCLI.ts",
+    "line": 425,
+    "call": "on"
+  },
+  {
+    "id": "T030",
+    "repo": "colyseus/colyseus",
+    "file": "packages/core/src/matchmaker/RegisteredHandler.ts",
+    "line": 88,
+    "call": "on"
+  },
+  {
+    "id": "T031",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/s/lib/bootstrap-select/bootstrap-select.min.js",
+    "line": 7,
+    "call": "on"
+  },
+  {
+    "id": "T032",
+    "repo": "jestjs/jest",
+    "file": "packages/jest-worker/src/workers/NodeThreadsWorker.ts",
+    "line": 129,
+    "call": "on"
+  },
+  {
+    "id": "T033",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/2.2/lib/bootstrap.min.js",
+    "line": 6,
+    "call": "on"
+  },
+  {
+    "id": "T034",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/client/artifact.ts",
+    "line": 65,
+    "call": "on"
+  },
+  {
+    "id": "T035",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/dispatchers/artifactDispatcher.ts",
+    "line": 87,
+    "call": "on"
+  },
+  {
+    "id": "T036",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/firefox/ffPage.ts",
+    "line": 67,
+    "call": "on"
+  },
+  {
+    "id": "T037",
+    "repo": "googleapis/google-cloud-node",
+    "file": "handwritten/spanner/src/database.ts",
+    "line": 446,
+    "call": "on"
+  },
+  {
+    "id": "T038",
+    "repo": "cronvel/terminal-kit",
+    "file": "lib/document/TextBox.js",
+    "line": 198,
+    "call": "on"
+  },
+  {
+    "id": "T039",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/s/lib/bootstrap.js",
+    "line": 1867,
+    "call": "on"
+  },
+  {
+    "id": "T040",
+    "repo": "npm/cli",
+    "file": "workspaces/arborist/bin/lib/logging.js",
+    "line": 53,
+    "call": "on"
+  },
+  {
+    "id": "T041",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/utils/happyEyeballs.ts",
+    "line": 87,
+    "call": "on"
+  },
+  {
+    "id": "T042",
+    "repo": "googleapis/google-cloud-node",
+    "file": "handwritten/bigquery/src/table.ts",
+    "line": 842,
+    "call": "on"
+  },
+  {
+    "id": "T043",
+    "repo": "feathersjs/feathers",
+    "file": "packages/transport-commons/src/socket/index.ts",
+    "line": 61,
+    "call": "on"
+  },
+  {
+    "id": "T044",
+    "repo": "microsoft/playwright",
+    "file": "tests/config/testserver/index.ts",
+    "line": 235,
+    "call": "on"
+  },
+  {
+    "id": "T045",
+    "repo": "googleapis/google-cloud-node",
+    "file": "packages/google-cloud-texttospeech/samples/generated/v1/text_to_speech.streaming_synthesize.js",
+    "line": 57,
+    "call": "on"
+  },
+  {
+    "id": "T046",
+    "repo": "prisma/prisma",
+    "file": "packages/generator-helper/src/GeneratorProcess.ts",
+    "line": 101,
+    "call": "on"
+  },
+  {
+    "id": "T047",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.2/scripts/bootstrap.min.js",
+    "line": 7,
+    "call": "on"
+  },
+  {
+    "id": "T048",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/fetch.ts",
+    "line": 480,
+    "call": "on"
+  },
+  {
+    "id": "T049",
+    "repo": "dexie/Dexie.js",
+    "file": "addons/y-dexie/src/DexieYProvider.ts",
+    "line": 179,
+    "call": "on"
+  },
+  {
+    "id": "T050",
+    "repo": "triggerdotdev/trigger.dev",
+    "file": "packages/cli-v3/src/dev/devSupervisor.ts",
+    "line": 152,
+    "call": "on"
+  },
+  {
+    "id": "T051",
+    "repo": "nrwl/nx",
+    "file": "packages/rspack/src/plugins/utils/plugins/rspack-nx-build-coordination-plugin.ts",
+    "line": 62,
+    "call": "pipe"
+  },
+  {
+    "id": "T052",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/admin-console/organizations/reporting/reports-home.component.ts",
+    "line": 53,
+    "call": "pipe"
+  },
+  {
+    "id": "T053",
+    "repo": "bitwarden/clients",
+    "file": "bitwarden_license/bit-web/src/app/secrets-manager/service-accounts/service-accounts.component.ts",
+    "line": 67,
+    "call": "pipe"
+  },
+  {
+    "id": "T054",
+    "repo": "dexie/Dexie.js",
+    "file": "addons/dexie-cloud/src/yjs/createYHandler.ts",
+    "line": 93,
+    "call": "pipe"
+  },
+  {
+    "id": "T055",
+    "repo": "bitwarden/clients",
+    "file": "apps/desktop/src/autofill/services/desktop-autotype-policy.service.ts",
+    "line": 36,
+    "call": "pipe"
+  },
+  {
+    "id": "T056",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec-dtslint/operators/every-spec.ts",
+    "line": 14,
+    "call": "pipe"
+  },
+  {
+    "id": "T057",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/lastValueFrom-spec.ts",
+    "line": 59,
+    "call": "pipe"
+  },
+  {
+    "id": "T058",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/concatMapTo-spec.ts",
+    "line": 92,
+    "call": "pipe"
+  },
+  {
+    "id": "T059",
+    "repo": "moleculerjs/moleculer",
+    "file": "dev/stream-receiver.js",
+    "line": 25,
+    "call": "pipe"
+  },
+  {
+    "id": "T060",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/count-spec.ts",
+    "line": 87,
+    "call": "pipe"
+  },
+  {
+    "id": "T061",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/dirt/phishing-detection/services/phishing-data.service.ts",
+    "line": 319,
+    "call": "pipe"
+  },
+  {
+    "id": "T062",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec-dtslint/operators/throttle-spec.ts",
+    "line": 9,
+    "call": "pipe"
+  },
+  {
+    "id": "T063",
+    "repo": "stoplight/prism",
+    "file": "packages/http/src/utils/filterRequiredProperties.ts",
+    "line": 144,
+    "call": "pipe"
+  },
+  {
+    "id": "T064",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/groupBy-spec.ts",
+    "line": 154,
+    "call": "pipe"
+  },
+  {
+    "id": "T065",
+    "repo": "nrwl/nx",
+    "file": "packages/nx/src/adapter/ngcli-adapter.ts",
+    "line": 521,
+    "call": "pipe"
+  },
+  {
+    "id": "T066",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/concatAll-spec.ts",
+    "line": 47,
+    "call": "pipe"
+  },
+  {
+    "id": "T067",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/timeoutWith-spec.ts",
+    "line": 171,
+    "call": "pipe"
+  },
+  {
+    "id": "T068",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/timeInterval-spec.ts",
+    "line": 23,
+    "call": "pipe"
+  },
+  {
+    "id": "T069",
+    "repo": "googleapis/google-cloud-node",
+    "file": "packages/google-cloud-speech/system-test/speech_typescript_system_test_v1.ts",
+    "line": 122,
+    "call": "pipe"
+  },
+  {
+    "id": "T070",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec-dtslint/operators/bufferTime-spec.ts",
+    "line": 40,
+    "call": "pipe"
+  },
+  {
+    "id": "T071",
+    "repo": "bitwarden/clients",
+    "file": "apps/cli/src/tools/send/commands/edit.command.ts",
+    "line": 104,
+    "call": "pipe"
+  },
+  {
+    "id": "T072",
+    "repo": "hasura/graphql-engine",
+    "file": "frontend/apps/console-ee/src/assets/common/codegen/kotlin-http4k/actions-codegen.js",
+    "line": 6,
+    "call": "pipe"
+  },
+  {
+    "id": "T073",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/autofill/services/autofill.service.ts",
+    "line": 185,
+    "call": "pipe"
+  },
+  {
+    "id": "T074",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec-dtslint/operators/distinctUntilKeyChanged-spec.ts",
+    "line": 27,
+    "call": "pipe"
+  },
+  {
+    "id": "T075",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/admin-console/organizations/shared/components/collection-dialog/collection-dialog.component.ts",
+    "line": 230,
+    "call": "pipe"
+  },
+  {
+    "id": "T076",
+    "repo": "puppeteer/puppeteer",
+    "file": "packages/puppeteer-core/src/api/Page.ts",
+    "line": 1952,
+    "call": "pipe"
+  },
+  {
+    "id": "T077",
+    "repo": "cypress-io/cypress",
+    "file": "packages/data-context/src/data/ProjectConfigIpc.ts",
+    "line": 150,
+    "call": "pipe"
+  },
+  {
+    "id": "T078",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/distinctUntilKeyChanged-spec.ts",
+    "line": 201,
+    "call": "pipe"
+  },
+  {
+    "id": "T079",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/window-spec.ts",
+    "line": 98,
+    "call": "pipe"
+  },
+  {
+    "id": "T080",
+    "repo": "hoppscotch/hoppscotch",
+    "file": "packages/hoppscotch-selfhost-web/src/platform/instance/desktop/index.ts",
+    "line": 1089,
+    "call": "pipe"
+  },
+  {
+    "id": "T081",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec-dtslint/operators/switchMapTo-spec.ts",
+    "line": 21,
+    "call": "pipe"
+  },
+  {
+    "id": "T082",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/distinctUntilKeyChanged-spec.ts",
+    "line": 128,
+    "call": "pipe"
+  },
+  {
+    "id": "T083",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/skip-spec.ts",
+    "line": 21,
+    "call": "pipe"
+  },
+  {
+    "id": "T084",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec-dtslint/operators/combineLatestAll-spec.ts",
+    "line": 27,
+    "call": "pipe"
+  },
+  {
+    "id": "T085",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/vault/popup/components/at-risk-passwords/at-risk-passwords.component.ts",
+    "line": 122,
+    "call": "pipe"
+  },
+  {
+    "id": "T086",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/exhaustAll-spec.ts",
+    "line": 94,
+    "call": "pipe"
+  },
+  {
+    "id": "T087",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/spec/operators/shareReplay-spec.ts",
+    "line": 196,
+    "call": "pipe"
+  },
+  {
+    "id": "T088",
+    "repo": "dexie/Dexie.js",
+    "file": "addons/dexie-cloud/src/dexie-cloud-client.ts",
+    "line": 485,
+    "call": "pipe"
+  },
+  {
+    "id": "T089",
+    "repo": "nestjs/nest",
+    "file": "packages/microservices/server/server.ts",
+    "line": 221,
+    "call": "pipe"
+  },
+  {
+    "id": "T090",
+    "repo": "hoppscotch/hoppscotch",
+    "file": "packages/hoppscotch-common/src/platform/std/kernel-interceptors/agent/index.ts",
+    "line": 90,
+    "call": "pipe"
+  },
+  {
+    "id": "T091",
+    "repo": "socketio/socket.io",
+    "file": "packages/socket.io-adapter/lib/cluster-adapter.ts",
+    "line": 584,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T092",
+    "repo": "wiremock/wiremock",
+    "file": "src/main/resources/assets/swagger-ui/swagger-ui-dist/swagger-ui-es-bundle-core.js",
+    "line": 2,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T093",
+    "repo": "storybook/storybook",
+    "file": "scripts/utils/port.ts",
+    "line": 5,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T094",
+    "repo": "nightwatchjs/nightwatch",
+    "file": "examples/unittests/demoTestAsync.js",
+    "line": 8,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T095",
+    "repo": "amark/gun",
+    "file": "src/localStorage.js",
+    "line": 46,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T096",
+    "repo": "bee-queue/bee-queue",
+    "file": "lib/eager-timer.js",
+    "line": 68,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T097",
+    "repo": "uNetworking/uWebSockets.js",
+    "file": "tests/smoke.js",
+    "line": 85,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T098",
+    "repo": "pubkey/rxdb",
+    "file": "docs/assets/js/4863.3836d43d.js",
+    "line": 1,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T099",
+    "repo": "triggerdotdev/trigger.dev",
+    "file": "references/hello-world/src/trigger/release-concurrency.ts",
+    "line": 54,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T100",
+    "repo": "portainer/portainer",
+    "file": "app/kubernetes/__module.js",
+    "line": 30,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T101",
+    "repo": "sindresorhus/ora",
+    "file": "example-console-integration.js",
+    "line": 77,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T102",
+    "repo": "hasura/graphql-engine",
+    "file": "scripts/ekg/jquery-1.6.4.js",
+    "line": 8345,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T103",
+    "repo": "tape/tape",
+    "file": "example/two.js",
+    "line": 16,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T104",
+    "repo": "grpc/grpc-node",
+    "file": "packages/grpc-js/src/single-subchannel-channel.ts",
+    "line": 66,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T105",
+    "repo": "primus/primus",
+    "file": "transformers/sockjs/library.js",
+    "line": 3134,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T106",
+    "repo": "grpc/grpc-node",
+    "file": "packages/grpc-js-xds/src/http-filter/fault-injection-filter.ts",
+    "line": 208,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T107",
+    "repo": "kue/kue",
+    "file": "examples/many.js",
+    "line": 13,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T108",
+    "repo": "vitest-dev/vitest",
+    "file": "packages/ui/client/composables/client/index.ts",
+    "line": 197,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T109",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.4/api/scripts/underscore-min.js",
+    "line": 5,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T110",
+    "repo": "directus/directus",
+    "file": "api/src/utils/get-schema.ts",
+    "line": 72,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T111",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.2/api/scripts/bootstrap.min.js",
+    "line": 7,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T112",
+    "repo": "sindresorhus/file-type",
+    "file": "test.js",
+    "line": 734,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T113",
+    "repo": "deepstreamIO/deepstream.io",
+    "file": "test-e2e/framework-v3/client.ts",
+    "line": 99,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T114",
+    "repo": "grpc/grpc-node",
+    "file": "packages/grpc-js-xds/src/load-balancer-priority.ts",
+    "line": 264,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T115",
+    "repo": "amark/gun",
+    "file": "lib/axe.js",
+    "line": 236,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T116",
+    "repo": "storybook/storybook",
+    "file": "code/core/src/preview-api/modules/preview-web/render/animation-utils.ts",
+    "line": 92,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T117",
+    "repo": "mysqljs/mysql",
+    "file": "lib/Connection.js",
+    "line": 109,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T118",
+    "repo": "cypress-io/cypress",
+    "file": "packages/app/cypress/e2e/runs.cy.ts",
+    "line": 58,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T119",
+    "repo": "mattermost/mattermost",
+    "file": "webapp/channels/src/components/msg_typing/actions.ts",
+    "line": 45,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T120",
+    "repo": "sockjs/sockjs-client",
+    "file": "tests/lib/receivers.js",
+    "line": 30,
+    "call": "setTimeout"
+  },
+  {
+    "id": "T121",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/3.7/js/navbar.js",
+    "line": 150,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T122",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/firefox/ffPage.ts",
+    "line": 75,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T123",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/4.9/assets/main.js",
+    "line": 2,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T124",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/s/js/jquery.js",
+    "line": 2,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T125",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/4.16/assets/main.js",
+    "line": 2,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T126",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/5.1/assets/main.js",
+    "line": 2,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T127",
+    "repo": "luin/ioredis",
+    "file": "docs/assets/main.js",
+    "line": 2,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T128",
+    "repo": "ReactiveX/rxjs",
+    "file": "packages/rxjs/src/internal/ajax/ajax.ts",
+    "line": 414,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T129",
+    "repo": "linode/linode-js-sdk",
+    "file": "packages/manager/public/pendo/pendo.js",
+    "line": 42,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T130",
+    "repo": "cypress-io/cypress",
+    "file": "packages/driver/cypress/e2e/e2e/service-worker.cy.js",
+    "line": 587,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T131",
+    "repo": "bitwarden/clients",
+    "file": "apps/browser/src/autofill/services/autofill-overlay-content.service.ts",
+    "line": 392,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T132",
+    "repo": "trpc/trpc",
+    "file": "packages/server/src/unstable-core-do-not-import/stream/sse.ts",
+    "line": 378,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T133",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/chromium/crNetworkManager.ts",
+    "line": 80,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T134",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/electron/electron.ts",
+    "line": 301,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T135",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/5.4/assets/main.js",
+    "line": 2,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T136",
+    "repo": "microsoft/playwright",
+    "file": "tests/assets/modernizr/modernizr.js",
+    "line": 2,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T137",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/6.13/assets/main.js",
+    "line": 4,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T138",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/6.14/assets/main.js",
+    "line": 4,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T139",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/4.12/assets/main.js",
+    "line": 2,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T140",
+    "repo": "daily-co/daily-js",
+    "file": "src/module.js",
+    "line": 1427,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T141",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/6.12/assets/main.js",
+    "line": 4,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T142",
+    "repo": "thelounge/thelounge",
+    "file": "client/js/socket-events/configuration.ts",
+    "line": 32,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T143",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/4.3/assets/main.js",
+    "line": 2,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T144",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/6.0/assets/main.js",
+    "line": 3,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T145",
+    "repo": "mongodb/node-mongodb-native",
+    "file": "docs/6.10/assets/main.js",
+    "line": 4,
+    "call": "addEventListener"
+  },
+  {
+    "id": "T146",
+    "repo": "kubernetes-client/javascript",
+    "file": "src/web-socket-handler_test.ts",
+    "line": 369,
+    "call": "connect"
+  },
+  {
+    "id": "T147",
+    "repo": "redwoodjs/redwood",
+    "file": "packages/structure/src/language_server/RWLanguageServer.ts",
+    "line": 32,
+    "call": "createConnection"
+  },
+  {
+    "id": "T148",
+    "repo": "strapi/strapi",
+    "file": "packages/core/upload/server/src/controllers/admin-folder-file.ts",
+    "line": 179,
+    "call": "getConnection"
+  },
+  {
+    "id": "T149",
+    "repo": "drizzle-team/drizzle-orm",
+    "file": "drizzle-kit/src/cli/connections.ts",
+    "line": 668,
+    "call": "connect"
+  },
+  {
+    "id": "T150",
+    "repo": "kysely-org/kysely",
+    "file": "src/dialect/mssql/mssql-driver.ts",
+    "line": 56,
+    "call": "connect"
+  },
+  {
+    "id": "T151",
+    "repo": "hasura/graphql-engine",
+    "file": "frontend/libs/console/legacy-ee/src/lib/components/Services/Metrics/Overview/index.js",
+    "line": 88,
+    "call": "connect"
+  },
+  {
+    "id": "T152",
+    "repo": "zeromq/zeromq.js",
+    "file": "src/index.ts",
+    "line": 1586,
+    "call": "connect"
+  },
+  {
+    "id": "T153",
+    "repo": "websockets/ws",
+    "file": "lib/websocket.js",
+    "line": 1059,
+    "call": "connect"
+  },
+  {
+    "id": "T154",
+    "repo": "hasura/graphql-engine",
+    "file": "frontend/libs/console/legacy-ce/src/lib/components/Services/Data/TableModify/ModifyView.js",
+    "line": 350,
+    "call": "connect"
+  },
+  {
+    "id": "T155",
+    "repo": "zeromq/zeromq.js",
+    "file": "examples/majordomo/index.ts",
+    "line": 53,
+    "call": "connect"
+  },
+  {
+    "id": "T156",
+    "repo": "faye/faye",
+    "file": "spec/javascript/server/connect_spec.js",
+    "line": 115,
+    "call": "connect"
+  },
+  {
+    "id": "T157",
+    "repo": "slonik/slonik",
+    "file": "packages/slonik/src/helpers.test/createPoolTests.ts",
+    "line": 381,
+    "call": "createPool"
+  },
+  {
+    "id": "T158",
+    "repo": "cronvel/terminal-kit",
+    "file": "browser/termkit.min.js",
+    "line": 1,
+    "call": "open"
+  },
+  {
+    "id": "T159",
+    "repo": "bitwarden/clients",
+    "file": "libs/vault/src/services/password-reprompt.service.ts",
+    "line": 44,
+    "call": "open"
+  },
+  {
+    "id": "T160",
+    "repo": "calcom/cal.com",
+    "file": "packages/embeds/embed-core/src/ModalBox/ModalBox.ts",
+    "line": 199,
+    "call": "open"
+  },
+  {
+    "id": "T161",
+    "repo": "cypress-io/cypress",
+    "file": "cli/lib/exec/open.ts",
+    "line": 100,
+    "call": "open"
+  },
+  {
+    "id": "T162",
+    "repo": "bitwarden/clients",
+    "file": "apps/cli/src/platform/services/cli-platform-utils.service.ts",
+    "line": 95,
+    "call": "open"
+  },
+  {
+    "id": "T163",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/billing/payment/components/display-account-credit.component.ts",
+    "line": 55,
+    "call": "open"
+  },
+  {
+    "id": "T164",
+    "repo": "cypress-io/cypress",
+    "file": "cli/lib/exec/open.ts",
+    "line": 105,
+    "call": "open"
+  },
+  {
+    "id": "T165",
+    "repo": "bitwarden/clients",
+    "file": "apps/desktop/src/autofill/components/autotype-shortcut.component.ts",
+    "line": 65,
+    "call": "open"
+  },
+  {
+    "id": "T166",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/auth/settings/account/account.component.ts",
+    "line": 82,
+    "call": "open"
+  },
+  {
+    "id": "T167",
+    "repo": "bitwarden/clients",
+    "file": "apps/web/src/app/billing/organizations/organization-subscription-cloud.component.ts",
+    "line": 421,
+    "call": "open"
+  },
+  {
+    "id": "T168",
+    "repo": "thejoshwolfe/yauzl",
+    "file": "examples/unzip.js",
+    "line": 103,
+    "call": "createReadStream"
+  },
+  {
+    "id": "T169",
+    "repo": "microsoft/playwright",
+    "file": "packages/playwright-core/src/server/utils/nodePlatform.ts",
+    "line": 118,
+    "call": "createReadStream"
+  },
+  {
+    "id": "T170",
+    "repo": "nrwl/nx",
+    "file": "packages/nx/src/nx-cloud/update-manager.ts",
+    "line": 353,
+    "call": "createWriteStream"
+  },
+  {
+    "id": "T171",
+    "repo": "googleapis/google-cloud-node",
+    "file": "handwritten/bigquery-storage/src/managedwriter/writer_client.ts",
+    "line": 217,
+    "call": "createWriteStream"
+  },
+  {
+    "id": "T172",
+    "repo": "strapi/strapi",
+    "file": "packages/core/admin/server/src/services/project-settings.ts",
+    "line": 38,
+    "call": "createReadStream"
+  },
+  {
+    "id": "T173",
+    "repo": "feross/simple-peer",
+    "file": "index.js",
+    "line": 905,
+    "call": "setInterval"
+  },
+  {
+    "id": "T174",
+    "repo": "vitest-dev/vitest",
+    "file": "packages/vitest/src/node/reporters/summary.ts",
+    "line": 341,
+    "call": "setInterval"
+  },
+  {
+    "id": "T175",
+    "repo": "directus/directus",
+    "file": "api/src/websocket/collab/collab.ts",
+    "line": 266,
+    "call": "setInterval"
+  },
+  {
+    "id": "T176",
+    "repo": "revoltchat/revolt.js",
+    "file": "src/events/EventClient.ts",
+    "line": 181,
+    "call": "setInterval"
+  },
+  {
+    "id": "T177",
+    "repo": "caolan/highland",
+    "file": "docs/js/vendor/jquery.js",
+    "line": 26,
+    "call": "setInterval"
+  },
+  {
+    "id": "T178",
+    "repo": "matrix-org/matrix-js-sdk",
+    "file": "src/webrtc/groupCall.ts",
+    "line": 577,
+    "call": "setInterval"
+  },
+  {
+    "id": "T179",
+    "repo": "cypress-io/cypress",
+    "file": "packages/proxy/lib/http/util/prerequests.ts",
+    "line": 140,
+    "call": "setInterval"
+  },
+  {
+    "id": "T180",
+    "repo": "moleculerjs/moleculer",
+    "file": "src/loggers/file.js",
+    "line": 68,
+    "call": "setInterval"
+  },
+  {
+    "id": "T181",
+    "repo": "nats-io/nats.js",
+    "file": "test_helpers/cluster.ts",
+    "line": 154,
+    "call": "setInterval"
+  },
+  {
+    "id": "T182",
+    "repo": "cronvel/terminal-kit",
+    "file": "browser/termkit.min.js",
+    "line": 1,
+    "call": "openSync"
+  },
+  {
+    "id": "T183",
+    "repo": "pubnub/javascript",
+    "file": "src/transport/subscription-worker/components/heartbeat-requests-manager.ts",
+    "line": 160,
+    "call": "AbortController"
+  },
+  {
+    "id": "T184",
+    "repo": "pouchdb/pouchdb",
+    "file": "tests/integration/deps/pouchdb-1.1.0-postfixed.js",
+    "line": 5339,
+    "call": "addListener"
+  },
+  {
+    "id": "T185",
+    "repo": "serverless/serverless",
+    "file": "packages/sf-core/src/lib/auth/aws-config-writer.js",
+    "line": 63,
+    "call": "openSync"
+  }
+]

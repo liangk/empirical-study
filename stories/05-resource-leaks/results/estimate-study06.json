@@ -1,0 +1,193 @@
+{
+  "totalFindings": 33195,
+  "strata": {
+    "on": {
+      "population": 15475,
+      "size": 50,
+      "counts": {
+        "fp-owned": 22,
+        "fp-tooling": 24,
+        "unsure": 1,
+        "fp-not-resource": 1,
+        "tp": 1,
+        "fp-lifetime": 1
+      },
+      "tp": 1,
+      "tpIds": [
+        "T021"
+      ],
+      "share": 0.02,
+      "ci95": [
+        0.0035391680889764604,
+        0.10495686471836953
+      ],
+      "estimated": 309.5
+    },
+    "pipe": {
+      "population": 6426,
+      "size": 40,
+      "counts": {
+        "fp-tooling": 4,
+        "fp-not-resource": 35,
+        "unsure": 1
+      },
+      "tp": 0,
+      "tpIds": [],
+      "share": 0,
+      "ci95": [
+        0,
+        0.08762453925039232
+      ],
+      "estimated": 0
+    },
+    "setTimeout": {
+      "population": 4355,
+      "size": 30,
+      "counts": {
+        "fp-oneshot": 10,
+        "fp-tooling": 17,
+        "fp-released": 2,
+        "fp-not-resource": 1
+      },
+      "tp": 0,
+      "tpIds": [],
+      "share": 0,
+      "ci95": [
+        0,
+        0.113517091390478
+      ],
+      "estimated": 0
+    },
+    "addEventListener": {
+      "population": 3349,
+      "size": 25,
+      "counts": {
+        "fp-tooling": 16,
+        "fp-released": 4,
+        "fp-owned": 2,
+        "unsure": 1,
+        "tp": 1,
+        "fp-lifetime": 1
+      },
+      "tp": 1,
+      "tpIds": [
+        "T132"
+      ],
+      "share": 0.04,
+      "ci95": [
+        0.007096050386699165,
+        0.19544472405022525
+      ],
+      "estimated": 133.96
+    },
+    "connection": {
+      "population": 1297,
+      "size": 20,
+      "counts": {
+        "fp-tooling": 6,
+        "fp-released": 5,
+        "fp-not-resource": 9
+      },
+      "tp": 0,
+      "tpIds": [],
+      "share": 0,
+      "ci95": [
+        0,
+        0.16113012549493322
+      ],
+      "estimated": 0
+    },
+    "open": {
+      "population": 889,
+      "size": 10,
+      "counts": {
+        "unsure": 1,
+        "fp-not-resource": 7,
+        "fp-tooling": 2
+      },
+      "tp": 0,
+      "tpIds": [],
+      "share": 0,
+      "ci95": [
+        0,
+        0.2775401687666166
+      ],
+      "estimated": 0
+    },
+    "stream": {
+      "population": 414,
+      "size": 10,
+      "counts": {
+        "fp-tooling": 4,
+        "fp-released": 4,
+        "fp-lifetime": 1,
+        "fp-not-resource": 1
+      },
+      "tp": 0,
+      "tpIds": [],
+      "share": 0,
+      "ci95": [
+        0,
+        0.2775401687666166
+      ],
+      "estimated": 0
+    },
+    "setInterval": {
+      "population": 391,
+      "size": 10,
+      "counts": {
+        "fp-released": 6,
+        "fp-tooling": 4
+      },
+      "tp": 0,
+      "tpIds": [],
+      "share": 0,
+      "ci95": [
+        0,
+        0.2775401687666166
+      ],
+      "estimated": 0
+    },
+    "other": {
+      "population": 599,
+      "size": 5,
+      "counts": {
+        "unsure": 1,
+        "fp-released": 1,
+        "fp-not-resource": 1,
+        "fp-tooling": 2
+      },
+      "tp": 0,
+      "tpIds": [],
+      "share": 0,
+      "ci95": [
+        0,
+        0.43449149475208104
+      ],
+      "estimated": 0
+    }
+  },
+  "overall": {
+    "stratifiedCi95": [
+      0,
+      1620.1908893593861
+    ],
+    "estimatedTp": 443.46000000000004,
+    "share": 0.013359240849525533,
+    "conservativeCi95": [
+      78.53329892196624,
+      4275.593308603599
+    ],
+    "ceilingIfAllUnsureAreTp": 1256.27,
+    "labelCounts": {
+      "fp-owned": 24,
+      "fp-tooling": 79,
+      "unsure": 5,
+      "fp-not-resource": 55,
+      "tp": 2,
+      "fp-lifetime": 3,
+      "fp-oneshot": 10,
+      "fp-released": 22
+    }
+  }
+}

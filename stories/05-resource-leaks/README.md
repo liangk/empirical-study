@@ -12,7 +12,7 @@ every fix against the labels.
 |---|---|---|
 | 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 done 2026-12-24 (all 364 clones reproduce; 33,195 of 33,195 findings); Step 2 item 1 (round 0 split) and item 2 (labelling: 258 locations, blind second labeller on 100, kappa 0.92 on tp) done 2026-12-24 |
 | 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Done 2026-12-27: rules recalibrated (2,419 → 117 findings, both leaks kept, census 2 tp), then made experimental: off by default, severity low. Unreleased in core-engine |
-| 3 | Publish the research report on stackinsight.dev | Not started |
+| 3 | Publish the research report on stackinsight.dev | Study 06 estimate done 2026-12-27 (about 1.3% of 33,195 are leaks); article draft in `content/` |
 
 ## What is known going in
 
@@ -648,6 +648,55 @@ findings, connection 88, stream 26, file handle 3. The five file-handle
 findings gone since r4 are all labelled false positives (commitizen C006
 and C007, release-it C050, a vendored ts-node copy S3008, node-gyp S3053).
 Both leaks are still reported: **2 of 117 (1.7%)**.
+
+# Stage 3 — How many of Study 06's findings are leaks
+
+Every sample so far was drawn to calibrate core-engine, so none of them
+represents Study 06's own findings: its two largest patterns, `.on()` and
+`.pipe()`, two thirds of everything it reported, were never sampled. Decided
+2026-12-27: draw a sample that does, as Blocking I/O did for Study 02.
+
+`scripts/sample-study06.js` stratifies Study 06's 33,195 reproduced findings
+(359 repositories) by pattern, seed 20261227, 200 draws; 15 reuse earlier
+labels, 185 are new (`eval/labels-study06.tsv`, ids T001–T185). The criteria
+gained an amendment for `.on()`, `.pipe()` and `new Worker` and its kin,
+written before any of the sample was read. `scripts/estimate-study06.js`
+writes `results/estimate-study06.json`.
+
+| Pattern | Findings | Sampled | tp | tp share (95% CI) |
+|---|---:|---:|---:|---|
+| `.on()` | 15,475 | 50 | 1 | 2.0% (0.4–10.5%) |
+| `.pipe()` | 6,426 | 40 | 0 | 0% (0–8.8%) |
+| setTimeout | 4,355 | 30 | 0 | 0% (0–11.4%) |
+| addEventListener | 3,349 | 25 | 1 | 4.0% (0.7–19.5%) |
+| connection | 1,297 | 20 | 0 | 0% (0–16.1%) |
+| `open` | 889 | 10 | 0 | 0% (0–27.8%) |
+| stream | 414 | 10 | 0 | 0% (0–27.8%) |
+| setInterval | 391 | 10 | 0 | 0% (0–27.8%) |
+| other (addListener, openSync, Worker, ...) | 599 | 5 | 0 | 0% (0–43.4%) |
+| **Total** | **33,195** | **200** | **2** | |
+
+**Estimate: about 443 of 33,195 findings are leaks (1.3%).** 95% interval
+0–1,620 (0–4.9%), stratified with Agresti–Coull adjusted shares so that a
+stratum with no `tp` still contributes variance. The 5 `unsure` (minified
+lines holding a whole bundle) would raise it to about 1,256 if every one were
+a leak. Labels: fp-tooling 79, fp-not-resource 55, fp-owned 24, fp-released
+22, fp-oneshot 10, unsure 5, fp-lifetime 3, tp 2.
+
+- **`.pipe()` is almost never a stream**: 35 of 40 are RxJS or fp-ts
+  `pipe()`, function composition.
+- **`.on()` is almost always owned**: a listener on a request, socket, child
+  process or stream created in the same scope (22 of 50), or code that never
+  runs in a product (24).
+- **The two new leaks**: bitwarden's desktop app adds an `ipcMain` listener
+  each time browser integration is enabled and never removes it (T021), and
+  tRPC's SSE consumer adds an `abort` listener to the caller's signal on
+  every inactivity reconnect (T132).
+
+**Every leak found in this story**, across 691 labelled locations: 9 in 7
+repositories. Listeners: ably-js (R001, R002), bitwarden (R018, T021), rxdb
+(R177, R178), tRPC (T132). Streams and connections: blessed (R041), pm2
+(S3056).
 
 ## Reproduce
 

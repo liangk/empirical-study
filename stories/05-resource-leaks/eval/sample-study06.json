@@ -1,0 +1,1860 @@
+{
+  "seed": 20261227,
+  "totalFindings": 33195,
+  "strata": {
+    "on": {
+      "population": 15475,
+      "size": 50,
+      "items": [
+        {
+          "id": "T001",
+          "reused": false,
+          "repo": "knex/knex",
+          "file": "lib/dialects/postgres/index.js",
+          "line": 216,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T002",
+          "reused": false,
+          "repo": "expressjs/multer",
+          "file": "lib/make-middleware.js",
+          "line": 238,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T003",
+          "reused": false,
+          "repo": "nestjs/nest",
+          "file": "packages/microservices/helpers/tcp-socket.ts",
+          "line": 17,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T004",
+          "reused": false,
+          "repo": "vitest-dev/vitest",
+          "file": "packages/browser/src/node/rpc.ts",
+          "line": 94,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T005",
+          "reused": false,
+          "repo": "NodeBB/NodeBB",
+          "file": "public/src/modules/accounts/invite.js",
+          "line": 11,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T006",
+          "reused": false,
+          "repo": "googleapis/google-cloud-node",
+          "file": "core/packages/gax/src/streamingCalls/streaming.ts",
+          "line": 430,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T007",
+          "reused": false,
+          "repo": "webdriverio/webdriverio",
+          "file": "packages/wdio-cucumber-framework/src/index.ts",
+          "line": 448,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T008",
+          "reused": false,
+          "repo": "cronvel/terminal-kit",
+          "file": "browser/termkit.min.js",
+          "line": 1,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T009",
+          "reused": false,
+          "repo": "drizzle-team/drizzle-orm",
+          "file": "integration-tests/tests/pg/pg-common.ts",
+          "line": 612,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T010",
+          "reused": false,
+          "repo": "Kong/insomnia",
+          "file": "packages/insomnia/src/main/ipc/main.ts",
+          "line": 397,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T011",
+          "reused": false,
+          "repo": "NodeBB/NodeBB",
+          "file": "public/src/client/topic/change-owner.js",
+          "line": 27,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T012",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.4/scripts/bootstrap.min.js",
+          "line": 7,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T013",
+          "reused": false,
+          "repo": "dprint/dprint",
+          "file": "crates/development/trace_analyzer/app.js",
+          "line": 333,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T014",
+          "reused": false,
+          "repo": "redwoodjs/redwood",
+          "file": "tasks/framework-tools/tarsync/bin.mts",
+          "line": 33,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T015",
+          "reused": false,
+          "repo": "cypress-io/cypress",
+          "file": "packages/driver/cypress/e2e/commands/location.cy.js",
+          "line": 27,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T016",
+          "reused": false,
+          "repo": "DataDog/dd-trace-js",
+          "file": "integration-tests/bun/http-instrumentation.js",
+          "line": 23,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T017",
+          "reused": false,
+          "repo": "strapi/strapi",
+          "file": "packages/cli/cloud/src/services/notification.ts",
+          "line": 84,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T018",
+          "reused": false,
+          "repo": "redwoodjs/redwood",
+          "file": "tasks/framework-tools/frameworkSyncToProject.mjs",
+          "line": 235,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T019",
+          "reused": false,
+          "repo": "triggerdotdev/trigger.dev",
+          "file": "internal-packages/testcontainers/src/utils.ts",
+          "line": 127,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T020",
+          "reused": false,
+          "repo": "actionhero/actionhero",
+          "file": "src/bin/actionhero.ts",
+          "line": 94,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T021",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/desktop/src/main/native-messaging.main.ts",
+          "line": 115,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T022",
+          "reused": false,
+          "repo": "amark/gun",
+          "file": "lib/forget.js",
+          "line": 4,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T023",
+          "reused": false,
+          "repo": "cypress-io/cypress",
+          "file": "packages/driver/cypress/e2e/e2e/origin/commands/navigation.cy.ts",
+          "line": 264,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T024",
+          "reused": false,
+          "repo": "eslint/eslint",
+          "file": "bin/eslint.js",
+          "line": 52,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T025",
+          "reused": false,
+          "repo": "open-telemetry/opentelemetry-js",
+          "file": "examples/http/client.js",
+          "line": 19,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T026",
+          "reused": false,
+          "repo": "cypress-io/cypress",
+          "file": "packages/driver/cypress/e2e/commands/actions/submit.cy.ts",
+          "line": 256,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T027",
+          "reused": false,
+          "repo": "pm2/pm2",
+          "file": "lib/God/ForkMode.js",
+          "line": 153,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T028",
+          "reused": false,
+          "repo": "nock/nock",
+          "file": "tests/got/test_define.js",
+          "line": 189,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T029",
+          "reused": false,
+          "repo": "prisma/prisma",
+          "file": "packages/migrate/src/SchemaEngineCLI.ts",
+          "line": 425,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T030",
+          "reused": false,
+          "repo": "colyseus/colyseus",
+          "file": "packages/core/src/matchmaker/RegisteredHandler.ts",
+          "line": 88,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T031",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/s/lib/bootstrap-select/bootstrap-select.min.js",
+          "line": 7,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T032",
+          "reused": false,
+          "repo": "jestjs/jest",
+          "file": "packages/jest-worker/src/workers/NodeThreadsWorker.ts",
+          "line": 129,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T033",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/2.2/lib/bootstrap.min.js",
+          "line": 6,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T034",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/client/artifact.ts",
+          "line": 65,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T035",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/dispatchers/artifactDispatcher.ts",
+          "line": 87,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T036",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/firefox/ffPage.ts",
+          "line": 67,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T037",
+          "reused": false,
+          "repo": "googleapis/google-cloud-node",
+          "file": "handwritten/spanner/src/database.ts",
+          "line": 446,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T038",
+          "reused": false,
+          "repo": "cronvel/terminal-kit",
+          "file": "lib/document/TextBox.js",
+          "line": 198,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T039",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/s/lib/bootstrap.js",
+          "line": 1867,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T040",
+          "reused": false,
+          "repo": "npm/cli",
+          "file": "workspaces/arborist/bin/lib/logging.js",
+          "line": 53,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T041",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/utils/happyEyeballs.ts",
+          "line": 87,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T042",
+          "reused": false,
+          "repo": "googleapis/google-cloud-node",
+          "file": "handwritten/bigquery/src/table.ts",
+          "line": 842,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T043",
+          "reused": false,
+          "repo": "feathersjs/feathers",
+          "file": "packages/transport-commons/src/socket/index.ts",
+          "line": 61,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T044",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "tests/config/testserver/index.ts",
+          "line": 235,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T045",
+          "reused": false,
+          "repo": "googleapis/google-cloud-node",
+          "file": "packages/google-cloud-texttospeech/samples/generated/v1/text_to_speech.streaming_synthesize.js",
+          "line": 57,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T046",
+          "reused": false,
+          "repo": "prisma/prisma",
+          "file": "packages/generator-helper/src/GeneratorProcess.ts",
+          "line": 101,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T047",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.2/scripts/bootstrap.min.js",
+          "line": 7,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T048",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/fetch.ts",
+          "line": 480,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T049",
+          "reused": false,
+          "repo": "dexie/Dexie.js",
+          "file": "addons/y-dexie/src/DexieYProvider.ts",
+          "line": 179,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        },
+        {
+          "id": "T050",
+          "reused": false,
+          "repo": "triggerdotdev/trigger.dev",
+          "file": "packages/cli-v3/src/dev/devSupervisor.ts",
+          "line": 152,
+          "patternType": "unclosed_event_listener",
+          "method": "on"
+        }
+      ]
+    },
+    "pipe": {
+      "population": 6426,
+      "size": 40,
+      "items": [
+        {
+          "id": "T051",
+          "reused": false,
+          "repo": "nrwl/nx",
+          "file": "packages/rspack/src/plugins/utils/plugins/rspack-nx-build-coordination-plugin.ts",
+          "line": 62,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T052",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/admin-console/organizations/reporting/reports-home.component.ts",
+          "line": 53,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T053",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "bitwarden_license/bit-web/src/app/secrets-manager/service-accounts/service-accounts.component.ts",
+          "line": 67,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T054",
+          "reused": false,
+          "repo": "dexie/Dexie.js",
+          "file": "addons/dexie-cloud/src/yjs/createYHandler.ts",
+          "line": 93,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T055",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/desktop/src/autofill/services/desktop-autotype-policy.service.ts",
+          "line": 36,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T056",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec-dtslint/operators/every-spec.ts",
+          "line": 14,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T057",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/lastValueFrom-spec.ts",
+          "line": 59,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T058",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/concatMapTo-spec.ts",
+          "line": 92,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T059",
+          "reused": false,
+          "repo": "moleculerjs/moleculer",
+          "file": "dev/stream-receiver.js",
+          "line": 25,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T060",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/count-spec.ts",
+          "line": 87,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T061",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/dirt/phishing-detection/services/phishing-data.service.ts",
+          "line": 319,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T062",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec-dtslint/operators/throttle-spec.ts",
+          "line": 9,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T063",
+          "reused": false,
+          "repo": "stoplight/prism",
+          "file": "packages/http/src/utils/filterRequiredProperties.ts",
+          "line": 144,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T064",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/groupBy-spec.ts",
+          "line": 154,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T065",
+          "reused": false,
+          "repo": "nrwl/nx",
+          "file": "packages/nx/src/adapter/ngcli-adapter.ts",
+          "line": 521,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T066",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/concatAll-spec.ts",
+          "line": 47,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T067",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/timeoutWith-spec.ts",
+          "line": 171,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T068",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/timeInterval-spec.ts",
+          "line": 23,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T069",
+          "reused": false,
+          "repo": "googleapis/google-cloud-node",
+          "file": "packages/google-cloud-speech/system-test/speech_typescript_system_test_v1.ts",
+          "line": 122,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T070",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec-dtslint/operators/bufferTime-spec.ts",
+          "line": 40,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T071",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/cli/src/tools/send/commands/edit.command.ts",
+          "line": 104,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T072",
+          "reused": false,
+          "repo": "hasura/graphql-engine",
+          "file": "frontend/apps/console-ee/src/assets/common/codegen/kotlin-http4k/actions-codegen.js",
+          "line": 6,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T073",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/autofill/services/autofill.service.ts",
+          "line": 185,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T074",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec-dtslint/operators/distinctUntilKeyChanged-spec.ts",
+          "line": 27,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T075",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/admin-console/organizations/shared/components/collection-dialog/collection-dialog.component.ts",
+          "line": 230,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T076",
+          "reused": false,
+          "repo": "puppeteer/puppeteer",
+          "file": "packages/puppeteer-core/src/api/Page.ts",
+          "line": 1952,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T077",
+          "reused": false,
+          "repo": "cypress-io/cypress",
+          "file": "packages/data-context/src/data/ProjectConfigIpc.ts",
+          "line": 150,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T078",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/distinctUntilKeyChanged-spec.ts",
+          "line": 201,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T079",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/window-spec.ts",
+          "line": 98,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T080",
+          "reused": false,
+          "repo": "hoppscotch/hoppscotch",
+          "file": "packages/hoppscotch-selfhost-web/src/platform/instance/desktop/index.ts",
+          "line": 1089,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T081",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec-dtslint/operators/switchMapTo-spec.ts",
+          "line": 21,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T082",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/distinctUntilKeyChanged-spec.ts",
+          "line": 128,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T083",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/skip-spec.ts",
+          "line": 21,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T084",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec-dtslint/operators/combineLatestAll-spec.ts",
+          "line": 27,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T085",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/vault/popup/components/at-risk-passwords/at-risk-passwords.component.ts",
+          "line": 122,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T086",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/exhaustAll-spec.ts",
+          "line": 94,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T087",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/spec/operators/shareReplay-spec.ts",
+          "line": 196,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T088",
+          "reused": false,
+          "repo": "dexie/Dexie.js",
+          "file": "addons/dexie-cloud/src/dexie-cloud-client.ts",
+          "line": 485,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T089",
+          "reused": false,
+          "repo": "nestjs/nest",
+          "file": "packages/microservices/server/server.ts",
+          "line": 221,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        },
+        {
+          "id": "T090",
+          "reused": false,
+          "repo": "hoppscotch/hoppscotch",
+          "file": "packages/hoppscotch-common/src/platform/std/kernel-interceptors/agent/index.ts",
+          "line": 90,
+          "patternType": "unclosed_stream",
+          "method": "pipe"
+        }
+      ]
+    },
+    "setTimeout": {
+      "population": 4355,
+      "size": 30,
+      "items": [
+        {
+          "id": "T091",
+          "reused": false,
+          "repo": "socketio/socket.io",
+          "file": "packages/socket.io-adapter/lib/cluster-adapter.ts",
+          "line": 584,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T092",
+          "reused": false,
+          "repo": "wiremock/wiremock",
+          "file": "src/main/resources/assets/swagger-ui/swagger-ui-dist/swagger-ui-es-bundle-core.js",
+          "line": 2,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T093",
+          "reused": false,
+          "repo": "storybook/storybook",
+          "file": "scripts/utils/port.ts",
+          "line": 5,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T094",
+          "reused": false,
+          "repo": "nightwatchjs/nightwatch",
+          "file": "examples/unittests/demoTestAsync.js",
+          "line": 8,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T095",
+          "reused": false,
+          "repo": "amark/gun",
+          "file": "src/localStorage.js",
+          "line": 46,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T096",
+          "reused": false,
+          "repo": "bee-queue/bee-queue",
+          "file": "lib/eager-timer.js",
+          "line": 68,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T097",
+          "reused": false,
+          "repo": "uNetworking/uWebSockets.js",
+          "file": "tests/smoke.js",
+          "line": 85,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T098",
+          "reused": false,
+          "repo": "pubkey/rxdb",
+          "file": "docs/assets/js/4863.3836d43d.js",
+          "line": 1,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T099",
+          "reused": false,
+          "repo": "triggerdotdev/trigger.dev",
+          "file": "references/hello-world/src/trigger/release-concurrency.ts",
+          "line": 54,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T100",
+          "reused": false,
+          "repo": "portainer/portainer",
+          "file": "app/kubernetes/__module.js",
+          "line": 30,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T101",
+          "reused": false,
+          "repo": "sindresorhus/ora",
+          "file": "example-console-integration.js",
+          "line": 77,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T102",
+          "reused": false,
+          "repo": "hasura/graphql-engine",
+          "file": "scripts/ekg/jquery-1.6.4.js",
+          "line": 8345,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T103",
+          "reused": false,
+          "repo": "tape/tape",
+          "file": "example/two.js",
+          "line": 16,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T104",
+          "reused": false,
+          "repo": "grpc/grpc-node",
+          "file": "packages/grpc-js/src/single-subchannel-channel.ts",
+          "line": 66,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T105",
+          "reused": false,
+          "repo": "primus/primus",
+          "file": "transformers/sockjs/library.js",
+          "line": 3134,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T106",
+          "reused": false,
+          "repo": "grpc/grpc-node",
+          "file": "packages/grpc-js-xds/src/http-filter/fault-injection-filter.ts",
+          "line": 208,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T107",
+          "reused": false,
+          "repo": "kue/kue",
+          "file": "examples/many.js",
+          "line": 13,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T108",
+          "reused": false,
+          "repo": "vitest-dev/vitest",
+          "file": "packages/ui/client/composables/client/index.ts",
+          "line": 197,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T109",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.4/api/scripts/underscore-min.js",
+          "line": 5,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T110",
+          "reused": false,
+          "repo": "directus/directus",
+          "file": "api/src/utils/get-schema.ts",
+          "line": 72,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T111",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.2/api/scripts/bootstrap.min.js",
+          "line": 7,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T112",
+          "reused": false,
+          "repo": "sindresorhus/file-type",
+          "file": "test.js",
+          "line": 734,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T113",
+          "reused": false,
+          "repo": "deepstreamIO/deepstream.io",
+          "file": "test-e2e/framework-v3/client.ts",
+          "line": 99,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T114",
+          "reused": false,
+          "repo": "grpc/grpc-node",
+          "file": "packages/grpc-js-xds/src/load-balancer-priority.ts",
+          "line": 264,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T115",
+          "reused": false,
+          "repo": "amark/gun",
+          "file": "lib/axe.js",
+          "line": 236,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T116",
+          "reused": false,
+          "repo": "storybook/storybook",
+          "file": "code/core/src/preview-api/modules/preview-web/render/animation-utils.ts",
+          "line": 92,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T117",
+          "reused": false,
+          "repo": "mysqljs/mysql",
+          "file": "lib/Connection.js",
+          "line": 109,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T118",
+          "reused": false,
+          "repo": "cypress-io/cypress",
+          "file": "packages/app/cypress/e2e/runs.cy.ts",
+          "line": 58,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T119",
+          "reused": false,
+          "repo": "mattermost/mattermost",
+          "file": "webapp/channels/src/components/msg_typing/actions.ts",
+          "line": 45,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        },
+        {
+          "id": "T120",
+          "reused": false,
+          "repo": "sockjs/sockjs-client",
+          "file": "tests/lib/receivers.js",
+          "line": 30,
+          "patternType": "unclosed_timer",
+          "method": "setTimeout"
+        }
+      ]
+    },
+    "addEventListener": {
+      "population": 3349,
+      "size": 25,
+      "items": [
+        {
+          "id": "T121",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/3.7/js/navbar.js",
+          "line": 150,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T122",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/firefox/ffPage.ts",
+          "line": 75,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T123",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/4.9/assets/main.js",
+          "line": 2,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T124",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/s/js/jquery.js",
+          "line": 2,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T125",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/4.16/assets/main.js",
+          "line": 2,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T126",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/5.1/assets/main.js",
+          "line": 2,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T127",
+          "reused": false,
+          "repo": "luin/ioredis",
+          "file": "docs/assets/main.js",
+          "line": 2,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T128",
+          "reused": false,
+          "repo": "ReactiveX/rxjs",
+          "file": "packages/rxjs/src/internal/ajax/ajax.ts",
+          "line": 414,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T129",
+          "reused": false,
+          "repo": "linode/linode-js-sdk",
+          "file": "packages/manager/public/pendo/pendo.js",
+          "line": 42,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T130",
+          "reused": false,
+          "repo": "cypress-io/cypress",
+          "file": "packages/driver/cypress/e2e/e2e/service-worker.cy.js",
+          "line": 587,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T131",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/browser/src/autofill/services/autofill-overlay-content.service.ts",
+          "line": 392,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T132",
+          "reused": false,
+          "repo": "trpc/trpc",
+          "file": "packages/server/src/unstable-core-do-not-import/stream/sse.ts",
+          "line": 378,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T133",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/chromium/crNetworkManager.ts",
+          "line": 80,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T134",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/electron/electron.ts",
+          "line": 301,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T135",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/5.4/assets/main.js",
+          "line": 2,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T136",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "tests/assets/modernizr/modernizr.js",
+          "line": 2,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T137",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/6.13/assets/main.js",
+          "line": 4,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T138",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/6.14/assets/main.js",
+          "line": 4,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T139",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/4.12/assets/main.js",
+          "line": 2,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T140",
+          "reused": false,
+          "repo": "daily-co/daily-js",
+          "file": "src/module.js",
+          "line": 1427,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T141",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/6.12/assets/main.js",
+          "line": 4,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T142",
+          "reused": false,
+          "repo": "thelounge/thelounge",
+          "file": "client/js/socket-events/configuration.ts",
+          "line": 32,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T143",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/4.3/assets/main.js",
+          "line": 2,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T144",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/6.0/assets/main.js",
+          "line": 3,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        },
+        {
+          "id": "T145",
+          "reused": false,
+          "repo": "mongodb/node-mongodb-native",
+          "file": "docs/6.10/assets/main.js",
+          "line": 4,
+          "patternType": "unclosed_event_listener",
+          "method": "addEventListener"
+        }
+      ]
+    },
+    "connection": {
+      "population": 1297,
+      "size": 20,
+      "items": [
+        {
+          "id": "T146",
+          "reused": false,
+          "repo": "kubernetes-client/javascript",
+          "file": "src/web-socket-handler_test.ts",
+          "line": 369,
+          "patternType": "unclosed_connection",
+          "method": "connect"
+        },
+        {
+          "id": "C003",
+          "reused": true,
+          "repo": "agenda/agenda",
+          "file": "packages/mongo-backend/src/MongoJobRepository.ts",
+          "line": 550,
+          "patternType": "unclosed_connection",
+          "method": "createConnection"
+        },
+        {
+          "id": "C089",
+          "reused": true,
+          "repo": "webpack/webpack",
+          "file": "lib/dependencies/HarmonyImportSpecifierDependency.js",
+          "line": 355,
+          "patternType": "unclosed_connection",
+          "method": "getConnection"
+        },
+        {
+          "id": "T147",
+          "reused": false,
+          "repo": "redwoodjs/redwood",
+          "file": "packages/structure/src/language_server/RWLanguageServer.ts",
+          "line": 32,
+          "patternType": "unclosed_connection",
+          "method": "createConnection"
+        },
+        {
+          "id": "T148",
+          "reused": false,
+          "repo": "strapi/strapi",
+          "file": "packages/core/upload/server/src/controllers/admin-folder-file.ts",
+          "line": 179,
+          "patternType": "unclosed_connection",
+          "method": "getConnection"
+        },
+        {
+          "id": "T149",
+          "reused": false,
+          "repo": "drizzle-team/drizzle-orm",
+          "file": "drizzle-kit/src/cli/connections.ts",
+          "line": 668,
+          "patternType": "unclosed_connection",
+          "method": "connect"
+        },
+        {
+          "id": "C010",
+          "reused": true,
+          "repo": "geckosio/geckos.io",
+          "file": "packages/server/src/httpServer/routes.ts",
+          "line": 105,
+          "patternType": "unclosed_connection",
+          "method": "getConnection"
+        },
+        {
+          "id": "T150",
+          "reused": false,
+          "repo": "kysely-org/kysely",
+          "file": "src/dialect/mssql/mssql-driver.ts",
+          "line": 56,
+          "patternType": "unclosed_connection",
+          "method": "connect"
+        },
+        {
+          "id": "T151",
+          "reused": false,
+          "repo": "hasura/graphql-engine",
+          "file": "frontend/libs/console/legacy-ee/src/lib/components/Services/Metrics/Overview/index.js",
+          "line": 88,
+          "patternType": "unclosed_connection",
+          "method": "connect"
+        },
+        {
+          "id": "C023",
+          "reused": true,
+          "repo": "medusajs/medusa",
+          "file": "packages/modules/index/src/services/postgres-provider.ts",
+          "line": 266,
+          "patternType": "unclosed_connection",
+          "method": "getConnection"
+        },
+        {
+          "id": "C029",
+          "reused": true,
+          "repo": "mikro-orm/mikro-orm",
+          "file": "packages/migrations/src/MigrationStorage.ts",
+          "line": 23,
+          "patternType": "unclosed_connection",
+          "method": "getConnection"
+        },
+        {
+          "id": "R134",
+          "reused": true,
+          "repo": "mikro-orm/mikro-orm",
+          "file": "packages/mysql/src/MySqlConnection.ts",
+          "line": 14,
+          "patternType": "unclosed_connection",
+          "method": "createPool"
+        },
+        {
+          "id": "T152",
+          "reused": false,
+          "repo": "zeromq/zeromq.js",
+          "file": "src/index.ts",
+          "line": 1586,
+          "patternType": "unclosed_connection",
+          "method": "connect"
+        },
+        {
+          "id": "T153",
+          "reused": false,
+          "repo": "websockets/ws",
+          "file": "lib/websocket.js",
+          "line": 1059,
+          "patternType": "unclosed_connection",
+          "method": "connect"
+        },
+        {
+          "id": "S4025",
+          "reused": true,
+          "repo": "hoppscotch/hoppscotch",
+          "file": "packages/hoppscotch-common/src/helpers/graphql/connection.ts",
+          "line": 339,
+          "patternType": "unclosed_connection",
+          "method": "connect"
+        },
+        {
+          "id": "C083",
+          "reused": true,
+          "repo": "webpack/webpack",
+          "file": "lib/ModuleGraph.js",
+          "line": 570,
+          "patternType": "unclosed_connection",
+          "method": "getConnection"
+        },
+        {
+          "id": "T154",
+          "reused": false,
+          "repo": "hasura/graphql-engine",
+          "file": "frontend/libs/console/legacy-ce/src/lib/components/Services/Data/TableModify/ModifyView.js",
+          "line": 350,
+          "patternType": "unclosed_connection",
+          "method": "connect"
+        },
+        {
+          "id": "T155",
+          "reused": false,
+          "repo": "zeromq/zeromq.js",
+          "file": "examples/majordomo/index.ts",
+          "line": 53,
+          "patternType": "unclosed_connection",
+          "method": "connect"
+        },
+        {
+          "id": "T156",
+          "reused": false,
+          "repo": "faye/faye",
+          "file": "spec/javascript/server/connect_spec.js",
+          "line": 115,
+          "patternType": "unclosed_connection",
+          "method": "connect"
+        },
+        {
+          "id": "T157",
+          "reused": false,
+          "repo": "slonik/slonik",
+          "file": "packages/slonik/src/helpers.test/createPoolTests.ts",
+          "line": 381,
+          "patternType": "unclosed_connection",
+          "method": "createPool"
+        }
+      ]
+    },
+    "open": {
+      "population": 889,
+      "size": 10,
+      "items": [
+        {
+          "id": "T158",
+          "reused": false,
+          "repo": "cronvel/terminal-kit",
+          "file": "browser/termkit.min.js",
+          "line": 1,
+          "patternType": "unclosed_connection",
+          "method": "open"
+        },
+        {
+          "id": "T159",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "libs/vault/src/services/password-reprompt.service.ts",
+          "line": 44,
+          "patternType": "unclosed_connection",
+          "method": "open"
+        },
+        {
+          "id": "T160",
+          "reused": false,
+          "repo": "calcom/cal.com",
+          "file": "packages/embeds/embed-core/src/ModalBox/ModalBox.ts",
+          "line": 199,
+          "patternType": "unclosed_connection",
+          "method": "open"
+        },
+        {
+          "id": "T161",
+          "reused": false,
+          "repo": "cypress-io/cypress",
+          "file": "cli/lib/exec/open.ts",
+          "line": 100,
+          "patternType": "unclosed_connection",
+          "method": "open"
+        },
+        {
+          "id": "T162",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/cli/src/platform/services/cli-platform-utils.service.ts",
+          "line": 95,
+          "patternType": "unclosed_connection",
+          "method": "open"
+        },
+        {
+          "id": "T163",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/billing/payment/components/display-account-credit.component.ts",
+          "line": 55,
+          "patternType": "unclosed_connection",
+          "method": "open"
+        },
+        {
+          "id": "T164",
+          "reused": false,
+          "repo": "cypress-io/cypress",
+          "file": "cli/lib/exec/open.ts",
+          "line": 105,
+          "patternType": "unclosed_connection",
+          "method": "open"
+        },
+        {
+          "id": "T165",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/desktop/src/autofill/components/autotype-shortcut.component.ts",
+          "line": 65,
+          "patternType": "unclosed_connection",
+          "method": "open"
+        },
+        {
+          "id": "T166",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/auth/settings/account/account.component.ts",
+          "line": 82,
+          "patternType": "unclosed_connection",
+          "method": "open"
+        },
+        {
+          "id": "T167",
+          "reused": false,
+          "repo": "bitwarden/clients",
+          "file": "apps/web/src/app/billing/organizations/organization-subscription-cloud.component.ts",
+          "line": 421,
+          "patternType": "unclosed_connection",
+          "method": "open"
+        }
+      ]
+    },
+    "stream": {
+      "population": 414,
+      "size": 10,
+      "items": [
+        {
+          "id": "T168",
+          "reused": false,
+          "repo": "thejoshwolfe/yauzl",
+          "file": "examples/unzip.js",
+          "line": 103,
+          "patternType": "unclosed_stream",
+          "method": "createReadStream"
+        },
+        {
+          "id": "S3014",
+          "reused": true,
+          "repo": "chromaui/chromatic-cli",
+          "file": "node-src/tasks/readStatsFile.ts",
+          "line": 7,
+          "patternType": "unclosed_stream",
+          "method": "createReadStream"
+        },
+        {
+          "id": "S3022",
+          "reused": true,
+          "repo": "googleapis/google-cloud-node",
+          "file": "handwritten/storage/src/file.ts",
+          "line": 2336,
+          "patternType": "unclosed_stream",
+          "method": "createReadStream"
+        },
+        {
+          "id": "S3036",
+          "reused": true,
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/utils/debugLogger.ts",
+          "line": 47,
+          "patternType": "unclosed_stream",
+          "method": "createWriteStream"
+        },
+        {
+          "id": "T169",
+          "reused": false,
+          "repo": "microsoft/playwright",
+          "file": "packages/playwright-core/src/server/utils/nodePlatform.ts",
+          "line": 118,
+          "patternType": "unclosed_stream",
+          "method": "createReadStream"
+        },
+        {
+          "id": "T170",
+          "reused": false,
+          "repo": "nrwl/nx",
+          "file": "packages/nx/src/nx-cloud/update-manager.ts",
+          "line": 353,
+          "patternType": "unclosed_stream",
+          "method": "createWriteStream"
+        },
+        {
+          "id": "R003",
+          "reused": true,
+          "repo": "actionhero/actionhero",
+          "file": "src/initializers/staticFile.ts",
+          "line": 97,
+          "patternType": "unclosed_stream",
+          "method": "createReadStream"
+        },
+        {
+          "id": "T171",
+          "reused": false,
+          "repo": "googleapis/google-cloud-node",
+          "file": "handwritten/bigquery-storage/src/managedwriter/writer_client.ts",
+          "line": 217,
+          "patternType": "unclosed_stream",
+          "method": "createWriteStream"
+        },
+        {
+          "id": "T172",
+          "reused": false,
+          "repo": "strapi/strapi",
+          "file": "packages/core/admin/server/src/services/project-settings.ts",
+          "line": 38,
+          "patternType": "unclosed_stream",
+          "method": "createReadStream"
+        },
+        {
+          "id": "R043",
+          "reused": true,
+          "repo": "chromaui/chromatic-cli",
+          "file": "node-src/lib/log.ts",
+          "line": 125,
+          "patternType": "unclosed_stream",
+          "method": "createWriteStream"
+        }
+      ]
+    },
+    "setInterval": {
+      "population": 391,
+      "size": 10,
+      "items": [
+        {
+          "id": "T173",
+          "reused": false,
+          "repo": "feross/simple-peer",
+          "file": "index.js",
+          "line": 905,
+          "patternType": "unclosed_timer",
+          "method": "setInterval"
+        },
+        {
+          "id": "T174",
+          "reused": false,
+          "repo": "vitest-dev/vitest",
+          "file": "packages/vitest/src/node/reporters/summary.ts",
+          "line": 341,
+          "patternType": "unclosed_timer",
+          "method": "setInterval"
+        },
+        {
+          "id": "T175",
+          "reused": false,
+          "repo": "directus/directus",
+          "file": "api/src/websocket/collab/collab.ts",
+          "line": 266,
+          "patternType": "unclosed_timer",
+          "method": "setInterval"
+        },
+        {
+          "id": "T176",
+          "reused": false,
+          "repo": "revoltchat/revolt.js",
+          "file": "src/events/EventClient.ts",
+          "line": 181,
+          "patternType": "unclosed_timer",
+          "method": "setInterval"
+        },
+        {
+          "id": "R013",
+          "reused": true,
+          "repo": "baconjs/bacon.js",
+          "file": "src/scheduler.ts",
+          "line": 12,
+          "patternType": "unclosed_timer",
+          "method": "setInterval"
+        },
+        {
+          "id": "T177",
+          "reused": false,
+          "repo": "caolan/highland",
+          "file": "docs/js/vendor/jquery.js",
+          "line": 26,
+          "patternType": "unclosed_timer",
+          "method": "setInterval"
+        },
+        {
+          "id": "T178",
+          "reused": false,
+          "repo": "matrix-org/matrix-js-sdk",
+          "file": "src/webrtc/groupCall.ts",
+          "line": 577,
+          "patternType": "unclosed_timer",
+          "method": "setInterval"
+        },
+        {
+          "id": "T179",
+          "reused": false,
+          "repo": "cypress-io/cypress",
+          "file": "packages/proxy/lib/http/util/prerequests.ts",
+          "line": 140,
+          "patternType": "unclosed_timer",
+          "method": "setInterval"
+        },
+        {
+          "id": "T180",
+          "reused": false,
+          "repo": "moleculerjs/moleculer",
+          "file": "src/loggers/file.js",
+          "line": 68,
+          "patternType": "unclosed_timer",
+          "method": "setInterval"
+        },
+        {
+          "id": "T181",
+          "reused": false,
+          "repo": "nats-io/nats.js",
+          "file": "test_helpers/cluster.ts",
+          "line": 154,
+          "patternType": "unclosed_timer",
+          "method": "setInterval"
+        }
+      ]
+    },
+    "other": {
+      "population": 599,
+      "size": 5,
+      "items": [
+        {
+          "id": "T182",
+          "reused": false,
+          "repo": "cronvel/terminal-kit",
+          "file": "browser/termkit.min.js",
+          "line": 1,
+          "patternType": "unclosed_stream",
+          "method": "openSync"
+        },
+        {
+          "id": "S3008",
+          "reused": true,
+          "repo": "TypeStrong/ts-node",
+          "file": "raw/node-internal-modules-esm-resolve-v13.12.0.js",
+          "line": 62,
+          "patternType": "unclosed_stream",
+          "method": "openSync"
+        },
+        {
+          "id": "T183",
+          "reused": false,
+          "repo": "pubnub/javascript",
+          "file": "src/transport/subscription-worker/components/heartbeat-requests-manager.ts",
+          "line": 160,
+          "patternType": "resource_without_cleanup",
+          "method": "AbortController"
+        },
+        {
+          "id": "T184",
+          "reused": false,
+          "repo": "pouchdb/pouchdb",
+          "file": "tests/integration/deps/pouchdb-1.1.0-postfixed.js",
+          "line": 5339,
+          "patternType": "unclosed_event_listener",
+          "method": "addListener"
+        },
+        {
+          "id": "T185",
+          "reused": false,
+          "repo": "serverless/serverless",
+          "file": "packages/sf-core/src/lib/auth/aws-config-writer.js",
+          "line": 63,
+          "patternType": "unclosed_stream",
+          "method": "openSync"
+        }
+      ]
+    }
+  }
+}

@@ -149,3 +149,25 @@ below other than what `eval/adjudication-2026-12-24.tsv` records.
   code at the flagged call, whoever wrote it.
 - **Long-running dev processes** (a dev server, a profiler session started
   from a CLI) are `fp-tooling`, as in Blocking I/O.
+
+### Amendment 2026-12-27 (before the Study 06 sample): patterns core-engine never reported
+
+Written before any finding of the Study 06 sample was read. That sample
+(`eval/sample-study06.json`) covers every Study 06 pattern, including ones no
+earlier sample had. They are labelled under the same two conditions:
+
+- **`.on()` and `.addListener()`** are listeners, labelled exactly as
+  `addEventListener` above: added to something that outlives the adding code,
+  by code that runs repeatedly, with no removal in teardown, is `tp`. A
+  listener on a request, response, socket, child process, stream or emitter
+  created in the same scope is `fp-owned`. A `.on()` that is not an event
+  subscription at all (a router's `.on(path)`, a query builder's `.on(a, b)`
+  join, a jQuery `$(x).on` in a vendored copy) is `fp-not-resource`.
+- **`.pipe()`** is labelled by the stream it pipes from: piped to a
+  destination that consumes it to the end, it closes itself (`fp-released`,
+  note `pipe-no-error`, as in the stream amendment). An RxJS or other
+  non-stream `.pipe()` is `fp-not-resource`.
+- **`new Worker`, `new WebSocket`, `new EventSource`, `new MessageChannel`,
+  `new BroadcastChannel`, `new AbortController`** are acquisitions. An
+  `AbortController` holds no resource and is `fp-not-resource`. The others are
+  labelled like connections.
