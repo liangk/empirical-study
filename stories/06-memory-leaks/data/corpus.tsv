@@ -1,0 +1,501 @@
+index	repo	url	framework	study03_files	study03_findings	cloned_after	cloned_before	duplicate_of	status
+1	vercel/next.js	https://github.com/vercel/next.js	react	19067	1103	2026-02-15T20:25:46Z	2026-02-15T21:17:01Z		ok
+2	facebook/create-react-app	https://github.com/facebook/create-react-app	react	285	8	2026-02-15T20:26:03Z	2026-02-15T21:17:18Z		ok
+3	remix-run/remix	https://github.com/remix-run/remix	react	591	151	2026-02-15T20:26:03Z	2026-02-15T21:17:18Z		ok
+4	blitz-js/blitz	https://github.com/blitz-js/blitz	react	669	29	2026-02-15T20:26:04Z	2026-02-15T21:17:19Z		ok
+5	redwoodjs/redwood	https://github.com/redwoodjs/redwood	react	2294	43	2026-02-15T20:26:05Z	2026-02-15T21:17:19Z		ok
+6	refinedev/refine	https://github.com/refinedev/refine	react	6665	386	2026-02-15T20:26:07Z	2026-02-15T21:17:21Z		ok
+7	TanStack/router	https://github.com/TanStack/router	react	6018	510	2026-02-15T20:26:13Z	2026-02-15T21:17:27Z		ok
+8	trpc/trpc	https://github.com/trpc/trpc	react	779	276	2026-02-15T20:26:18Z	2026-02-15T21:17:32Z		ok
+9	t3-oss/create-t3-app	https://github.com/t3-oss/create-t3-app	react	180	14	2026-02-15T20:26:19Z	2026-02-15T21:17:33Z		ok
+10	wasp-lang/wasp	https://github.com/wasp-lang/wasp	react	888	17	2026-02-15T20:26:19Z	2026-02-15T21:17:33Z		ok
+11	mui/material-ui	https://github.com/mui/material-ui	react	29380	168	2026-02-15T20:26:20Z	2026-02-15T21:17:34Z		ok
+12	ant-design/ant-design	https://github.com/ant-design/ant-design	react	2964	131	2026-02-15T20:26:29Z	2026-02-15T21:17:43Z		ok
+13	chakra-ui/chakra-ui	https://github.com/chakra-ui/chakra-ui	react	2585	25	2026-02-15T20:26:31Z	2026-02-15T21:17:45Z		ok
+14	radix-ui/primitives	https://github.com/radix-ui/primitives	react	325	160	2026-02-15T20:26:32Z	2026-02-15T21:17:47Z		ok
+15	shadcn-ui/ui	https://github.com/shadcn-ui/ui	react	4343	193	2026-02-15T20:26:33Z	2026-02-15T21:17:47Z		ok
+16	mantinedev/mantine	https://github.com/mantinedev/mantine	react	3894	150	2026-02-15T20:26:36Z	2026-02-15T21:17:51Z		ok
+17	nextui-org/nextui	https://github.com/nextui-org/nextui	react	1172	69	2026-02-15T20:26:38Z	2026-02-15T21:17:53Z		ok
+18	tremor/tremor	https://github.com/tremorlabs/tremor	react	138	27	2026-02-15T20:26:39Z	2026-02-15T21:17:54Z		ok
+19	adobe/react-spectrum	https://github.com/adobe/react-spectrum	react	3336	266	2026-02-15T20:26:39Z	2026-02-15T21:17:54Z		ok
+20	ariakit/ariakit	https://github.com/ariakit/ariakit	react	1218	119	2026-02-15T20:26:43Z	2026-02-15T21:17:57Z		ok
+21	pmndrs/zustand	https://github.com/pmndrs/zustand	react	49	24	2026-02-15T20:26:44Z	2026-02-15T21:17:58Z		ok
+22	reduxjs/redux-toolkit	https://github.com/reduxjs/redux-toolkit	react	688	91	2026-02-15T20:26:44Z	2026-02-15T21:17:58Z		ok
+23	TanStack/query	https://github.com/TanStack/query	react	951	367	2026-02-15T20:26:45Z	2026-02-15T21:17:59Z		ok
+24	pmndrs/jotai	https://github.com/pmndrs/jotai	react	174	33	2026-02-15T20:26:46Z	2026-02-15T21:18:00Z		ok
+25	facebookexperimental/Recoil	https://github.com/facebookexperimental/Recoil	react	292	0	2026-02-15T20:26:46Z	2026-02-15T21:18:00Z		ok
+26	mobxjs/mobx	https://github.com/mobxjs/mobx	react	234	74	2026-02-15T20:26:46Z	2026-02-15T21:18:01Z		ok
+27	apollographql/apollo-client	https://github.com/apollographql/apollo-client	react	639	421	2026-02-15T20:26:46Z	2026-02-15T21:18:01Z		ok
+28	urql-graphql/urql	https://github.com/urql-graphql/urql	react	392	107	2026-02-15T20:26:48Z	2026-02-15T21:18:03Z		ok
+29	vercel/swr	https://github.com/vercel/swr	react	262	71	2026-02-15T20:26:49Z	2026-02-15T21:18:03Z		ok
+30	dai-shi/use-context-selector	https://github.com/dai-shi/use-context-selector	react	20	1	2026-02-15T20:26:49Z	2026-02-15T21:18:03Z		ok
+31	grafana/grafana	https://github.com/grafana/grafana	react	2379	108	2026-02-15T20:26:49Z	2026-02-15T21:18:03Z		ok
+32	apache/superset	https://github.com/apache/superset	react	3531	271	2026-02-15T20:26:52Z	2026-02-15T21:18:07Z		ok
+33	nocodb/nocodb	https://github.com/nocodb/nocodb	react	2841	164	2026-02-15T20:26:56Z	2026-02-15T21:18:11Z		ok
+34	appsmithorg/appsmith	https://github.com/appsmithorg/appsmith	react	6532	298	2026-02-15T20:27:00Z	2026-02-15T21:18:14Z		ok
+35	tooljet/tooljet	https://github.com/ToolJet/ToolJet	react	4700	291	2026-02-15T20:27:06Z	2026-02-15T21:18:21Z		ok
+36	directus/directus	https://github.com/directus/directus	react	3110	194	2026-02-15T20:27:11Z	2026-02-15T21:18:25Z		ok
+37	calcom/cal.com	https://github.com/calcom/cal.com	react	7587	339	2026-02-15T20:27:13Z	2026-02-15T21:18:28Z		ok
+38	twentyhq/twenty	https://github.com/twentyhq/twenty	react	13752	100	2026-02-15T20:27:21Z	2026-02-15T21:18:36Z		ok
+39	immich-app/immich	https://github.com/immich-app/immich	react	1077	111	2026-02-15T20:27:30Z	2026-02-15T21:18:45Z		ok
+40	hoppscotch/hoppscotch	https://github.com/hoppscotch/hoppscotch	react	1423	142	2026-02-15T20:27:32Z	2026-02-15T21:18:46Z		ok
+41	RocketChat/Rocket.Chat	https://github.com/RocketChat/Rocket.Chat	react	8400	376	2026-02-15T20:27:33Z	2026-02-15T21:18:48Z		ok
+42	mattermost/mattermost	https://github.com/mattermost/mattermost	react	4811	410	2026-02-15T20:27:41Z	2026-02-15T21:18:55Z		ok
+43	excalidraw/excalidraw	https://github.com/excalidraw/excalidraw	react	595	151	2026-02-15T20:27:47Z	2026-02-15T21:19:01Z		ok
+44	liveblocks/liveblocks	https://github.com/liveblocks/liveblocks	react	2573	416	2026-02-15T20:27:48Z	2026-02-15T21:19:03Z		ok
+45	yjs/yjs	https://github.com/yjs/yjs	react	56	0	2026-02-15T20:27:51Z	2026-02-15T21:19:05Z		ok
+46	socketio/socket.io	https://github.com/socketio/socket.io	react	364	208	2026-02-15T20:27:51Z	2026-02-15T21:19:05Z		ok
+47	novuhq/novu	https://github.com/novuhq/novu	react	5619	231	2026-02-15T20:27:51Z	2026-02-15T21:19:06Z		ok
+48	highlight/highlight	https://github.com/highlight/highlight	react	2265	171	2026-02-15T20:27:56Z	2026-02-15T21:19:10Z		ok
+49	daily-co/daily-js	https://github.com/daily-co/daily-js	react	30	10	2026-02-15T20:27:58Z	2026-02-15T21:19:12Z		ok
+50	livekit/components-js	https://github.com/livekit/components-js	react	392	74	2026-02-15T20:27:58Z	2026-02-15T21:19:13Z		ok
+51	pmndrs/react-three-fiber	https://github.com/pmndrs/react-three-fiber	react	95	31	2026-02-15T20:27:58Z	2026-02-15T21:19:13Z		ok
+52	framer/motion	https://github.com/framer/motion	react	1059	221	2026-02-15T20:27:58Z	2026-02-15T21:19:13Z		ok
+53	airbnb/lottie-web	https://github.com/airbnb/lottie-web	react	185	88	2026-02-15T20:27:59Z	2026-02-15T21:19:14Z		ok
+54	remotion-dev/remotion	https://github.com/remotion-dev/remotion	react	6630	416	2026-02-15T20:28:00Z	2026-02-15T21:19:14Z		ok
+55	xyflow/xyflow	https://github.com/xyflow/xyflow	react	449	24	2026-02-15T20:28:04Z	2026-02-15T21:19:19Z		ok
+56	react-grid-layout/react-grid-layout	https://github.com/react-grid-layout/react-grid-layout	react	85	3	2026-02-15T20:28:05Z	2026-02-15T21:19:19Z		ok
+57	bvaughn/react-virtualized	https://github.com/bvaughn/react-virtualized	react	151	8	2026-02-15T20:28:05Z	2026-02-15T21:19:19Z		ok
+58	TanStack/virtual	https://github.com/TanStack/virtual	react	173	17	2026-02-15T20:28:05Z	2026-02-15T21:19:19Z		ok
+59	clauderic/dnd-kit	https://github.com/clauderic/dnd-kit	react	512	64	2026-02-15T20:28:05Z	2026-02-15T21:19:20Z		ok
+60	nandorojo/moti	https://github.com/nandorojo/moti	react	111	5	2026-02-15T20:28:05Z	2026-02-15T21:19:20Z		ok
+61	medusajs/medusa	https://github.com/medusajs/medusa	react	10133	623	2026-02-15T20:28:05Z	2026-02-15T21:19:20Z		ok
+62	saleor/saleor-dashboard	https://github.com/saleor/saleor-dashboard	react	0	0	2026-02-15T20:28:13Z	2026-02-15T21:19:28Z		clone_failed
+63	vercel/commerce	https://github.com/vercel/commerce	react	66	2	2026-02-15T20:28:13Z	2026-02-15T21:19:28Z		ok
+64	payloadcms/payload	https://github.com/payloadcms/payload	react	6022	257	2026-02-15T20:28:13Z	2026-02-15T21:19:28Z		ok
+65	keystonejs/keystone	https://github.com/keystonejs/keystone	react	917	32	2026-02-15T20:28:18Z	2026-02-15T21:19:33Z		ok
+66	sanity-io/sanity	https://github.com/sanity-io/sanity	react	5147	340	2026-02-15T20:28:19Z	2026-02-15T21:19:34Z		ok
+67	tinacms/tinacms	https://github.com/tinacms/tinacms	react	1052	133	2026-02-15T20:28:23Z	2026-02-15T21:19:38Z		ok
+68	BuilderIO/builder	https://github.com/BuilderIO/builder	react	2158	165	2026-02-15T20:28:25Z	2026-02-15T21:19:39Z		ok
+69	docusaurus/docusaurus	https://github.com/facebook/docusaurus	react	1145	36	2026-02-15T20:28:26Z	2026-02-15T21:19:41Z		ok
+70	outline/outline	https://github.com/outline/outline	react	2068	169	2026-02-15T20:28:27Z	2026-02-15T21:19:42Z		ok
+71	facebook/react-devtools	https://github.com/facebook/react	react	4446	62	2026-02-15T20:28:29Z	2026-02-15T21:19:43Z		ok
+72	storybook-js/storybook	https://github.com/storybookjs/storybook	react	3230	293	2026-02-15T20:28:31Z	2026-02-15T21:19:46Z		ok
+73	codesandbox/codesandbox-client	https://github.com/codesandbox/codesandbox-client	react	1956	355	2026-02-15T20:28:34Z	2026-02-15T21:19:48Z		ok
+74	microsoft/playwright	https://github.com/microsoft/playwright	react	1562	1104	2026-02-15T20:28:37Z	2026-02-15T21:19:51Z		ok
+75	vitest-dev/vitest	https://github.com/vitest-dev/vitest	react	2138	361	2026-02-15T20:28:41Z	2026-02-15T21:19:55Z		ok
+76	cypress-io/cypress	https://github.com/cypress-io/cypress	react	4626	431	2026-02-15T20:28:42Z	2026-02-15T21:19:57Z		ok
+77	vercel/hyper	https://github.com/vercel/hyper	react	114	32	2026-02-15T20:28:47Z	2026-02-15T21:20:01Z		ok
+78	jestjs/jest	https://github.com/jestjs/jest	react	1852	277	2026-02-15T20:28:47Z	2026-02-15T21:20:01Z		ok
+79	pmndrs/zustand	https://github.com/pmndrs/zustand	react	49	24	2026-02-15T20:28:48Z	2026-02-15T21:20:03Z	21	ok
+80	tailwindlabs/headlessui	https://github.com/tailwindlabs/headlessui	react	409	153	2026-02-15T20:28:48Z	2026-02-15T21:20:03Z		ok
+81	expo/expo	https://github.com/expo/expo	react	6007	313	2026-02-15T20:28:49Z	2026-02-15T21:20:03Z		ok
+82	infinitered/ignite	https://github.com/infinitered/ignite	react	150	5	2026-02-15T20:28:54Z	2026-02-15T21:20:09Z		ok
+83	callstack/react-native-paper	https://github.com/callstack/react-native-paper	react	349	27	2026-02-15T20:28:55Z	2026-02-15T21:20:09Z		ok
+84	wix/react-native-calendars	https://github.com/wix/react-native-calendars	react	125	12	2026-02-15T20:28:55Z	2026-02-15T21:20:10Z		ok
+85	software-mansion/react-native-reanimated	https://github.com/software-mansion/react-native-reanimated	react	1455	176	2026-02-15T20:28:55Z	2026-02-15T21:20:10Z		ok
+86	react-navigation/react-navigation	https://github.com/react-navigation/react-navigation	react	432	70	2026-02-15T20:28:57Z	2026-02-15T21:20:11Z		ok
+87	invertase/react-native-firebase	https://github.com/invertase/react-native-firebase	react	668	51	2026-02-15T20:28:58Z	2026-02-15T21:20:12Z		ok
+88	mrousavy/react-native-vision-camera	https://github.com/mrousavy/react-native-vision-camera	react	77	4	2026-02-15T20:28:59Z	2026-02-15T21:20:13Z		ok
+89	Shopify/react-native-skia	https://github.com/Shopify/react-native-skia	react	729	28	2026-02-15T20:28:59Z	2026-02-15T21:20:13Z		ok
+90	tamagui/tamagui	https://github.com/tamagui/tamagui	react	7121	505	2026-02-15T20:28:59Z	2026-02-15T21:20:14Z		ok
+91	alan2207/bulletproof-react	https://github.com/alan2207/bulletproof-react	react	424	2	2026-02-15T20:29:03Z	2026-02-15T21:20:18Z		ok
+92	supabase/supabase	https://github.com/supabase/supabase	react	5791	398	2026-02-15T20:29:03Z	2026-02-15T21:20:18Z		ok
+93	discourse/discourse	https://github.com/discourse/discourse	react	2582	253	2026-02-15T20:29:09Z	2026-02-15T21:20:23Z		ok
+94	webstudio-is/webstudio	https://github.com/webstudio-is/webstudio	react	1622	227	2026-02-15T20:29:11Z	2026-02-15T21:20:26Z		ok
+95	tremorlabs/tremor	https://github.com/tremorlabs/tremor	react	138	27	2026-02-15T20:29:13Z	2026-02-15T21:20:27Z	18	ok
+96	baptisteArno/typebot.io	https://github.com/baptisteArno/typebot.io	react	1982	114	2026-02-15T20:29:13Z	2026-02-15T21:20:28Z		ok
+97	makeplane/plane	https://github.com/makeplane/plane	react	3595	197	2026-02-15T20:29:14Z	2026-02-15T21:20:29Z		ok
+98	langgenius/dify	https://github.com/langgenius/dify	react	4342	255	2026-02-15T20:29:17Z	2026-02-15T21:20:32Z		ok
+99	lobehub/lobe-chat	https://github.com/lobehub/lobe-chat	react	5778	379	2026-02-15T20:29:24Z	2026-02-15T21:20:38Z		ok
+100	ChatGPTNextWeb/ChatGPT-Next-Web	https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web	react	156	68	2026-02-15T20:29:30Z	2026-02-15T21:20:45Z		ok
+101	nuxt/nuxt	https://github.com/nuxt/nuxt	vue	892	110	2026-02-15T20:29:30Z	2026-02-15T21:20:45Z		ok
+102	vuejs/vue	https://github.com/vuejs/vue	vue	426	152	2026-02-15T20:29:31Z	2026-02-15T21:20:46Z		ok
+103	vuejs/core	https://github.com/vuejs/core	vue	533	251	2026-02-15T20:29:32Z	2026-02-15T21:20:47Z		ok
+104	vitejs/vite	https://github.com/vitejs/vite	vue	1399	128	2026-02-15T20:29:33Z	2026-02-15T21:20:48Z		ok
+105	vitest-dev/vitest	https://github.com/vitest-dev/vitest	vue	2138	368	2026-02-15T20:29:34Z	2026-02-15T21:20:49Z	75	ok
+106	element-plus/element-plus	https://github.com/element-plus/element-plus	vue	2169	227	2026-02-15T20:29:35Z	2026-02-15T21:20:50Z		ok
+107	vuetifyjs/vuetify	https://github.com/vuetifyjs/vuetify	vue	1957	403	2026-02-15T20:29:37Z	2026-02-15T21:20:51Z		ok
+108	primefaces/primevue	https://github.com/primefaces/primevue	vue	3874	232	2026-02-15T20:29:38Z	2026-02-15T21:20:53Z		ok
+109	vueComponent/ant-design-vue	https://github.com/vueComponent/ant-design-vue	vue	2618	392	2026-02-15T20:29:40Z	2026-02-15T21:20:54Z		ok
+110	tusen-ai/naive-ui	https://github.com/tusen-ai/naive-ui	vue	3172	178	2026-02-15T20:29:41Z	2026-02-15T21:20:56Z		ok
+111	Akryum/vue-virtual-scroller	https://github.com/Akryum/vue-virtual-scroller	vue	26	15	2026-02-15T20:29:43Z	2026-02-15T21:20:57Z		ok
+112	vueuse/vueuse	https://github.com/vueuse/vueuse	vue	840	255	2026-02-15T20:29:43Z	2026-02-15T21:20:57Z		ok
+113	varletjs/varlet	https://github.com/varletjs/varlet	vue	1204	74	2026-02-15T20:29:43Z	2026-02-15T21:20:58Z		ok
+114	quasarframework/quasar	https://github.com/quasarframework/quasar	vue	2735	390	2026-02-15T20:29:44Z	2026-02-15T21:20:59Z		ok
+115	oku-ui/primitives	https://github.com/oku-ui/primitives	vue	841	87	2026-02-15T20:29:46Z	2026-02-15T21:21:01Z		ok
+116	PanJiaChen/vue-element-admin	https://github.com/PanJiaChen/vue-element-admin	vue	218	31	2026-02-15T20:29:46Z	2026-02-15T21:21:01Z		ok
+117	vbenjs/vue-vben-admin	https://github.com/vbenjs/vue-vben-admin	vue	1307	70	2026-02-15T20:29:46Z	2026-02-15T21:21:01Z		ok
+118	lin-xin/vue-manage-system	https://github.com/lin-xin/vue-manage-system	vue	61	1	2026-02-15T20:29:47Z	2026-02-15T21:21:02Z		ok
+119	flipped-aurora/gin-vue-admin	https://github.com/flipped-aurora/gin-vue-admin	vue	184	66	2026-02-15T20:29:47Z	2026-02-15T21:21:02Z		ok
+120	jeecgboot/jeecg-boot	https://github.com/jeecgboot/jeecg-boot	vue	1397	183	2026-02-15T20:29:47Z	2026-02-15T21:21:02Z		ok
+121	ElemeFE/element	https://github.com/ElemeFE/element	vue	567	720	2026-02-15T20:29:48Z	2026-02-15T21:21:03Z		ok
+122	bailicangdu/vue2-elm	https://github.com/bailicangdu/vue2-elm	vue	70	41	2026-02-15T20:29:49Z	2026-02-15T21:21:03Z		ok
+123	pure-admin/vue-pure-admin	https://github.com/pure-admin/vue-pure-admin	vue	482	76	2026-02-15T20:29:49Z	2026-02-15T21:21:04Z		ok
+124	Molunerfinn/PicGo	https://github.com/Molunerfinn/PicGo	vue	164	12	2026-02-15T20:29:49Z	2026-02-15T21:21:04Z		ok
+125	requarks/wiki	https://github.com/requarks/wiki	vue	361	32	2026-02-15T20:29:49Z	2026-02-15T21:21:04Z		ok
+126	vuejs/pinia	https://github.com/vuejs/pinia	vue	157	34	2026-02-15T20:29:50Z	2026-02-15T21:21:04Z		ok
+127	vuex/vuex	https://github.com/vuejs/vuex	vue	117	33	2026-02-15T20:29:50Z	2026-02-15T21:21:04Z		ok
+128	posva/pinia-colada	https://github.com/posva/pinia-colada	vue	220	28	2026-02-15T20:29:50Z	2026-02-15T21:21:04Z		ok
+129	vueuse/vueuse	https://github.com/vueuse/vueuse	vue	840	255	2026-02-15T20:29:50Z	2026-02-15T21:21:05Z	112	ok
+130	logaretm/vee-validate	https://github.com/logaretm/vee-validate	vue	259	28	2026-02-15T20:29:51Z	2026-02-15T21:21:05Z		ok
+131	hoppscotch/hoppscotch	https://github.com/hoppscotch/hoppscotch	vue	1423	178	2026-02-15T20:29:51Z	2026-02-15T21:21:05Z	40	ok
+132	slidevjs/slidev	https://github.com/slidevjs/slidev	vue	397	68	2026-02-15T20:29:52Z	2026-02-15T21:21:07Z		ok
+133	elk-zone/elk	https://github.com/elk-zone/elk	vue	387	39	2026-02-15T20:29:53Z	2026-02-15T21:21:07Z		ok
+134	vuejs/devtools	https://github.com/vuejs/devtools	vue	435	45	2026-02-15T20:29:53Z	2026-02-15T21:21:07Z		ok
+135	vuepress/vuepress-next	https://github.com/vuepress/vuepress-next	vue	400	5	2026-02-15T20:29:53Z	2026-02-15T21:21:08Z		ok
+136	vuestorefront/vue-storefront	https://github.com/vuestorefront/vue-storefront	vue	0	0	2026-02-15T20:29:53Z	2026-02-15T21:21:08Z		no_files
+137	bagisto/bagisto	https://github.com/bagisto/bagisto	vue	128	31	2026-02-15T20:29:53Z	2026-02-15T21:21:08Z		ok
+138	getferdi/ferdi	https://github.com/getferdi/ferdi	vue	0	0	2026-02-15T20:29:54Z	2026-02-15T21:21:08Z		clone_failed
+139	frappe/frappe	https://github.com/frappe/frappe	vue	354	25	2026-02-15T20:29:54Z	2026-02-15T21:21:08Z		ok
+140	zammad/zammad	https://github.com/zammad/zammad	vue	2755	206	2026-02-15T20:29:54Z	2026-02-15T21:21:09Z		ok
+141	Lissy93/dashy	https://github.com/Lissy93/dashy	vue	214	28	2026-02-15T20:29:56Z	2026-02-15T21:21:11Z		ok
+142	massCodeIO/massCode	https://github.com/massCodeIO/massCode	vue	218	17	2026-02-15T20:29:56Z	2026-02-15T21:21:11Z		ok
+143	CorentinTh/it-tools	https://github.com/CorentinTh/it-tools	vue	432	8	2026-02-15T20:29:56Z	2026-02-15T21:21:11Z		ok
+144	fenixsoft/awesome-fenix	https://github.com/fenixsoft/awesome-fenix	vue	20	3	2026-02-15T20:29:57Z	2026-02-15T21:21:11Z		ok
+145	yangzongzhuan/RuoYi-Vue3	https://github.com/yangzongzhuan/RuoYi-Vue3	vue	148	44	2026-02-15T20:29:57Z	2026-02-15T21:21:11Z		ok
+146	antfu/vitesse	https://github.com/antfu/vitesse	vue	29	1	2026-02-15T20:29:57Z	2026-02-15T21:21:11Z		ok
+147	lusaxweb/vuesax-next	https://github.com/lusaxweb/vuesax-next	vue	333	91	2026-02-15T20:29:57Z	2026-02-15T21:21:11Z		ok
+148	dcloudio/uni-app	https://github.com/dcloudio/uni-app	vue	3233	1218	2026-02-15T20:29:57Z	2026-02-15T21:21:11Z		ok
+149	alibaba/formily	https://github.com/alibaba/formily	vue	726	73	2026-02-15T20:30:02Z	2026-02-15T21:21:17Z		ok
+150	youzan/vant	https://github.com/youzan/vant	vue	899	135	2026-02-15T20:30:03Z	2026-02-15T21:21:18Z		ok
+151	angular/angular	https://github.com/angular/angular	angular	6124	200	2026-02-15T20:30:04Z	2026-02-15T21:21:18Z		ok
+152	angular/components	https://github.com/angular/components	angular	2311	155	2026-02-15T20:30:11Z	2026-02-15T21:21:25Z		ok
+153	nrwl/nx	https://github.com/nrwl/nx	angular	4742	0	2026-02-15T20:30:14Z	2026-02-15T21:21:29Z		ok
+154	angular/angular-cli	https://github.com/angular/angular-cli	angular	1077	0	2026-02-15T20:30:19Z	2026-02-15T21:21:34Z		ok
+155	analogjs/analog	https://github.com/analogjs/analog	angular	522	4	2026-02-15T20:30:20Z	2026-02-15T21:21:35Z		ok
+156	primefaces/primeng	https://github.com/primefaces/primeng	angular	3223	101	2026-02-15T20:30:20Z	2026-02-15T21:21:35Z		ok
+157	ng-bootstrap/ng-bootstrap	https://github.com/ng-bootstrap/ng-bootstrap	angular	599	21	2026-02-15T20:30:23Z	2026-02-15T21:21:37Z		ok
+158	vmware-clarity/ng-clarity	https://github.com/vmware-clarity/ng-clarity	angular	1648	92	2026-02-15T20:30:23Z	2026-02-15T21:21:38Z		ok
+159	ng-zorro/ng-zorro-antd	https://github.com/NG-ZORRO/ng-zorro-antd	angular	1912	171	2026-02-15T20:30:25Z	2026-02-15T21:21:39Z		ok
+160	valor-software/ngx-bootstrap	https://github.com/valor-software/ngx-bootstrap	angular	1154	24	2026-02-15T20:30:26Z	2026-02-15T21:21:41Z		ok
+161	nicekiwi/realworld-angular	https://github.com/gothinkster/angular-realworld-example-app	angular	68	1	2026-02-15T20:30:27Z	2026-02-15T21:21:42Z		ok
+162	akveo/ngx-admin	https://github.com/akveo/ngx-admin	angular	244	69	2026-02-15T20:30:27Z	2026-02-15T21:21:42Z		ok
+163	angular-university/rxjs-course	https://github.com/angular-university/rxjs-course	angular	29	2	2026-02-15T20:30:27Z	2026-02-15T21:21:42Z		ok
+164	tomastrajan/angular-ngrx-material-starter	https://github.com/tomastrajan/angular-ngrx-material-starter	angular	142	5	2026-02-15T20:30:27Z	2026-02-15T21:21:42Z		ok
+165	pwa-builder/pwabuilder	https://github.com/nicekiwi/nicekiwi	angular	0	0	2026-02-15T20:30:27Z	2026-02-15T21:21:42Z		clone_failed
+166	ngrx/platform	https://github.com/ngrx/platform	angular	1187	5	2026-02-15T20:30:27Z	2026-02-15T21:21:42Z		ok
+167	ngxs/store	https://github.com/ngxs/store	angular	447	20	2026-02-15T20:30:28Z	2026-02-15T21:21:43Z		ok
+168	ngneat/elf	https://github.com/ngneat/elf	angular	206	4	2026-02-15T20:30:29Z	2026-02-15T21:21:43Z		ok
+169	rx-angular/rx-angular	https://github.com/rx-angular/rx-angular	angular	1018	29	2026-02-15T20:30:29Z	2026-02-15T21:21:43Z		ok
+170	ngneat/until-destroy	https://github.com/ngneat/until-destroy	angular	66	19	2026-02-15T20:30:30Z	2026-02-15T21:21:44Z		ok
+171	ever-co/ever-gauzy	https://github.com/ever-co/ever-gauzy	angular	7906	1071	2026-02-15T20:30:30Z	2026-02-15T21:21:44Z		ok
+172	bitwarden/clients	https://github.com/bitwarden/clients	angular	4962	56	2026-02-15T20:30:36Z	2026-02-15T21:21:50Z		ok
+173	angular/angular-realworld-example-app	https://github.com/gothinkster/angular-realworld-example-app	angular	68	1	2026-02-15T20:30:41Z	2026-02-15T21:21:55Z	161	ok
+174	treojs/treo	https://github.com/ngneat/transloco	angular	263	0	2026-02-15T20:30:41Z	2026-02-15T21:21:55Z		ok
+175	SAP/spartacus	https://github.com/SAP/spartacus	angular	8709	214	2026-02-15T20:30:41Z	2026-02-15T21:21:56Z		ok
+176	compodoc/compodoc	https://github.com/compodoc/compodoc	angular	656	10	2026-02-15T20:30:47Z	2026-02-15T21:22:01Z		ok
+177	scully-io/scully	https://github.com/scullyio/scully	angular	403	9	2026-02-15T20:30:48Z	2026-02-15T21:22:03Z		ok
+178	testing-library/angular-testing-library	https://github.com/testing-library/angular-testing-library	angular	168	5	2026-02-15T20:30:49Z	2026-02-15T21:22:03Z		ok
+179	ngneat/spectator	https://github.com/ngneat/spectator	angular	349	3	2026-02-15T20:30:49Z	2026-02-15T21:22:03Z		ok
+180	nicekiwi/angular-eslint	https://github.com/angular-eslint/angular-eslint	angular	419	0	2026-02-15T20:30:49Z	2026-02-15T21:22:03Z		ok
+181	gothinkster/angular-realworld-example-app	https://github.com/gothinkster/angular-realworld-example-app	angular	68	1	2026-02-15T20:30:49Z	2026-02-15T21:22:04Z	161	ok
+182	ng-select/ng-select	https://github.com/ng-select/ng-select	angular	93	15	2026-02-15T20:30:49Z	2026-02-15T21:22:04Z		ok
+183	mattlewis92/angular-calendar	https://github.com/mattlewis92/angular-calendar	angular	180	5	2026-02-15T20:30:49Z	2026-02-15T21:22:04Z		ok
+184	swimlane/ngx-datatable	https://github.com/swimlane/ngx-datatable	angular	141	62	2026-02-15T20:30:49Z	2026-02-15T21:22:04Z		ok
+185	swimlane/ngx-charts	https://github.com/swimlane/ngx-charts	angular	176	30	2026-02-15T20:30:50Z	2026-02-15T21:22:04Z		ok
+186	ngx-formly/ngx-formly	https://github.com/ngx-formly/ngx-formly	angular	665	7	2026-02-15T20:30:50Z	2026-02-15T21:22:04Z		ok
+187	akveo/nebular	https://github.com/akveo/nebular	angular	1016	65	2026-02-15T20:30:50Z	2026-02-15T21:22:05Z		ok
+188	ngx-translate/core	https://github.com/ngx-translate/core	angular	51	1	2026-02-15T20:30:51Z	2026-02-15T21:22:05Z		ok
+189	angular/angularfire	https://github.com/angular/angularfire	angular	239	2	2026-02-15T20:30:51Z	2026-02-15T21:22:05Z		ok
+190	ionic-team/ionic-framework	https://github.com/ionic-team/ionic-framework	angular	1467	80	2026-02-15T20:30:51Z	2026-02-15T21:22:06Z		ok
+191	floating-ui/floating-ui	https://github.com/floating-ui/floating-ui	react	345	90	2026-02-15T20:30:53Z	2026-02-15T21:22:07Z		ok
+192	dexie/Dexie.js	https://github.com/dexie/Dexie.js	react	596	159	2026-02-15T20:30:53Z	2026-02-15T21:22:08Z		ok
+193	recharts/recharts	https://github.com/recharts/recharts	react	1116	48	2026-02-15T20:30:54Z	2026-02-15T21:22:08Z		ok
+194	nivo-rocks/nivo	https://github.com/plouc/nivo	react	1212	13	2026-02-15T20:30:56Z	2026-02-15T21:22:10Z		ok
+195	react-hook-form/react-hook-form	https://github.com/react-hook-form/react-hook-form	react	404	72	2026-02-15T20:30:57Z	2026-02-15T21:22:11Z		ok
+196	formium/formik	https://github.com/jaredpalmer/formik	react	126	10	2026-02-15T20:30:58Z	2026-02-15T21:22:12Z		ok
+197	JedWatson/react-select	https://github.com/JedWatson/react-select	react	248	38	2026-02-15T20:30:58Z	2026-02-15T21:22:12Z		ok
+198	downshift-js/downshift	https://github.com/downshift-js/downshift	react	180	14	2026-02-15T20:30:58Z	2026-02-15T21:22:13Z		ok
+199	react-dnd/react-dnd	https://github.com/react-dnd/react-dnd	react	341	46	2026-02-15T20:30:58Z	2026-02-15T21:22:13Z		ok
+200	atlassian/react-beautiful-dnd	https://github.com/atlassian/react-beautiful-dnd	react	711	1	2026-02-15T20:30:58Z	2026-02-15T21:22:13Z		ok
+201	testing-library/react-testing-library	https://github.com/testing-library/react-testing-library	react	34	0	2026-02-15T20:30:58Z	2026-02-15T21:22:13Z		ok
+202	enzyme-js/enzyme	https://github.com/enzymejs/enzyme	react	168	8	2026-02-15T20:30:58Z	2026-02-15T21:22:13Z		ok
+203	wojtekmaj/react-lifecycle-methods-diagram	https://github.com/wojtekmaj/react-lifecycle-methods-diagram	react	29	0	2026-02-15T20:30:59Z	2026-02-15T21:22:13Z		ok
+204	welldone-software/why-did-you-render	https://github.com/welldone-software/why-did-you-render	react	109	1	2026-02-15T20:30:59Z	2026-02-15T21:22:13Z		ok
+205	pmmmwh/react-refresh-webpack-plugin	https://github.com/pmmmwh/react-refresh-webpack-plugin	react	150	11	2026-02-15T20:30:59Z	2026-02-15T21:22:13Z		ok
+206	gaearon/react-hot-loader	https://github.com/gaearon/react-hot-loader	react	228	9	2026-02-15T20:30:59Z	2026-02-15T21:22:13Z		ok
+207	styleguidist/react-styleguidist	https://github.com/styleguidist/react-styleguidist	react	507	4	2026-02-15T20:30:59Z	2026-02-15T21:22:14Z		ok
+208	react-cosmos/react-cosmos	https://github.com/react-cosmos/react-cosmos	react	705	46	2026-02-15T20:30:59Z	2026-02-15T21:22:14Z		ok
+209	debugger/react-inspector	https://github.com/storybookjs/react-inspector	react	40	1	2026-02-15T20:30:59Z	2026-02-15T21:22:14Z		ok
+210	davidkpiano/xstate	https://github.com/statelyai/xstate	react	437	388	2026-02-15T20:31:00Z	2026-02-15T21:22:14Z		ok
+211	metabase/metabase	https://github.com/metabase/metabase	react	9686	238	2026-02-15T20:31:00Z	2026-02-15T21:22:15Z		ok
+212	redash/redash	https://github.com/getredash/redash	react	568	32	2026-02-15T20:31:09Z	2026-02-15T21:22:24Z		ok
+213	lightdash/lightdash	https://github.com/lightdash/lightdash	react	2966	105	2026-02-15T20:31:10Z	2026-02-15T21:22:25Z		ok
+214	preset-io/superset	https://github.com/apache/superset	react	3531	271	2026-02-15T20:31:14Z	2026-02-15T21:22:28Z	32	ok
+215	cube-js/cube	https://github.com/cube-js/cube	react	1341	200	2026-02-15T20:31:18Z	2026-02-15T21:22:33Z		ok
+216	keen/keen-dataviz.js	https://github.com/keen/keen-dataviz.js	react	76	26	2026-02-15T20:31:20Z	2026-02-15T21:22:35Z		ok
+217	airbnb/visx	https://github.com/airbnb/visx	react	1007	12	2026-02-15T20:31:20Z	2026-02-15T21:22:35Z		ok
+218	elastic/kibana	https://github.com/elastic/kibana	react	48915	1796	2026-02-15T20:31:21Z	2026-02-15T21:22:36Z		ok
+219	posthog/posthog	https://github.com/PostHog/posthog	react	5707	662	2026-02-15T20:32:19Z	2026-02-15T21:23:34Z		ok
+220	umami-software/umami	https://github.com/umami-software/umami	react	674	7	2026-02-15T20:32:28Z	2026-02-15T21:23:43Z		ok
+221	chatwoot/chatwoot	https://github.com/chatwoot/chatwoot	react	1968	84	2026-02-15T20:32:29Z	2026-02-15T21:23:43Z		ok
+222	getlago/lago	https://github.com/getlago/lago	react	0	0	2026-02-15T20:32:30Z	2026-02-15T21:23:45Z		no_files
+223	formbricks/formbricks	https://github.com/formbricks/formbricks	react	2072	134	2026-02-15T20:32:30Z	2026-02-15T21:23:45Z		ok
+224	infisical/infisical	https://github.com/Infisical/infisical	react	5695	199	2026-02-15T20:32:33Z	2026-02-15T21:23:48Z		ok
+225	windmill-labs/windmill	https://github.com/windmill-labs/windmill	react	606	154	2026-02-15T20:32:40Z	2026-02-15T21:23:55Z		ok
+226	n8n-io/n8n	https://github.com/n8n-io/n8n	react	10935	462	2026-02-15T20:32:42Z	2026-02-15T21:23:57Z		ok
+227	activepieces/activepieces	https://github.com/activepieces/activepieces	react	0	0	2026-02-15T20:32:58Z	2026-02-15T21:24:12Z		clone_failed
+228	replicate/cog	https://github.com/replicate/cog	react	0	0	2026-02-15T20:32:58Z	2026-02-15T21:24:12Z		no_files
+229	orchest/orchest	https://github.com/orchest/orchest	react	628	127	2026-02-15T20:32:58Z	2026-02-15T21:24:12Z		ok
+230	dagger/dagger	https://github.com/dagger/dagger	react	315	2	2026-02-15T20:32:58Z	2026-02-15T21:24:13Z		ok
+231	palantir/blueprint	https://github.com/palantir/blueprint	react	909	118	2026-02-15T20:32:59Z	2026-02-15T21:24:13Z		ok
+232	grommet/grommet	https://github.com/grommet/grommet	react	1196	20	2026-02-15T20:33:00Z	2026-02-15T21:24:15Z		ok
+233	uber/baseweb	https://github.com/uber/baseweb	react	2433	109	2026-02-15T20:33:01Z	2026-02-15T21:24:15Z		ok
+234	carbon-design-system/carbon	https://github.com/carbon-design-system/carbon	react	2445	247	2026-02-15T20:33:02Z	2026-02-15T21:24:17Z		ok
+235	microsoft/fluentui	https://github.com/microsoft/fluentui	react	12559	468	2026-02-15T20:33:04Z	2026-02-15T21:24:19Z		ok
+236	primer/react	https://github.com/primer/react	react	1014	147	2026-02-15T20:33:12Z	2026-02-15T21:24:27Z		ok
+237	salesforce/design-system-react	https://github.com/salesforce/design-system-react	react	2365	48	2026-02-15T20:33:13Z	2026-02-15T21:24:28Z		ok
+238	elastic/eui	https://github.com/elastic/eui	react	3052	181	2026-02-15T20:33:15Z	2026-02-15T21:24:30Z		ok
+239	zendesk/garden	https://github.com/zendeskgarden/react-components	react	1331	25	2026-02-15T20:33:17Z	2026-02-15T21:24:32Z		ok
+240	pingcap/tidb-dashboard	https://github.com/pingcap/tidb-dashboard	react	0	0	2026-02-15T20:33:18Z	2026-02-15T21:24:33Z		clone_failed
+241	jitsi/jitsi-meet	https://github.com/jitsi/jitsi-meet	react	1976	183	2026-02-15T20:33:18Z	2026-02-15T21:24:33Z		ok
+242	bigbluebutton/bigbluebutton	https://github.com/bigbluebutton/bigbluebutton	react	1371	728	2026-02-15T20:33:20Z	2026-02-15T21:24:34Z		ok
+243	zulip/zulip	https://github.com/zulip/zulip	react	469	182	2026-02-15T20:33:22Z	2026-02-15T21:24:36Z		ok
+244	signalapp/Signal-Desktop	https://github.com/signalapp/Signal-Desktop	react	2679	411	2026-02-15T20:33:23Z	2026-02-15T21:24:38Z		ok
+245	element-hq/element-web	https://github.com/vector-im/element-web	react	2461	216	2026-02-15T20:33:27Z	2026-02-15T21:24:41Z		ok
+246	tldraw/tldraw	https://github.com/tldraw/tldraw	react	2277	305	2026-02-15T20:33:30Z	2026-02-15T21:24:45Z		ok
+247	hedgedoc/hedgedoc	https://github.com/hedgedoc/hedgedoc	react	1347	48	2026-02-15T20:33:34Z	2026-02-15T21:24:48Z		ok
+248	overleaf/overleaf	https://github.com/overleaf/overleaf	react	3853	636	2026-02-15T20:33:35Z	2026-02-15T21:24:50Z		ok
+249	leancloud/ChatKit-OC	https://github.com/leancloud/ChatKit-OC	react	0	0	2026-02-15T20:33:40Z	2026-02-15T21:24:54Z		no_files
+250	stream-labs/streamlabs-obs	https://github.com/stream-labs/streamlabs-obs	react	1063	320	2026-02-15T20:33:40Z	2026-02-15T21:24:54Z		ok
+251	reactioncommerce/reaction	https://github.com/reactioncommerce/reaction	react	1804	127	2026-02-15T20:33:41Z	2026-02-15T21:24:55Z		ok
+252	vendure-ecommerce/vendure	https://github.com/vendure-ecommerce/vendure	react	2680	500	2026-02-15T20:33:42Z	2026-02-15T21:24:56Z		ok
+253	spree/spree	https://github.com/spree/spree	react	208	71	2026-02-15T20:33:45Z	2026-02-15T21:25:00Z		ok
+254	shopware/shopware	https://github.com/shopware/shopware	react	3152	381	2026-02-15T20:33:46Z	2026-02-15T21:25:00Z		ok
+255	woocommerce/woocommerce	https://github.com/woocommerce/woocommerce	react	5449	476	2026-02-15T20:33:50Z	2026-02-15T21:25:05Z		ok
+256	prestashop/prestashop	https://github.com/PrestaShop/PrestaShop	react	1945	412	2026-02-15T20:33:55Z	2026-02-15T21:25:09Z		ok
+257	sylius/sylius	https://github.com/Sylius/Sylius	react	33	20	2026-02-15T20:33:59Z	2026-02-15T21:25:14Z		ok
+258	bagisto/bagisto	https://github.com/bagisto/bagisto	react	128	31	2026-02-15T20:34:00Z	2026-02-15T21:25:14Z	137	ok
+259	shopify/hydrogen	https://github.com/Shopify/hydrogen	react	1043	60	2026-02-15T20:34:00Z	2026-02-15T21:25:15Z		ok
+260	commercelayer/commercelayer-react-components	https://github.com/commercelayer/commercelayer-react-components	react	386	14	2026-02-15T20:34:02Z	2026-02-15T21:25:17Z		ok
+261	facebook/docusaurus	https://github.com/facebook/docusaurus	react	1145	36	2026-02-15T20:34:02Z	2026-02-15T21:25:17Z	69	ok
+262	outline/outline	https://github.com/outline/outline	react	2068	169	2026-02-15T20:34:03Z	2026-02-15T21:25:18Z	70	ok
+263	logseq/logseq	https://github.com/logseq/logseq	react	102	107	2026-02-15T20:34:05Z	2026-02-15T21:25:20Z		ok
+264	notable/notable	https://github.com/notable/notable	react	1	0	2026-02-15T20:34:06Z	2026-02-15T21:25:20Z		ok
+265	BoostIO/BoostNote-App	https://github.com/BoostIO/BoostNote-App	react	912	77	2026-02-15T20:34:06Z	2026-02-15T21:25:20Z		ok
+266	codex-team/editor.js	https://github.com/codex-team/editor.js	react	238	14	2026-02-15T20:34:06Z	2026-02-15T21:25:21Z		ok
+267	toeverything/AFFiNE	https://github.com/toeverything/AFFiNE	react	6673	887	2026-02-15T20:34:07Z	2026-02-15T21:25:21Z		ok
+268	typeorm/typeorm	https://github.com/typeorm/typeorm	react	3375	1	2026-02-15T20:34:13Z	2026-02-15T21:25:28Z		ok
+269	facebook/lexical	https://github.com/facebook/lexical	react	824	103	2026-02-15T20:34:17Z	2026-02-15T21:25:31Z		ok
+270	doodlewind/elegant-writing	https://github.com/uiwjs/react-md-editor	react	60	9	2026-02-15T20:34:18Z	2026-02-15T21:25:32Z		ok
+271	withfig/autocomplete	https://github.com/withfig/autocomplete	react	1460	1	2026-02-15T20:34:18Z	2026-02-15T21:25:33Z		ok
+272	infinitered/reactotron	https://github.com/infinitered/reactotron	react	388	19	2026-02-15T20:34:24Z	2026-02-15T21:25:39Z		ok
+273	stoplightio/prism	https://github.com/stoplightio/prism	react	138	2	2026-02-15T20:34:24Z	2026-02-15T21:25:39Z		ok
+274	backstage/backstage	https://github.com/backstage/backstage	react	6839	515	2026-02-15T20:34:24Z	2026-02-15T21:25:39Z		ok
+275	tensorflow/tfjs-examples	https://github.com/tensorflow/tfjs-examples	react	248	147	2026-02-15T20:34:30Z	2026-02-15T21:25:45Z		ok
+276	marmelab/react-admin	https://github.com/marmelab/react-admin	react	1665	565	2026-02-15T20:34:31Z	2026-02-15T21:25:45Z		ok
+277	react-boilerplate/react-boilerplate	https://github.com/react-boilerplate/react-boilerplate	react	222	2	2026-02-15T20:34:32Z	2026-02-15T21:25:47Z		ok
+278	jquense/yup	https://github.com/jquense/yup	react	54	0	2026-02-15T20:34:32Z	2026-02-15T21:25:47Z		ok
+279	streamich/react-use	https://github.com/streamich/react-use	react	330	51	2026-02-15T20:34:33Z	2026-02-15T21:25:47Z		ok
+280	pmndrs/react-spring	https://github.com/pmndrs/react-spring	react	420	38	2026-02-15T20:34:33Z	2026-02-15T21:25:47Z		ok
+281	ionic-team/ionic-framework	https://github.com/ionic-team/ionic-framework	react	1467	237	2026-02-15T20:34:33Z	2026-02-15T21:25:48Z	190	ok
+282	NativeScript/NativeScript	https://github.com/NativeScript/NativeScript	react	1382	61	2026-02-15T20:34:35Z	2026-02-15T21:25:49Z		ok
+283	apache/cordova	https://github.com/apache/cordova-android	react	62	12	2026-02-15T20:34:37Z	2026-02-15T21:25:52Z		ok
+284	react-native-community/react-native-webview	https://github.com/react-native-webview/react-native-webview	react	49	1	2026-02-15T20:34:38Z	2026-02-15T21:25:52Z		ok
+285	react-native-community/react-native-maps	https://github.com/react-native-maps/react-native-maps	react	108	5	2026-02-15T20:34:38Z	2026-02-15T21:25:52Z		ok
+286	oblador/react-native-vector-icons	https://github.com/oblador/react-native-vector-icons	react	145	2	2026-02-15T20:34:38Z	2026-02-15T21:25:52Z		ok
+287	GeekyAnts/NativeBase	https://github.com/GeekyAnts/NativeBase	react	1110	17	2026-02-15T20:34:38Z	2026-02-15T21:25:52Z		ok
+288	react-native-elements/react-native-elements	https://github.com/react-native-elements/react-native-elements	react	384	15	2026-02-15T20:34:38Z	2026-02-15T21:25:53Z		ok
+289	wix/react-native-ui-lib	https://github.com/wix/react-native-ui-lib	react	692	37	2026-02-15T20:34:39Z	2026-02-15T21:25:54Z		ok
+290	facebook/react-native	https://github.com/facebook/react-native	react	2049	83	2026-02-15T20:34:40Z	2026-02-15T21:25:55Z		ok
+291	standardnotes/app	https://github.com/standardnotes/app	react	2331	157	2026-02-15T20:34:41Z	2026-02-15T21:25:56Z		ok
+292	AppFlowy-IO/AppFlowy	https://github.com/AppFlowy-IO/AppFlowy	react	1	0	2026-02-15T20:34:43Z	2026-02-15T21:25:58Z		ok
+293	toeverything/AFFiNE	https://github.com/toeverything/AFFiNE	react	6673	887	2026-02-15T20:34:43Z	2026-02-15T21:25:58Z	267	ok
+294	usememos/memos	https://github.com/usememos/memos	react	295	21	2026-02-15T20:34:49Z	2026-02-15T21:26:04Z		ok
+295	laurent22/joplin	https://github.com/laurent22/joplin	react	3404	398	2026-02-15T20:34:49Z	2026-02-15T21:26:04Z		ok
+296	marktext/marktext	https://github.com/marktext/marktext	react	363	95	2026-02-15T20:34:54Z	2026-02-15T21:26:08Z		ok
+297	notable/notable	https://github.com/notable/notable	react	1	0	2026-02-15T20:34:54Z	2026-02-15T21:26:09Z	264	ok
+298	dendronhq/dendron	https://github.com/dendronhq/dendron	react	1130	90	2026-02-15T20:34:54Z	2026-02-15T21:26:09Z		ok
+299	foambubble/foam	https://github.com/foambubble/foam	react	192	24	2026-02-15T20:34:56Z	2026-02-15T21:26:11Z		ok
+300	athensresearch/athens	https://github.com/athensresearch/athens	react	78	12	2026-02-15T20:34:57Z	2026-02-15T21:26:11Z		ok
+301	nuxt-community/nuxt-modules	https://github.com/nuxt-community/modules	vue	8	0	2026-02-15T20:34:57Z	2026-02-15T21:26:11Z		ok
+302	nuxt/devtools	https://github.com/nuxt/devtools	vue	357	30	2026-02-15T20:34:57Z	2026-02-15T21:26:11Z		ok
+303	nuxt-community/auth-module	https://github.com/nuxt-community/auth-module	vue	80	0	2026-02-15T20:34:57Z	2026-02-15T21:26:11Z		ok
+304	nuxt/image	https://github.com/nuxt/image	vue	107	0	2026-02-15T20:34:57Z	2026-02-15T21:26:11Z		ok
+305	nuxt/content	https://github.com/nuxt/content	vue	212	3	2026-02-15T20:34:57Z	2026-02-15T21:26:12Z		ok
+306	nuxt/ui	https://github.com/nuxt/ui	vue	1148	29	2026-02-15T20:34:57Z	2026-02-15T21:26:12Z		ok
+307	vuejs/apollo	https://github.com/vuejs/apollo	vue	241	32	2026-02-15T20:34:58Z	2026-02-15T21:26:12Z		ok
+308	vuejs/vue-router	https://github.com/vuejs/router	vue	351	34	2026-02-15T20:34:58Z	2026-02-15T21:26:12Z		ok
+309	vuejs/test-utils	https://github.com/vuejs/test-utils	vue	151	4	2026-02-15T20:34:58Z	2026-02-15T21:26:13Z		ok
+310	vuejs/vue-loader	https://github.com/vuejs/vue-loader	vue	80	1	2026-02-15T20:34:58Z	2026-02-15T21:26:13Z		ok
+311	bootstrap-vue/bootstrap-vue	https://github.com/bootstrap-vue/bootstrap-vue	vue	614	24	2026-02-15T20:34:58Z	2026-02-15T21:26:13Z		ok
+312	buefy/buefy	https://github.com/buefy/buefy	vue	647	19	2026-02-15T20:34:59Z	2026-02-15T21:26:14Z		ok
+313	epicmaxco/vuestic-ui	https://github.com/epicmaxco/vuestic-ui	vue	2343	141	2026-02-15T20:34:59Z	2026-02-15T21:26:14Z		ok
+314	lusaxweb/vuesax	https://github.com/lusaxweb/vuesax	vue	309	59	2026-02-15T20:35:00Z	2026-02-15T21:26:15Z		ok
+315	tailwindlabs/headlessui	https://github.com/tailwindlabs/headlessui	vue	409	217	2026-02-15T20:35:00Z	2026-02-15T21:26:15Z	80	ok
+316	hoppscotch/hoppscotch	https://github.com/hoppscotch/hoppscotch	vue	1423	178	2026-02-15T20:35:01Z	2026-02-15T21:26:16Z	40	ok
+317	vuematerial/vue-material	https://github.com/vuematerial/vue-material	vue	482	46	2026-02-15T20:35:02Z	2026-02-15T21:26:17Z		ok
+318	vuejs/composition-api	https://github.com/vuejs/composition-api	vue	92	129	2026-02-15T20:35:03Z	2026-02-15T21:26:17Z		ok
+319	vuelidate/vuelidate	https://github.com/vuelidate/vuelidate	vue	160	16	2026-02-15T20:35:03Z	2026-02-15T21:26:17Z		ok
+320	vee-validate/vee-validate	https://github.com/logaretm/vee-validate	vue	259	28	2026-02-15T20:35:03Z	2026-02-15T21:26:17Z	130	ok
+321	coreui/coreui-vue	https://github.com/coreui/coreui-vue	vue	358	67	2026-02-15T20:35:03Z	2026-02-15T21:26:18Z		ok
+322	epicmaxco/vuestic-admin	https://github.com/epicmaxco/vuestic-admin	vue	170	3	2026-02-15T20:35:03Z	2026-02-15T21:26:18Z		ok
+323	d2-projects/d2-admin	https://github.com/d2-projects/d2-admin	vue	211	17	2026-02-15T20:35:03Z	2026-02-15T21:26:18Z		ok
+324	view-design/ViewUI	https://github.com/view-design/ViewUI	vue	417	66	2026-02-15T20:35:03Z	2026-02-15T21:26:18Z		ok
+325	heyui/heyui	https://github.com/heyui/heyui	vue	197	94	2026-02-15T20:35:04Z	2026-02-15T21:26:18Z		ok
+326	airyland/vux	https://github.com/airyland/vux	vue	551	210	2026-02-15T20:35:04Z	2026-02-15T21:26:18Z		ok
+327	didi/cube-ui	https://github.com/didi/cube-ui	vue	572	970	2026-02-15T20:35:04Z	2026-02-15T21:26:19Z		ok
+328	NervJS/taro-ui	https://github.com/NervJS/taro-ui	vue	517	37	2026-02-15T20:35:08Z	2026-02-15T21:26:23Z		ok
+329	ElemeFE/mint-ui	https://github.com/ElemeFE/mint-ui	vue	146	118	2026-02-15T20:35:09Z	2026-02-15T21:26:24Z		ok
+330	nuxt-community/admin-template	https://github.com/nuxt-community/admin-template	vue	0	0	2026-02-15T20:35:09Z	2026-02-15T21:26:24Z		clone_failed
+331	vuejs/pinia	https://github.com/vuejs/pinia	vue	157	34	2026-02-15T20:35:09Z	2026-02-15T21:26:24Z	126	ok
+332	robinvdvleuten/vuex-persistedstate	https://github.com/robinvdvleuten/vuex-persistedstate	vue	2	2	2026-02-15T20:35:09Z	2026-02-15T21:26:24Z		ok
+333	championswimmer/vuex-persist	https://github.com/championswimmer/vuex-persist	vue	21	27	2026-02-15T20:35:09Z	2026-02-15T21:26:24Z		ok
+334	vuex-orm/vuex-orm	https://github.com/vuex-orm/vuex-orm	vue	211	0	2026-02-15T20:35:09Z	2026-02-15T21:26:24Z		ok
+335	davestewart/vuex-pathify	https://github.com/davestewart/vuex-pathify	vue	28	1	2026-02-15T20:35:10Z	2026-02-15T21:26:24Z		ok
+336	logaretm/villus	https://github.com/logaretm/villus	vue	69	13	2026-02-15T20:35:10Z	2026-02-15T21:26:24Z		ok
+337	vuejs/apollo	https://github.com/vuejs/apollo	vue	241	32	2026-02-15T20:35:10Z	2026-02-15T21:26:24Z	307	ok
+338	tanstack/query	https://github.com/TanStack/query	vue	951	375	2026-02-15T20:35:10Z	2026-02-15T21:26:24Z	23	ok
+339	posva/pinia-plugin-persistedstate	https://github.com/prazdevs/pinia-plugin-persistedstate	vue	24	0	2026-02-15T20:35:11Z	2026-02-15T21:26:26Z		ok
+340	harlan-zw/nuxt-simple-robots	https://github.com/harlan-zw/nuxt-simple-robots	vue	80	1	2026-02-15T20:35:11Z	2026-02-15T21:26:26Z		ok
+341	socketio/socket.io-client	https://github.com/socketio/socket.io-client	vue	0	0	2026-02-15T20:35:11Z	2026-02-15T21:26:26Z		no_files
+342	socketio/socket.io	https://github.com/socketio/socket.io	vue	364	207	2026-02-15T20:35:11Z	2026-02-15T21:26:26Z	46	ok
+343	nuxt-modules/supabase	https://github.com/nuxt-modules/supabase	vue	43	7	2026-02-15T20:35:12Z	2026-02-15T21:26:26Z		ok
+344	vueuse/motion	https://github.com/vueuse/motion	vue	107	16	2026-02-15T20:35:12Z	2026-02-15T21:26:26Z		ok
+345	vuejs/vue-rx	https://github.com/vuejs/vue-rx	vue	15	17	2026-02-15T20:35:12Z	2026-02-15T21:26:26Z		ok
+346	websanova/vue-auth	https://github.com/websanova/vue-auth	vue	68	6	2026-02-15T20:35:12Z	2026-02-15T21:26:26Z		ok
+347	vueuse/head	https://github.com/unjs/unhead	vue	505	64	2026-02-15T20:35:12Z	2026-02-15T21:26:26Z		ok
+348	vue-reactivity/watch	https://github.com/vue-reactivity/watch	vue	3	0	2026-02-15T20:35:12Z	2026-02-15T21:26:27Z		ok
+349	posva/pinia-colada	https://github.com/posva/pinia-colada	vue	220	28	2026-02-15T20:35:12Z	2026-02-15T21:26:27Z	128	ok
+350	unjs/h3	https://github.com/unjs/h3	vue	125	26	2026-02-15T20:35:12Z	2026-02-15T21:26:27Z		ok
+351	unocss/unocss	https://github.com/unocss/unocss	vue	887	31	2026-02-15T20:35:12Z	2026-02-15T21:26:27Z		ok
+352	windicss/windicss	https://github.com/windicss/windicss	vue	139	4	2026-02-15T20:35:13Z	2026-02-15T21:26:27Z		ok
+353	saadeghi/daisyui	https://github.com/saadeghi/daisyui	vue	139	4	2026-02-15T20:35:13Z	2026-02-15T21:26:28Z		ok
+354	nuxt/ui	https://github.com/nuxt/ui	vue	1148	29	2026-02-15T20:35:13Z	2026-02-15T21:26:28Z	306	ok
+355	chakra-ui/zag	https://github.com/chakra-ui/zag	vue	1457	152	2026-02-15T20:35:14Z	2026-02-15T21:26:28Z		ok
+356	formkit/formkit	https://github.com/formkit/formkit	vue	565	291	2026-02-15T20:35:15Z	2026-02-15T21:26:30Z		ok
+357	oruga-ui/oruga	https://github.com/oruga-ui/oruga	vue	559	40	2026-02-15T20:35:16Z	2026-02-15T21:26:30Z		ok
+358	framework7io/framework7	https://github.com/framework7io/framework7	vue	848	172	2026-02-15T20:35:16Z	2026-02-15T21:26:31Z		ok
+359	konvajs/vue-konva	https://github.com/konvajs/vue-konva	vue	14	4	2026-02-15T20:35:17Z	2026-02-15T21:26:31Z		ok
+360	nuxt-modules/icon	https://github.com/nuxt-modules/icon	vue	33	2	2026-02-15T20:35:17Z	2026-02-15T21:26:31Z		ok
+361	vuejs/devtools-next	https://github.com/vuejs/devtools-next	vue	435	45	2026-02-15T20:35:17Z	2026-02-15T21:26:31Z		ok
+362	vitest-dev/vitest	https://github.com/vitest-dev/vitest	vue	2138	368	2026-02-15T20:35:17Z	2026-02-15T21:26:32Z	75	ok
+363	testing-library/vue-testing-library	https://github.com/testing-library/vue-testing-library	vue	60	3	2026-02-15T20:35:19Z	2026-02-15T21:26:33Z		ok
+364	nuxt/test-utils	https://github.com/nuxt/test-utils	vue	270	8	2026-02-15T20:35:19Z	2026-02-15T21:26:33Z		ok
+365	slidevjs/slidev	https://github.com/slidevjs/slidev	vue	397	68	2026-02-15T20:35:19Z	2026-02-15T21:26:33Z	132	ok
+366	histoire-dev/histoire	https://github.com/histoire-dev/histoire	vue	439	22	2026-02-15T20:35:19Z	2026-02-15T21:26:33Z		ok
+367	antfu/eslint-config	https://github.com/antfu/eslint-config	vue	134	10	2026-02-15T20:35:19Z	2026-02-15T21:26:34Z		ok
+368	vuejs/language-tools	https://github.com/vuejs/language-tools	vue	587	14	2026-02-15T20:35:19Z	2026-02-15T21:26:34Z		ok
+369	johnsoncodehk/volar	https://github.com/vuejs/language-tools	vue	587	14	2026-02-15T20:35:19Z	2026-02-15T21:26:34Z	368	ok
+370	nuxt/eslint-config	https://github.com/nuxt/eslint	vue	63	5	2026-02-15T20:35:20Z	2026-02-15T21:26:34Z		ok
+371	coreui/coreui-free-vue-admin-template	https://github.com/coreui/coreui-free-vue-admin-template	vue	75	3	2026-02-15T20:35:20Z	2026-02-15T21:26:34Z		ok
+372	PanJiaChen/vue-admin-template	https://github.com/PanJiaChen/vue-admin-template	vue	63	2	2026-02-15T20:35:20Z	2026-02-15T21:26:34Z		ok
+373	view-design/ViewUIPlus	https://github.com/view-design/ViewUIPlus	vue	590	85	2026-02-15T20:35:20Z	2026-02-15T21:26:34Z		ok
+374	nuxt/nuxt.com	https://github.com/nuxt/nuxt.com	vue	187	7	2026-02-15T20:35:20Z	2026-02-15T21:26:35Z		ok
+375	nuxt-modules/i18n	https://github.com/nuxt-modules/i18n	vue	385	6	2026-02-15T20:35:20Z	2026-02-15T21:26:35Z		ok
+376	youzan/vant-weapp	https://github.com/youzan/vant-weapp	vue	465	42	2026-02-15T20:35:20Z	2026-02-15T21:26:35Z		ok
+377	dcloudio/uni-app	https://github.com/dcloudio/uni-app	vue	3233	1218	2026-02-15T20:35:21Z	2026-02-15T21:26:35Z	148	ok
+378	weilanwl/ColorUI	https://github.com/weilanwl/ColorUI	vue	74	11	2026-02-15T20:35:25Z	2026-02-15T21:26:40Z		ok
+379	elunez/eladmin-web	https://github.com/elunez/eladmin-web	vue	171	39	2026-02-15T20:35:25Z	2026-02-15T21:26:40Z		ok
+380	vue-bulma/vue-admin	https://github.com/vue-bulma/vue-admin	vue	0	0	2026-02-15T20:35:25Z	2026-02-15T21:26:40Z		no_files
+381	shopware/frontends	https://github.com/shopware/frontends	vue	886	22	2026-02-15T20:35:25Z	2026-02-15T21:26:40Z		ok
+382	vuestorefront/storefront-ui	https://github.com/vuestorefront/storefront-ui	vue	977	47	2026-02-15T20:35:27Z	2026-02-15T21:26:41Z		ok
+383	strapi/strapi	https://github.com/strapi/strapi	vue	4244	100	2026-02-15T20:35:27Z	2026-02-15T21:26:42Z		ok
+384	payloadcms/payload	https://github.com/payloadcms/payload	vue	6022	277	2026-02-15T20:35:31Z	2026-02-15T21:26:46Z	64	ok
+385	netlify/netlify-cms	https://github.com/netlify/netlify-cms	vue	628	20	2026-02-15T20:35:36Z	2026-02-15T21:26:51Z		ok
+386	directus/directus	https://github.com/directus/directus	vue	3110	247	2026-02-15T20:35:37Z	2026-02-15T21:26:52Z	36	ok
+387	sanity-io/sanity	https://github.com/sanity-io/sanity	vue	5147	335	2026-02-15T20:35:40Z	2026-02-15T21:26:55Z	66	ok
+388	tinacms/tinacms	https://github.com/tinacms/tinacms	vue	1052	108	2026-02-15T20:35:44Z	2026-02-15T21:26:59Z	67	ok
+389	BuilderIO/builder	https://github.com/BuilderIO/builder	vue	2158	176	2026-02-15T20:35:46Z	2026-02-15T21:27:00Z	68	ok
+390	keystonejs/keystone	https://github.com/keystonejs/keystone	vue	917	36	2026-02-15T20:35:47Z	2026-02-15T21:27:02Z	65	ok
+391	weex-team/weex	https://github.com/alibaba/weex	vue	681	418	2026-02-15T20:35:48Z	2026-02-15T21:27:03Z		ok
+392	nativescript-vue/nativescript-vue	https://github.com/nativescript-vue/nativescript-vue	vue	58	6	2026-02-15T20:35:51Z	2026-02-15T21:27:06Z		ok
+393	capacitor-community/capacitor-plugins	https://github.com/capacitor-community	vue	0	0	2026-02-15T20:35:51Z	2026-02-15T21:27:06Z		clone_failed
+394	ionic-team/ionic-vue	https://github.com/ionic-team/ionic-framework	vue	1467	234	2026-02-15T20:35:51Z	2026-02-15T21:27:06Z	190	ok
+395	nuxt-community/pwa-module	https://github.com/nuxt-modules/pwa	vue	0	0	2026-02-15T20:35:53Z	2026-02-15T21:27:08Z		clone_failed
+396	onsen-ui/OnsenUI	https://github.com/OnsenUI/OnsenUI	vue	729	203	2026-02-15T20:35:53Z	2026-02-15T21:27:08Z		ok
+397	vuetifyjs/vuetify-nuxt-module	https://github.com/vuetifyjs/vuetify-nuxt-module	vue	0	0	2026-02-15T20:35:54Z	2026-02-15T21:27:08Z		clone_failed
+398	quasarframework/quasar-starter-kit	https://github.com/quasarframework/quasar-starter-kit	vue	42	0	2026-02-15T20:35:54Z	2026-02-15T21:27:08Z		ok
+399	framework7io/framework7-vue	https://github.com/framework7io/framework7	vue	848	172	2026-02-15T20:35:54Z	2026-02-15T21:27:08Z	358	ok
+400	vant-ui/vant	https://github.com/youzan/vant	vue	899	135	2026-02-15T20:35:55Z	2026-02-15T21:27:09Z	150	ok
+401	angular/universal	https://github.com/angular/universal	angular	170	2	2026-02-15T20:35:55Z	2026-02-15T21:27:10Z		ok
+402	angular/angularfire	https://github.com/angular/angularfire	angular	239	2	2026-02-15T20:35:55Z	2026-02-15T21:27:10Z	189	ok
+403	angular/flex-layout	https://github.com/angular/flex-layout	angular	256	2	2026-02-15T20:35:55Z	2026-02-15T21:27:10Z		ok
+404	ngrx/platform	https://github.com/ngrx/platform	angular	1187	5	2026-02-15T20:35:56Z	2026-02-15T21:27:10Z	166	ok
+405	ngxs/store	https://github.com/ngxs/store	angular	447	20	2026-02-15T20:35:57Z	2026-02-15T21:27:11Z	167	ok
+406	ngneat/elf	https://github.com/ngneat/elf	angular	206	4	2026-02-15T20:35:57Z	2026-02-15T21:27:11Z	168	ok
+407	rx-angular/rx-angular	https://github.com/rx-angular/rx-angular	angular	1018	29	2026-02-15T20:35:57Z	2026-02-15T21:27:12Z	169	ok
+408	ngneat/until-destroy	https://github.com/ngneat/until-destroy	angular	66	19	2026-02-15T20:35:58Z	2026-02-15T21:27:12Z	170	ok
+409	ngneat/transloco	https://github.com/ngneat/transloco	angular	263	0	2026-02-15T20:35:58Z	2026-02-15T21:27:12Z	174	ok
+410	ngx-translate/core	https://github.com/ngx-translate/core	angular	51	1	2026-02-15T20:35:58Z	2026-02-15T21:27:12Z	188	ok
+411	taiga-family/taiga-ui	https://github.com/taiga-family/taiga-ui	angular	2995	83	2026-02-15T20:35:58Z	2026-02-15T21:27:13Z		ok
+412	ngx-formly/ngx-formly	https://github.com/ngx-formly/ngx-formly	angular	665	7	2026-02-15T20:36:00Z	2026-02-15T21:27:15Z	186	ok
+413	swimlane/ngx-datatable	https://github.com/swimlane/ngx-datatable	angular	141	62	2026-02-15T20:36:00Z	2026-02-15T21:27:15Z	184	ok
+414	swimlane/ngx-charts	https://github.com/swimlane/ngx-charts	angular	176	30	2026-02-15T20:36:00Z	2026-02-15T21:27:15Z	185	ok
+415	valor-software/ng2-charts	https://github.com/valor-software/ng2-charts	angular	61	0	2026-02-15T20:36:01Z	2026-02-15T21:27:15Z		ok
+416	ng-select/ng-select	https://github.com/ng-select/ng-select	angular	93	15	2026-02-15T20:36:01Z	2026-02-15T21:27:15Z	182	ok
+417	mattlewis92/angular-calendar	https://github.com/mattlewis92/angular-calendar	angular	180	5	2026-02-15T20:36:01Z	2026-02-15T21:27:15Z	183	ok
+418	ng2-dragula/ng2-dragula	https://github.com/valor-software/ng2-dragula	angular	38	4	2026-02-15T20:36:01Z	2026-02-15T21:27:15Z		ok
+419	ng-bootstrap/ng-bootstrap	https://github.com/ng-bootstrap/ng-bootstrap	angular	599	21	2026-02-15T20:36:01Z	2026-02-15T21:27:15Z	157	ok
+420	kolkov/angular-editor	https://github.com/kolkov/angular-editor	angular	29	3	2026-02-15T20:36:01Z	2026-02-15T21:27:16Z		ok
+421	akveo/nebular	https://github.com/akveo/nebular	angular	1016	65	2026-02-15T20:36:01Z	2026-02-15T21:27:16Z	187	ok
+422	akveo/ngx-admin	https://github.com/akveo/ngx-admin	angular	244	69	2026-02-15T20:36:02Z	2026-02-15T21:27:17Z	162	ok
+423	creativetimofficial/material-dashboard-angular2	https://github.com/creativetimofficial/material-dashboard-angular2	angular	52	6	2026-02-15T20:36:02Z	2026-02-15T21:27:17Z		ok
+424	coreui/coreui-free-angular-admin-template	https://github.com/coreui/coreui-free-angular-admin-template	angular	129	6	2026-02-15T20:36:02Z	2026-02-15T21:27:17Z		ok
+425	ngx-rocket/generator-ngx-rocket	https://github.com/ngx-rocket/generator-ngx-rocket	angular	99	2	2026-02-15T20:36:02Z	2026-02-15T21:27:17Z		ok
+426	cloudfoundry/stratos	https://github.com/cloudfoundry/stratos	angular	2071	150	2026-02-15T20:36:02Z	2026-02-15T21:27:17Z		ok
+427	DanWahlin/Angular-JumpStart	https://github.com/DanWahlin/Angular-JumpStart	angular	79	10	2026-02-15T20:36:04Z	2026-02-15T21:27:18Z		ok
+428	start-angular/SB-Admin-BS4-Angular-9	https://github.com/start-angular/SB-Admin-BS4-Angular-9	angular	0	0	2026-02-15T20:36:04Z	2026-02-15T21:27:18Z		clone_failed
+429	yuyang041060120/ng2-validation	https://github.com/yuyang041060120/ng2-validation	angular	137	0	2026-02-15T20:36:04Z	2026-02-15T21:27:18Z		ok
+430	angular-university/angular-security-course	https://github.com/angular-university/angular-security-course	angular	46	5	2026-02-15T20:36:04Z	2026-02-15T21:27:18Z		ok
+431	ngneat/spectator	https://github.com/ngneat/spectator	angular	349	3	2026-02-15T20:36:04Z	2026-02-15T21:27:18Z	179	ok
+432	testing-library/angular-testing-library	https://github.com/testing-library/angular-testing-library	angular	168	5	2026-02-15T20:36:04Z	2026-02-15T21:27:19Z	178	ok
+433	ngneat/falso	https://github.com/ngneat/falso	angular	383	0	2026-02-15T20:36:04Z	2026-02-15T21:27:19Z		ok
+434	compodoc/compodoc	https://github.com/compodoc/compodoc	angular	656	10	2026-02-15T20:36:04Z	2026-02-15T21:27:19Z	176	ok
+435	angular-eslint/angular-eslint	https://github.com/angular-eslint/angular-eslint	angular	419	0	2026-02-15T20:36:05Z	2026-02-15T21:27:20Z	180	ok
+436	storybookjs/storybook	https://github.com/storybookjs/storybook	angular	3230	3	2026-02-15T20:36:05Z	2026-02-15T21:27:20Z	72	ok
+437	codelyzer/codelyzer	https://github.com/mgechev/codelyzer	angular	185	0	2026-02-15T20:36:08Z	2026-02-15T21:27:23Z		ok
+438	scully-io/scully	https://github.com/scullyio/scully	angular	403	9	2026-02-15T20:36:08Z	2026-02-15T21:27:23Z	177	ok
+439	angular/components-builds	https://github.com/angular/components-builds	angular	0	0	2026-02-15T20:36:08Z	2026-02-15T21:27:23Z		clone_failed
+440	angular/angular-devkit	https://github.com/angular/angular-cli	angular	1077	0	2026-02-15T20:36:08Z	2026-02-15T21:27:23Z	154	ok
+441	bitwarden/clients	https://github.com/bitwarden/clients	angular	4962	56	2026-02-15T20:36:09Z	2026-02-15T21:27:24Z	172	ok
+442	ever-co/ever-gauzy	https://github.com/ever-co/ever-gauzy	angular	7906	1071	2026-02-15T20:36:15Z	2026-02-15T21:27:30Z	171	ok
+443	vendure-ecommerce/vendure	https://github.com/vendure-ecommerce/vendure	angular	2680	161	2026-02-15T20:36:22Z	2026-02-15T21:27:37Z	252	ok
+444	treo/treo	https://github.com/treo/treo	angular	0	0	2026-02-15T20:36:26Z	2026-02-15T21:27:40Z		clone_failed
+445	fuse/fuse	https://github.com/fuse/fuse	angular	0	0	2026-02-15T20:36:26Z	2026-02-15T21:27:40Z		clone_failed
+446	realworld-io/angular-realworld-example-app	https://github.com/gothinkster/angular-realworld-example-app	angular	68	1	2026-02-15T20:36:26Z	2026-02-15T21:27:40Z	161	ok
+447	notadd/notadd	https://github.com/notadd/notadd	angular	25	0	2026-02-15T20:36:26Z	2026-02-15T21:27:40Z		ok
+448	qdrant/qdrant-web-ui	https://github.com/qdrant/qdrant-web-ui	angular	221	0	2026-02-15T20:36:26Z	2026-02-15T21:27:40Z		ok
+449	teambit/bit	https://github.com/teambit/bit	angular	2990	0	2026-02-15T20:36:26Z	2026-02-15T21:27:41Z		ok
+450	spartacus-project/spartacus	https://github.com/SAP/spartacus	angular	8709	214	2026-02-15T20:36:29Z	2026-02-15T21:27:44Z	175	ok
+451	ngrx/entity	https://github.com/ngrx/platform	angular	1187	5	2026-02-15T20:36:35Z	2026-02-15T21:27:49Z	166	ok
+452	ngrx/effects	https://github.com/ngrx/platform	angular	1187	5	2026-02-15T20:36:36Z	2026-02-15T21:27:50Z	166	ok
+453	ngrx/router-store	https://github.com/ngrx/platform	angular	1187	5	2026-02-15T20:36:38Z	2026-02-15T21:27:52Z	166	ok
+454	ngrx/component-store	https://github.com/ngrx/platform	angular	1187	5	2026-02-15T20:36:39Z	2026-02-15T21:27:53Z	166	ok
+455	akita-js/akita	https://github.com/salesforce/akita	angular	245	14	2026-02-15T20:36:40Z	2026-02-15T21:27:54Z		ok
+456	ngneat/hotkeys	https://github.com/ngneat/hotkeys	angular	27	4	2026-02-15T20:36:40Z	2026-02-15T21:27:55Z		ok
+457	ngneat/cashew	https://github.com/ngneat/cashew	angular	47	1	2026-02-15T20:36:40Z	2026-02-15T21:27:55Z		ok
+458	ngneat/overview	https://github.com/ngneat/overview	angular	34	3	2026-02-15T20:36:40Z	2026-02-15T21:27:55Z		ok
+459	angular/angular-quickstart	https://github.com/angular/quickstart	angular	11	0	2026-02-15T20:36:40Z	2026-02-15T21:27:55Z		ok
+460	valueflows/valueflows	https://github.com/valueflows/valueflows	angular	36	0	2026-02-15T20:36:40Z	2026-02-15T21:27:55Z		ok
+461	ngx-formly/ngx-formly	https://github.com/ngx-formly/ngx-formly	angular	665	7	2026-02-15T20:36:40Z	2026-02-15T21:27:55Z	186	ok
+462	ng-select/ng-select	https://github.com/ng-select/ng-select	angular	93	15	2026-02-15T20:36:41Z	2026-02-15T21:27:55Z	182	ok
+463	ngneat/reactive-forms	https://github.com/ngneat/reactive-forms	angular	40	1	2026-02-15T20:36:41Z	2026-02-15T21:27:55Z		ok
+464	ngneat/dirty-check-forms	https://github.com/ngneat/dirty-check-forms	angular	34	0	2026-02-15T20:36:41Z	2026-02-15T21:27:55Z		ok
+465	ngneat/helipopper	https://github.com/ngneat/helipopper	angular	35	4	2026-02-15T20:36:41Z	2026-02-15T21:27:55Z		ok
+466	ngneat/dialog	https://github.com/ngneat/dialog	angular	33	0	2026-02-15T20:36:41Z	2026-02-15T21:27:55Z		ok
+467	ngneat/content-loader	https://github.com/ngneat/content-loader	angular	21	0	2026-02-15T20:36:41Z	2026-02-15T21:27:55Z		ok
+468	ngneat/inspector	https://github.com/ngneat/inspector	angular	0	0	2026-02-15T20:36:41Z	2026-02-15T21:27:55Z		clone_failed
+469	ngneat/bind-query-params	https://github.com/ngneat/bind-query-params	angular	25	2	2026-02-15T20:36:41Z	2026-02-15T21:27:55Z		ok
+470	angular/angularfire	https://github.com/angular/angularfire	angular	239	2	2026-02-15T20:36:41Z	2026-02-15T21:27:55Z	189	ok
+471	apollographql/apollo-angular	https://github.com/kamilkisiela/apollo-angular	angular	74	2	2026-02-15T20:36:41Z	2026-02-15T21:27:55Z		ok
+472	ngneat/http-cache	https://github.com/ngneat/cashew	angular	47	1	2026-02-15T20:36:41Z	2026-02-15T21:27:56Z	457	ok
+473	ngneat/query	https://github.com/ngneat/query	angular	60	0	2026-02-15T20:36:41Z	2026-02-15T21:27:56Z		ok
+474	nestjs/ng-universal	https://github.com/nestjs/ng-universal	angular	23	0	2026-02-15T20:36:41Z	2026-02-15T21:27:56Z		ok
+475	ngx-rocket/core	https://github.com/ngx-rocket/core	angular	3	0	2026-02-15T20:36:41Z	2026-02-15T21:27:56Z		ok
+476	auth0/auth0-angular	https://github.com/auth0/auth0-angular	angular	53	1	2026-02-15T20:36:41Z	2026-02-15T21:27:56Z		ok
+477	okta/okta-angular	https://github.com/okta/okta-angular	angular	89	1	2026-02-15T20:36:41Z	2026-02-15T21:27:56Z		ok
+478	microsoft/microsoft-graph-toolkit	https://github.com/microsoftgraph/microsoft-graph-toolkit	angular	357	0	2026-02-15T20:36:41Z	2026-02-15T21:27:56Z		ok
+479	aws-amplify/amplify-angular	https://github.com/aws-amplify/amplify-js	angular	1830	0	2026-02-15T20:36:41Z	2026-02-15T21:27:56Z		ok
+480	firebase/angularfire	https://github.com/angular/angularfire	angular	239	2	2026-02-15T20:36:43Z	2026-02-15T21:27:58Z	189	ok
+481	angular/animations	https://github.com/angular/angular	angular	6124	200	2026-02-15T20:36:43Z	2026-02-15T21:27:58Z	151	ok
+482	ngneat/svg-icon	https://github.com/ngneat/svg-icon	angular	52	0	2026-02-15T20:36:51Z	2026-02-15T21:28:06Z		ok
+483	kreuzerk/svg-to-ts	https://github.com/kreuzerk/svg-to-ts	angular	41	0	2026-02-15T20:36:51Z	2026-02-15T21:28:06Z		ok
+484	angular-slider/ngx-slider	https://github.com/angular-slider/ngx-slider	angular	106	0	2026-02-15T20:36:51Z	2026-02-15T21:28:06Z		ok
+485	mattlewis92/angular-draggable-droppable	https://github.com/mattlewis92/angular-draggable-droppable	angular	19	3	2026-02-15T20:36:51Z	2026-02-15T21:28:06Z		ok
+486	SortableJS/angular-sortablejs	https://github.com/SortableJS/angular-sortablejs	angular	43	0	2026-02-15T20:36:51Z	2026-02-15T21:28:06Z		ok
+487	mgechev/ngx-quicklink	https://github.com/mgechev/ngx-quicklink	angular	45	4	2026-02-15T20:36:52Z	2026-02-15T21:28:06Z		ok
+488	ngneat/edit-in-place	https://github.com/ngneat/edit-in-place	angular	31	0	2026-02-15T20:36:52Z	2026-02-15T21:28:06Z		ok
+489	ngneat/input-mask	https://github.com/ngneat/input-mask	angular	0	0	2026-02-15T20:36:52Z	2026-02-15T21:28:06Z		clone_failed
+490	ngneat/error-tailor	https://github.com/ngneat/error-tailor	angular	32	0	2026-02-15T20:36:52Z	2026-02-15T21:28:06Z		ok
+491	ionic-team/ionic-framework	https://github.com/ionic-team/ionic-framework	angular	1467	80	2026-02-15T20:36:52Z	2026-02-15T21:28:06Z	190	ok
+492	ionic-team/capacitor	https://github.com/ionic-team/capacitor	angular	102	0	2026-02-15T20:36:53Z	2026-02-15T21:28:08Z		ok
+493	ionic-team/stencil	https://github.com/ionic-team/stencil	angular	1621	25	2026-02-15T20:36:53Z	2026-02-15T21:28:08Z		ok
+494	nativescript/angular	https://github.com/NativeScript/angular	angular	167	10	2026-02-15T20:36:55Z	2026-02-15T21:28:09Z		ok
+495	angular/pwa	https://github.com/angular/angular-cli	angular	1077	0	2026-02-15T20:36:55Z	2026-02-15T21:28:10Z	154	ok
+496	angular-schule/angular-cli-ghpages	https://github.com/angular-schule/angular-cli-ghpages	angular	42	0	2026-02-15T20:36:56Z	2026-02-15T21:28:11Z		ok
+497	ngx-rocket/mobile	https://github.com/ngx-rocket/generator-ngx-rocket	angular	99	2	2026-02-15T20:36:56Z	2026-02-15T21:28:11Z	425	ok
+498	onsen-ui/onsenui-angular	https://github.com/OnsenUI/OnsenUI	angular	729	4	2026-02-15T20:36:56Z	2026-02-15T21:28:11Z	396	ok
+499	angular/service-worker	https://github.com/angular/angular	angular	6124	200	2026-02-15T20:36:57Z	2026-02-15T21:28:11Z	151	ok
+500	ngneat/push	https://github.com/ngneat/push	angular	0	0	2026-02-15T20:37:04Z	2026-02-15T21:28:19Z		clone_failed

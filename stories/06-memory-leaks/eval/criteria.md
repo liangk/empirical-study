@@ -1,0 +1,110 @@
+# Labelling criteria — Memory Leaks
+
+Written 2026-12-28, in Step 0, before any sampled finding was read. What had
+been read by then: Study 03's detectors, core-engine's `memory-rules.ts`, and
+aggregate counts of the published scan. Later changes go under Amendments,
+dated, with the labels they affect.
+
+A label is decided from the code at the scanned commit, not from what a
+detector says about it. The labeller sees the code and the call, not which
+rule, pattern or sample the finding came from.
+
+## The question
+
+"Cleanup is missing" and "memory leaks" are different claims. Every finding is
+a call that registers something: a listener, a timer, a subscription, a
+watcher, an observer, an animation frame. It is a leak only if **all three**
+hold:
+
+1. **Not removed on some path.** There is a path on which the registration is
+   never removed, and nothing else removes it either: not the framework, not
+   `{ once: true }`, not an abort signal, not the source completing.
+2. **Held by something that outlives the owner.** After the component, instance
+   or call that made it is gone, something still alive (`window`, `document`,
+   a store, a root service, a module-level emitter, the timer queue) keeps a
+   reference to the callback.
+3. **Repeats.** The registration is made again while the first is still held:
+   per mount, effect run, instance or call. Made once for the life of the page,
+   it is not a leak.
+
+Condition 2 is the one Study 03 did not ask.
+
+## Labels
+
+Every finding gets exactly one.
+
+| Label | Meaning |
+|---|---|
+| `tp` | All three hold. The note names the path with no removal, the holder, and what repeats. |
+| `fp-not-registration` | Not a registration: a method that happens to be called `watch`, `subscribe`, `listen` or `on`; a wrapper's or library's own definition of the call; `socket.setTimeout(ms)`. |
+| `fp-tooling` | Runs where nothing accumulates: tests, scripts, CLIs, build steps, examples, docs, benchmarks, stories, dev tooling, vendored documentation assets. |
+| `fp-released` | Removed, by this code or by code it hands the registration to: an effect cleanup, `componentWillUnmount`, `onUnmounted`, `beforeDestroy`, `ngOnDestroy`, a `dispose()`/`destroy()` method, `{ once: true }`, an abort signal, a stop or unsubscribe function returned to the caller. |
+| `fp-framework` | The framework removes it: a Vue `watch`/`watchEffect` created synchronously in `setup()`, `takeUntilDestroyed`, a library hook or composable that cleans up. |
+| `fp-completes` | The source ends by itself: a one-shot `HttpClient` request, `take(1)`, `first()`, a promise turned into an observable. |
+| `fp-owned` | The registration and whatever holds it go together: a listener on an element the component renders, a subscription to an emitter or observable the same instance owns, a watcher on state local to the component. |
+| `fp-oneshot` | A `setTimeout` or `requestAnimationFrame` that fires once and is not re-armed. It holds its closure until it fires, then lets go. |
+| `fp-lifetime` | Made once and meant to last as long as the page: module top level, app bootstrap, the root component, a root service or a singleton. |
+| `unsure` | Cannot be decided from the repository. Reported separately, never counted as `tp`. |
+
+## Where the line falls
+
+- **Order of questions.** The table is in order from `fp-not-registration` to
+  `fp-lifetime`: the first label that fits wins. What is left, with a
+  repeating registration, is `tp`.
+- **Repeats, traced** as in Blocking I/O and Resource Leaks: level 0 is the
+  function containing the call, levels 1 and 2 its callers, found with `grep`
+  at the scanned commit. A component counts as mounting repeatedly unless it is
+  the app's root, or is rendered only by the root, unconditionally and outside
+  the router. A public API function of a library counts as callable repeatedly.
+- **Removal elsewhere counts** if the same class, module or component removes
+  it in a method meant for teardown, even if nothing in the repository calls
+  that method.
+- **Removal that does not work does not count.** A cleanup that removes a
+  different function (`removeEventListener('x', () => h())`, a fresh `.bind()`)
+  or uses a different capture option is not a removal. Note `broken-cleanup`.
+- **An effect with dependencies** repeats on every change as well as every
+  mount. An early `return;` before the registration is not a cleanup.
+- **Timers.** An uncleared `setInterval` made per mount or instance is `tp`. A
+  `setTimeout` or `requestAnimationFrame` re-armed from its own callback with
+  no stop condition is an interval. A plain one-shot is `fp-oneshot` whatever
+  its delay; note `long-delay` at 60 seconds or more. Updating state after
+  unmount is a bug, not a leak.
+- **Subscriptions.** Look at the source, not the call. A root-provided service,
+  a store, or `router.events` outlives a component. `ActivatedRoute`
+  observables, a component's own `FormControl.valueChanges` and its own
+  `EventEmitter` do not (`fp-owned`). A repeating or shared stream with no
+  `take` does not complete.
+- **Vue watchers.** Created synchronously in `setup()` or `<script setup>`:
+  `fp-framework`. Created after an `await` in plain `setup()`, in a timer or in
+  a callback, the watcher is not bound to the component: `tp` if what it
+  watches outlives the component, `fp-owned` if it is the component's own
+  state. The compiler restores the instance after a top-level `await` in
+  `<script setup>`, so those stay `fp-framework`.
+- **Composables and custom hooks** are labelled as if called from a component,
+  synchronously, unless a caller in the repository shows otherwise.
+- **Observers** on an element the component renders are `fp-owned`, with the
+  note `observer-own-element`. This assumes the browser releases an observer
+  when its targets go. It is to be checked in a real browser before any figure
+  that rests on it is published.
+- **Size does not change the label.** A leak of a few bytes per mount is `tp`.
+
+## Runtime check
+
+Static labels are claims about what a browser does, so the ones that carry the
+article are checked in one. For a `tp`: mount and unmount the component (or a
+minimal copy of it) repeatedly in Chromium, force GC, and count what is still
+held. The same check is run on a sample of the `fp-owned`, `fp-framework` and
+`fp-oneshot` labels, where the claim is that nothing is. A static label the
+browser contradicts is changed, with the note `runtime`.
+
+## Process
+
+- One pass over the whole sample, then a blind second labeller on every `tp`
+  and `unsure` plus a random share of the rest, then adjudication, as in
+  Resource Leaks.
+- Samples are seeded and drawn per stratum. Strata and sizes are fixed after
+  the round 0 split and before any sampled finding is read.
+
+## Amendments
+
+None yet.

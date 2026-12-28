@@ -1,0 +1,170 @@
+{
+  "scan": "scan-2026-02-15T21-28-19-270Z.json",
+  "started": "2026-02-15T20:25:46Z",
+  "ended": "2026-02-15T21:28:19Z",
+  "published": {
+    "repositories": 500,
+    "withFiles": 478,
+    "files": 714217,
+    "findings": 55864,
+    "withFinding": 430,
+    "byFramework": {
+      "react": 34787,
+      "vue": 15750,
+      "angular": 5327
+    },
+    "byType": {
+      "missing_timer_cleanup": 24538,
+      "missing_effect_cleanup": 5200,
+      "missing_event_listener_removal": 10616,
+      "missing_observer_disconnect": 787,
+      "missing_raf_cancel": 1230,
+      "missing_subscription_cleanup": 7740,
+      "missing_watch_stop": 3989,
+      "missing_lifecycle_cleanup": 1641,
+      "missing_renderer_unlisten": 123
+    },
+    "bySetup": {
+      "setTimeout": 22384,
+      "addEventListener": 10616,
+      "subscribe": 7740,
+      "watch": 3360,
+      "useEffect(addEventListener)": 2165,
+      "requestAnimationFrame": 1764,
+      "setInterval": 1620,
+      "useEffect(setTimeout)": 1276,
+      ".subscribe() ×1": 1093,
+      "watchEffect": 629,
+      "useEffect(subscribe)": 593,
+      "useEffect(setInterval)": 413
+    },
+    "timersThatAreRaf": 534,
+    "nonProductPaths": 20670,
+    "inVueFiles": 1866,
+    "reactNeverCheckedForCleanup": 29587,
+    "sameLineSameTypeRepeats": 7858
+  },
+  "distinctUrls": {
+    "repositories": 421,
+    "withFiles": 399,
+    "files": 602464,
+    "findings": 46443,
+    "withFinding": 356,
+    "byFramework": {
+      "react": 33105,
+      "vue": 10433,
+      "angular": 2905
+    },
+    "byType": {
+      "missing_timer_cleanup": 21326,
+      "missing_effect_cleanup": 4973,
+      "missing_event_listener_removal": 9049,
+      "missing_observer_disconnect": 608,
+      "missing_raf_cancel": 1147,
+      "missing_subscription_cleanup": 5500,
+      "missing_watch_stop": 2816,
+      "missing_lifecycle_cleanup": 913,
+      "missing_renderer_unlisten": 111
+    },
+    "bySetup": {
+      "setTimeout": 19579,
+      "addEventListener": 9049,
+      "subscribe": 5500,
+      "watch": 2303,
+      "useEffect(addEventListener)": 2081,
+      "requestAnimationFrame": 1478,
+      "setInterval": 1416,
+      "useEffect(setTimeout)": 1229,
+      ".subscribe() ×1": 606,
+      "useEffect(subscribe)": 546,
+      "watchEffect": 513,
+      "useEffect(setInterval)": 390
+    },
+    "timersThatAreRaf": 331,
+    "nonProductPaths": 18005,
+    "inVueFiles": 1718,
+    "reactNeverCheckedForCleanup": 28132,
+    "sameLineSameTypeRepeats": 1619
+  },
+  "duplicates": {
+    "rows": 79,
+    "urlsListedMoreThanOnce": 63,
+    "findingsInDuplicateRows": 9421,
+    "urlsUnderTwoFrameworks": [
+      [
+        "TanStack/query react 367",
+        "TanStack/query vue 375"
+      ],
+      [
+        "directus/directus react 194",
+        "directus/directus vue 247"
+      ],
+      [
+        "hoppscotch/hoppscotch react 142",
+        "hoppscotch/hoppscotch vue 178",
+        "hoppscotch/hoppscotch vue 178"
+      ],
+      [
+        "socketio/socket.io react 208",
+        "socketio/socket.io vue 207"
+      ],
+      [
+        "payloadcms/payload react 257",
+        "payloadcms/payload vue 277"
+      ],
+      [
+        "keystonejs/keystone react 32",
+        "keystonejs/keystone vue 36"
+      ],
+      [
+        "sanity-io/sanity react 340",
+        "sanity-io/sanity vue 335"
+      ],
+      [
+        "tinacms/tinacms react 133",
+        "tinacms/tinacms vue 108"
+      ],
+      [
+        "BuilderIO/builder react 165",
+        "BuilderIO/builder vue 176"
+      ],
+      [
+        "storybookjs/storybook react 293",
+        "storybookjs/storybook angular 3"
+      ],
+      [
+        "vitest-dev/vitest react 361",
+        "vitest-dev/vitest vue 368",
+        "vitest-dev/vitest vue 368"
+      ],
+      [
+        "tailwindlabs/headlessui react 153",
+        "tailwindlabs/headlessui vue 217"
+      ],
+      [
+        "bagisto/bagisto vue 31",
+        "bagisto/bagisto react 31"
+      ],
+      [
+        "ionic-team/ionic-framework angular 80",
+        "ionic-team/ionic-framework react 237",
+        "ionic-team/ionic-framework vue 234",
+        "ionic-team/ionic-framework angular 80"
+      ],
+      [
+        "vendure-ecommerce/vendure react 500",
+        "vendure-ecommerce/vendure angular 161"
+      ],
+      [
+        "OnsenUI/OnsenUI vue 203",
+        "OnsenUI/OnsenUI angular 4"
+      ]
+    ]
+  },
+  "status": {
+    "ok": 478,
+    "clone_failed": 16,
+    "no_files": 6
+  },
+  "labelDiffersFromUrl": 60
+}
