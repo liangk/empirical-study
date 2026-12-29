@@ -1,0 +1,48 @@
+{
+  "chromium": "159.0.8154.112",
+  "cycles": 50,
+  "rows": [
+    {
+      "case": "tinacms useEditState",
+      "listenersLeftBefore": 50,
+      "listenersLeftAfter": 0,
+      "listenersWhileMountedAfter": 1
+    },
+    {
+      "case": "hedgedoc useIsDocumentVisible",
+      "listenersLeftBefore": 100,
+      "listenersLeftAfter": 0,
+      "listenersWhileMountedAfter": 2
+    },
+    {
+      "case": "dify useResizePanel",
+      "listenersLeftBefore": 50,
+      "listenersLeftAfter": 0,
+      "listenersWhileMountedAfter": 2
+    },
+    {
+      "case": "metabase useCloseTooltipOnScroll",
+      "listenersLeftBefore": 50,
+      "listenersLeftAfter": 0,
+      "listenersWhileMountedAfter": 1
+    },
+    {
+      "case": "posthog VisibilitySensor",
+      "listenersLeftBefore": 50,
+      "listenersLeftAfter": 0,
+      "listenersWhileMountedAfter": 1
+    },
+    {
+      "case": "bigbluebutton presentation handler",
+      "listenersLeftBefore": 100,
+      "listenersLeftAfter": 0,
+      "listenersWhileMountedAfter": 2
+    },
+    {
+      "case": "appsmith useFeatureFlagOverride",
+      "listenersLeftBefore": 50,
+      "listenersLeftAfter": 0,
+      "listenersWhileMountedAfter": 1
+    }
+  ]
+}

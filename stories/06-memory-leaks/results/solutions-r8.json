@@ -1,0 +1,1337 @@
+{
+ "summary": {
+  "leak: memory-cleanup": 56,
+  "leak: memory-refactor": 31,
+  "not a leak: memory-cleanup": 3,
+  "not a leak: memory-refactor": 18
+ },
+ "failed": 0,
+ "rows": [
+  {
+   "repo": "appsmithorg/appsmith",
+   "file": "app/client/src/pages/Editor/CustomWidgetBuilder/useCustomBuilder.tsx",
+   "line": 170,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'message' handler a name and return a cleanup that removes it. Give the 'beforeunload' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 87
+  },
+  {
+   "repo": "appsmithorg/appsmith",
+   "file": "app/client/src/pages/Editor/CustomWidgetBuilder/useCustomBuilder.tsx",
+   "line": 237,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'message' handler a name and return a cleanup that removes it. Give the 'beforeunload' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 87
+  },
+  {
+   "repo": "appsmithorg/appsmith",
+   "file": "app/client/src/utils/hooks/useFeatureFlagOverride.ts",
+   "line": 32,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'message' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 10
+  },
+  {
+   "repo": "ToolJet/ToolJet",
+   "file": "frontend/src/Editor/Viewer.jsx",
+   "line": 697,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Remove the 'message' listener on window in componentWillUnmount.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 5
+  },
+  {
+   "repo": "directus/directus",
+   "file": "app/src/directives/context-menu.ts",
+   "line": 9,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep the 'pointerdown' handler where both functions can reach it (a field, or a WeakMap keyed by the element), and pass that one reference to both calls."
+  },
+  {
+   "repo": "immich-app/immich",
+   "file": "web/src/lib/managers/edit/transform-manager.svelte.ts",
+   "line": 196,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep the 'mousemove' handler where both functions can reach it (a field, or a WeakMap keyed by the element), and pass that one reference to both calls."
+  },
+  {
+   "repo": "immich-app/immich",
+   "file": "web/src/lib/managers/edit/transform-manager.svelte.ts",
+   "line": 614,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: bind this.handleMouseUp once, by making it an arrow-function field or with this.handleMouseUp = this.handleMouseUp.bind(this) in the constructor, and pass this.handleMouseUp itself to both addEventListener and removeEventListener for 'mouseup'."
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "file": "apps/meteor/client/providers/TooltipProvider.tsx",
+   "line": 128,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give removeEventListener the capture option that addEventListener has ({ capture: true }).",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 1
+  },
+  {
+   "repo": "mattermost/mattermost",
+   "file": "webapp/channels/src/components/color_input.tsx",
+   "line": 54,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give removeEventListener the capture option that addEventListener has ({capture: true}). This removal does not run at unmount, so call it from the unmount method as well.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 12
+  },
+  {
+   "repo": "mattermost/mattermost",
+   "file": "webapp/channels/src/components/linking_landing_page/linking_landing_page.tsx",
+   "line": 206,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in componentWillUnmount remove the 'blur' listener on window."
+  },
+  {
+   "repo": "mattermost/mattermost",
+   "file": "webapp/channels/src/components/new_search/new_search.tsx",
+   "line": 201,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give removeEventListener the capture option that addEventListener has ({capture: true}).",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 20
+  },
+  {
+   "repo": "excalidraw/excalidraw",
+   "file": "packages/excalidraw/wysiwyg/textWysiwyg.tsx",
+   "line": 813,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give removeEventListener the capture option that addEventListener has ({ capture: true }).",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 1
+  },
+  {
+   "repo": "highlight/highlight",
+   "file": "highlight.io/components/Blog/BlogNavbar/BlogNavbar.tsx",
+   "line": 45,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Return a cleanup that removes the 'scroll' listener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 4
+  },
+  {
+   "repo": "highlight/highlight",
+   "file": "highlight.io/components/common/Navbar/Navbar.tsx",
+   "line": 103,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Return a cleanup that removes the 'scroll' listener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 4
+  },
+  {
+   "repo": "tinacms/tinacms",
+   "file": "packages/tinacms/src/admin/index.tsx",
+   "line": 99,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Keep the id of the interval and return a cleanup that clears it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 12
+  },
+  {
+   "repo": "tinacms/tinacms",
+   "file": "packages/tinacms/src/react.tsx",
+   "line": 187,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'message' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 10
+  },
+  {
+   "repo": "outline/outline",
+   "file": "app/components/Analytics.tsx",
+   "line": 37,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "fp-lifetime",
+   "solution": "memory-cleanup",
+   "what": "Give the 'appinstalled' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 27
+  },
+  {
+   "repo": "storybookjs/storybook",
+   "file": "code/core/src/measure/withMeasure.ts",
+   "line": 56,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Return a cleanup that removes the 'pointerover' listener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 27
+  },
+  {
+   "repo": "codesandbox/codesandbox-client",
+   "file": "packages/app/src/app/components/Create/CreateRepoFiles.tsx",
+   "line": 8,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'message' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 25
+  },
+  {
+   "repo": "codesandbox/codesandbox-client",
+   "file": "packages/node-services/src/net.ts",
+   "line": 46,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: bind this.defaultListener once, by making it an arrow-function field or with this.defaultListener = this.defaultListener.bind(this) in the constructor, and pass this.defaultListener itself to both addEventListener and removeEventListener for 'message'."
+  },
+  {
+   "repo": "vercel/hyper",
+   "file": "lib/components/terms.tsx",
+   "line": 53,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in componentWillUnmount remove the 'contextmenu' listener on window."
+  },
+  {
+   "repo": "expo/expo",
+   "file": "apps/native-component-list/src/screens/Screens/navigation/index.tsx",
+   "line": 44,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "fp-tooling",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep the id of the interval (a field of the component), and in componentWillUnmount clear the interval."
+  },
+  {
+   "repo": "langgenius/dify",
+   "file": "web/app/components/workflow/nodes/_base/hooks/use-resize-panel.ts",
+   "line": 109,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Return a cleanup that removes the 'mouseup' listener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 11
+  },
+  {
+   "repo": "Lissy93/dashy",
+   "file": "src/directives/ClickOutside.js",
+   "line": 30,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in unbind remove the 'touchstart' listener on document."
+  },
+  {
+   "repo": "lusaxweb/vuesax-next",
+   "file": "packages/vuesax/src/components/vsNavbar/Base/vsNavbar.ts",
+   "line": 93,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: in the method that runs at unmount, remove the 'scroll' listener on window: window.removeEventListener('scroll', this.scroll);"
+  },
+  {
+   "repo": "lusaxweb/vuesax-next",
+   "file": "packages/vuesax/src/components/vsNavbar/Base/vsNavbar.ts",
+   "line": 143,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: in the method that runs at unmount, remove the 'resize' listener on window: window.removeEventListener('resize', this.handleResize);"
+  },
+  {
+   "repo": "lusaxweb/vuesax-next",
+   "file": "packages/vuesax/src/components/vsSelect/Base/vsSelect.ts",
+   "line": 502,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Remove the 'mousedown' listener on window in beforeDestroy.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 5
+  },
+  {
+   "repo": "lusaxweb/vuesax-next",
+   "file": "packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts",
+   "line": 117,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in beforeDestroy remove the 'popstate' listener on window."
+  },
+  {
+   "repo": "lusaxweb/vuesax-next",
+   "file": "packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts",
+   "line": 129,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Remove the 'touchstart' listener on window in beforeDestroy.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 5
+  },
+  {
+   "repo": "dcloudio/uni-app",
+   "file": "packages/uni-h5/src/framework/components/layout/index.tsx",
+   "line": 209,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: call onUnmounted (imported from 'vue') next to onMounted to remove the 'resize' listener on window."
+  },
+  {
+   "repo": "dcloudio/uni-app",
+   "file": "packages/uni-h5/src/framework/setup/index.ts",
+   "line": 287,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name outside onMounted, and call onUnmounted (imported from 'vue') next to onMounted to remove the 'resize' listener on window."
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "file": "apps/gauzy/src/app/pages/candidates/edit-candidate/edit-candidate-profile/edit-candidate-experience/edit-candidate-experience/edit-candidate-experience-form.component.ts",
+   "line": 244,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "End it with takeUntil(this._ngDestroy$), which ngOnDestroy already fires.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 3
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "file": "apps/gauzy/src/app/pages/candidates/edit-candidate/edit-candidate-profile/edit-candidate-experience/edit-candidate-skills/edit-candidate-skills.component.ts",
+   "line": 201,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "End it with takeUntil(this._ngDestroy$), which ngOnDestroy already fires.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 3
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "file": "apps/gauzy/src/app/pages/inventory/components/edit-inventory-item/variant-table/variant-table.component.ts",
+   "line": 136,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "End it with untilDestroyed(this), as the class does elsewhere.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 3
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "file": "packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts",
+   "line": 130,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "End it with untilDestroyed(this), as the class does elsewhere.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 3
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "file": "packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts",
+   "line": 133,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "End it with untilDestroyed(this), as the class does elsewhere.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 3
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "file": "packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts",
+   "line": 138,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "End it with untilDestroyed(this), as the class does elsewhere.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 3
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "file": "packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts",
+   "line": 142,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "End it with untilDestroyed(this), as the class does elsewhere.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 3
+  },
+  {
+   "repo": "bitwarden/clients",
+   "file": "apps/browser/src/autofill/overlay/inline-menu/pages/list/autofill-inline-menu-list.ts",
+   "line": 1260,
+   "rule": "memory/missing-timer-cleanup",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep the id of the interval (a field of the component), and in the method that runs at unmount clear the interval."
+  },
+  {
+   "repo": "bitwarden/clients",
+   "file": "apps/browser/src/autofill/overlay/inline-menu/pages/shared/autofill-inline-menu-page-element.ts",
+   "line": 95,
+   "rule": "memory/missing-event-removal",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: in the method that runs at unmount, remove the EVENTS.MESSAGE listener on globalThis: globalThis.removeEventListener(EVENTS.MESSAGE, this.handleWindowMessage);"
+  },
+  {
+   "repo": "bitwarden/clients",
+   "file": "apps/browser/src/autofill/overlay/inline-menu/pages/shared/autofill-inline-menu-page-element.ts",
+   "line": 96,
+   "rule": "memory/missing-event-removal",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: in the method that runs at unmount, remove the EVENTS.BLUR listener on globalThis: globalThis.removeEventListener(EVENTS.BLUR, this.handleWindowBlurEvent);"
+  },
+  {
+   "repo": "bitwarden/clients",
+   "file": "apps/browser/src/autofill/overlay/inline-menu/pages/shared/autofill-inline-menu-page-element.ts",
+   "line": 97,
+   "rule": "memory/missing-event-removal",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: in the method that runs at unmount, remove the EVENTS.KEYDOWN listener on globalThis.document: globalThis.document.removeEventListener(EVENTS.KEYDOWN, this.handleDocumentKeyDownEvent);"
+  },
+  {
+   "repo": "bitwarden/clients",
+   "file": "apps/desktop/src/app/layout/search/search.component.ts",
+   "line": 29,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: end the subscription with the component. Angular 16 and later: import takeUntilDestroyed from '@angular/core/rxjs-interop', add the field destroyRef = inject(DestroyRef), and put .pipe(takeUntilDestroyed(this.destroyRef)) before .subscribe(). Earlier versions: keep the subscription in a field and unsubscribe in ngOnDestroy."
+  },
+  {
+   "repo": "bitwarden/clients",
+   "file": "apps/desktop/src/app/tools/send/send.component.ts",
+   "line": 90,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: end the subscription with the component. Angular 16 and later: import takeUntilDestroyed from '@angular/core/rxjs-interop', add the field destroyRef = inject(DestroyRef), and put .pipe(takeUntilDestroyed(this.destroyRef)) before .subscribe(). Earlier versions: keep the subscription in a field and unsubscribe in ngOnDestroy."
+  },
+  {
+   "repo": "SAP/spartacus",
+   "file": "feature-libs/user/profile/components/update-email/my-account-v2-email.component.ts",
+   "line": 66,
+   "rule": "memory/missing-subscription",
+   "label": "fp-owned",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: end the subscription with the component. Angular 16 and later: import takeUntilDestroyed from '@angular/core/rxjs-interop', add the field destroyRef = inject(DestroyRef), and put .pipe(takeUntilDestroyed(this.destroyRef)) before .subscribe(). Earlier versions: keep the subscription in a field and unsubscribe in ngOnDestroy."
+  },
+  {
+   "repo": "SAP/spartacus",
+   "file": "feature-libs/user/profile/components/update-profile/my-account-v2-profile.component.ts",
+   "line": 64,
+   "rule": "memory/missing-subscription",
+   "label": "fp-owned",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: end the subscription with the component. Angular 16 and later: import takeUntilDestroyed from '@angular/core/rxjs-interop', add the field destroyRef = inject(DestroyRef), and put .pipe(takeUntilDestroyed(this.destroyRef)) before .subscribe(). Earlier versions: keep the subscription in a field and unsubscribe in ngOnDestroy."
+  },
+  {
+   "repo": "ionic-team/ionic-framework",
+   "file": "core/src/components/router/router.tsx",
+   "line": 79,
+   "rule": "memory/missing-event-removal",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in disconnectedCallback remove the 'ionRouteRedirectChanged' listener on window."
+  },
+  {
+   "repo": "ionic-team/ionic-framework",
+   "file": "core/src/components/router/router.tsx",
+   "line": 80,
+   "rule": "memory/missing-event-removal",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in disconnectedCallback remove the 'ionRouteDataChanged' listener on window."
+  },
+  {
+   "repo": "floating-ui/floating-ui",
+   "file": "extension/src/contexts/devtools.tsx",
+   "line": 89,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "fp-tooling",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: return a cleanup from the effect that removes the 'message' listener on every path that adds it. An AbortController fits here: pass { signal: controller.signal } to addEventListener, and call controller.abort() in the cleanup."
+  },
+  {
+   "repo": "metabase/metabase",
+   "file": "frontend/src/metabase/visualizations/echarts/tooltip/index.tsx",
+   "line": 217,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give removeEventListener the capture option that addEventListener has (true).",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 14
+  },
+  {
+   "repo": "PostHog/posthog",
+   "file": "frontend/src/lib/components/VisibilitySensor/VisibilitySensor.tsx",
+   "line": 19,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Keep the handler in one constant, onScroll, and pass it to both calls.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 5
+  },
+  {
+   "repo": "formbricks/formbricks",
+   "file": "packages/js-core/src/lib/common/event-listeners.ts",
+   "line": 30,
+   "rule": "memory/missing-event-removal",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep the 'beforeunload' handler where both functions can reach it (a field, or a WeakMap keyed by the element), and pass that one reference to both calls."
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/api/audio/client/bridge/sip.js",
+   "line": 530,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: bind this.onBeforeUnload once, by making it an arrow-function field or with this.onBeforeUnload = this.onBeforeUnload.bind(this) in the constructor, and pass this.onBeforeUnload itself to both addEventListener and removeEventListener for 'beforeunload'."
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/debug-window/component.jsx",
+   "line": 60,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in componentWillUnmount remove the 'keyup' listener on document."
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/camerasOnly.jsx",
+   "line": 344,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'resize' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 11
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/customLayout.jsx",
+   "line": 60,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'resize' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 11
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/mediaOnlyLayout.jsx",
+   "line": 47,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'resize' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 11
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/participantsAndChatOnlyLayout.jsx",
+   "line": 368,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'resize' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 11
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/presentationFocusLayout.jsx",
+   "line": 58,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'resize' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 11
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/presentationOnlyLayout.jsx",
+   "line": 337,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'resize' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 11
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/smartLayout.jsx",
+   "line": 52,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'resize' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 11
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/unifiedLayout.jsx",
+   "line": 60,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'resize' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 11
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/videoFocusLayout.jsx",
+   "line": 61,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'resize' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 11
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/layout/observer.tsx",
+   "line": 124,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'localeChanged' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 63
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/nav-bar/component.jsx",
+   "line": 195,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in componentWillUnmount remove the 'keyup' listener on document."
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx",
+   "line": 26,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "The cleanup calls addEventListener again; it should call removeEventListener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 9
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx",
+   "line": 27,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "The cleanup calls addEventListener again; it should call removeEventListener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 9
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx",
+   "line": 31,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "The cleanup calls addEventListener again; it should call removeEventListener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 9
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx",
+   "line": 34,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "The cleanup calls addEventListener again; it should call removeEventListener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 9
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx",
+   "line": 35,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "The cleanup calls addEventListener again; it should call removeEventListener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 9
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx",
+   "line": 39,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "The cleanup calls addEventListener again; it should call removeEventListener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 9
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/wake-lock/service.js",
+   "line": 65,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: bind this.handleVisibilityChanged once, by making it an arrow-function field or with this.handleVisibilityChanged = this.handleVisibilityChanged.bind(this) in the constructor, and pass this.handleVisibilityChanged itself to both addEventListener and removeEventListener for 'visibilitychange'."
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/core/hooks/createUseSubscription.ts",
+   "line": 128,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Return a cleanup that removes the 'graphqlSubscription' listener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 15
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/presentation/presentation-toolbar/zoom-tool/component.jsx",
+   "line": 116,
+   "rule": "memory/missing-timer-cleanup",
+   "label": "fp-not-registration",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep the ids of both the interval and the setTimeout that starts it, and clear both when the component is unmounted. Clearing only the interval is not enough: a pending timeout would start it again."
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/presentation/presentation-toolbar/zoom-tool/holdButton/component.jsx",
+   "line": 38,
+   "rule": "memory/missing-timer-cleanup",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep the ids of both the interval and the setTimeout that starts it, and clear both when the component is unmounted. Clearing only the interval is not enough: a pending timeout would start it again."
+  },
+  {
+   "repo": "bigbluebutton/bigbluebutton",
+   "file": "bigbluebutton-html5/imports/ui/components/video-provider/many-users-notify/component.tsx",
+   "line": 65,
+   "rule": "memory/missing-timer-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Add componentWillUnmount, and clear the interval there.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 25
+  },
+  {
+   "repo": "signalapp/Signal-Desktop",
+   "file": "ts/components/fun/base/FunLightbox.dom.tsx",
+   "line": 96,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "The cleanup calls addEventListener again; it should call removeEventListener.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 74
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "file": "apps/dotcom/client/src/tla/components/tla-menu/tla-menu.tsx",
+   "line": 141,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give removeEventListener the capture option that addEventListener has ({ capture: true }).",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 16
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "file": "packages/editor/src/lib/editor/managers/FocusManager/FocusManager.ts",
+   "line": 34,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: bind this.handleKeyDown once, by making it an arrow-function field or with this.handleKeyDown = this.handleKeyDown.bind(this) in the constructor, and pass this.handleKeyDown itself to both addEventListener and removeEventListener for 'keydown'."
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "file": "packages/editor/src/lib/editor/managers/FocusManager/FocusManager.ts",
+   "line": 35,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: bind this.handleMouseDown once, by making it an arrow-function field or with this.handleMouseDown = this.handleMouseDown.bind(this) in the constructor, and pass this.handleMouseDown itself to both addEventListener and removeEventListener for 'mousedown'."
+  },
+  {
+   "repo": "hedgedoc/hedgedoc",
+   "file": "frontend/src/hooks/common/use-is-document-visible.ts",
+   "line": 19,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Remove the listener from window, where it was added.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 10
+  },
+  {
+   "repo": "hedgedoc/hedgedoc",
+   "file": "frontend/src/hooks/common/use-is-document-visible.ts",
+   "line": 20,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Remove the listener from window, where it was added.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 10
+  },
+  {
+   "repo": "overleaf/overleaf",
+   "file": "services/web/frontend/js/features/ide-react/connection/connection-manager.ts",
+   "line": 74,
+   "rule": "memory/missing-event-removal",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: bind this.onOnline once, by making it an arrow-function field or with this.onOnline = this.onOnline.bind(this) in the constructor, and pass this.onOnline itself to both addEventListener and removeEventListener for 'online'."
+  },
+  {
+   "repo": "stream-labs/streamlabs-obs",
+   "file": "app/components-react/editor/layouts/hooks.tsx",
+   "line": 66,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Keep the handler in one constant, onResize, and pass it to both calls.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 9
+  },
+  {
+   "repo": "stream-labs/streamlabs-obs",
+   "file": "app/components-react/root/Chat.tsx",
+   "line": 27,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Keep the handler in one constant, onResize, and pass it to both calls.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 34
+  },
+  {
+   "repo": "stream-labs/streamlabs-obs",
+   "file": "app/components/shared/inputs/TimerInput.vue.ts",
+   "line": 118,
+   "rule": "memory/missing-timer-cleanup",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep the ids of both the interval and the setTimeout that starts it, and clear both when the component is unmounted. Clearing only the interval is not enough: a pending timeout would start it again."
+  },
+  {
+   "repo": "spree/spree",
+   "file": "backend/engines/core/app/javascript/spree/core/controllers/address_autocomplete_controller.js",
+   "line": 208,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: bind this.hideIfClickedOutside once, by making it an arrow-function field or with this.hideIfClickedOutside = this.hideIfClickedOutside.bind(this) in the constructor, and pass this.hideIfClickedOutside itself to both addEventListener and removeEventListener for 'click'."
+  },
+  {
+   "repo": "shopware/shopware",
+   "file": "src/Administration/Resources/app/administration/src/app/component/structure/sw-admin-menu/index.js",
+   "line": 296,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: bind this.onMouseMoveDocument once, by making it an arrow-function field or with this.onMouseMoveDocument = this.onMouseMoveDocument.bind(this) in the constructor, and pass this.onMouseMoveDocument itself to both addEventListener and removeEventListener for 'mousemove'."
+  },
+  {
+   "repo": "shopware/shopware",
+   "file": "src/Administration/Resources/app/administration/src/app/plugin/shortcut.plugin.js",
+   "line": 119,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in beforeUnmount remove the 'keydown' listener on document."
+  },
+  {
+   "repo": "shopware/shopware",
+   "file": "src/Administration/Resources/app/administration/src/core/helper/device.helper.js",
+   "line": 18,
+   "rule": "memory/missing-event-removal",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: bind this.resize once, by making it an arrow-function field or with this.resize = this.resize.bind(this) in the constructor, and pass this.resize itself to both addEventListener and removeEventListener for 'resize'."
+  },
+  {
+   "repo": "woocommerce/woocommerce",
+   "file": "packages/js/customer-effort-score/src/utils/customer-effort-score-exit-page.ts",
+   "line": 120,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Drop the capture option from removeEventListener, since addEventListener does not have it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 3
+  },
+  {
+   "repo": "woocommerce/woocommerce",
+   "file": "plugins/woocommerce/client/admin/client/analytics/settings/historical-data/index.js",
+   "line": 45,
+   "rule": "memory/missing-timer-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Add componentWillUnmount, and clear the interval there.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 8
+  },
+  {
+   "repo": "codex-team/editor.js",
+   "file": "src/components/flipper.ts",
+   "line": 126,
+   "rule": "memory/missing-event-removal",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give removeEventListener the capture option that addEventListener has (true).",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 6
+  },
+  {
+   "repo": "wix/react-native-ui-lib",
+   "file": "docuilib/src/pages/livePreview.tsx",
+   "line": 11,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "fp-tooling",
+   "solution": "memory-cleanup",
+   "what": "Give the 'message' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 7
+  },
+  {
+   "repo": "standardnotes/app",
+   "file": "packages/web/src/javascripts/Components/ComponentView/IframeFeatureView.tsx",
+   "line": 107,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: return a cleanup from the effect that removes the VisibilityChangeKey listener on every path that adds it. An AbortController fits here: pass { signal: controller.signal } to addEventListener, and call controller.abort() in the cleanup."
+  },
+  {
+   "repo": "vuematerial/vue-material",
+   "file": "src/core/MdTheme.js",
+   "line": 128,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "fp-lifetime",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in the method that runs at unmount remove the 'load' listener on window."
+  },
+  {
+   "repo": "coreui/coreui-vue",
+   "file": "packages/coreui-vue/src/components/carousel/CCarousel.ts",
+   "line": 164,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: call onUnmounted (imported from 'vue') next to onMounted to remove the 'scroll' listener on window."
+  },
+  {
+   "repo": "NervJS/taro-ui",
+   "file": "packages/taro-ui/rn/components/tabs/index.tsx",
+   "line": 118,
+   "rule": "memory/missing-timer-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Clear the interval in componentWillUnmount.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 3
+  },
+  {
+   "repo": "NervJS/taro-ui",
+   "file": "packages/taro-ui/src/components/noticebar/index.tsx",
+   "line": 112,
+   "rule": "memory/missing-timer-cleanup",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep the ids of both the interval and the setTimeout that starts it, and clear both when the component is unmounted. Clearing only the interval is not enough: a pending timeout would start it again."
+  },
+  {
+   "repo": "NervJS/taro-ui",
+   "file": "packages/taro-ui/src/components/tabs/index.tsx",
+   "line": 84,
+   "rule": "memory/missing-timer-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Clear the interval in componentWillUnmount.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 3
+  },
+  {
+   "repo": "vuestorefront/storefront-ui",
+   "file": "apps/preview/next/layouts/Showcases.tsx",
+   "line": 99,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "fp-tooling",
+   "solution": "memory-cleanup",
+   "what": "Give the 'message' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 16
+  },
+  {
+   "repo": "creativetimofficial/material-dashboard-angular2",
+   "file": "src/app/components/navbar/navbar.component.ts",
+   "line": 27,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: end the subscription with the component. Angular 16 and later: import takeUntilDestroyed from '@angular/core/rxjs-interop', add the field destroyRef = inject(DestroyRef), and put .pipe(takeUntilDestroyed(this.destroyRef)) before .subscribe(). Earlier versions: keep the subscription in a field and unsubscribe in ngOnDestroy."
+  },
+  {
+   "repo": "cloudfoundry/stratos",
+   "file": "src/frontend/packages/cloud-foundry/src/features/cf/users/manage-users/manage-users-modify/manage-users-modify.component.ts",
+   "line": 149,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: end the subscription with the component. Angular 16 and later: import takeUntilDestroyed from '@angular/core/rxjs-interop', add the field destroyRef = inject(DestroyRef), and put .pipe(takeUntilDestroyed(this.destroyRef)) before .subscribe(). Earlier versions: keep the subscription in a field and unsubscribe in ngOnDestroy."
+  },
+  {
+   "repo": "DanWahlin/Angular-JumpStart",
+   "file": "src/app/customer/customer-details/customer-details.component.ts",
+   "line": 31,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: end the subscription with the component. Angular 16 and later: import takeUntilDestroyed from '@angular/core/rxjs-interop', add the field destroyRef = inject(DestroyRef), and put .pipe(takeUntilDestroyed(this.destroyRef)) before .subscribe(). Earlier versions: keep the subscription in a field and unsubscribe in ngOnDestroy."
+  },
+  {
+   "repo": "DanWahlin/Angular-JumpStart",
+   "file": "src/app/customer/customer-edit/customer-edit.component.ts",
+   "line": 46,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: end the subscription with the component. Angular 16 and later: import takeUntilDestroyed from '@angular/core/rxjs-interop', add the field destroyRef = inject(DestroyRef), and put .pipe(takeUntilDestroyed(this.destroyRef)) before .subscribe(). Earlier versions: keep the subscription in a field and unsubscribe in ngOnDestroy."
+  },
+  {
+   "repo": "DanWahlin/Angular-JumpStart",
+   "file": "src/app/customer/customer-orders/customer-orders.component.ts",
+   "line": 24,
+   "rule": "memory/missing-subscription",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: end the subscription with the component. Angular 16 and later: import takeUntilDestroyed from '@angular/core/rxjs-interop', add the field destroyRef = inject(DestroyRef), and put .pipe(takeUntilDestroyed(this.destroyRef)) before .subscribe(). Earlier versions: keep the subscription in a field and unsubscribe in ngOnDestroy."
+  },
+  {
+   "repo": "teambit/bit",
+   "file": "scopes/compositions/compositions/ui/compositions-panel/compositions-panel.tsx",
+   "line": 111,
+   "rule": "memory/missing-effect-cleanup",
+   "label": "tp",
+   "solution": "memory-cleanup",
+   "what": "Give the 'message' handler a name and return a cleanup that removes it.",
+   "checks": {
+    "once": true,
+    "parses": true,
+    "gone": true
+   },
+   "lines": 22
+  },
+  {
+   "repo": "microsoftgraph/microsoft-graph-toolkit",
+   "file": "packages/mgt-components/src/components/sub-components/mgt-arrow-options/mgt-arrow-options.ts",
+   "line": 83,
+   "rule": "memory/missing-lifecycle-cleanup",
+   "label": "tp",
+   "solution": "memory-refactor",
+   "what": "Refactor, not a drop-in fix: keep its handler under a name (a field of the component), and in disconnectedCallback remove the 'onblur' listener on window."
+  }
+ ]
+}

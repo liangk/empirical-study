@@ -14,7 +14,7 @@ holds them after the component is gone.
 | Stage | Goal | Status |
 |---|---|---|
 | 1 | Reproduce Study 03 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's memory rules | Step 0 done 2026-12-28; Step 1 done 2026-12-29 (396 of 398 repositories reproduce exactly; 46,455 of 46,494 distinct findings); Step 2 labels and estimate done 2026-12-29 (about 3.5% of the reported locations are leaks) |
-| 2 | Bring core-engine's memory leak detection to full coverage and add a solution generator | Rules recalibrated 2026-12-29 (24,347 findings to 108, 87 of them leaks); solution generator open |
+| 2 | Bring core-engine's memory leak detection to full coverage and add a solution generator | Rules recalibrated 2026-12-29 (24,347 findings to 108, 87 of them leaks); solution generator done 2026-12-29 (59 of the 108 get a rewrite) |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
 ## What is known going in
@@ -454,7 +454,7 @@ The cost is that most Vue components are not scanned; Vue code in `.ts` and `.js
 is. As in Resource Leaks, only the rules change.
 
 The change is in `code-evolution-lab/packages/core-engine/src/rules/memory-rules.ts`,
-with tests in `src/__tests__/memory-stage2.test.ts` (520 of 520 pass).
+with tests in `src/__tests__/memory-stage2.test.ts` (all 538 pass, the generator's included).
 `scripts/eval-round.js` rescans the 404 kept trees with a build.
 
 **What changed.** The rules asked whether a cleanup word stood nearby. They now ask
@@ -478,6 +478,7 @@ them:
 | r4–r5 | intervals cleared by a listener on `document`; `const body = document.body` | 112, 111 |
 | r6 | count uses of a kept handle exactly (a bug the tests found) | 111 |
 | r7 | after the blind reading: the same listener added twice in one effect counts once; a removal of another handler under a named event no longer hides one | 108 |
+| r8 | two named event constants with different names are two events (found by the generator's check) | 108 |
 
 r0 is below Step 1's 25,553 because files over 2 MB were not kept (1,159 findings,
 all in bundles).
@@ -547,6 +548,56 @@ tab: 2 at the start, 512 after eight (`runtime/run-wake-lock.js`,
 The rules stay on by default, at `high` (an interval cleared only by a handler:
 `medium`). `critical` is gone.
 
+## Solution generator (done 2026-12-29)
+
+Held to the Missing Index standard: paste the suggestion over the code it came
+from, and the file parses and the finding is gone.
+
+A leak is often fixed in two places, where the listener is added and where it
+should be removed. So the rewrite covers the smallest construct that holds both:
+the effect, the method or the statement. It is made by the rules
+(`core-engine/src/rules/memory-fix.ts`), which can see the whole file, and offered
+only after the edited file has been parsed and scanned again.
+`core-engine/src/solutions/memory-generator.ts` hands it out.
+
+| Finding | Findings | Rewrite | Leaks | Rewrite |
+|---|---|---|---|---|
+| missing-effect-cleanup | 36 | 34 | 32 | 31 |
+| missing-event-removal | 35 | 13 | 27 | 13 |
+| missing-subscription | 16 | 7 | 14 | 7 |
+| missing-lifecycle-cleanup | 12 | 1 | 6 | 1 |
+| missing-timer-cleanup | 9 | 4 | 8 | 4 |
+| **Total** | **108** | **59 (55%)** | **87** | **56 (64%)** |
+
+What the rewrites do: give the handler a name and return a cleanup; give the removal
+the capture option of the add; name a function once where it was written twice;
+correct a cleanup that calls `addEventListener` or removes from another target; clear
+at unmount; and for Angular, end the subscription with what the class already has
+(`untilDestroyed(this)`, or a subject that `ngOnDestroy` fires).
+
+The other 49 get a note and no code, because the fix does not fit in one place:
+
+- `.bind(this)` written in two methods: bind once, in the constructor or as a field;
+- a subscription in a class with no way to end one: that needs an import and a field;
+- an interval that a timeout starts: clearing only the interval lets the timeout
+  start it again.
+
+**Checked three ways.**
+
+- `scripts/check-solutions.js` (`results/solutions-r8.json`): all 59 pasted into the
+  scanned files from outside. Each spot is found exactly once, every file parses,
+  every finding is gone and none is new; several rewrites in one file do not collide.
+- `runtime/run-solutions.js` (`results/runtime-solutions.json`): seven of the
+  projects' own files in Chromium, 50 mounts and unmounts. Each left 50 or 100
+  listeners as scanned and 0 with the rewrite pasted in, and still had its listeners
+  while mounted.
+- All rewrites were read. That found one that is right but not enough: Mattermost's
+  `color_input.tsx` removes its listener when the picker closes, not when it
+  unmounts. The solution now says so.
+
+The rewrites were not type-checked inside the projects. The parameter types added to
+named handlers were checked under `strict` for 54 events on three targets.
+
 ## Reproduce
 
 Bash, from `stories/06-memory-leaks/`. Study 03's scan file is gitignored and only
@@ -576,7 +627,8 @@ node scripts/contexts.js 1 40                # what the labeller reads, by sampl
 node scripts/blind.js <dir>                  # the second labeller's set; key in eval/blind-key.json
 node scripts/blind-rest.js <dir>             # the second set, 5 batches; key in eval/blind-rest-key.json
 node scripts/agreement.js                    # results/agreement-step2.json
-CORE_ENGINE=<build>/dist/index.js node scripts/eval-round.js r7 --parallel 2    # Stage 2, results/rounds/
+CORE_ENGINE=<build>/dist/index.js node scripts/eval-round.js r8 --parallel 2    # Stage 2, results/rounds/
+CORE_ENGINE=<build>/dist/index.js node scripts/check-solutions.js r8
 node scripts/estimate.js                     # results/estimate-step2.json, from eval/labels.tsv
 (cd runtime && npm install --legacy-peer-deps && node run.js && node run-leaks.js && node run-leaks.js vueuse)
 ```
