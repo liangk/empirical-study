@@ -1,0 +1,109 @@
+repo	file	line	rule	label	note
+appsmithorg/appsmith	app/client/src/pages/Editor/CustomWidgetBuilder/useCustomBuilder.tsx	170	memory/missing-effect-cleanup	tp	a routed page, usually in its own window. rare-path
+appsmithorg/appsmith	app/client/src/pages/Editor/CustomWidgetBuilder/useCustomBuilder.tsx	237	memory/missing-effect-cleanup	tp	a routed page, usually in its own window. rare-path
+appsmithorg/appsmith	app/client/src/utils/hooks/useFeatureFlagOverride.ts	32	memory/missing-effect-cleanup	tp	called in Routes, which an error page replaces and which comes back. rare-path
+ToolJet/ToolJet	frontend/src/Editor/Viewer.jsx	697	memory/missing-lifecycle-cleanup	tp	no removal; per mount
+directus/directus	app/src/directives/context-menu.ts	9	memory/missing-event-removal	tp	as M223
+immich-app/immich	web/src/lib/managers/edit/transform-manager.svelte.ts	196	memory/missing-event-removal	tp	the removal cannot find the listener
+immich-app/immich	web/src/lib/managers/edit/transform-manager.svelte.ts	614	memory/missing-event-removal	tp	the removal cannot find the listener
+RocketChat/Rocket.Chat	apps/meteor/client/providers/TooltipProvider.tsx	128	memory/missing-event-removal	tp	effect runs again when hasHover changes; capture mismatch. rare-path
+mattermost/mattermost	webapp/channels/src/components/color_input.tsx	54	memory/missing-event-removal	tp	the removal cannot find the listener
+mattermost/mattermost	webapp/channels/src/components/linking_landing_page/linking_landing_page.tsx	206	memory/missing-event-removal	tp	one listener per click on Android. rare-path
+mattermost/mattermost	webapp/channels/src/components/new_search/new_search.tsx	201	memory/missing-event-removal	tp	the removal cannot find the listener
+excalidraw/excalidraw	packages/excalidraw/wysiwyg/textWysiwyg.tsx	813	memory/missing-event-removal	tp	as M013
+highlight/highlight	highlight.io/components/Blog/BlogNavbar/BlogNavbar.tsx	45	memory/missing-effect-cleanup	tp	effect without dependencies: one more listener per render
+highlight/highlight	highlight.io/components/common/Navbar/Navbar.tsx	103	memory/missing-effect-cleanup	tp	effect without dependencies: one more listener per render
+tinacms/tinacms	packages/tinacms/src/admin/index.tsx	99	memory/missing-effect-cleanup	tp	no removal; per mount
+tinacms/tinacms	packages/tinacms/src/react.tsx	187	memory/missing-effect-cleanup	tp	as M141
+outline/outline	app/components/Analytics.tsx	37	memory/missing-effect-cleanup	fp-lifetime	wraps the whole app
+storybookjs/storybook	code/core/src/measure/withMeasure.ts	56	memory/missing-effect-cleanup	tp	no removal; per mount
+codesandbox/codesandbox-client	packages/app/src/app/components/Create/CreateRepoFiles.tsx	8	memory/missing-effect-cleanup	tp	a routed page. rare-path
+codesandbox/codesandbox-client	packages/node-services/src/net.ts	46	memory/missing-event-removal	tp	the removal cannot find the listener
+vercel/hyper	lib/components/terms.tsx	53	memory/missing-lifecycle-cleanup	fp-lifetime	mounted once per window
+expo/expo	apps/native-component-list/src/screens/Screens/navigation/index.tsx	44	memory/missing-lifecycle-cleanup	fp-tooling	test app
+langgenius/dify	web/app/components/workflow/nodes/_base/hooks/use-resize-panel.ts	109	memory/missing-effect-cleanup	tp	mouseup is missing from the cleanup; three handlers are dependencies
+Lissy93/dashy	src/directives/ClickOutside.js	30	memory/missing-lifecycle-cleanup	tp	no removal; per mount
+lusaxweb/vuesax-next	packages/vuesax/src/components/vsNavbar/Base/vsNavbar.ts	93	memory/missing-event-removal	tp	no removal; per mount
+lusaxweb/vuesax-next	packages/vuesax/src/components/vsNavbar/Base/vsNavbar.ts	143	memory/missing-event-removal	tp	no removal; per mount
+lusaxweb/vuesax-next	packages/vuesax/src/components/vsSelect/Base/vsSelect.ts	502	memory/missing-event-removal	tp	no removal; per mount
+lusaxweb/vuesax-next	packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts	117	memory/missing-event-removal	tp	no removal; per mount
+lusaxweb/vuesax-next	packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts	129	memory/missing-event-removal	tp	as M381
+dcloudio/uni-app	packages/uni-h5/src/framework/components/layout/index.tsx	209	memory/missing-lifecycle-cleanup	fp-lifetime	root layout
+dcloudio/uni-app	packages/uni-h5/src/framework/setup/index.ts	287	memory/missing-lifecycle-cleanup	fp-lifetime	app setup
+ever-co/ever-gauzy	apps/gauzy/src/app/pages/candidates/edit-candidate/edit-candidate-profile/edit-candidate-experience/edit-candidate-experience/edit-candidate-experience-form.component.ts	244	memory/missing-subscription	tp	Subscription to TranslateService.onLangChange: no teardown
+ever-co/ever-gauzy	apps/gauzy/src/app/pages/candidates/edit-candidate/edit-candidate-profile/edit-candidate-experience/edit-candidate-skills/edit-candidate-skills.component.ts	201	memory/missing-subscription	tp	Subscription to TranslateService.onLangChange: no teardown
+ever-co/ever-gauzy	apps/gauzy/src/app/pages/inventory/components/edit-inventory-item/variant-table/variant-table.component.ts	136	memory/missing-subscription	tp	Subscription to TranslateService.onLangChange: no teardown
+ever-co/ever-gauzy	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	130	memory/missing-subscription	tp	Subscription to CommunicationService.technologyAdded$: no teardown
+ever-co/ever-gauzy	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	133	memory/missing-subscription	tp	Subscription to CommunicationService.technologyRemoved$: no teardown
+ever-co/ever-gauzy	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	138	memory/missing-subscription	tp	Subscription to CommunicationService.qualityAdded$: no teardown
+ever-co/ever-gauzy	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	142	memory/missing-subscription	tp	Subscription to CommunicationService.qualityRemoved$: no teardown
+bitwarden/clients	apps/browser/src/autofill/overlay/inline-menu/pages/list/autofill-inline-menu-list.ts	1260	memory/missing-timer-cleanup	tp	no removal; per mount
+bitwarden/clients	apps/browser/src/autofill/overlay/inline-menu/pages/shared/autofill-inline-menu-page-element.ts	95	memory/missing-event-removal	fp-lifetime	one per iframe page
+bitwarden/clients	apps/browser/src/autofill/overlay/inline-menu/pages/shared/autofill-inline-menu-page-element.ts	96	memory/missing-event-removal	fp-lifetime	one per iframe page
+bitwarden/clients	apps/browser/src/autofill/overlay/inline-menu/pages/shared/autofill-inline-menu-page-element.ts	97	memory/missing-event-removal	fp-lifetime	one per iframe page
+bitwarden/clients	apps/desktop/src/app/layout/search/search.component.ts	29	memory/missing-subscription	tp	Subscription to SearchBarService.state$: no teardown
+bitwarden/clients	apps/desktop/src/app/tools/send/send.component.ts	90	memory/missing-subscription	tp	Subscription to SearchBarService.searchText$: no teardown
+SAP/spartacus	feature-libs/user/profile/components/update-email/my-account-v2-email.component.ts	66	memory/missing-subscription	fp-owned	the service is provided per CMS component, so its stream goes with it
+SAP/spartacus	feature-libs/user/profile/components/update-profile/my-account-v2-profile.component.ts	64	memory/missing-subscription	fp-owned	the service is provided per CMS component, so its stream goes with it
+ionic-team/ionic-framework	core/src/components/router/router.tsx	79	memory/missing-event-removal	fp-lifetime	an app has one ion-router; the second labeller had low confidence
+ionic-team/ionic-framework	core/src/components/router/router.tsx	80	memory/missing-event-removal	fp-lifetime	an app has one ion-router; the second labeller had low confidence
+floating-ui/floating-ui	extension/src/contexts/devtools.tsx	89	memory/missing-effect-cleanup	fp-tooling	browser devtools extension; function injected into the page
+metabase/metabase	frontend/src/metabase/visualizations/echarts/tooltip/index.tsx	217	memory/missing-event-removal	tp	the removal cannot find the listener
+PostHog/posthog	frontend/src/lib/components/VisibilitySensor/VisibilitySensor.tsx	19	memory/missing-event-removal	tp	the removal cannot find the listener
+formbricks/formbricks	packages/js-core/src/lib/common/event-listeners.ts	30	memory/missing-event-removal	fp-lifetime	behind a flag that only an uncalled function resets
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/api/audio/client/bridge/sip.js	530	memory/missing-event-removal	tp	the removal cannot find the listener
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/debug-window/component.jsx	60	memory/missing-lifecycle-cleanup	tp	mounted by the app shell, which leaves when the user is ejected or the meeting ends. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/camerasOnly.jsx	344	memory/missing-effect-cleanup	tp	no removal; per mount. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/customLayout.jsx	60	memory/missing-effect-cleanup	tp	no removal; per mount
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/mediaOnlyLayout.jsx	47	memory/missing-effect-cleanup	tp	no removal; per mount. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/participantsAndChatOnlyLayout.jsx	368	memory/missing-effect-cleanup	tp	no removal; per mount. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/presentationFocusLayout.jsx	58	memory/missing-effect-cleanup	tp	no removal; per mount
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/presentationOnlyLayout.jsx	337	memory/missing-effect-cleanup	tp	no removal; per mount. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/smartLayout.jsx	52	memory/missing-effect-cleanup	tp	no removal; per mount
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/unifiedLayout.jsx	60	memory/missing-effect-cleanup	tp	no removal; per mount
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/videoFocusLayout.jsx	61	memory/missing-effect-cleanup	tp	no removal; per mount
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/observer.tsx	124	memory/missing-effect-cleanup	tp	mounted by the app shell, which leaves when the user is ejected or the meeting ends. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/nav-bar/component.jsx	195	memory/missing-lifecycle-cleanup	tp	Firefox on macOS only; mounted by the app shell, which leaves when the user is ejected or the meeting ends. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx	26	memory/missing-effect-cleanup	tp	the cleanup calls addEventListener; mounted by the app shell, which leaves when the user is ejected or the meeting ends. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx	27	memory/missing-effect-cleanup	tp	the cleanup calls addEventListener; mounted by the app shell, which leaves when the user is ejected or the meeting ends. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx	31	memory/missing-effect-cleanup	tp	the cleanup adds a second handler; mounted by the app shell, which leaves when the user is ejected or the meeting ends. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx	34	memory/missing-effect-cleanup	tp	the cleanup calls addEventListener; mounted by the app shell, which leaves when the user is ejected or the meeting ends. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx	35	memory/missing-effect-cleanup	tp	the cleanup calls addEventListener; mounted by the app shell, which leaves when the user is ejected or the meeting ends. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx	39	memory/missing-effect-cleanup	tp	the cleanup adds a second handler; mounted by the app shell, which leaves when the user is ejected or the meeting ends. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/wake-lock/service.js	65	memory/missing-event-removal	tp	the removal cannot find the listener
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/core/hooks/createUseSubscription.ts	128	memory/missing-effect-cleanup	tp	the removal is commented out; per subscription change
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/presentation/presentation-toolbar/zoom-tool/component.jsx	116	memory/missing-timer-cleanup	fp-not-registration	dead code: nothing calls execInterval in ZoomTool
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/presentation/presentation-toolbar/zoom-tool/holdButton/component.jsx	38	memory/missing-timer-cleanup	tp	unmounted while the button is held. rare-path
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/video-provider/many-users-notify/component.tsx	65	memory/missing-timer-cleanup	tp	left while over the limit. rare-path
+signalapp/Signal-Desktop	ts/components/fun/base/FunLightbox.dom.tsx	96	memory/missing-effect-cleanup	tp	the cleanup calls addEventListener
+tldraw/tldraw	apps/dotcom/client/src/tla/components/tla-menu/tla-menu.tsx	141	memory/missing-event-removal	tp	the removal cannot find the listener
+tldraw/tldraw	packages/editor/src/lib/editor/managers/FocusManager/FocusManager.ts	34	memory/missing-event-removal	tp	the removal cannot find the listener
+tldraw/tldraw	packages/editor/src/lib/editor/managers/FocusManager/FocusManager.ts	35	memory/missing-event-removal	tp	the removal cannot find the listener
+hedgedoc/hedgedoc	frontend/src/hooks/common/use-is-document-visible.ts	19	memory/missing-effect-cleanup	tp	added on window, removed from document
+hedgedoc/hedgedoc	frontend/src/hooks/common/use-is-document-visible.ts	20	memory/missing-effect-cleanup	tp	added on window, removed from document
+overleaf/overleaf	services/web/frontend/js/features/ide-react/connection/connection-manager.ts	74	memory/missing-event-removal	fp-lifetime	one per editor page
+stream-labs/streamlabs-obs	app/components-react/editor/layouts/hooks.tsx	66	memory/missing-event-removal	tp	the removal cannot find the listener
+stream-labs/streamlabs-obs	app/components-react/root/Chat.tsx	27	memory/missing-event-removal	tp	the removal cannot find the listener
+stream-labs/streamlabs-obs	app/components/shared/inputs/TimerInput.vue.ts	118	memory/missing-timer-cleanup	tp	unmounted while the button is held. rare-path
+spree/spree	backend/engines/core/app/javascript/spree/core/controllers/address_autocomplete_controller.js	208	memory/missing-event-removal	tp	the removal cannot find the listener
+shopware/shopware	src/Administration/Resources/app/administration/src/app/component/structure/sw-admin-menu/index.js	296	memory/missing-event-removal	tp	mounted again after a new login; .bind() twice. rare-path
+shopware/shopware	src/Administration/Resources/app/administration/src/app/plugin/shortcut.plugin.js	119	memory/missing-lifecycle-cleanup	fp-lifetime	added for the first component only; intended, says the comment
+shopware/shopware	src/Administration/Resources/app/administration/src/core/helper/device.helper.js	18	memory/missing-event-removal	fp-lifetime	one per app
+woocommerce/woocommerce	packages/js/customer-effort-score/src/utils/customer-effort-score-exit-page.ts	120	memory/missing-event-removal	tp	the removal cannot find the listener
+woocommerce/woocommerce	plugins/woocommerce/client/admin/client/analytics/settings/historical-data/index.js	45	memory/missing-timer-cleanup	tp	left while an import is running. rare-path
+codex-team/editor.js	src/components/flipper.ts	126	memory/missing-event-removal	tp	the removal cannot find the listener
+wix/react-native-ui-lib	docuilib/src/pages/livePreview.tsx	11	memory/missing-effect-cleanup	fp-tooling	documentation site
+standardnotes/app	packages/web/src/javascripts/Components/ComponentView/IframeFeatureView.tsx	107	memory/missing-effect-cleanup	tp	only after the second load timeout. rare-path
+vuematerial/vue-material	src/core/MdTheme.js	128	memory/missing-lifecycle-cleanup	fp-lifetime	a single instance made by the plugin
+coreui/coreui-vue	packages/coreui-vue/src/components/carousel/CCarousel.ts	164	memory/missing-lifecycle-cleanup	tp	no teardown in the component
+NervJS/taro-ui	packages/taro-ui/rn/components/tabs/index.tsx	118	memory/missing-timer-cleanup	tp	unmounted in mid-swipe (as M066). rare-path
+NervJS/taro-ui	packages/taro-ui/src/components/noticebar/index.tsx	112	memory/missing-timer-cleanup	tp	no teardown method at all; mini-program branch
+NervJS/taro-ui	packages/taro-ui/src/components/tabs/index.tsx	84	memory/missing-timer-cleanup	tp	unmounted in mid-swipe (as M066). rare-path
+vuestorefront/storefront-ui	apps/preview/next/layouts/Showcases.tsx	99	memory/missing-effect-cleanup	fp-tooling	preview app
+creativetimofficial/material-dashboard-angular2	src/app/components/navbar/navbar.component.ts	27	memory/missing-subscription	tp	router.events; in a routed layout, the only one in this template. rare-path
+cloudfoundry/stratos	src/frontend/packages/cloud-foundry/src/features/cf/users/manage-users/manage-users-modify/manage-users-modify.component.ts	149	memory/missing-subscription	tp	loading$ comes from the root store, though the service is the component's own
+DanWahlin/Angular-JumpStart	src/app/customer/customer-details/customer-details.component.ts	31	memory/missing-subscription	tp	as M323; sample app
+DanWahlin/Angular-JumpStart	src/app/customer/customer-edit/customer-edit.component.ts	46	memory/missing-subscription	tp	the parent route; sample app
+DanWahlin/Angular-JumpStart	src/app/customer/customer-orders/customer-orders.component.ts	24	memory/missing-subscription	tp	the parent route; sample app
+teambit/bit	scopes/compositions/compositions/ui/compositions-panel/compositions-panel.tsx	111	memory/missing-effect-cleanup	tp	no removal; per mount
+microsoftgraph/microsoft-graph-toolkit	packages/mgt-components/src/components/sub-components/mgt-arrow-options/mgt-arrow-options.ts	83	memory/missing-lifecycle-cleanup	tp	no removal; per mount

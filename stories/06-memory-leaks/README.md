@@ -14,7 +14,7 @@ holds them after the component is gone.
 | Stage | Goal | Status |
 |---|---|---|
 | 1 | Reproduce Study 03 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's memory rules | Step 0 done 2026-12-28; Step 1 done 2026-12-29 (396 of 398 repositories reproduce exactly; 46,455 of 46,494 distinct findings); Step 2 labels and estimate done 2026-12-29 (about 3.5% of the reported locations are leaks) |
-| 2 | Bring core-engine's memory leak detection to full coverage and add a solution generator | Rules recalibrated 2026-12-29 (24,347 findings to 111, 76 of them leaks); solution generator open |
+| 2 | Bring core-engine's memory leak detection to full coverage and add a solution generator | Rules recalibrated 2026-12-29 (24,347 findings to 108, 87 of them leaks); solution generator open |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
 ## What is known going in
@@ -454,7 +454,7 @@ The cost is that most Vue components are not scanned; Vue code in `.ts` and `.js
 is. As in Resource Leaks, only the rules change.
 
 The change is in `code-evolution-lab/packages/core-engine/src/rules/memory-rules.ts`,
-with tests in `src/__tests__/memory-stage2.test.ts` (518 of 518 pass).
+with tests in `src/__tests__/memory-stage2.test.ts` (520 of 520 pass).
 `scripts/eval-round.js` rescans the 404 kept trees with a build.
 
 **What changed.** The rules asked whether a cleanup word stood nearby. They now ask
@@ -477,27 +477,44 @@ them:
 | r2–r3 | functions that remove themselves, module-level functions, shadowed names, install-once flags; more component classes and factory functions | 111, 113 |
 | r4–r5 | intervals cleared by a listener on `document`; `const body = document.body` | 112, 111 |
 | r6 | count uses of a kept handle exactly (a bug the tests found) | 111 |
+| r7 | after the blind reading: the same listener added twice in one effect counts once; a removal of another handler under a named event no longer hides one | 108 |
 
 r0 is below Step 1's 25,553 because files over 2 MB were not kept (1,159 findings,
 all in bundles).
 
-**Census of what is left** (`eval/census-r6.tsv`): all 111 read.
+**Census of what is left** (`eval/census-r7.tsv`): all 108, read twice.
 
-| Rule | Findings | Leaks |
-|---|---|---|
-| missing-effect-cleanup | 39 | 22 |
-| missing-event-removal | 35 | 27 |
-| missing-subscription | 16 | 14 |
-| missing-lifecycle-cleanup | 12 | 4 |
-| missing-timer-cleanup | 9 | 9 |
-| missing-observer-disconnect | 0 | 0 |
-| **Total** | **111** | **76 (68%)** |
+| Rule | Findings | Leaks | In ordinary use |
+|---|---|---|---|
+| missing-effect-cleanup | 36 | 32 | 16 |
+| missing-event-removal | 35 | 27 | 24 |
+| missing-subscription | 16 | 14 | 13 |
+| missing-lifecycle-cleanup | 12 | 6 | 4 |
+| missing-timer-cleanup | 9 | 8 | 2 |
+| missing-observer-disconnect | 0 | 0 | 0 |
+| **Total** | **108** | **87 (81%)** | **59 (55%)** |
 
-Round 0's rate was about 8% in product code (Step 2). The 76 are in 34 repositories; 9 need a rare
-path. Of the 35 that are not leaks, 30 are in something mounted once for the life
-of the page, which one file cannot show.
+Round 0's rate was about 8% in product code (Step 2). The 87 are in 35
+repositories. Of the 21 that are not leaks, 14 are in something mounted once for the
+life of the page, which one file cannot show.
 
-**24 of the 111 have a removal that cannot work**, and 22 of those are leaks. This
+**How the labels were made.** The first reading, by the author of the rules, was of
+r6 (`eval/census-r6.tsv`, 76 leaks in 111). A second labeller read the same 111
+blind, with 20 known non-leaks mixed in (`scripts/blind-census.js`,
+`eval/second-labeller-census-2026-12-29.tsv`). It called none of the 20 a leak, and
+agreed on 88 of the 111: **kappa 0.47**, lower than in Step 2. The 23 were settled
+from the code (`eval/adjudication-census-2026-12-29.tsv`), 21 of them its way:
+
+- 16 are leaks after all. The first reading had put "usually mounted once" down as
+  once. The criteria say once only for a root rendered unconditionally and outside
+  the router. 15 of the 16 are on rare paths, 9 of them in one repository
+  (BigBlueButton's app shell).
+- 5 are not: dead code, a repeated listener the browser ignores, a flag nothing
+  resets, and two services provided per component.
+
+So 81% leans on the wide reading of "repeats". The last column, 55%, does not.
+
+**24 of the 108 have a removal that cannot work**, and 21 of those are leaks. This
 is the pattern Step 2 found and the old rules could not see:
 
 - a different capture flag: Mattermost (twice), Metabase, tldraw, editor.js, Rocket.Chat
@@ -507,10 +524,21 @@ And in files with no matching removal at all: Signal Desktop's cleanup calls
 `addEventListener` again, HedgeDoc adds on `window` and removes from `document`, and
 Dify's cleanup forgets one of three.
 
+**What became of them** (`results/upstream-2026-12-29.tsv`, each project's default
+branch on 2026-12-29): of the 87, 53 are still there, 26 have been fixed or
+rewritten, and 8 are in files that were removed. Among the fixed are the ones in
+tldraw, PostHog, Excalidraw, Dify, tinacms and editor.js. Whether a leak was the
+reason was not checked.
+
+One is worse than a slow leak. BigBlueButton's `wake-lock/service.js:65` adds a
+`visibilitychange` listener that calls the function that adds it. Run in Chromium
+with a stand-in for the wake lock API, the listeners double at every return to the
+tab: 2 at the start, 512 after eight (`runtime/run-wake-lock.js`,
+`results/runtime-wake-lock.json`).
+
 **Limits.**
 
-- **The rules were tuned on the corpus they are scored on**, and the census has one
-  labeller, who also wrote the rules. 68% is the best case for new code.
+- **The rules were tuned on the corpus they are scored on.** Expect less on new code.
 - **They miss most leaks.** Of the 31 in Step 2's sample they report 6 (M013, M066,
   M141, M223, M323, M381). Most of the rest need another file, a type or
   knowledge of a library. This is the trade Resource Leaks made too: report few, report true.
@@ -548,7 +576,7 @@ node scripts/contexts.js 1 40                # what the labeller reads, by sampl
 node scripts/blind.js <dir>                  # the second labeller's set; key in eval/blind-key.json
 node scripts/blind-rest.js <dir>             # the second set, 5 batches; key in eval/blind-rest-key.json
 node scripts/agreement.js                    # results/agreement-step2.json
-CORE_ENGINE=<build>/dist/index.js node scripts/eval-round.js r6 --parallel 2    # Stage 2, results/rounds/
+CORE_ENGINE=<build>/dist/index.js node scripts/eval-round.js r7 --parallel 2    # Stage 2, results/rounds/
 node scripts/estimate.js                     # results/estimate-step2.json, from eval/labels.tsv
 (cd runtime && npm install --legacy-peer-deps && node run.js && node run-leaks.js && node run-leaks.js vueuse)
 ```

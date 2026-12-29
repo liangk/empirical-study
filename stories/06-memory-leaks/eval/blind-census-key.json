@@ -1,0 +1,1181 @@
+[
+ {
+  "id": "H001",
+  "index": "147",
+  "repo": "lusaxweb/vuesax-next",
+  "file": "packages/vuesax/src/components/vsNavbar/Base/vsNavbar.ts",
+  "line": 143,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H002",
+  "index": "190",
+  "repo": "ionic-team/ionic-framework",
+  "file": "core/src/components/router/router.tsx",
+  "line": 80,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H003",
+  "index": "246",
+  "repo": "tldraw/tldraw",
+  "file": "packages/editor/src/lib/editor/managers/FocusManager/FocusManager.ts",
+  "line": 34,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H004",
+  "index": "328",
+  "repo": "NervJS/taro-ui",
+  "file": "packages/taro-ui/src/components/tabs/index.tsx",
+  "line": 84,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H005",
+  "index": "291",
+  "repo": "standardnotes/app",
+  "file": "packages/web/src/javascripts/Components/ComponentView/IframeFeatureView.tsx",
+  "line": 107,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H006",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx",
+  "line": 30,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H007",
+  "index": "151",
+  "repo": "angular/angular",
+  "file": "packages/platform-browser/src/dom/events/hammer_gestures.ts",
+  "line": 251,
+  "label": "fp-released",
+  "from": "M131"
+ },
+ {
+  "id": "H008",
+  "index": "35",
+  "repo": "ToolJet/ToolJet",
+  "file": "frontend/src/Editor/Viewer.jsx",
+  "line": 697,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H009",
+  "index": "34",
+  "repo": "appsmithorg/appsmith",
+  "file": "app/client/src/utils/hooks/useFeatureFlagOverride.ts",
+  "line": 32,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H010",
+  "index": "252",
+  "repo": "vendure-ecommerce/vendure",
+  "file": "packages/core/src/plugin/default-scheduler-plugin/default-scheduler-strategy.ts",
+  "line": 48,
+  "label": "fp-released",
+  "from": "M322"
+ },
+ {
+  "id": "H011",
+  "index": "40",
+  "repo": "hoppscotch/hoppscotch",
+  "file": "packages/hoppscotch-common/src/services/persistence/index.ts",
+  "line": 425,
+  "label": "fp-lifetime",
+  "from": "M025"
+ },
+ {
+  "id": "H012",
+  "index": "34",
+  "repo": "appsmithorg/appsmith",
+  "file": "app/client/src/pages/Editor/CustomWidgetBuilder/useCustomBuilder.tsx",
+  "line": 237,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H013",
+  "index": "67",
+  "repo": "tinacms/tinacms",
+  "file": "packages/tinacms/src/admin/index.tsx",
+  "line": 99,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H014",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "file": "packages/uni-h5/src/framework/setup/index.ts",
+  "line": 287,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H015",
+  "index": "81",
+  "repo": "expo/expo",
+  "file": "apps/native-component-list/src/screens/Screens/navigation/index.tsx",
+  "line": 44,
+  "label": "fp-tooling",
+  "from": "census"
+ },
+ {
+  "id": "H016",
+  "index": "211",
+  "repo": "metabase/metabase",
+  "file": "frontend/src/metabase/visualizations/echarts/tooltip/index.tsx",
+  "line": 217,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H017",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx",
+  "line": 27,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H018",
+  "index": "48",
+  "repo": "highlight/highlight",
+  "file": "highlight.io/components/Blog/BlogNavbar/BlogNavbar.tsx",
+  "line": 45,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H019",
+  "index": "254",
+  "repo": "shopware/shopware",
+  "file": "src/Administration/Resources/app/administration/src/app/component/structure/sw-admin-menu/index.js",
+  "line": 296,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H020",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "file": "apps/browser/src/autofill/overlay/inline-menu/pages/shared/autofill-inline-menu-page-element.ts",
+  "line": 96,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H021",
+  "index": "73",
+  "repo": "codesandbox/codesandbox-client",
+  "file": "packages/app/src/app/components/Create/CreateRepoFiles.tsx",
+  "line": 8,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H022",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/video-provider/many-users-notify/component.tsx",
+  "line": 65,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H023",
+  "index": "73",
+  "repo": "codesandbox/codesandbox-client",
+  "file": "packages/node-services/src/net.ts",
+  "line": 46,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H024",
+  "index": "42",
+  "repo": "mattermost/mattermost",
+  "file": "webapp/channels/src/components/new_search/new_search.tsx",
+  "line": 201,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H025",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/customLayout.jsx",
+  "line": 60,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H026",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/unifiedLayout.jsx",
+  "line": 60,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H027",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "apps/gauzy/src/app/pages/candidates/edit-candidate/edit-candidate-profile/edit-candidate-experience/edit-candidate-skills/edit-candidate-skills.component.ts",
+  "line": 201,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H028",
+  "index": "42",
+  "repo": "mattermost/mattermost",
+  "file": "webapp/channels/src/components/linking_landing_page/linking_landing_page.tsx",
+  "line": 206,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H029",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "file": "x-pack/solutions/security/plugins/security_solution/server/lib/telemetry/async_sender.ts",
+  "line": 101,
+  "label": "fp-released",
+  "from": "M344"
+ },
+ {
+  "id": "H030",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/click-outside/component.jsx",
+  "line": 15,
+  "label": "fp-released",
+  "from": "M425"
+ },
+ {
+  "id": "H031",
+  "index": "190",
+  "repo": "ionic-team/ionic-framework",
+  "file": "core/src/components/router/router.tsx",
+  "line": 79,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H032",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/presentation/presentation-toolbar/zoom-tool/component.jsx",
+  "line": 116,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H033",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "file": "apps/desktop/src/app/tools/send/send.component.ts",
+  "line": 90,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H034",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "packages/ui-core/shared/src/lib/workspaces/workspaces.component.ts",
+  "line": 49,
+  "label": "fp-released",
+  "from": "M426"
+ },
+ {
+  "id": "H035",
+  "index": "244",
+  "repo": "signalapp/Signal-Desktop",
+  "file": "ts/components/fun/base/FunLightbox.dom.tsx",
+  "line": 102,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H036",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "apps/gauzy/src/app/pages/candidates/edit-candidate/edit-candidate-profile/edit-candidate-experience/edit-candidate-experience/edit-candidate-experience-form.component.ts",
+  "line": 244,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H037",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/debug-window/component.jsx",
+  "line": 60,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H038",
+  "index": "289",
+  "repo": "wix/react-native-ui-lib",
+  "file": "docuilib/src/pages/livePreview.tsx",
+  "line": 11,
+  "label": "fp-tooling",
+  "from": "census"
+ },
+ {
+  "id": "H039",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx",
+  "line": 35,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H040",
+  "index": "41",
+  "repo": "RocketChat/Rocket.Chat",
+  "file": "ee/packages/network-broker/src/EnterpriseCheck.ts",
+  "line": 42,
+  "label": "fp-lifetime",
+  "from": "M251"
+ },
+ {
+  "id": "H041",
+  "index": "67",
+  "repo": "tinacms/tinacms",
+  "file": "packages/tinacms/src/react.tsx",
+  "line": 187,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H042",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "file": "frontend/src/scenes/authentication/signup/signupForm/SignupForm.tsx",
+  "line": 38,
+  "label": "fp-released",
+  "from": "M314"
+ },
+ {
+  "id": "H043",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts",
+  "line": 138,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H044",
+  "index": "321",
+  "repo": "coreui/coreui-vue",
+  "file": "packages/coreui-vue/src/components/carousel/CCarousel.ts",
+  "line": 164,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H045",
+  "index": "247",
+  "repo": "hedgedoc/hedgedoc",
+  "file": "frontend/src/hooks/common/use-is-document-visible.ts",
+  "line": 19,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H046",
+  "index": "246",
+  "repo": "tldraw/tldraw",
+  "file": "apps/dotcom/client/src/tla/components/tla-menu/tla-menu.tsx",
+  "line": 141,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H047",
+  "index": "244",
+  "repo": "signalapp/Signal-Desktop",
+  "file": "ts/components/fun/base/FunLightbox.dom.tsx",
+  "line": 96,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H048",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/layout/observer.tsx",
+  "line": 124,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H049",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/camerasOnly.jsx",
+  "line": 344,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H050",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx",
+  "line": 34,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H051",
+  "index": "255",
+  "repo": "woocommerce/woocommerce",
+  "file": "packages/js/customer-effort-score/src/utils/customer-effort-score-exit-page.ts",
+  "line": 120,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H052",
+  "index": "147",
+  "repo": "lusaxweb/vuesax-next",
+  "file": "packages/vuesax/src/components/vsSelect/Base/vsSelect.ts",
+  "line": 502,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H053",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/nav-bar/component.jsx",
+  "line": 195,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H054",
+  "index": "42",
+  "repo": "mattermost/mattermost",
+  "file": "webapp/channels/src/components/color_input.tsx",
+  "line": 54,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H055",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/videoFocusLayout.jsx",
+  "line": 61,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H056",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "apps/gauzy/src/app/pages/import-export/import-export.component.ts",
+  "line": 33,
+  "label": "fp-released",
+  "from": "M297"
+ },
+ {
+  "id": "H057",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/api/audio/client/bridge/sip.js",
+  "line": 530,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H058",
+  "index": "426",
+  "repo": "cloudfoundry/stratos",
+  "file": "src/frontend/packages/cloud-foundry/src/features/cf/users/manage-users/manage-users-modify/manage-users-modify.component.ts",
+  "line": 149,
+  "label": "fp-owned",
+  "from": "census"
+ },
+ {
+  "id": "H059",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "file": "x-pack/platform/plugins/shared/observability_ai_assistant/server/service/client/index.ts",
+  "line": 489,
+  "label": "fp-owned",
+  "from": "M095"
+ },
+ {
+  "id": "H060",
+  "index": "254",
+  "repo": "shopware/shopware",
+  "file": "src/Administration/Resources/app/administration/src/app/plugin/shortcut.plugin.js",
+  "line": 119,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H061",
+  "index": "223",
+  "repo": "formbricks/formbricks",
+  "file": "packages/js-core/src/lib/common/event-listeners.ts",
+  "line": 30,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H062",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "file": "apps/browser/src/autofill/overlay/inline-menu/pages/shared/autofill-inline-menu-page-element.ts",
+  "line": 97,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H063",
+  "index": "191",
+  "repo": "floating-ui/floating-ui",
+  "file": "extension/src/contexts/devtools.tsx",
+  "line": 89,
+  "label": "fp-tooling",
+  "from": "census"
+ },
+ {
+  "id": "H064",
+  "index": "291",
+  "repo": "standardnotes/app",
+  "file": "packages/web/src/javascripts/Components/Panes/usePaneGesture.ts",
+  "line": 38,
+  "label": "fp-released",
+  "from": "M399"
+ },
+ {
+  "id": "H065",
+  "index": "382",
+  "repo": "vuestorefront/storefront-ui",
+  "file": "apps/preview/next/layouts/Showcases.tsx",
+  "line": 99,
+  "label": "fp-tooling",
+  "from": "census"
+ },
+ {
+  "id": "H066",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "file": "frontend/src/lib/components/VisibilitySensor/VisibilitySensor.tsx",
+  "line": 19,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H067",
+  "index": "449",
+  "repo": "teambit/bit",
+  "file": "scopes/compositions/compositions/ui/compositions-panel/compositions-panel.tsx",
+  "line": 111,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H068",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx",
+  "line": 31,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H069",
+  "index": "396",
+  "repo": "OnsenUI/OnsenUI",
+  "file": "react-onsenui/src/components/RouterNavigator.jsx",
+  "line": 166,
+  "label": "fp-released",
+  "from": "M138"
+ },
+ {
+  "id": "H070",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "file": "feature-libs/user/profile/components/update-profile/my-account-v2-profile.component.ts",
+  "line": 64,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H071",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/mediaOnlyLayout.jsx",
+  "line": 47,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H072",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/smartLayout.jsx",
+  "line": 52,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H073",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/wake-lock/service.js",
+  "line": 65,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H074",
+  "index": "427",
+  "repo": "DanWahlin/Angular-JumpStart",
+  "file": "src/app/customer/customer-edit/customer-edit.component.ts",
+  "line": 46,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H075",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "packages/ui-core/shared/src/lib/tasks/add-task-dialog/add-task-dialog.component.ts",
+  "line": 32,
+  "label": "fp-released",
+  "from": "M017"
+ },
+ {
+  "id": "H076",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "file": "apps/desktop/src/app/layout/search/search.component.ts",
+  "line": 29,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H077",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx",
+  "line": 26,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H078",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "packages/ui-core/shared/src/lib/workspaces/workspaces.component.ts",
+  "line": 186,
+  "label": "fp-released",
+  "from": "M262"
+ },
+ {
+  "id": "H079",
+  "index": "250",
+  "repo": "stream-labs/streamlabs-obs",
+  "file": "app/components-react/editor/layouts/hooks.tsx",
+  "line": 66,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H080",
+  "index": "23",
+  "repo": "TanStack/query",
+  "file": "packages/query-broadcast-client-experimental/src/index.ts",
+  "line": 30,
+  "label": "fp-released",
+  "from": "M243"
+ },
+ {
+  "id": "H081",
+  "index": "72",
+  "repo": "storybookjs/storybook",
+  "file": "code/core/src/measure/withMeasure.ts",
+  "line": 56,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H082",
+  "index": "98",
+  "repo": "langgenius/dify",
+  "file": "web/app/components/workflow/nodes/_base/hooks/use-resize-panel.ts",
+  "line": 109,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H083",
+  "index": "317",
+  "repo": "vuematerial/vue-material",
+  "file": "src/core/MdTheme.js",
+  "line": 128,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H084",
+  "index": "427",
+  "repo": "DanWahlin/Angular-JumpStart",
+  "file": "src/app/customer/customer-orders/customer-orders.component.ts",
+  "line": 24,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H085",
+  "index": "18",
+  "repo": "tremorlabs/tremor",
+  "file": "src/components/AreaChart/AreaChart.tsx",
+  "line": 210,
+  "label": "fp-released",
+  "from": "M126"
+ },
+ {
+  "id": "H086",
+  "index": "328",
+  "repo": "NervJS/taro-ui",
+  "file": "packages/taro-ui/rn/components/tabs/index.tsx",
+  "line": 118,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H087",
+  "index": "141",
+  "repo": "Lissy93/dashy",
+  "file": "src/directives/ClickOutside.js",
+  "line": 30,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H088",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "file": "apps/browser/src/autofill/overlay/inline-menu/pages/shared/autofill-inline-menu-page-element.ts",
+  "line": 95,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H089",
+  "index": "250",
+  "repo": "stream-labs/streamlabs-obs",
+  "file": "app/components/shared/inputs/TimerInput.vue.ts",
+  "line": 118,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H090",
+  "index": "248",
+  "repo": "overleaf/overleaf",
+  "file": "services/web/frontend/js/features/ide-react/connection/connection-manager.ts",
+  "line": 74,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H091",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "file": "frontend/src/layout/panel-layout/panelLayoutLogic.tsx",
+  "line": 180,
+  "label": "fp-released",
+  "from": "M093"
+ },
+ {
+  "id": "H092",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/core/hooks/createUseSubscription.ts",
+  "line": 128,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H093",
+  "index": "70",
+  "repo": "outline/outline",
+  "file": "app/components/Analytics.tsx",
+  "line": 37,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H094",
+  "index": "147",
+  "repo": "lusaxweb/vuesax-next",
+  "file": "packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts",
+  "line": 129,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H095",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts",
+  "line": 142,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H096",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/participantsAndChatOnlyLayout.jsx",
+  "line": 368,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H097",
+  "index": "246",
+  "repo": "tldraw/tldraw",
+  "file": "packages/editor/src/lib/editor/managers/FocusManager/FocusManager.ts",
+  "line": 35,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H098",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts",
+  "line": 133,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H099",
+  "index": "247",
+  "repo": "hedgedoc/hedgedoc",
+  "file": "frontend/src/hooks/common/use-is-document-visible.ts",
+  "line": 20,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H100",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/presentationFocusLayout.jsx",
+  "line": 58,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H101",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "file": "apps/browser/src/autofill/overlay/inline-menu/pages/list/autofill-inline-menu-list.ts",
+  "line": 1260,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H102",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "file": "feature-libs/user/profile/components/update-email/my-account-v2-email.component.ts",
+  "line": 66,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H103",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "file": "packages/uni-h5/src/framework/components/layout/index.tsx",
+  "line": 209,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H104",
+  "index": "48",
+  "repo": "highlight/highlight",
+  "file": "highlight.io/components/common/Navbar/Navbar.tsx",
+  "line": 103,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H105",
+  "index": "43",
+  "repo": "excalidraw/excalidraw",
+  "file": "packages/excalidraw/wysiwyg/textWysiwyg.tsx",
+  "line": 813,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H106",
+  "index": "41",
+  "repo": "RocketChat/Rocket.Chat",
+  "file": "apps/meteor/client/providers/TooltipProvider.tsx",
+  "line": 128,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H107",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx",
+  "line": 39,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H108",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "apps/gauzy/src/app/pages/inventory/components/edit-inventory-item/variant-table/variant-table.component.ts",
+  "line": 136,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H109",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/layout/layout-manager/presentationOnlyLayout.jsx",
+  "line": 337,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H110",
+  "index": "478",
+  "repo": "microsoftgraph/microsoft-graph-toolkit",
+  "file": "packages/mgt-components/src/components/sub-components/mgt-arrow-options/mgt-arrow-options.ts",
+  "line": 83,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H111",
+  "index": "158",
+  "repo": "vmware-clarity/ng-clarity",
+  "file": "projects/addons/a11y/zoom/zoom-level.service.ts",
+  "line": 56,
+  "label": "fp-released",
+  "from": "M204"
+ },
+ {
+  "id": "H112",
+  "index": "255",
+  "repo": "woocommerce/woocommerce",
+  "file": "plugins/woocommerce/client/admin/client/analytics/settings/historical-data/index.js",
+  "line": 45,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H113",
+  "index": "423",
+  "repo": "creativetimofficial/material-dashboard-angular2",
+  "file": "src/app/components/navbar/navbar.component.ts",
+  "line": 27,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H114",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx",
+  "line": 38,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H115",
+  "index": "147",
+  "repo": "lusaxweb/vuesax-next",
+  "file": "packages/vuesax/src/components/vsNavbar/Base/vsNavbar.ts",
+  "line": 93,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H116",
+  "index": "427",
+  "repo": "DanWahlin/Angular-JumpStart",
+  "file": "src/app/customer/customer-details/customer-details.component.ts",
+  "line": 31,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H117",
+  "index": "147",
+  "repo": "lusaxweb/vuesax-next",
+  "file": "packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts",
+  "line": 117,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H118",
+  "index": "253",
+  "repo": "spree/spree",
+  "file": "backend/engines/core/app/javascript/spree/core/controllers/address_autocomplete_controller.js",
+  "line": 208,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H119",
+  "index": "250",
+  "repo": "stream-labs/streamlabs-obs",
+  "file": "app/components-react/root/Chat.tsx",
+  "line": 27,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H120",
+  "index": "36",
+  "repo": "directus/directus",
+  "file": "app/src/directives/context-menu.ts",
+  "line": 9,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H121",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "file": "bigbluebutton-html5/imports/ui/components/presentation/presentation-toolbar/zoom-tool/holdButton/component.jsx",
+  "line": 38,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H122",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "file": "products/conversations/frontend/scenes/ticket/supportTicketSceneLogic.ts",
+  "line": 369,
+  "label": "fp-released",
+  "from": "M072"
+ },
+ {
+  "id": "H123",
+  "index": "266",
+  "repo": "codex-team/editor.js",
+  "file": "src/components/flipper.ts",
+  "line": 126,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H124",
+  "index": "94",
+  "repo": "webstudio-is/webstudio",
+  "file": "apps/builder/app/shared/pages/use-switch-page.ts",
+  "line": 70,
+  "label": "fp-released",
+  "from": "M319"
+ },
+ {
+  "id": "H125",
+  "index": "39",
+  "repo": "immich-app/immich",
+  "file": "web/src/lib/managers/edit/transform-manager.svelte.ts",
+  "line": 614,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H126",
+  "index": "39",
+  "repo": "immich-app/immich",
+  "file": "web/src/lib/managers/edit/transform-manager.svelte.ts",
+  "line": 196,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H127",
+  "index": "34",
+  "repo": "appsmithorg/appsmith",
+  "file": "app/client/src/pages/Editor/CustomWidgetBuilder/useCustomBuilder.tsx",
+  "line": 170,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H128",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "file": "packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts",
+  "line": 130,
+  "label": "tp",
+  "from": "census"
+ },
+ {
+  "id": "H129",
+  "index": "254",
+  "repo": "shopware/shopware",
+  "file": "src/Administration/Resources/app/administration/src/core/helper/device.helper.js",
+  "line": 18,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H130",
+  "index": "77",
+  "repo": "vercel/hyper",
+  "file": "lib/components/terms.tsx",
+  "line": 53,
+  "label": "fp-lifetime",
+  "from": "census"
+ },
+ {
+  "id": "H131",
+  "index": "328",
+  "repo": "NervJS/taro-ui",
+  "file": "packages/taro-ui/src/components/noticebar/index.tsx",
+  "line": 112,
+  "label": "tp",
+  "from": "census"
+ }
+]

@@ -1,0 +1,88 @@
+repo	file	line	upstream	file_now	line_now
+appsmithorg/appsmith	app/client/src/pages/Editor/CustomWidgetBuilder/useCustomBuilder.tsx	170	still there	app/client/src/pages/Editor/CustomWidgetBuilder/useCustomBuilder.tsx	170
+appsmithorg/appsmith	app/client/src/pages/Editor/CustomWidgetBuilder/useCustomBuilder.tsx	237	still there	app/client/src/pages/Editor/CustomWidgetBuilder/useCustomBuilder.tsx	237
+appsmithorg/appsmith	app/client/src/utils/hooks/useFeatureFlagOverride.ts	32	still there	app/client/src/utils/hooks/useFeatureFlagOverride.ts	32
+ToolJet/ToolJet	frontend/src/Editor/Viewer.jsx	697	file removed		
+directus/directus	app/src/directives/context-menu.ts	9	still there	app/src/directives/context-menu.ts	9
+immich-app/immich	web/src/lib/managers/edit/transform-manager.svelte.ts	196	still there	web/src/lib/managers/edit/transform-manager.svelte.ts	194
+immich-app/immich	web/src/lib/managers/edit/transform-manager.svelte.ts	614	still there	web/src/lib/managers/edit/transform-manager.svelte.ts	556
+RocketChat/Rocket.Chat	apps/meteor/client/providers/TooltipProvider.tsx	128	still there	packages/ui-client/src/providers/TooltipProvider.tsx	201
+mattermost/mattermost	webapp/channels/src/components/color_input.tsx	54	fixed or rewritten		
+mattermost/mattermost	webapp/channels/src/components/linking_landing_page/linking_landing_page.tsx	206	still there	webapp/channels/src/components/linking_landing_page/linking_landing_page.tsx	218
+mattermost/mattermost	webapp/channels/src/components/new_search/new_search.tsx	201	still there	webapp/channels/src/components/new_search/new_search.tsx	193
+excalidraw/excalidraw	packages/excalidraw/wysiwyg/textWysiwyg.tsx	813	fixed or rewritten		
+highlight/highlight	highlight.io/components/Blog/BlogNavbar/BlogNavbar.tsx	45	still there	highlight.io/components/Blog/BlogNavbar/BlogNavbar.tsx	45
+highlight/highlight	highlight.io/components/common/Navbar/Navbar.tsx	103	still there	highlight.io/components/common/Navbar/Navbar.tsx	186
+tinacms/tinacms	packages/tinacms/src/admin/index.tsx	99	fixed or rewritten		
+tinacms/tinacms	packages/tinacms/src/react.tsx	187	fixed or rewritten		
+storybookjs/storybook	code/core/src/measure/withMeasure.ts	56	still there	code/core/src/measure/withMeasure.ts	57
+codesandbox/codesandbox-client	packages/app/src/app/components/Create/CreateRepoFiles.tsx	8	still there	packages/app/src/app/components/Create/CreateRepoFiles.tsx	8
+codesandbox/codesandbox-client	packages/node-services/src/net.ts	46	still there	packages/node-services/src/net.ts	46
+langgenius/dify	web/app/components/workflow/nodes/_base/hooks/use-resize-panel.ts	109	fixed or rewritten		
+Lissy93/dashy	src/directives/ClickOutside.js	30	still there	src/directives/ClickOutside.js	30
+lusaxweb/vuesax-next	packages/vuesax/src/components/vsNavbar/Base/vsNavbar.ts	93	still there	packages/vuesax/src/components/vsNavbar/Base/vsNavbar.ts	93
+lusaxweb/vuesax-next	packages/vuesax/src/components/vsNavbar/Base/vsNavbar.ts	143	still there	packages/vuesax/src/components/vsNavbar/Base/vsNavbar.ts	143
+lusaxweb/vuesax-next	packages/vuesax/src/components/vsSelect/Base/vsSelect.ts	502	still there	packages/vuesax/src/components/vsSelect/Base/vsSelect.ts	502
+lusaxweb/vuesax-next	packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts	117	still there	packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts	117
+lusaxweb/vuesax-next	packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts	129	still there	packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts	129
+ever-co/ever-gauzy	apps/gauzy/src/app/pages/candidates/edit-candidate/edit-candidate-profile/edit-candidate-experience/edit-candidate-experience/edit-candidate-experience-form.component.ts	244	still there	apps/gauzy/src/app/pages/candidates/edit-candidate/edit-candidate-profile/edit-candidate-experience/edit-candidate-experience/edit-candidate-experience-form.component.ts	251
+ever-co/ever-gauzy	apps/gauzy/src/app/pages/candidates/edit-candidate/edit-candidate-profile/edit-candidate-experience/edit-candidate-skills/edit-candidate-skills.component.ts	201	still there	apps/gauzy/src/app/pages/candidates/edit-candidate/edit-candidate-profile/edit-candidate-experience/edit-candidate-skills/edit-candidate-skills.component.ts	202
+ever-co/ever-gauzy	apps/gauzy/src/app/pages/inventory/components/edit-inventory-item/variant-table/variant-table.component.ts	136	still there	apps/gauzy/src/app/pages/inventory/components/edit-inventory-item/variant-table/variant-table.component.ts	137
+ever-co/ever-gauzy	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	130	still there	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	139
+ever-co/ever-gauzy	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	133	still there	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	142
+ever-co/ever-gauzy	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	138	still there	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	147
+ever-co/ever-gauzy	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	142	still there	packages/ui-core/shared/src/lib/candidate/candidate-interview-mutation/candidate-interview-mutation.component.ts	151
+bitwarden/clients	apps/browser/src/autofill/overlay/inline-menu/pages/list/autofill-inline-menu-list.ts	1260	still there	apps/browser/src/autofill/overlay/inline-menu/pages/list/autofill-inline-menu-list.ts	1666
+bitwarden/clients	apps/desktop/src/app/layout/search/search.component.ts	29	file removed		
+bitwarden/clients	apps/desktop/src/app/tools/send/send.component.ts	90	fixed or rewritten		
+metabase/metabase	frontend/src/metabase/visualizations/echarts/tooltip/index.tsx	217	still there	frontend/src/metabase/viz-core/echarts/tooltip/index.tsx	215
+PostHog/posthog	frontend/src/lib/components/VisibilitySensor/VisibilitySensor.tsx	19	fixed or rewritten		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/api/audio/client/bridge/sip.js	530	file removed		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/debug-window/component.jsx	60	still there	bigbluebutton-html5/imports/ui/components/debug-window/component.jsx	60
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/camerasOnly.jsx	344	still there	bigbluebutton-html5/imports/ui/components/layout/layout-manager/camerasOnly.jsx	336
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/customLayout.jsx	60	file removed		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/mediaOnlyLayout.jsx	47	still there	bigbluebutton-html5/imports/ui/components/layout/layout-manager/mediaOnlyLayout.jsx	47
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/participantsAndChatOnlyLayout.jsx	368	still there	bigbluebutton-html5/imports/ui/components/layout/layout-manager/participantsAndChatOnlyLayout.jsx	362
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/presentationFocusLayout.jsx	58	file removed		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/presentationOnlyLayout.jsx	337	still there	bigbluebutton-html5/imports/ui/components/layout/layout-manager/presentationOnlyLayout.jsx	329
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/smartLayout.jsx	52	file removed		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/unifiedLayout.jsx	60	still there	bigbluebutton-html5/imports/ui/components/layout/layout-manager/unifiedLayout.jsx	68
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/layout-manager/videoFocusLayout.jsx	61	file removed		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/layout/observer.tsx	124	still there	bigbluebutton-html5/imports/ui/components/layout/observer.tsx	195
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/nav-bar/component.jsx	195	still there	bigbluebutton-html5/imports/ui/components/nav-bar/component.jsx	184
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx	26	fixed or rewritten		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx	27	fixed or rewritten		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/presentation/handler.tsx	31	fixed or rewritten		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx	34	fixed or rewritten		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx	35	fixed or rewritten		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/plugins-engine/ui-commands/sidekick-options-container/handler.tsx	39	fixed or rewritten		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/wake-lock/service.js	65	still there	bigbluebutton-html5/imports/ui/components/wake-lock/service.js	65
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/core/hooks/createUseSubscription.ts	128	fixed or rewritten		
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/presentation/presentation-toolbar/zoom-tool/holdButton/component.jsx	38	still there	bigbluebutton-html5/imports/ui/components/presentation/presentation-toolbar/zoom-tool/holdButton/component.jsx	38
+bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/video-provider/many-users-notify/component.tsx	65	still there	bigbluebutton-html5/imports/ui/components/video-provider/many-users-notify/component.tsx	65
+signalapp/Signal-Desktop	ts/components/fun/base/FunLightbox.dom.tsx	96	still there	ts/components/fun/base/FunLightbox.dom.tsx	96
+tldraw/tldraw	apps/dotcom/client/src/tla/components/tla-menu/tla-menu.tsx	141	fixed or rewritten		
+tldraw/tldraw	packages/editor/src/lib/editor/managers/FocusManager/FocusManager.ts	34	fixed or rewritten		
+tldraw/tldraw	packages/editor/src/lib/editor/managers/FocusManager/FocusManager.ts	35	fixed or rewritten		
+hedgedoc/hedgedoc	frontend/src/hooks/common/use-is-document-visible.ts	19	still there	frontend/src/hooks/common/use-is-document-visible.ts	19
+hedgedoc/hedgedoc	frontend/src/hooks/common/use-is-document-visible.ts	20	still there	frontend/src/hooks/common/use-is-document-visible.ts	20
+stream-labs/streamlabs-obs	app/components-react/editor/layouts/hooks.tsx	66	fixed or rewritten		
+stream-labs/streamlabs-obs	app/components-react/root/Chat.tsx	27	fixed or rewritten		
+stream-labs/streamlabs-obs	app/components/shared/inputs/TimerInput.vue.ts	118	still there	app/components/shared/inputs/TimerInput.vue.ts	118
+spree/spree	backend/engines/core/app/javascript/spree/core/controllers/address_autocomplete_controller.js	208	file removed		
+shopware/shopware	src/Administration/Resources/app/administration/src/app/component/structure/sw-admin-menu/index.js	296	fixed or rewritten		
+woocommerce/woocommerce	packages/js/customer-effort-score/src/utils/customer-effort-score-exit-page.ts	120	still there	packages/js/customer-effort-score/src/utils/customer-effort-score-exit-page.ts	120
+woocommerce/woocommerce	plugins/woocommerce/client/admin/client/analytics/settings/historical-data/index.js	45	still there	plugins/woocommerce/client/admin/client/analytics/settings/historical-data/index.js	45
+codex-team/editor.js	src/components/flipper.ts	126	fixed or rewritten		
+standardnotes/app	packages/web/src/javascripts/Components/ComponentView/IframeFeatureView.tsx	107	still there	packages/web/src/javascripts/Components/ComponentView/IframeFeatureView.tsx	111
+coreui/coreui-vue	packages/coreui-vue/src/components/carousel/CCarousel.ts	164	fixed or rewritten		
+NervJS/taro-ui	packages/taro-ui/rn/components/tabs/index.tsx	118	still there	packages/taro-ui/rn/components/tabs/index.tsx	118
+NervJS/taro-ui	packages/taro-ui/src/components/noticebar/index.tsx	112	fixed or rewritten		
+NervJS/taro-ui	packages/taro-ui/src/components/tabs/index.tsx	84	fixed or rewritten		
+creativetimofficial/material-dashboard-angular2	src/app/components/navbar/navbar.component.ts	27	still there	src/app/components/navbar/navbar.component.ts	27
+cloudfoundry/stratos	src/frontend/packages/cloud-foundry/src/features/cf/users/manage-users/manage-users-modify/manage-users-modify.component.ts	149	fixed or rewritten		
+DanWahlin/Angular-JumpStart	src/app/customer/customer-details/customer-details.component.ts	31	still there	src/app/customer/customer-details/customer-details.component.ts	31
+DanWahlin/Angular-JumpStart	src/app/customer/customer-edit/customer-edit.component.ts	46	still there	src/app/customer/customer-edit/customer-edit.component.ts	46
+DanWahlin/Angular-JumpStart	src/app/customer/customer-orders/customer-orders.component.ts	24	still there	src/app/customer/customer-orders/customer-orders.component.ts	24
+teambit/bit	scopes/compositions/compositions/ui/compositions-panel/compositions-panel.tsx	111	fixed or rewritten		
+microsoftgraph/microsoft-graph-toolkit	packages/mgt-components/src/components/sub-components/mgt-arrow-options/mgt-arrow-options.ts	83	still there	packages/mgt-components/src/components/sub-components/mgt-arrow-options/mgt-arrow-options.ts	83

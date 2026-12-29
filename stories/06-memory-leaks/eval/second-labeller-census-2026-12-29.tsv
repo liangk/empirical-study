@@ -1,0 +1,132 @@
+id	label	confidence	note
+H001	tp	high	no teardown in component or base mixin; window resize holds bound handleResize (vsNavbar.ts:143); each vsNavbar mount
+H002	tp	low	rare-path; no disconnectedCallback, anonymous debounce(bind) never removable; window (router.tsx:80); each ion-router instance. Normally one per app (tabs.tsx:190 querySelector), counted by the library-component rule
+H003	tp	high	broken-cleanup: dispose() removes a fresh .bind() (FocusManager.ts:86); document.body holds manager+editor; each Editor created
+H004	tp	high	rare-path; second touchstart overwrites _timer (index.tsx:84), and unmount mid-touch never clears (componentWillUnmount:144 only nulls ref); timer queue; each such touch/instance
+H005	tp	high	rare-path; second load timeout adds visibilitychange listener on document (IframeFeatureView.tsx:107), effect cleanup only clears the timeout; each viewer/mount that times out twice
+H006	fp-not-registration	low	line 30 re-adds the identical OPEN/handler pair already added at line 26 (same effect closure), a DOM no-op; it is a typo for removeEventListener, the leak itself is line 26
+H007	fp-released	high	deregister function is reassigned and called by the returned remover; mc.off + destroy (hammer_gestures.ts:268,282)
+H008	tp	high	componentWillUnmount (Viewer.jsx:928) removes resize only, not message; window; each Viewer mount
+H009	tp	medium	rare-path; no cleanup, window holds anonymous listener; hook is in Routes, which AppRouter unmounts on safeCrash and remounts when errors are flushed (AppRouter.tsx:182, NavigationSagas clearErrors)
+H010	fp-released	high	destroy() clears intervalRef (default-scheduler-strategy.ts:55); server strategy
+H011	fp-lifetime	high	singleton dioc service, setupLater called once from InitializationService.initPost at app bootstrap
+H012	tp	medium	rare-path; mount effect has no cleanup; window holds anonymous beforeunload listener; each mount of the routed CustomWidgetBuilder page (AppRouter.tsx), usually opened in its own window
+H013	tp	high	setInterval in effect with no cleanup (admin/index.tsx:99); timer queue; each mount and each ref.current change
+H014	fp-lifetime	high	setupApp: onMounted of the uni-app root App component, once per page
+H015	fp-tooling	high	expo native-component-list demo/example app
+H016	tp	high	broken-cleanup: added with capture true, removed without (tooltip/index.tsx:217-218); window; each chart mount
+H017	tp	medium	cleanup calls addEventListener instead of remove (handler.tsx:29-32); window holds CLOSE handler; each mount of the plugin engine in the App shell, which is mounted conditionally (presenceManager:173, app/container:142)
+H018	tp	high	effect without deps or cleanup adds a new changeBackground to window on every render (BlogNavbar.tsx:45)
+H019	tp	medium	broken-cleanup: beforeUnmount removes a fresh .bind() (sw-admin-menu/index.js:240); document; each mount of the menu inside the routed sw-desktop; both logins reload the page, so remounts are uncommon, rare-path
+H020	fp-lifetime	high	constructor of the single custom element in the inline-menu iframe page (list.html / button bootstrap); listeners live as long as that window
+H021	tp	medium	rare-path; no cleanup, window holds anonymous listener; each mount under route /standalone/:componentId (pages/index.tsx:202)
+H022	tp	medium	rare-path; no componentWillUnmount, interval at component.tsx:65 survives unmount while limit exceeded; timer queue; each mount of App shell, mounted conditionally (app/container:142, presenceManager:173)
+H023	tp	high	broken-cleanup: end() removes a fresh .bind() (net.ts:50); self holds socket; each new Socket (net.ts:102,241)
+H024	tp	high	broken-cleanup: capture:true on add, none on remove (new_search.tsx:201-203); document; remounts when switching product (center_controls.tsx:35) or login
+H025	tp	high	no cleanup, anonymous resize listener on window; each mount when layoutEngine switch selects this layout (layoutEngine.jsx:367)
+H026	tp	high	no cleanup, anonymous resize listener on window; each mount when layoutEngine switch selects this layout (layoutEngine.jsx:367)
+H027	tp	high	onLangChange subscribed without takeUntil (line 201) although _ngDestroy$ exists; root TranslateService emitter; each component init
+H028	tp	high	rare-path; blur listener on window added per click on Android web, never removed (linking_landing_page.tsx:206)
+H029	fp-released	medium	stop() completes the instance's own private events$ subject (async_sender.ts:148-157); plugin singleton as well
+H030	fp-released	high	componentWillUnmount removes the same class-property handler, same target and flag (component.jsx:19)
+H031	tp	low	rare-path; no disconnectedCallback, anonymous debounce(bind) never removable; window (router.tsx:79); each ion-router instance. Normally one per app, counted by the library-component rule
+H032	fp-not-registration	low	dead code: ZoomTool.mouseDownHandler/execInterval is referenced nowhere (render uses HoldButton with its own handlers), so this interval is never created
+H033	tp	high	searchText$ subscribed in constructor, ngOnDestroy (line 117) does not unsubscribe; app-wide SearchBarService (services.module.ts:200); each visit of route send
+H034	fp-released	high	untilDestroyed(this) last in pipe, @UntilDestroy on class
+H035	fp-not-registration	low	cleanup re-adds the identical onClick/capture pair already added at line 96 (same effect closure), a DOM no-op; typo for removeEventListener, the leak itself is line 96
+H036	tp	high	onLangChange subscribed without takeUntil (line 244); root TranslateService emitter; each component init
+H037	tp	medium	no componentWillUnmount, anonymous keyup listener on document (component.jsx:60); each mount of Base, which presenceManager mounts conditionally (component.tsx:173)
+H038	fp-tooling	high	docuilib documentation site page
+H039	tp	medium	cleanup calls addEventListener and never removes CLOSE (handler.tsx:37-40); window; each mount of the App shell, mounted conditionally
+H040	fp-lifetime	medium	moleculer service started() on a server process; one interval per service registered at boot, meant to run for the life of the process
+H041	tp	high	public hook useEditState: no cleanup, anonymous message listener on window (react.tsx:187); each mount
+H042	fp-released	high	setTimeout cleared in effect cleanup (SignupForm.tsx:43)
+H043	tp	high	no untilDestroyed, handle dropped; CommunicationService is providedIn root; each dialog open
+H044	tp	high	no onUnmounted/removeEventListener in component; window scroll holds handleScroll (CCarousel.ts:164); each mount
+H045	tp	high	broken-cleanup: added on window, removed from document (use-is-document-visible.ts:19,22); each mount
+H046	tp	high	broken-cleanup: capture:true on add, none on remove (tla-menu.tsx:141-143); document.body; each open of a select
+H047	tp	high	cleanup re-adds instead of removing (FunLightbox.dom.tsx:102); window click capture; each mount
+H048	tp	medium	anonymous localeChanged listener on window, cleanup removes resize only (observer.tsx:124,143); each mount of the App shell, mounted conditionally
+H049	tp	medium	rare-path; no cleanup, anonymous resize listener on window; each mount when layoutEngine switch selects CAMERAS_ONLY (e.g. enforced layout changes)
+H050	tp	medium	cleanup calls addEventListener instead of remove (handler.tsx:37-40); window holds OPEN handler; each mount of the App shell, mounted conditionally
+H051	tp	high	broken-cleanup: added without capture, removed with capture:true (customer-effort-score-exit-page.ts:120,130); window; each hook effect run on hasUnsavedChanges and mount
+H052	tp	high	broken-cleanup: mousedown added on focus, handleBlur/beforeDestroy remove click (vsSelect.ts:146,502); window; one per focused instance
+H053	tp	medium	rare-path (Firefox on macOS, accesskey U); componentWillUnmount does not remove anonymous keyup listener on document; each NavBar mount, container renders it conditionally (nav-bar/container)
+H054	tp	high	broken-cleanup: capture:true on add, none on remove (color_input.tsx:54,56), no componentWillUnmount; document; one per opened ColorInput instance
+H055	tp	high	no cleanup, anonymous resize listener on window; each mount when layoutEngine switch selects this layout
+H056	fp-released	high	class-level: every subscription (user$, downloadExportTemplates, migrateIntoCloud) ends in untilDestroyed(this)
+H057	tp	high	broken-cleanup: exit path removes unbound onBeforeUnload (sip.js:326) but a fresh .bind() was added (530); window holds SIPSession; each audio join/reconnect
+H058	tp	high	loading$ subscription handle dropped; it derives from root store.select (cf-roles.service.ts), so the store holds it though the service is component-scoped; ngOnDestroy (243) skips it; each routed manage-users visit
+H059	fp-released	high	subscription.unsubscribe() in finally (index.ts:499); server request scope
+H060	fp-lifetime	low	page-wide keydown listener added only when activeShortcuts goes from empty; sw-shortcut-overview (declares shortcuts) appears to sit in the admin menu and logout/login reload the page; templates missing from the tree so not fully confirmed
+H061	fp-lifetime	high	guard flag areRemoveEventListenersAdded; removeCleanupEventListeners (which resets it) is only reached from removeAllEventListeners, called nowhere; setup runs once
+H062	fp-lifetime	high	constructor of the single custom element in the inline-menu iframe page; listeners live as long as that window
+H063	fp-tooling	medium	floating-ui browser devtools extension; script injected into the inspected page once per devtools panel
+H064	fp-released	medium	effect cleanup removes touchstart/move/end on the element (options differ only in passive); scroll listener removed on touchend
+H065	fp-tooling	high	apps/preview showcase/documentation app
+H066	tp	high	broken-cleanup: removes a fresh arrow function (VisibilitySensor.tsx:20); document scroll; each mount and ref change
+H067	tp	high	anonymous message listener on window not removed, cleanup removes only onLiveControlsSetup (compositions-panel.tsx:111,127); each mount
+H068	tp	medium	cleanup registers a new pair OPEN/handleClose on window (handler.tsx:31) that nothing removes; each unmount of the App shell, mounted conditionally
+H069	fp-released	high	componentWillUnmount removes same handlers from same node (RouterNavigator.jsx:183); own element too
+H070	fp-owned	high	updateSucceed$ is a Subject of UpdateProfileComponentService, provided per CMS component injector (update-profile.module.ts:72, cms-injector.service.ts:35); piles up per submit but dies with the component
+H071	tp	medium	rare-path; no cleanup, anonymous resize listener on window; each mount when layoutEngine switch selects MEDIA_ONLY
+H072	tp	high	no cleanup, anonymous resize listener on window; each mount when layoutEngine switch selects this layout
+H073	tp	high	broken-cleanup: fresh .bind() added on every request(), handleRelease removes unbound method (service.js:47,65); document; each request, and each visibility change calls request again
+H074	tp	medium	route.parent.params subscribed, never unsubscribed; parent ActivatedRoute (customers/:id) outlives the child tab; each switch between details/orders/edit; freed when leaving the customer
+H075	fp-released	high	class-level: all four subscriptions use untilDestroyed(this)
+H076	tp	high	searchBarService.state$ subscribed in constructor, ngOnDestroy unsubscribes only activeAccount (search.component.ts:29); app-wide service; each show of app-header (*ngIf showHeader$)
+H077	tp	medium	cleanup calls addEventListener instead of remove (handler.tsx:29-32); window holds OPEN handler; each mount of the App shell, mounted conditionally
+H078	fp-released	high	untilDestroyed(this) in pipe (workspaces.component.ts:192)
+H079	tp	high	broken-cleanup: removes a fresh arrow function (hooks.tsx:69); window; each layout mount and chatCollapsed change
+H080	fp-released	high	unsubscribe called by the function returned to the caller (index.ts:110)
+H081	tp	medium	cleanup removes resize but not pointerover (withMeasure.ts:63-66), destroy() only drops the canvas; preview document; each toggle of measure or view mode. Storybook's shipped preview runtime, not treated as tooling
+H082	tp	high	cleanup omits mouseup (use-resize-panel.ts:109-114); document holds handleStopResize; each mount and callback change
+H083	fp-lifetime	high	module-level single Vue instance (MdTheme.js:7)
+H084	tp	medium	route.parent.params subscribed, never unsubscribed; parent ActivatedRoute (customers/:id) outlives the child tab; each switch between tabs; freed when leaving the customer
+H085	fp-released	high	interval cleared in effect cleanup (AreaChart.tsx:226)
+H086	tp	high	rare-path; interval cleared only on next touchstart/touchend, componentWillUnmount (181) skips it, so unmount mid-touch or a cancelled touch leaves it; timer queue; each such instance
+H087	tp	high	unbind removes click only, touchstart stays (ClickOutside.js:30,38); document; each directive bind
+H088	fp-lifetime	high	constructor of the single custom element in the inline-menu iframe page; listeners live as long as that window
+H089	tp	medium	rare-path; interval cleared only by mouseup/mouseout, no beforeDestroy, so unmount while a button is held leaves it running; timer queue; each such instance
+H090	fp-lifetime	high	ConnectionManager built once by ConnectionProvider in the IDE page root (react-context-root.tsx:99, ide-root.tsx:12)
+H091	fp-released	high	kea disposables: returns observer.disconnect, keyed replacement and disposal on unmount (kea-disposables.ts)
+H092	tp	high	removeEventListener is commented out in cleanup (createUseSubscription.ts:131); window; each hook mount
+H093	fp-lifetime	high	Analytics rendered once, unconditionally, by the app root outside the Router (app/index.tsx:63)
+H094	tp	high	beforeDestroy removes resize and mousedown, not touchstart (vsTooltip.ts:129-136); window; each tooltip
+H095	tp	high	no untilDestroyed, handle dropped; CommunicationService is providedIn root; each dialog open
+H096	tp	medium	rare-path; no cleanup, anonymous resize listener on window; each mount when layoutEngine switch selects PARTICIPANTS_AND_CHAT_ONLY
+H097	tp	high	broken-cleanup: dispose() removes a fresh .bind() (FocusManager.ts:87); document.body holds manager+editor; each Editor created
+H098	tp	high	no untilDestroyed, handle dropped; CommunicationService is providedIn root; each dialog open
+H099	tp	high	broken-cleanup: added on window, removed from document (use-is-document-visible.ts:20,23); each mount
+H100	tp	high	no cleanup, anonymous resize listener on window; each mount when layoutEngine switch selects this layout
+H101	tp	high	setInterval handle dropped (autofill-inline-menu-list.ts:1260); timer queue of the list iframe; each TOTP cipher icon built, again on every list rebuild (triggers refreshOverlayCiphers itself)
+H102	fp-owned	high	updateSucceed$ is a Subject of UpdateEmailComponentService, provided per CMS component injector (update-email.module.ts:76); piles up per submit but dies with the component
+H103	fp-lifetime	high	useMaxWidth in LayoutComponent, the sole render of the uni-app root App (setup/index.ts:301)
+H104	tp	high	effect without deps or cleanup adds a new changeBackground to window on every render (Navbar.tsx:103)
+H105	tp	high	broken-cleanup: added with capture:true in rAF, cleanup removes without capture (textWysiwyg.tsx:660,813); window; each text edit session
+H106	tp	medium	rare-path; broken-cleanup: capture:true on add, none on remove (TooltipProvider.tsx:128,133); document.body; provider is mounted once, repeats only when hasHover changes and the effect reruns
+H107	tp	medium	cleanup registers a new pair OPEN/handleClose on window (handler.tsx:39) that nothing removes; each unmount of the App shell, mounted conditionally
+H108	tp	high	onLangChange subscribed with no untilDestroyed (line 136); root TranslateService emitter; each component init
+H109	tp	medium	rare-path; no cleanup, anonymous resize listener on window; each mount when layoutEngine switch selects PRESENTATION_ONLY
+H110	tp	high	anonymous listener added on window in constructor (line 83), disconnectedCallback removes click only; each element instance
+H111	fp-released	high	ngOnDestroy calls unobserve on the same target (zoom-level.service.ts:50,67); module-provided service
+H112	tp	high	rare-path; no componentWillUnmount, interval cleared only when import stops or finishes; leaving the settings page during an import leaves it; timer queue; each such mount
+H113	tp	medium	router.events never unsubscribed (navbar.component.ts:27); root Router; each mount of the routed AdminLayoutComponent (only one layout route in this template, so uncommon), rare-path
+H114	fp-not-registration	low	line 38 re-adds the identical OPEN/handler pair already added at line 34 (same effect closure), a DOM no-op; typo for removeEventListener, the leak itself is line 34
+H115	tp	high	no teardown; window scroll holds bound scroll when hideScroll/shadowScroll/paddingScroll set (vsNavbar.ts:93); one per vsNavbar instance
+H116	tp	medium	route.parent.params subscribed, never unsubscribed; parent ActivatedRoute (customers/:id) outlives the child tab; each switch between tabs; freed when leaving the customer
+H117	tp	high	anonymous popstate listener on window never removed (vsTooltip.ts:117,132); each tooltip
+H118	tp	high	broken-cleanup: disconnect removes a fresh .bind() (address_autocomplete_controller.js:228); document; each Stimulus connect
+H119	tp	high	broken-cleanup: removes a fresh debounce() (Chat.tsx:47); window; each mount and restream change
+H120	tp	high	broken-cleanup: deactivateContextMenu() returns a new function each call (context-menu.ts:18); documentElement; each directive mount
+H121	tp	medium	rare-path; interval cleared only by mouseup/leave/touchend, no componentWillUnmount, so unmount or touchcancel while held leaves it; timer queue; each such instance
+H122	fp-released	high	kea disposables: returns clearInterval, keyed and disposed on unmount (supportTicketSceneLogic.ts:367-373)
+H123	tp	high	broken-cleanup: added with capture true, deactivate removes without (flipper.ts:126,136); document; one per activated Flipper, new one per PopoverDesktop (popover-desktop.ts:87)
+H124	fp-released	high	effect cleanup removes the same module-level function (use-switch-page.ts:73)
+H125	tp	high	broken-cleanup: anonymous arrow added, handleMouseUp reference removed (transform-manager.svelte.ts:614,636); globalThis; each mousedown on the crop area
+H126	tp	high	broken-cleanup: anonymous arrow added, onDeactivate removes the method reference (196,213); globalThis; each activation of the edit tool
+H127	tp	medium	rare-path; mount effect has no cleanup; window holds listener with setState closures; each mount of the routed CustomWidgetBuilder page, usually opened in its own window
+H128	tp	high	no untilDestroyed, handle dropped; CommunicationService is providedIn root; each dialog open
+H129	fp-lifetime	high	DeviceHelper constructed once in the Vue plugin install (device-helper.plugin.js:20)
+H130	fp-lifetime	high	Terms rendered once, unconditionally, by the root Hyper component (hyper.tsx:104)
+H131	tp	high	no componentWillUnmount, interval cleared only on prop change (noticebar/index.tsx:48,112); timer queue; each marquee noticebar mount on WeApp/Alipay

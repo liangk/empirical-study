@@ -1,0 +1,51 @@
+{
+  "chromium": "159.0.8154.112",
+  "file": "bigbluebutton-html5/imports/ui/components/wake-lock/service.js",
+  "rows": [
+    {
+      "returns": 0,
+      "listenersAdded": 2,
+      "wakeLockRequests": 1
+    },
+    {
+      "returns": 1,
+      "listenersAdded": 4,
+      "wakeLockRequests": 2
+    },
+    {
+      "returns": 2,
+      "listenersAdded": 8,
+      "wakeLockRequests": 4
+    },
+    {
+      "returns": 3,
+      "listenersAdded": 16,
+      "wakeLockRequests": 8
+    },
+    {
+      "returns": 4,
+      "listenersAdded": 32,
+      "wakeLockRequests": 16
+    },
+    {
+      "returns": 5,
+      "listenersAdded": 64,
+      "wakeLockRequests": 32
+    },
+    {
+      "returns": 6,
+      "listenersAdded": 128,
+      "wakeLockRequests": 64
+    },
+    {
+      "returns": 7,
+      "listenersAdded": 256,
+      "wakeLockRequests": 128
+    },
+    {
+      "returns": 8,
+      "listenersAdded": 512,
+      "wakeLockRequests": 256
+    }
+  ]
+}
