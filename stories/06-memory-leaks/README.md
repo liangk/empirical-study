@@ -15,7 +15,7 @@ holds them after the component is gone.
 |---|---|---|
 | 1 | Reproduce Study 03 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's memory rules | Step 0 done 2026-12-28; Step 1 done 2026-12-29 (396 of 398 repositories reproduce exactly; 46,455 of 46,494 distinct findings); Step 2 labels and estimate done 2026-12-29 (about 3.5% of the reported locations are leaks) |
 | 2 | Bring core-engine's memory leak detection to full coverage and add a solution generator | Rules recalibrated 2026-12-29 (24,347 findings to 108, 87 of them leaks); solution generator done 2026-12-29 (59 of the 108 get a rewrite) |
-| 3 | Publish the research report on stackinsight.dev | Not started |
+| 3 | Publish the research report on stackinsight.dev | Draft 2026-12-29 (`content/memory-leaks-detection-story.md`) |
 
 ## What is known going in
 
@@ -414,7 +414,8 @@ in code that has a removal or a teardown which misses this registration: M002,
 M008, M013, M035, M041, M051, M066, M118, M148, M187, M202, M210, M214, M223, M241,
 M247, M276, M281, M381, M427. In the other 11 nothing tries. (One reader's
 grouping.) A detector that looks for a missing cleanup call is looking for the
-smaller group. No one-shot `setTimeout` is a leak, and it is the largest group in
+smaller group. Of the 16 in ordinary use the split is even, 8 and 8; the 20 lean on
+the rare paths. Weighted by stratum they are about 67% of the estimated leaks. No one-shot `setTimeout` is a leak, and it is the largest group in
 both detectors; M148 is a timeout that re-arms itself.
 
 **Left out by the criteria.** M179 (`stratos`) and M259 (`hoppscotch`) have a
