@@ -292,7 +292,7 @@ still held. All 26 come out as `eval/criteria.md` predicts, 50 of 50 or 0 of 50
 (`results/runtime-vue.json`). The two application leaks are confirmed as patterns,
 not in the running applications.
 
-### Item 4 — The sample (drawn 2026-12-29, not yet labelled)
+### Item 4 — The sample (drawn 2026-12-29)
 
 `scripts/sample.js`, seed 20261229: 440 locations, one random sample per framework and
 kind, product paths, reported by either detector.
@@ -306,7 +306,60 @@ kind, product paths, reported by either detector.
 Plus 20 from the 18,420 locations in non-product paths, to check the path rule. 33
 locations in kinds too small to sample are left out.
 
-Next: label the sample, then a blind second labeller, as in Resource Leaks.
+### Item 5 — First labelling pass (done 2026-12-29)
+
+All 440 locations, by one labeller, under `eval/criteria.md`
+(`eval/labels.tsv`).
+
+| Label | Locations |
+|---|---|
+| `fp-released` | 171 |
+| `fp-oneshot` | 84 |
+| `fp-tooling` | 76 |
+| `fp-lifetime` | 44 |
+| `fp-owned` | 24 |
+| `fp-completes` | 18 |
+| `fp-not-registration` | 12 |
+| `tp` | 8 |
+| `unsure` | 2 |
+| `fp-framework` | 1 |
+
+All 20 locations in non-product paths are `fp-tooling`, so the path rule holds.
+
+| Leak | What stays |
+|---|---|
+| M035 `vendure-ecommerce/vendure` `devkit-client-api.ts:180` | teardown posts a cancellation but leaves the `message` listener on `window`, one per message sent |
+| M141 `tinacms/tinacms` `react.tsx:184` | `useEditState` returns no cleanup for its `message` listener |
+| M223 `directus/directus` `context-menu.ts:9` | the cleanup builds a new function to remove, so it removes nothing |
+| M276 `jitsi/jitsi-meet` `dropbox/functions.web.ts:27` | the listener goes only if sign-in succeeds; closing the popup leaves it |
+| M381 `lusaxweb/vuesax-next` `vsTooltip.ts:129` | `touchstart` is missing from a teardown that removes its siblings |
+| M066 `NervJS/taro-ui` `tabs/index.tsx:118` | interval left running if the tabs unmount mid-swipe |
+| M005 `cloudfoundry/stratos` `service-summary-card.component.ts:14` | constructor subscribes to a stream on the root store |
+| M199 `SAP/spartacus` `my-preferred-store.component.ts:56` | the same, behind a feature flag |
+
+Five of the eight are listeners on `window` or `document`. Three of those (M035,
+M223, M381) have a teardown that misses the listener: code that looks cleaned up.
+No one-shot `setTimeout` is a leak, and it is the largest group in both detectors.
+
+**Estimate** (`scripts/estimate.js`, `results/estimate-step2.json`, same method as
+Resource Leaks):
+
+| Product paths, watchers aside | Locations | Leaks in sample | Estimated leaks | 95% interval |
+|---|---|---|---|---|
+| Reported by either | 31,548 | 8 of 420 | 710 (2.3%) | up to 5.6% |
+| Study 03 | 25,316 | 8 of 329 | 672 (2.7%) | up to 6.5% |
+| core-engine | 18,038 | 3 of 222 | 331 (1.8%) | up to 6.6% |
+
+Over all 44,834 locations Study 03 reported, watchers and non-product paths
+included, about **1.5%** are leaks (674). With 8 leaks in the sample the figure is
+rough: read it as low single digits, not as 1.5 against 1.3 for Resource Leaks.
+
+Still to do before any of this is quoted:
+
+1. A blind second labeller on the 8 `tp`, the 2 `unsure`, the 4 watcher leaks and
+   a random share of the rest, then adjudication.
+2. Runtime copies of the leaks in Chromium, React and Angular included.
+3. The 97 VueUse calls made outside a scope (item 2).
 
 Open: **`.vue` files in core-engine.** Reading them means changing the shared
 walker, which moves other categories' published figures. To be decided in Stage 2.
@@ -336,5 +389,7 @@ node scripts/parse-failures.js               # results/parse-failures-step1.json
 node scripts/split-round0.js                 # results/split-round0.json
 node scripts/vue-watchers.js                 # results/vue-watchers.json
 node scripts/sample.js                       # eval/sample.json, eval/to-label.json
+node scripts/contexts.js 1 40                # what the labeller reads, by sample number
+node scripts/estimate.js                     # results/estimate-step2.json, from eval/labels.tsv
 (cd runtime && npm install && node run.js)   # results/runtime-vue.json
 ```

@@ -126,3 +126,17 @@ watcher Vue does not stop (`eval/labels-watchers.tsv`).
 - **Observers on own elements** are released: checked in Chromium for Resize,
   Intersection and Mutation observers (`results/runtime-vue.json`). The
   assumption above stands.
+
+### Amendment 2026-12-29 (during the first pass)
+
+Cases the criteria left open, settled as they came up. None made a `tp`.
+
+- **An interval that stops itself** (a countdown, a poll with a maximum, a wait
+  for a window to close) is `fp-completes`.
+- **A pass-through** that returns the handle or unsubscribe function is
+  `fp-released`, as in Resource Leaks.
+- **A mount hook with nothing registered in it** (core-engine reports any
+  `onMounted` without `onUnmounted`) is `fp-not-registration`.
+- **`broken-cleanup` on the component's own element** stays `fp-owned`: it does
+  not remove the listener, but the element goes too.
+- **A class-level finding** (Angular) is `tp` if any subscription in the class is.
