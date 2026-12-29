@@ -1,548 +1,221 @@
 {
+  "firstPassMissed": {
+    "checkedAgain": 80,
+    "leaks": 5,
+    "notCheckedAgain": 350
+  },
   "either": {
-    "population": 31548,
-    "labelled": 420,
-    "tpInSample": 8,
-    "leaks": 710,
-    "percent": 2.3,
-    "percentWithUnsure": 2.6,
-    "interval95": [
-      8,
-      1762
-    ],
+    "population": 31581,
+    "leaksSeen": 15,
+    "leaks": 2050,
+    "percent": 6.5,
     "interval95percent": [
-      0,
-      5.6
-    ],
-    "strata": [
-      {
-        "stratum": "react timeout",
-        "size": 7085,
-        "n": 30,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react interval",
-        "size": 733,
-        "n": 25,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react listener",
-        "size": 5562,
-        "n": 30,
-        "tp": 2,
-        "unsure": 0
-      },
-      {
-        "stratum": "react subscription",
-        "size": 2536,
-        "n": 25,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react effect",
-        "size": 4251,
-        "n": 35,
-        "tp": 1,
-        "unsure": 0
-      },
-      {
-        "stratum": "react frame",
-        "size": 811,
-        "n": 15,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react observer",
-        "size": 418,
-        "n": 15,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue timeout",
-        "size": 2423,
-        "n": 15,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue interval",
-        "size": 186,
-        "n": 20,
-        "tp": 1,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue listener",
-        "size": 2056,
-        "n": 25,
-        "tp": 2,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue subscription",
-        "size": 216,
-        "n": 15,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue frame",
-        "size": 262,
-        "n": 10,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue observer",
-        "size": 131,
-        "n": 10,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue lifecycle",
-        "size": 302,
-        "n": 15,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular timeout",
-        "size": 792,
-        "n": 15,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular interval",
-        "size": 43,
-        "n": 15,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular listener",
-        "size": 493,
-        "n": 20,
-        "tp": 0,
-        "unsure": 1
-      },
-      {
-        "stratum": "angular subscription",
-        "size": 2521,
-        "n": 35,
-        "tp": 0,
-        "unsure": 1
-      },
-      {
-        "stratum": "angular lifecycle",
-        "size": 661,
-        "n": 30,
-        "tp": 2,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular frame",
-        "size": 41,
-        "n": 10,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular observer",
-        "size": 25,
-        "n": 10,
-        "tp": 0,
-        "unsure": 0
-      }
+      2.4,
+      11.8
+    ]
+  },
+  "eitherWithoutRarePaths": {
+    "population": 31581,
+    "leaksSeen": 9,
+    "leaks": 773,
+    "percent": 2.4,
+    "interval95percent": [
+      0.9,
+      4.4
     ]
   },
   "study03": {
     "population": 25316,
-    "labelled": 329,
-    "tpInSample": 8,
-    "leaks": 672,
-    "percent": 2.7,
-    "percentWithUnsure": 2.8,
-    "interval95": [
-      8,
-      1638
-    ],
+    "leaksSeen": 13,
+    "leaks": 1870,
+    "percent": 7.4,
     "interval95percent": [
-      0,
-      6.5
-    ],
-    "strata": [
-      {
-        "stratum": "react timeout",
-        "size": 5832,
-        "n": 28,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react interval",
-        "size": 654,
-        "n": 24,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react listener",
-        "size": 4970,
-        "n": 29,
-        "tp": 2,
-        "unsure": 0
-      },
-      {
-        "stratum": "react subscription",
-        "size": 2036,
-        "n": 17,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react effect",
-        "size": 4194,
-        "n": 32,
-        "tp": 1,
-        "unsure": 0
-      },
-      {
-        "stratum": "react frame",
-        "size": 811,
-        "n": 15,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react observer",
-        "size": 357,
-        "n": 13,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue timeout",
-        "size": 1853,
-        "n": 12,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue interval",
-        "size": 155,
-        "n": 18,
-        "tp": 1,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue listener",
-        "size": 1524,
-        "n": 21,
-        "tp": 2,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue subscription",
-        "size": 185,
-        "n": 13,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue frame",
-        "size": 262,
-        "n": 10,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue observer",
-        "size": 121,
-        "n": 8,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue lifecycle",
-        "size": 38,
-        "n": 2,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular timeout",
-        "size": 278,
-        "n": 7,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular interval",
-        "size": 17,
-        "n": 9,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular listener",
-        "size": 234,
-        "n": 9,
-        "tp": 0,
-        "unsure": 1
-      },
-      {
-        "stratum": "angular subscription",
-        "size": 1094,
-        "n": 22,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular lifecycle",
-        "size": 660,
-        "n": 30,
-        "tp": 2,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular frame",
-        "size": 41,
-        "n": 10,
-        "tp": 0,
-        "unsure": 0
-      }
+      2.4,
+      13.9
     ]
   },
   "core": {
-    "population": 18038,
-    "labelled": 222,
-    "tpInSample": 3,
-    "leaks": 331,
-    "percent": 1.8,
-    "percentWithUnsure": 2.4,
-    "interval95": [
-      3,
-      1198
-    ],
+    "population": 18071,
+    "leaksSeen": 9,
+    "leaks": 1659,
+    "percent": 9.2,
     "interval95percent": [
-      0,
-      6.6
-    ],
-    "notSampled": [
-      "angular lifecycle"
-    ],
-    "strata": [
-      {
-        "stratum": "react timeout",
-        "size": 5556,
-        "n": 23,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react interval",
-        "size": 298,
-        "n": 10,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react listener",
-        "size": 2916,
-        "n": 17,
-        "tp": 1,
-        "unsure": 0
-      },
-      {
-        "stratum": "react subscription",
-        "size": 1664,
-        "n": 16,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "react effect",
-        "size": 476,
-        "n": 6,
-        "tp": 1,
-        "unsure": 0
-      },
-      {
-        "stratum": "react observer",
-        "size": 176,
-        "n": 5,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue timeout",
-        "size": 1549,
-        "n": 8,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue interval",
-        "size": 67,
-        "n": 8,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue listener",
-        "size": 1359,
-        "n": 17,
-        "tp": 1,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue subscription",
-        "size": 177,
-        "n": 13,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue observer",
-        "size": 47,
-        "n": 5,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "vue lifecycle",
-        "size": 286,
-        "n": 14,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular timeout",
-        "size": 730,
-        "n": 15,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular interval",
-        "size": 30,
-        "n": 9,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular listener",
-        "size": 322,
-        "n": 14,
-        "tp": 0,
-        "unsure": 1
-      },
-      {
-        "stratum": "angular subscription",
-        "size": 2359,
-        "n": 32,
-        "tp": 0,
-        "unsure": 1
-      },
-      {
-        "stratum": "angular lifecycle",
-        "size": 1,
-        "n": 0,
-        "tp": 0,
-        "unsure": 0
-      },
-      {
-        "stratum": "angular observer",
-        "size": 25,
-        "n": 10,
-        "tp": 0,
-        "unsure": 0
-      }
+      2.4,
+      18.2
     ]
   },
   "byFramework": {
     "react": {
-      "population": 21396,
-      "labelled": 175,
-      "tpInSample": 3,
-      "leaks": 492,
-      "percent": 2.3,
-      "percentWithUnsure": 2.3,
-      "interval95": [
-        3,
-        1427
-      ],
+      "population": 21423,
+      "leaksSeen": 4,
+      "leaks": 1037,
+      "percent": 4.8,
       "interval95percent": [
-        0,
-        6.7
+        0.6,
+        11.3
       ]
     },
     "vue": {
-      "population": 5576,
-      "labelled": 110,
-      "tpInSample": 3,
-      "leaks": 174,
-      "percent": 3.1,
-      "percentWithUnsure": 3.1,
-      "interval95": [
-        3,
-        601
-      ],
+      "population": 5581,
+      "leaksSeen": 7,
+      "leaks": 872,
+      "percent": 15.6,
       "interval95percent": [
-        0.1,
-        10.8
+        3.1,
+        34.2
       ]
     },
     "angular": {
-      "population": 4576,
-      "labelled": 135,
-      "tpInSample": 2,
-      "leaks": 44,
-      "percent": 1,
-      "percentWithUnsure": 3.1,
-      "interval95": [
-        2,
-        267
-      ],
+      "population": 4577,
+      "leaksSeen": 4,
+      "leaks": 141,
+      "percent": 3.1,
       "interval95percent": [
-        0,
-        5.8
+        0.5,
+        7.2
       ]
     }
   },
-  "nonProductSample": {
-    "n": 20,
-    "notTooling": 0
-  },
-  "vueWatchers": {
-    "reportedProductLocations": 2360,
-    "tp": 2
-  },
-  "labels": {
-    "fp-released": 171,
-    "fp-oneshot": 84,
-    "fp-tooling": 76,
-    "fp-lifetime": 44,
-    "fp-owned": 24,
-    "fp-completes": 18,
-    "fp-not-registration": 12,
-    "tp": 8,
-    "unsure": 2,
-    "fp-framework": 1
-  },
+  "leaks": [
+    {
+      "id": "M005",
+      "repo": "cloudfoundry/stratos",
+      "stratum": "angular lifecycle",
+      "study03": true,
+      "core": false,
+      "rarePath": false,
+      "weight": 22
+    },
+    {
+      "id": "M035",
+      "repo": "vendure-ecommerce/vendure",
+      "stratum": "react listener",
+      "study03": true,
+      "core": true,
+      "rarePath": false,
+      "weight": 185
+    },
+    {
+      "id": "M041",
+      "repo": "airyland/vux",
+      "stratum": "vue listener",
+      "study03": true,
+      "core": true,
+      "rarePath": true,
+      "weight": 442
+    },
+    {
+      "id": "M066",
+      "repo": "NervJS/taro-ui",
+      "stratum": "vue interval",
+      "study03": true,
+      "core": false,
+      "rarePath": true,
+      "weight": 9
+    },
+    {
+      "id": "M141",
+      "repo": "tinacms/tinacms",
+      "stratum": "react effect",
+      "study03": true,
+      "core": true,
+      "rarePath": false,
+      "weight": 121
+    },
+    {
+      "id": "M199",
+      "repo": "SAP/spartacus",
+      "stratum": "angular lifecycle",
+      "study03": true,
+      "core": false,
+      "rarePath": false,
+      "weight": 22
+    },
+    {
+      "id": "M202",
+      "repo": "oruga-ui/oruga",
+      "stratum": "vue observer",
+      "study03": true,
+      "core": false,
+      "rarePath": true,
+      "weight": 70
+    },
+    {
+      "id": "M210",
+      "repo": "ionic-team/ionic-framework",
+      "stratum": "angular listener",
+      "study03": true,
+      "core": true,
+      "rarePath": true,
+      "weight": 25
+    },
+    {
+      "id": "M214",
+      "repo": "hoppscotch/hoppscotch",
+      "stratum": "vue subscription",
+      "study03": true,
+      "core": true,
+      "rarePath": false,
+      "weight": 77
+    },
+    {
+      "id": "M223",
+      "repo": "directus/directus",
+      "stratum": "vue listener",
+      "study03": true,
+      "core": true,
+      "rarePath": false,
+      "weight": 82
+    },
+    {
+      "id": "M276",
+      "repo": "jitsi/jitsi-meet",
+      "stratum": "react listener",
+      "study03": true,
+      "core": false,
+      "rarePath": true,
+      "weight": 185
+    },
+    {
+      "id": "M330",
+      "repo": "SAP/spartacus",
+      "stratum": "angular subscription",
+      "study03": false,
+      "core": true,
+      "rarePath": false,
+      "weight": 72
+    },
+    {
+      "id": "M358",
+      "repo": "shopware/shopware",
+      "stratum": "react subscription",
+      "study03": true,
+      "core": true,
+      "rarePath": true,
+      "weight": 545
+    },
+    {
+      "id": "M381",
+      "repo": "lusaxweb/vuesax-next",
+      "stratum": "vue listener",
+      "study03": true,
+      "core": false,
+      "rarePath": false,
+      "weight": 82
+    },
+    {
+      "id": "M416",
+      "repo": "pure-admin/vue-pure-admin",
+      "stratum": "vue lifecycle",
+      "study03": false,
+      "core": true,
+      "rarePath": false,
+      "weight": 108
+    }
+  ],
   "study03All": {
     "locations": 44834,
-    "leaks": 674,
-    "percent": 1.5,
-    "note": "sampled strata plus watcher census over every reported location; non-product counted as zero"
+    "percent": 4.2,
+    "note": "with its 2 watcher leaks, over every location it reported; non-product paths counted as zero"
   }
 }

@@ -1,0 +1,101 @@
+id	label	confidence	note
+B001	fp-released	medium	single module-level watchId guard and stopLocationUpdate() calls clearWatch(watchId)
+B002	tp	high	ngOnInit subscribes preferredStore$ (NgRx store.select) with no take/unsubscribe/ngOnDestroy; the store holds it; repeats per component mount (flag storeFinderFacadeCleanup defaults to true)
+B003	fp-lifetime	high	startKeyboardAssist(window) is only called from ion-app's componentDidLoad, the root component
+B004	fp-released	high	abortStream is removed from the signal in progress(done), error() and abortStream() itself
+B005	fp-completes	medium	pokeNative re-arms only until document.body exists, then stops
+B006	tp	medium	directive mounted hook has no active scope and drops the stop handle; useElementBounding's window scroll/resize listeners hold the refs this watcher watches; repeats per element mounted
+B007	fp-tooling	high	dts type test file
+B008	fp-oneshot	high	single requestAnimationFrame in a leave transition
+B009	fp-tooling	medium	labelled from path alone: bundled uni-vue-devtools front end, dev tooling
+B010	fp-oneshot	high	single requestAnimationFrame in onInput
+B011	fp-released	high	componentWillUnmount removes the same constructor-bound handlers
+B012	tp	medium	anonymous ionPopoverWillDismiss listener on the parent popover is not removed in disconnectedCallback; the parent element holds the child; repeats per nested child popover created while the parent lives
+B013	fp-released	high	effect cleanup removes the same popstate handler
+B014	fp-tooling	high	e2e test fixture
+B015	fp-oneshot	high	single 480 ms setTimeout in a click handler
+B016	fp-lifetime	high	hasSetupGlobalListeners guard on a module-level manager, so set up once per page
+B017	fp-framework	high	store subscription uses untilDestroyed(this) with @UntilDestroy; the only other subscribe is a one-shot HTTP get
+B018	fp-lifetime	high	Electron preload script registers beforeunload once per window
+B019	fp-released	high	destroy() clears intervalRef
+B020	tp	high	watch created in map.on('load') callback is unbound and its stop handle is dropped; the computed it watches reads appStore.basemap, so the store holds it; repeats per map mount
+B021	fp-framework	high	init() has no await before the watch and is called synchronously in onMounted, so it is bound to the component
+B022	fp-released	high	handleMouseUp removes all four window listeners on the next mouseup/touchend
+B023	fp-tooling	medium	test plugin inside packages/dev-server (also a one-shot mutation)
+B024	tp	high	effect adds an anonymous window message listener and returns no cleanup; window holds setEdit; repeats per mount of any component using useEditState
+B025	fp-released	high	onEnd removes all four window listeners on the next mouseup/touchend
+B026	fp-not-registration	high	onMounted only sets isMounted.value = true
+B027	fp-framework	high	untilDestroyed(this) with @UntilDestroy
+B028	fp-released	high	subscribe(..., true) uses emitter.once, so it is removed on the reply
+B029	fp-oneshot	high	single setTimeout that closes the popup window
+B030	fp-oneshot	high	single setTimeout(0) in a click handler
+B031	fp-tooling	high	BEX dev-server HMR client; interval is also cleared on socket close
+B032	fp-released	high	_.delay clears the interval after 60 s and reloads the page
+B033	fp-released	high	subscribe(..., true) uses emitter.once, so it is removed on the reply
+B034	fp-owned	high	listener on the uploader object that this UploadTask wraps, one per upload
+B035	fp-released	high	all subscriptions pushed to this.subscriptions, unsubscribed in WrappedFormControl.ngOnDestroy
+B036	fp-released	high	handlePointerUp calls cleanup(), removing both window listeners on the next pointerup
+B037	fp-released	high	componentWillUnmount removes the same class-property handler
+B038	fp-oneshot	high	single requestAnimationFrame per collapse
+B039	fp-released	medium	tapHoldTimeout is cleared on touch move, touch end and the next touch start; otherwise fires once
+B040	fp-tooling	medium	Vitest mocker browser runtime (test tooling); timeout is also cleared on reply
+B041	tp	low	no unsubscribe, disable() only sets active=false; the Listing plugin's emitter holds the event object; repeats each time analytics consent is switched off and on, as startGoogleAnalytics builds new event objects
+B042	fp-released	high	effect cleanup calls stopTimer, which clears the interval
+B043	fp-released	high	effect cleanup calls call.unsubscribe()
+B044	fp-tooling	high	Stencil dev-server client
+B045	tp	high	handleReply is never removed, tearDown only posts a cancellation; window holds it; repeats per sendMessage subscription (every graphQlQuery, mutation, notify)
+B046	fp-released	medium	cleanup removes the three touch listeners from the element; inner scroll listener is removed on touchend
+B047	fp-tooling	high	Vue devtools extension background page; interval also clears itself after 10 checks
+B048	fp-released	high	returns a remover that ion-popover calls in disconnectedCallback
+B049	fp-oneshot	high	single requestAnimationFrame per query change
+B050	tp	high	beforeDestroy removes resize and mousedown but not touchstart (nor the anonymous popstate); window holds the bound method; repeats per tooltip mount
+B051	fp-completes	high	interval clears itself once currentPercent reaches realPercent
+B052	fp-tooling	high	test file
+B053	fp-owned	high	IntersectionObserver on the root app's own images, each unobserved once seen (observer-own-element)
+B054	fp-released	high	effect cleanup removes the same pointerup handler
+B055	fp-released	high	Observable teardown unobserves the only element observed
+B056	fp-tooling	high	Vue devtools extension background page; interval also clears itself after 10 checks
+B057	fp-framework	high	untilDestroyed(this) with @UntilDestroy, on ActivatedRoute.data
+B058	fp-tooling	high	test file
+B059	fp-tooling	medium	icon page of the NG-ZORRO documentation site; the document paste listener itself is never removed
+B060	tp	medium	mount hook creates a Sortable that is never destroyed; sortablejs keeps every instance's element in a module-level array until destroy(); repeats per mount of the demo tab (library behaviour from knowledge, source not in tree)
+B061	fp-framework	high	location strategy runs inside useToggleScope's effectScope, stopped on deactivate and scope dispose
+B062	fp-released	high	returns a remover that ion-popover calls when dismissed
+B063	fp-not-registration	medium	defines a requestAnimationFrame polyfill for JSDOM; the setTimeout is the wrapper's own body
+B064	tp	high	watch and useLocalStorage run after await nextTick() in onMounted, so neither is bound; VueUse's window storage listener holds the ref and its watcher; repeats per flyout mount
+B065	fp-tooling	high	docs site global script
+B066	tp	medium	returned handle is overwritten: startListeningToSubscriptions runs again on token_refresh without stopping the old set; the shared websocket client holds the old streams; repeats per token refresh
+B067	fp-oneshot	high	single 3 s setTimeout
+B068	fp-lifetime	high	web service init runs once per server process
+B069	fp-lifetime	high	WorkspaceService is a dioc container singleton; watcher made in onServiceInit
+B070	fp-oneshot	high	single 2 s setTimeout
+B071	fp-framework	high	watch created synchronously in the useField composable
+B072	fp-lifetime	high	called once from the view layer bootstrap
+B073	fp-released	high	effect cleanup removes the same handler with the same capture flag
+B074	fp-released	medium	stop() completes events$, which ends the subscription; plugin stop calls it
+B075	tp	high	handleAuth is removed only when the popup posts back; if the user closes it, window keeps the listener and pending promise; repeats per sign-in attempt
+B076	fp-released	high	Observable teardown cancels the frame
+B077	fp-oneshot	medium	single 100 ms setTimeout in a callback
+B078	tp	medium	anonymous touchmove listener on the shared .vux-popup-mask is never removed (click removal uses a fresh bind, broken-cleanup); the mask stays while any other popup exists; repeats per hideOnBlur popup mount
+B079	fp-not-registration	high	onMounted only focuses the form
+B080	fp-framework	high	untilDestroyed(this) with @UntilDestroy
+B081	tp	medium	interval is cleared only on touchend or next touchstart, not in componentWillUnmount or on touchcancel; the timer queue holds the instance; repeats per tabs instance unmounted mid-touch or after a cancelled touch
+B082	fp-released	high	componentWillUnmount disposes the Async helper
+B083	fp-released	high	ngOnDestroy disconnects _resizeObserver
+B084	fp-tooling	medium	minified mini-program automator, test automation tooling
+B085	fp-completes	medium	take(1) at the end of the pipe
+B086	fp-lifetime	medium	module-level subscriber Map is keyed by callback source, so a remount replaces the entry instead of adding one
+B087	tp	high	constructor subscribes service$ with no take or unsubscribe; the stream reads the NgRx store through EntityService, so the store holds the card; repeats per card mount
+B088	fp-completes	low	frame loop stops when pressedKeys is empty; could run on if the plot is destroyed with a key held and no blur event arrives
+B089	fp-oneshot	high	single setTimeout(cb, 0)
+B090	fp-framework	high	untilDestroyed(this)
+B091	fp-completes	high	animation loop stops when progress reaches 1
+B092	fp-not-registration	high	wrapper method's own definition of setTimeout, returns the handle
+B093	fp-lifetime	high	WeChat SDK registers document listeners once at module load
+B094	fp-tooling	medium	labelled from path alone: bundled uni-vue-devtools front end, dev tooling
+B095	fp-owned	high	ResizeObserver only observes the collection's own items (observer-own-element); never disconnected
+B096	tp	high	broken-cleanup: unmounted passes a new closure to removeEventListener; documentElement holds the original; repeats per element using v-context-menu
+B097	fp-lifetime	high	one subscription per provider at backend startup
+B098	tp	medium	observer also watches ancestor fieldsets and is disconnected only when the element changes, not on scope dispose; a fieldset that outlives the input holds it; repeats per validated input mount
+B099	fp-released	high	registered with cache.disposables, whose plugin runs the clearInterval on unmount
+B100	tp	medium	directive mounted hook has no active scope and drops the stop handle; useMouse's window listeners hold the refs this watcher watches; repeats per element mounted

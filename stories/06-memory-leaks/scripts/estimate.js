@@ -1,58 +1,69 @@
 #!/usr/bin/env node
 /**
- * Step 2: weight the labels back to the population they were drawn from.
+ * Step 2: weight the final labels back to the population they were drawn from.
  *
  * Usage: node scripts/estimate.js
  *
- * Same method as stories/05-resource-leaks/scripts/estimate-study06.js, so the
- * two articles compare. Point estimate: each stratum's share of tp times its
- * size, summed. 95% interval: stratified normal, with each stratum's share
- * replaced by the Agresti-Coull (tp + 2) / (n + 4) in the variance, so a stratum
- * with no tp still contributes; cut off at the leaks actually seen.
- * Vue watchers are a census (eval/labels-watchers.tsv) and are added as counted.
- * `unsure` is not counted as tp; the upper figure with it is given separately.
+ * Two-phase. Phase one: a random sample per framework and kind, labelled once.
+ * Phase two: every first-pass tp and unsure, and 80 at random of the other 430,
+ * labelled again blind and adjudicated. The second look found leaks the first
+ * had missed, so the other 350 labels cannot be taken as they stand. A location
+ * counts for
+ *   N_h / n_h                its stratum's size over its sample, times
+ *   1        if every location of its kind was checked twice (tp, unsure), or
+ *   430 / 80 if it stands for the ones that were not.
+ * Interval: 20,000 bootstrap draws of both phases, 2.5th to 97.5th percentile.
+ * With this few leaks it is wide, and a stratum where none was seen adds nothing
+ * to it, so the upper end is if anything too low.
  *
- * For one detector, a stratum's sample is cut to the locations that detector
- * reported, and so is its size. Writes results/estimate-step2.json.
+ * Vue watchers are a census (eval/labels-watchers.tsv) and are left out here.
+ * Writes results/estimate-step2.json.
  */
 const fs = require('fs');
 const path = require('path');
 const { ROOT, RAW } = require('./lib');
 const read = (f) => { const [h, ...r] = fs.readFileSync(path.join(ROOT, 'eval', f), 'utf8').trim().split('\n'); const c = h.split('\t'); return r.map((l) => Object.fromEntries(l.split('\t').map((v, i) => [c[i], v]))); };
-const label = new Map(read('labels.tsv').map((r) => [r.id, r.label]));
+const final = new Map(read('labels.tsv').map((r) => [r.id, r]));
+const first = new Map(read('labels-pass1.tsv').map((r) => [r.id, r.label]));
+const twice = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'eval', 'blind-key.json'), 'utf8')).map((k) => k.from));
 const sample = JSON.parse(fs.readFileSync(path.join(ROOT, 'eval', 'sample.json'), 'utf8'));
 const all = JSON.parse(fs.readFileSync(path.join(RAW, '_locations.json'), 'utf8'));
-const watchers = read('labels-watchers.tsv').filter((r) => r.label === 'tp' && r.reported_by_study03 === 'yes').length;
 
-function estimate(keep, framework) {
-  const rows = sample.strata.filter((x) => x.stratum !== 'non-product paths' && (!framework || x.stratum.startsWith(framework))).map(({ stratum }) => {
-    const items = sample.items.filter((i) => i.stratum === stratum && keep(i));
-    const [f, k] = stratum.split(' ');
-    const size = all.filter((l) => l.product && l.framework === f && l.kind === k && keep(l)).length;
-    const tp = items.filter((i) => label.get(i.id) === 'tp').length;
-    return { stratum, size, n: items.length, tp, unsure: items.filter((i) => label.get(i.id) === 'unsure').length };
-  }).filter((r) => r.size);
-  const empty = rows.filter((r) => !r.n).map((r) => r.stratum);
-  const used = rows.filter((r) => r.n);
-  const size = rows.reduce((a, r) => a + r.size, 0);
-  const point = used.reduce((a, r) => a + r.size * r.tp / r.n, 0);
-  let variance = 0;
-  for (const r of used) { const p = (r.tp + 2) / (r.n + 4); variance += r.size ** 2 * p * (1 - p) / (r.n + 4) * (r.size - r.n) / Math.max(1, r.size - 1); }
-  const half = 1.96 * Math.sqrt(variance);
-  const seen = used.reduce((a, r) => a + r.tp, 0);
-  const ci = [Math.max(seen, point - half), point + half].map(Math.round);
-  const pct = (x) => Number((100 * x / size).toFixed(1));
-  return { population: size, labelled: used.reduce((a, r) => a + r.n, 0), tpInSample: used.reduce((a, r) => a + r.tp, 0), leaks: Math.round(point), percent: pct(point), percentWithUnsure: pct(used.reduce((a, r) => a + r.size * (r.tp + r.unsure) / r.n, 0)), interval95: ci, interval95percent: ci.map(pct), notSampled: empty.length ? empty : undefined, strata: rows };
+const isKey = (id) => ['tp', 'unsure'].includes(first.get(id));
+const others = sample.items.filter((i) => !isKey(i.id));
+const factor = others.length / others.filter((i) => twice.has(i.id)).length;
+const size = new Map(sample.strata.map((s) => [s.stratum, s]));
+const items = sample.items.map((i) => ({ ...i, tp: final.get(i.id).label === 'tp', rare: /rare-path/.test(final.get(i.id).note || ''), key: isKey(i.id), twice: twice.has(i.id), w: size.get(i.stratum).population / size.get(i.stratum).sample }));
+
+let s = 11;
+const rand = () => { s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const total = (xs, keep, f) => xs.reduce((a, i) => a + (i.tp && keep(i) ? i.w * (i.key ? 1 : f) : 0), 0);
+const checked = items.filter((i) => i.key || i.twice);
+const strata = Map.groupBy(items, (i) => i.stratum);
+function estimate(keep, inPopulation) {
+  const n = all.filter((l) => l.product && l.kind !== 'watcher' && inPopulation(l)).length;
+  const point = total(checked, keep, factor);
+  const draws = [];
+  for (let b = 0; b < 20000; b++) {
+    const drawn = [];
+    for (const g of strata.values()) for (let k = 0; k < g.length; k++) drawn.push(g[Math.floor(rand() * g.length)]);
+    const o = drawn.filter((i) => !i.key), t = o.filter((i) => i.twice).length;
+    draws.push(total(drawn.filter((i) => i.key || i.twice), keep, o.length / t));
+  }
+  draws.sort((a, b) => a - b);
+  const pct = (x) => Number((100 * x / n).toFixed(1));
+  return { population: n, leaksSeen: checked.filter((i) => i.tp && keep(i)).length, leaks: Math.round(point), percent: pct(point), interval95percent: [pct(draws[500]), pct(draws[19499])] };
 }
 const out = {
-  either: estimate(() => true), study03: estimate((x) => x.study03 > 0), core: estimate((x) => x.core > 0),
-  byFramework: Object.fromEntries(['react', 'vue', 'angular'].map((f) => { const { strata, ...e } = estimate(() => true, f); return [f, e]; })),
-  nonProductSample: { n: 20, notTooling: sample.items.filter((i) => i.stratum === 'non-product paths' && label.get(i.id) !== 'fp-tooling').length },
-  vueWatchers: { reportedProductLocations: all.filter((l) => l.product && l.kind === 'watcher').length, tp: watchers },
-  labels: Object.fromEntries(Object.entries([...label.values()].reduce((a, l) => { a[l] = (a[l] || 0) + 1; return a; }, {})).sort((a, b) => b[1] - a[1])),
+  firstPassMissed: { checkedAgain: others.filter((i) => twice.has(i.id)).length, leaks: items.filter((i) => !i.key && i.twice && i.tp).length, notCheckedAgain: others.filter((i) => !twice.has(i.id)).length },
+  either: estimate(() => true, () => true),
+  eitherWithoutRarePaths: estimate((i) => !i.rare, () => true),
+  study03: estimate((i) => i.study03 > 0, (l) => l.study03 > 0),
+  core: estimate((i) => i.core > 0, (l) => l.core > 0),
+  byFramework: Object.fromEntries(['react', 'vue', 'angular'].map((f) => [f, estimate((i) => i.framework === f, (l) => l.framework === f)])),
+  leaks: items.filter((i) => i.tp).map((i) => ({ id: i.id, repo: i.repo, stratum: i.stratum, study03: i.study03 > 0, core: i.core > 0, rarePath: i.rare, weight: Math.round(i.w * (i.key ? 1 : factor)) })),
 };
-const st = out.study03; const totalStudy03 = all.filter((l) => l.study03).length;
-out.study03All = { locations: totalStudy03, leaks: st.leaks + watchers, percent: Number((100 * (st.leaks + watchers) / totalStudy03).toFixed(1)), note: 'sampled strata plus watcher census over every reported location; non-product counted as zero' };
+const st = all.filter((l) => l.study03).length;
+out.study03All = { locations: st, percent: Number((100 * (out.study03.leaks + 2) / st).toFixed(1)), note: 'with its 2 watcher leaks, over every location it reported; non-product paths counted as zero' };
 fs.writeFileSync(path.join(ROOT, 'results', 'estimate-step2.json'), JSON.stringify(out, null, 2) + '\n');
-const brief = ({ strata, ...e }) => e;
-console.log(JSON.stringify({ ...out, either: brief(out.either), study03: brief(out.study03), core: brief(out.core) }, null, 1));
+const { leaks, ...rest } = out; console.log(JSON.stringify(rest, null, 1)); console.table(leaks);

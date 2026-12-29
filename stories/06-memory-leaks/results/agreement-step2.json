@@ -1,0 +1,137 @@
+{
+  "allLabels": {
+    "agree": 80,
+    "of": 100,
+    "kappa": 0.76
+  },
+  "leakOrNot": {
+    "agree": 94,
+    "of": 100,
+    "kappa": 0.77
+  },
+  "firstTp": 12,
+  "secondTp": 18,
+  "bothTp": 12,
+  "disagreements": [
+    {
+      "id": "B001",
+      "from": "W:dcloudio/uni-app:packages/uni-app-harmony/src/service/api/location/locationChange.ts:53",
+      "first": "fp-not-registration",
+      "second": "fp-released"
+    },
+    {
+      "id": "B005",
+      "from": "M246",
+      "first": "fp-oneshot",
+      "second": "fp-completes"
+    },
+    {
+      "id": "B012",
+      "from": "M210",
+      "first": "unsure",
+      "second": "tp"
+    },
+    {
+      "id": "B017",
+      "from": "M342",
+      "first": "fp-released",
+      "second": "fp-framework"
+    },
+    {
+      "id": "B027",
+      "from": "M411",
+      "first": "fp-released",
+      "second": "fp-framework"
+    },
+    {
+      "id": "B039",
+      "from": "M183",
+      "first": "fp-oneshot",
+      "second": "fp-released"
+    },
+    {
+      "id": "B041",
+      "from": "M358",
+      "first": "fp-lifetime",
+      "second": "tp"
+    },
+    {
+      "id": "B057",
+      "from": "M274",
+      "first": "fp-released",
+      "second": "fp-framework"
+    },
+    {
+      "id": "B060",
+      "from": "M416",
+      "first": "fp-not-registration",
+      "second": "tp"
+    },
+    {
+      "id": "B063",
+      "from": "M439",
+      "first": "fp-oneshot",
+      "second": "fp-not-registration"
+    },
+    {
+      "id": "B066",
+      "from": "M214",
+      "first": "fp-released",
+      "second": "tp"
+    },
+    {
+      "id": "B078",
+      "from": "M041",
+      "first": "fp-owned",
+      "second": "tp"
+    },
+    {
+      "id": "B080",
+      "from": "M240",
+      "first": "fp-released",
+      "second": "fp-framework"
+    },
+    {
+      "id": "B082",
+      "from": "M195",
+      "first": "fp-oneshot",
+      "second": "fp-released"
+    },
+    {
+      "id": "B085",
+      "from": "M330",
+      "first": "unsure",
+      "second": "fp-completes"
+    },
+    {
+      "id": "B088",
+      "from": "M064",
+      "first": "fp-oneshot",
+      "second": "fp-completes"
+    },
+    {
+      "id": "B090",
+      "from": "M414",
+      "first": "fp-released",
+      "second": "fp-framework"
+    },
+    {
+      "id": "B091",
+      "from": "M258",
+      "first": "fp-oneshot",
+      "second": "fp-completes"
+    },
+    {
+      "id": "B092",
+      "from": "M335",
+      "first": "fp-oneshot",
+      "second": "fp-not-registration"
+    },
+    {
+      "id": "B098",
+      "from": "M202",
+      "first": "fp-released",
+      "second": "tp"
+    }
+  ]
+}

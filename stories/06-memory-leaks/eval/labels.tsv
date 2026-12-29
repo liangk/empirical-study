@@ -3,7 +3,7 @@ M001	codesandbox/codesandbox-client	packages/sandbox-hooks/errors/index.js	137	f
 M002	vueComponent/ant-design-vue	components/_util/hooks/useBreakpoint.ts	12	fp-released	
 M003	toeverything/AFFiNE	packages/frontend/core/src/modules/quicksearch/views/cmdk.tsx	136	fp-oneshot	
 M004	SAP/spartacus	feature-libs/asm/root/services/asm-auth-http-header.service.ts	30	fp-completes	
-M005	cloudfoundry/stratos	src/frontend/packages/cloud-foundry/src/shared/components/cards/service-summary-card/service-summary-card.component.ts	14	tp	no removal; service$ is a chain on the NgRx store, which outlives the page; per card
+M005	cloudfoundry/stratos	src/frontend/packages/cloud-foundry/src/shared/components/cards/service-summary-card/service-summary-card.component.ts	14	tp	no removal; service$ is a chain on the NgRx store, which outlives the page; per card. runtime: confirmed
 M006	quasarframework/quasar	ui/src/utils/throttle/throttle.js	7	fp-oneshot	
 M007	makeplane/plane	apps/space/core/hooks/use-intersection-observer.tsx	25	fp-released	
 M008	vueuse/vueuse	packages/core/useDraggable/index.ts	267	fp-released	
@@ -33,13 +33,13 @@ M031	shadcn-ui/ui	deprecated/www/registry/default/internal/sink/components/progr
 M032	dcloudio/uni-app	packages/uni-mp-baidu/lib/automator.js	15	fp-tooling	
 M033	zammad/zammad	app/frontend/shared/utils/startAndEndEventsDNDPlugin.ts	24	fp-released	
 M034	dcloudio/uni-app	packages/uni-components/src/helpers/useUserAction.ts	27	fp-lifetime	
-M035	vendure-ecommerce/vendure	packages/ui-devkit/src/client/devkit-client-api.ts	180	tp	teardown posts a cancellation but never removes handleReply from window; per message sent
+M035	vendure-ecommerce/vendure	packages/ui-devkit/src/client/devkit-client-api.ts	180	tp	teardown posts a cancellation but never removes handleReply from window; per message sent. runtime: confirmed
 M036	n8n-io/n8n	packages/cli/src/services/pruning/executions-pruning.service.ts	91	fp-released	
 M037	airyland/vux	src/plugins/wechat/1.3.0.js	662	fp-lifetime	
 M038	compodoc/compodoc	src/resources/js/libs/prism.js	44	fp-tooling	
 M039	palantir/blueprint	packages/landing-app/src/logo.ts	1251	fp-owned	
 M040	vuetifyjs/vuetify	packages/vuetify/src/components/VNumberInput/hold.ts	19	fp-released	
-M041	airyland/vux	src/components/popup/popup.js	69	fp-owned	
+M041	airyland/vux	src/components/popup/popup.js	69	tp	listener on a mask shared by all popups, never removed; stays while any other popup exists; per popup. rare-path
 M042	mantinedev/mantine	packages/@mantine/hooks/src/use-intersection/use-intersection.ts	27	fp-released	
 M043	tldraw/tldraw	packages/editor/src/lib/hooks/usePassThroughWheelEvents.ts	12	fp-released	
 M044	elastic/kibana	src/core/packages/chrome/navigation/src/hooks/use_raf_debounced.ts	28	fp-oneshot	
@@ -64,7 +64,7 @@ M062	bitwarden/clients	apps/desktop/src/main/updater.main.ts	53	fp-lifetime
 M063	tamagui/tamagui	code/ui/dismissable/src/Dismissable.tsx	100	fp-released	
 M064	grafana/grafana	packages/grafana-ui/src/components/uPlot/plugins/KeyboardPlugin.tsx	89	fp-oneshot	
 M065	requarks/wiki	client/components/admin/admin-system.vue	71	fp-released	
-M066	NervJS/taro-ui	packages/taro-ui/rn/components/tabs/index.tsx	118	tp	unmounted between touchstart and touchend: componentWillUnmount does not clear the interval; timer queue; per instance
+M066	NervJS/taro-ui	packages/taro-ui/rn/components/tabs/index.tsx	118	tp	unmounted between touchstart and touchend: componentWillUnmount does not clear the interval; timer queue; per instance. rare-path. runtime: confirmed
 M067	elastic/kibana	src/platform/packages/shared/kbn-dom-drag-drop/src/droppable.tsx	432	fp-oneshot	
 M068	toeverything/AFFiNE	packages/frontend/core/src/desktop/pages/subscribe/index.tsx	114	fp-released	
 M069	SAP/spartacus	feature-libs/checkout/base/components/checkout-delivery-address/checkout-delivery-address.component.ts	194	fp-oneshot	
@@ -139,7 +139,7 @@ M137	calcom/cal.com	companion/extension/entrypoints/content.ts	3654	fp-owned
 M138	OnsenUI/OnsenUI	react-onsenui/src/components/RouterNavigator.jsx	166	fp-released	
 M139	primefaces/primevue	packages/primevue/src/textarea/Textarea.vue	15	fp-oneshot	
 M140	n8n-io/n8n	packages/frontend/editor-ui/src/app/workers/coordinator/index.ts	97	fp-lifetime	
-M141	tinacms/tinacms	packages/tinacms/src/react.tsx	184	tp	effect returns nothing; anonymous message listener on window; per component using the hook
+M141	tinacms/tinacms	packages/tinacms/src/react.tsx	184	tp	effect returns nothing; anonymous message listener on window; per component using the hook. runtime: confirmed
 M142	codesandbox/codesandbox-client	packages/app/src/sandbox/compile.ts	475	fp-released	
 M143	ever-co/ever-gauzy	packages/plugins/public-layout-ui/src/lib/components/appointment-form/appointment-form.component.ts	39	fp-released	
 M144	lobehub/lobe-chat	apps/desktop/src/main/controllers/NotificationCtr.ts	162	fp-oneshot	
@@ -181,7 +181,7 @@ M179	cloudfoundry/stratos	src/frontend/packages/core/src/shared/services/metrics
 M180	PostHog/posthog	frontend/src/scenes/feature-flags/BulkDeleteResultsModal.tsx	129	fp-oneshot	
 M181	vector-im/element-web	src/components/views/audio_messages/LegacySeekBar.tsx	47	fp-oneshot	
 M182	elastic/kibana	x-pack/platform/packages/shared/kbn-inference-endpoint-ui-common/src/components/inference_service_form_fields.tsx	533	fp-released	
-M183	framework7io/framework7	src/core/modules/touch/touch.js	219	fp-oneshot	
+M183	framework7io/framework7	src/core/modules/touch/touch.js	219	fp-released	cleared on touch move and touch end
 M184	tldraw/tldraw	packages/store/src/lib/Store.test.ts	431	fp-tooling	
 M185	dcloudio/uni-app	packages/uni-app-plus/src/service/api/network/uploadFile.ts	18	fp-owned	
 M186	novuhq/novu	apps/dashboard/src/components/command-palette/command-palette-provider.tsx	43	fp-released	
@@ -193,14 +193,14 @@ M191	didi/cube-ui	lib/select/index.js	4037	fp-oneshot
 M192	shopware/shopware	src/Storefront/Resources/app/storefront/src/plugin/forms/form-handler.plugin.js	127	fp-owned	
 M193	nuxt/nuxt	packages/nuxt/src/app/components/client-only.ts	29	fp-not-registration	
 M194	angular/components	src/dev-app/google-map/google-map-demo.ts	278	fp-tooling	
-M195	microsoft/fluentui	packages/react/src/components/MarqueeSelection/MarqueeSelection.base.tsx	196	fp-oneshot	
+M195	microsoft/fluentui	packages/react/src/components/MarqueeSelection/MarqueeSelection.base.tsx	196	fp-released	componentWillUnmount disposes the Async helper
 M196	jitsi/jitsi-meet	react/features/overlay/components/web/AbstractPageReloadOverlay.tsx	173	fp-released	
 M197	NG-ZORRO/ng-zorro-antd	components/core/animation/collapse.ts	69	fp-oneshot	
 M198	didi/cube-ui	src/components/recycle-list/recycle-list.vue	58	fp-released	
-M199	SAP/spartacus	feature-libs/pickup-in-store/components/container/my-preferred-store/my-preferred-store.component.ts	56	tp	with the storeFinderFacadeCleanup flag on, ngOnInit subscribes to a root facade with no take on the outer stream; per instance. The flag-off branch completes
+M199	SAP/spartacus	feature-libs/pickup-in-store/components/container/my-preferred-store/my-preferred-store.component.ts	56	tp	ngOnInit subscribes to a root facade with no take on the outer stream (behind storeFinderFacadeCleanup, on by default); per instance. runtime: confirmed
 M200	mattermost/mattermost	webapp/channels/src/components/post_view/post_flag_icon/post_flag_icon.tsx	50	fp-released	
 M201	nuxt/ui	src/runtime/composables/useEditorMenu.ts	303	fp-released	
-M202	oruga-ui/oruga	packages/oruga/src/composables/useInputHandler.ts	375	fp-released	
+M202	oruga-ui/oruga	packages/oruga/src/composables/useInputHandler.ts	375	tp	observer also watches ancestor fieldsets and nothing disconnects it on unmount; a fieldset that stays holds it; per input that is invalid when unmounted. runtime: confirmed. rare-path
 M203	Shopify/hydrogen	packages/hydrogen/src/analytics-manager/PerfKit.tsx	40	fp-lifetime	
 M204	vmware-clarity/ng-clarity	projects/addons/a11y/zoom/zoom-level.service.ts	56	fp-released	
 M205	metabase/metabase	frontend/src/metabase/home/components/HomeGreeting/HomeGreeting.tsx	64	fp-oneshot	
@@ -208,11 +208,11 @@ M206	vendure-ecommerce/vendure	packages/core/src/job-queue/in-memory-job-queue-s
 M207	OnsenUI/OnsenUI	css-components-previewer/src/components/app-page.js	64	fp-tooling	
 M208	quasarframework/quasar	app-webpack/exports/bex/background.mjs	71	fp-tooling	
 M209	makeplane/plane	packages/editor/src/core/hooks/use-file-upload.ts	111	fp-released	
-M210	ionic-team/ionic-framework	core/src/components/popover/popover.tsx	395	unsure	listener on the parent popover, never removed; leaks only if a parent outlives nested popovers, which depends on the app
+M210	ionic-team/ionic-framework	core/src/components/popover/popover.tsx	395	tp	anonymous listener on the parent popover, never removed; one per nested popover created while the parent lives. rare-path
 M211	standardnotes/app	packages/web/src/javascripts/Components/SuperEditor/Plugins/ToolbarPlugin/ToolbarPlugin.tsx	563	fp-released	
 M212	ever-co/ever-gauzy	apps/agent/src/main/preload/custom-title-bar.ts	126	fp-lifetime	
 M213	vercel/hyper	bin/yarn-standalone.js	85768	fp-tooling	
-M214	hoppscotch/hoppscotch	packages/hoppscotch-selfhost-web/src/platform/collections/web/index.ts	756	fp-released	
+M214	hoppscotch/hoppscotch	packages/hoppscotch-selfhost-web/src/platform/collections/web/index.ts	756	tp	every token_refresh starts a new set of subscriptions and overwrites the only handle that stops the old one; the websocket client holds them; per refresh
 M215	vmware-clarity/ng-clarity	projects/angular/src/forms/common/abstract-container.ts	45	fp-oneshot	
 M216	n8n-io/n8n	packages/frontend/editor-ui/src/app/stores/settings.store.ts	319	fp-oneshot	
 M217	elastic/kibana	x-pack/platform/plugins/private/reporting/common/poller.ts	56	fp-released	
@@ -221,7 +221,7 @@ M219	sanity-io/sanity	packages/sanity/src/presentation/util/debounce.ts	8	fp-one
 M220	tinacms/tinacms	packages/@tinacms/app/src/lib/graphql-reducer.ts	604	fp-released	
 M221	windmill-labs/windmill	frontend/src/lib/githubApp.ts	169	fp-completes	
 M222	tailwindlabs/headlessui	packages/@headlessui-vue/src/components/menu/menu.ts	48	fp-oneshot	
-M223	directus/directus	app/src/directives/context-menu.ts	9	tp	broken-cleanup: unmounted builds a new handler to remove, so the one on documentElement stays; per element with the directive
+M223	directus/directus	app/src/directives/context-menu.ts	9	tp	broken-cleanup: unmounted builds a new handler to remove, so the one on documentElement stays; per element with the directive. runtime: confirmed
 M224	ever-co/ever-gauzy	packages/ui-core/core/src/lib/services/currency/currency.service.ts	9	fp-released	
 M225	vercel/next.js	packages/next/src/compiled/react-server-dom-turbopack-experimental/cjs/react-server-dom-turbopack-server.node.production.js	1052	fp-released	
 M226	NG-ZORRO/ng-zorro-antd	components/icon/page/index.ts	632	fp-tooling	
@@ -274,7 +274,7 @@ M272	analogjs/analog	packages/router/src/lib/server.component.ts	36	fp-completes
 M273	ever-co/ever-gauzy	packages/plugins/job-proposal-ui/src/lib/proposal-template/components/proposal-template/proposal-template.component.ts	421	fp-released	
 M274	ever-co/ever-gauzy	packages/plugins/job-proposal-ui/src/lib/proposal/components/proposal-details/proposal-details.component.ts	43	fp-released	
 M275	cube-js/cube	packages/cubejs-playground/src/components/LivePreviewContext/LivePreviewContextProvider.tsx	134	fp-completes	
-M276	jitsi/jitsi-meet	react/features/dropbox/functions.web.ts	27	tp	popup closed without signing in: the message listener is only removed by a successful reply; window; per attempt
+M276	jitsi/jitsi-meet	react/features/dropbox/functions.web.ts	27	tp	popup closed without signing in: the message listener is only removed by a successful reply; window; per attempt. rare-path. runtime: confirmed
 M277	ever-co/ever-gauzy	apps/gauzy/src/app/pages/integrations/components/integration-list/list.component.ts	75	fp-released	
 M278	primefaces/primeng	packages/primeng/src/scrollpanel/scrollpanel.ts	230	fp-oneshot	
 M279	toeverything/AFFiNE	packages/frontend/core/src/modules/workspace/impls/workspace.ts	93	fp-owned	
@@ -328,12 +328,12 @@ M326	elastic/kibana	x-pack/platform/plugins/shared/agent_builder/server/services
 M327	frappe/frappe	frappe/core/doctype/data_import/data_import.js	48	fp-oneshot	
 M328	appsmithorg/appsmith	app/client/src/layoutSystems/common/canvasArenas/StickyCanvasArena.tsx	123	fp-released	
 M329	vercel/next.js	packages/next/src/server/app-render/staged-rendering.ts	55	fp-released	
-M330	SAP/spartacus	feature-libs/pickup-in-store/components/container/pickup-info-container/pickup-info-container.component.ts	30	unsure	ends in take(1), but with no pickup entries the inner combineLatest completes empty and take never fires; depends on where the component is shown
+M330	SAP/spartacus	feature-libs/pickup-in-store/components/container/pickup-info-container/pickup-info-container.component.ts	30	tp	take(1) never fires while the cart has nothing to pick up, so the store keeps the subscription; per instance. runtime: confirmed
 M331	epicmaxco/vuestic-ui	packages/ui/src/composables/std/browser/observer/useResizeObserver.ts	47	fp-released	
 M332	SAP/spartacus	projects/core/src/occ/services/occ-endpoints.service.ts	31	fp-lifetime	
 M333	ever-co/ever-gauzy	packages/plugins/integration-github-ui/src/lib/components/installation/installation.component.ts	146	fp-oneshot	
 M334	ionic-team/stencil	src/dev-server/dev-server-client/client-web-socket.ts	119	fp-tooling	
-M335	dcloudio/uni-app	packages/uni-core/src/view/plugin/componentWxs.ts	209	fp-oneshot	
+M335	dcloudio/uni-app	packages/uni-core/src/view/plugin/componentWxs.ts	209	fp-not-registration	a wrapper method that is its own definition of setTimeout
 M336	ever-co/ever-gauzy	packages/core/src/lib/tasks/related-issue-type/related-issue-type.subscriber.ts	74	fp-oneshot	
 M337	bitwarden/clients	apps/browser/src/popup/services/popup-close-warning.service.ts	6	fp-released	
 M338	toeverything/AFFiNE	blocksuite/framework/std/src/inline/utils/text.ts	80	fp-owned	
@@ -356,7 +356,7 @@ M354	angular/angular	adev/src/content/tutorials/signals/steps/10-reacting-to-sig
 M355	kolkov/angular-editor	projects/angular-editor/src/lib/angular-editor.service.ts	139	fp-oneshot	
 M356	vuepress/vuepress-next	packages/client/src/components/ClientOnly.ts	15	fp-not-registration	
 M357	vitest-dev/vitest	packages/vitest/src/integrations/wait.ts	113	fp-tooling	
-M358	shopware/shopware	src/Storefront/Resources/app/storefront/src/plugin/google-analytics/event-aware-analytics-event.js	86	fp-lifetime	
+M358	shopware/shopware	src/Storefront/Resources/app/storefront/src/plugin/google-analytics/event-aware-analytics-event.js	86	tp	subscribes the page-long Listing emitter and disable() only sets a flag; again each time consent is switched off and on. rare-path
 M359	codesandbox/codesandbox-client	standalone-packages/monaco-editor/release/min/vs/editor/editor.main.js	182	fp-released	
 M360	discourse/discourse	frontend/discourse/app/instance-initializers/subscribe-user-notifications.js	70	fp-released	
 M361	outline/outline	app/hooks/useOnScreen.ts	18	fp-released	
@@ -379,7 +379,7 @@ M377	teambit/bit	components/ui/code-view/code-view.tsx	86	fp-released
 M378	payloadcms/payload	packages/ui/src/elements/FolderView/DraggableWithClick/index.tsx	69	fp-released	
 M379	sanity-io/sanity	dev/test-studio/plugins/error-reporting-test/ErrorReportingTest.tsx	129	fp-tooling	
 M380	oku-ui/primitives	packages/core/src/presence/usePresence.ts	97	fp-released	
-M381	lusaxweb/vuesax-next	packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts	129	tp	touchstart listener on window has no matching removal in beforeDestroy (its siblings do); per tooltip
+M381	lusaxweb/vuesax-next	packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts	129	tp	touchstart listener on window has no matching removal in beforeDestroy (its siblings do); per tooltip. runtime: confirmed
 M382	toeverything/AFFiNE	blocksuite/affine/blocks/database/src/data-source.ts	212	fp-oneshot	
 M383	overleaf/overleaf	services/web/frontend/js/features/ide-react/hooks/use-status-favicon.ts	48	fp-released	
 M384	jitsi/jitsi-meet	react/features/conference/components/ConferenceTimer.tsx	71	fp-released	
@@ -414,7 +414,7 @@ M412	cloudfoundry/stratos	src/frontend/packages/store/src/monitors/internal-even
 M413	ever-co/ever-gauzy	packages/desktop-lib/src/lib/offline/desktop-offline-mode-handler.ts	103	fp-lifetime	
 M414	ever-co/ever-gauzy	packages/ui-core/shared/src/lib/time-tracker/time-tracker/time-tracker.component.ts	263	fp-released	
 M415	angular/components	src/material/dialog/dialog.ts	195	fp-completes	
-M416	pure-admin/vue-pure-admin	src/views/table/high/drag/column/columns.tsx	58	fp-not-registration	
+M416	pure-admin/vue-pure-admin	src/views/table/high/drag/column/columns.tsx	58	tp	the mount hook creates a Sortable that is never destroyed; sortablejs keeps its element in a module array until destroy(); per mount. runtime: confirmed
 M417	vercel/next.js	packages/next/src/compiled/@edge-runtime/primitives/load.js	1265	fp-lifetime	
 M418	shadcn-ui/ui	deprecated/www/hooks/use-mutation-observer.ts	15	fp-released	
 M419	swimlane/ngx-datatable	src/app/basic/disabled-rows.component.ts	13	fp-tooling	
@@ -437,5 +437,5 @@ M435	angular/components	src/components-examples/material/dialog/dialog-content/d
 M436	ngrx/platform	projects/www/src/app/components/banner-animation.component.ts	407	fp-tooling	
 M437	elastic/kibana	x-pack/platform/packages/shared/kbn-elastic-assistant-shared-state/src/shared_state/augment_message_code_blocks.test.ts	63	fp-tooling	
 M438	unocss/unocss	packages-integrations/vite/src/client.ts	47	fp-tooling	
-M439	outline/outline	server/models/helpers/ProsemirrorHelper.tsx	838	fp-oneshot	
-M440	dcloudio/uni-app	packages/uni-vue-devtools/lib/front/devtools.js	45241	fp-tooling	
+M439	outline/outline	server/models/helpers/ProsemirrorHelper.tsx	838	fp-not-registration	a requestAnimationFrame polyfill for JSDOM
+M440	dcloudio/uni-app	packages/uni-vue-devtools/lib/front/devtools.js	45241	fp-tooling

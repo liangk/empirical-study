@@ -237,7 +237,7 @@ Only 27.5% of locations are reported by both, although both descend from the sam
 study. "Product" here excludes a slightly wider set of paths than Step 1's table
 (also `website/`, `samples/`, `templates/`, mocks).
 
-### Item 2 — Vue watchers, all of them (first pass done 2026-12-29)
+### Item 2 — Vue watchers, all of them (done 2026-12-29)
 
 A reader wrote about the published article: Vue stops watchers created in a
 component's setup, leaks need a watcher made outside it, which is uncommon, and
@@ -276,21 +276,46 @@ component.
 
 Limits: a composable (`use*`, `create*`) is taken to be called from setup, as the
 criteria say; the 951 of those were not traced to their callers. Helper functions
-were judged from their name and the code around the call. One labeller so far.
+were judged from their name and the code around the call. One labeller; the second one confirmed the 4 leaks but did not
+check the other 322.
 
 **VueUse.** 36 of 117 Vue repositories other than VueUse itself depend on it
-(30.8%) and 32 call it. Across all 117 there are 624 calls to its cleanup-aware functions against
-2,408 raw `addEventListener`, `setInterval` and observer calls. So it does not
-remove the question for listeners and timers, which stay in the sample. 97 of the
-624 calls (15.5%) are not made directly in a scope, and are read with the sample.
+(30.8%) and 32 call it: 624 calls to its cleanup-aware functions, against 2,408 raw
+`addEventListener`, `setInterval` and observer calls. It cleans up only when called
+where a scope is active. The 97 calls (15.5%) that are not directly in one were
+read (`eval/labels-vueuse.tsv`): **9 leak in ordinary use**, in four repositories,
+and 5 more on rare paths. They are easy to miss because the call looks safe:
 
-### Item 3 — Runtime check, Vue (done 2026-12-29)
+- `directus/directus` calls `useLocalStorage` in the global router guard, which
+  leaves a listener on `window` at every navigation.
+- `zammad/zammad` calls `onClickOutside` or `useElementBounding` each time a select or
+  popover opens.
+- `nuxt/ui` calls `useElementBounding` per chat message and per window resize.
+- `element-plus/element-plus` binds `el-table`'s listeners after `await nextTick()`.
+  With `:fit="false"` each table stays in memory after unmount (2.13.2; gone in
+  2.14.10).
 
-`runtime/` mounts and unmounts 26 small components 50 times each in Chromium, with
-Vue 3.5.28 and VueUse 14.2.1, forces GC and counts the instances whose callback is
-still held. All 26 come out as `eval/criteria.md` predicts, 50 of 50 or 0 of 50
-(`results/runtime-vue.json`). The two application leaks are confirmed as patterns,
-not in the running applications.
+So Vue's own watchers are nearly always safe, and VueUse called at the wrong
+moment is where Vue applications leak more often. Neither detector looks for it.
+
+### Item 3 — Runtime check (done 2026-12-29)
+
+50 mounts and unmounts each in Chromium, then GC, then a count of the instances
+still held and of the listeners left on `window`, `document` and the root element.
+
+- `runtime/run.js` (`results/runtime-vue.json`): 26 small Vue and VueUse
+  components. All come out as `eval/criteria.md` predicts.
+- `runtime/run-leaks.js` (`results/runtime-leaks.json`): the leaks of item 5 next to
+  the same code cleaned up, and 8 React and Angular controls. tinacms, directus and
+  vendure run the projects' own files; the others are minimal copies. Every leak
+  leaves something behind and every fixed version leaves nothing.
+- `runtime/run-leaks.js vueuse` (`results/runtime-vueuse.json`): the VueUse cases of
+  item 2, `el-table` as published on npm.
+
+**Leaks differ in size.** Most keep the whole component. M141 (tinacms) and M035
+(vendure) leave one listener each time but let the component's or caller's data go,
+because the callback closes over almost nothing. M041, M210, M214 and M358 were not
+run.
 
 ### Item 4 — The sample (drawn 2026-12-29)
 
@@ -306,60 +331,82 @@ kind, product paths, reported by either detector.
 Plus 20 from the 18,420 locations in non-product paths, to check the path rule. 33
 locations in kinds too small to sample are left out.
 
-### Item 5 — First labelling pass (done 2026-12-29)
+### Item 5 — Labels (two passes, done 2026-12-29)
 
-All 440 locations, by one labeller, under `eval/criteria.md`
-(`eval/labels.tsv`).
+**First pass.** All 440 locations, one labeller: 8 `tp`, 2 `unsure`
+(`eval/labels-pass1.tsv`).
 
-| Label | Locations |
+**Blind second labeller.** 100 locations (`scripts/blind.js`): every `tp` and
+`unsure`, the 4 watcher leaks, and 86 at random from the rest. The second labeller
+was a separate Claude agent that had the criteria and the code, not the labels.
+
+| | |
 |---|---|
-| `fp-released` | 171 |
-| `fp-oneshot` | 84 |
-| `fp-tooling` | 76 |
-| `fp-lifetime` | 44 |
-| `fp-owned` | 24 |
-| `fp-completes` | 18 |
-| `fp-not-registration` | 12 |
-| `tp` | 8 |
-| `unsure` | 2 |
-| `fp-framework` | 1 |
+| Same label | 80 of 100, kappa 0.76 |
+| Same answer to "is it a leak" | 94 of 100, kappa 0.77 (Resource Leaks: 0.92) |
+| First-pass leaks found again | 12 of 12 |
+| Extra leaks claimed | 6 |
 
-All 20 locations in non-product paths are `fp-tooling`, so the path rule holds.
+**Adjudication** (`eval/adjudication-2026-12-29.tsv`), from the code and, where it
+could be done, a runtime copy. The adjudicator was the first labeller, so this step
+was not blind. Result: all 6 claims stand, and M330, which both had
+otherwise, is a leak as well. **The first pass had missed 5 of the 80 it was
+re-checked on.** It had weighed how likely a path was, which the criteria do not
+allow, and twice it had not looked far enough.
+
+Final labels (`eval/labels.tsv`): `fp-released` 171, `fp-oneshot` 80, `fp-tooling`
+76, `fp-lifetime` 43, `fp-owned` 23, `fp-completes` 18, **`tp` 15**,
+`fp-not-registration` 13, `fp-framework` 1.
 
 | Leak | What stays |
 |---|---|
-| M035 `vendure-ecommerce/vendure` `devkit-client-api.ts:180` | teardown posts a cancellation but leaves the `message` listener on `window`, one per message sent |
-| M141 `tinacms/tinacms` `react.tsx:184` | `useEditState` returns no cleanup for its `message` listener |
-| M223 `directus/directus` `context-menu.ts:9` | the cleanup builds a new function to remove, so it removes nothing |
-| M276 `jitsi/jitsi-meet` `dropbox/functions.web.ts:27` | the listener goes only if sign-in succeeds; closing the popup leaves it |
-| M381 `lusaxweb/vuesax-next` `vsTooltip.ts:129` | `touchstart` is missing from a teardown that removes its siblings |
-| M066 `NervJS/taro-ui` `tabs/index.tsx:118` | interval left running if the tabs unmount mid-swipe |
+| M035 `vendure-ecommerce/vendure` `devkit-client-api.ts:180` | teardown leaves the `message` listener, one per message sent |
+| M141 `tinacms/tinacms` `react.tsx:184` | `useEditState` returns no cleanup |
+| M223 `directus/directus` `context-menu.ts:9` | the cleanup removes a newly built function, so nothing |
+| M381 `lusaxweb/vuesax-next` `vsTooltip.ts:129` | `touchstart` is missing from the teardown |
+| M214 `hoppscotch/hoppscotch` `collections/web/index.ts:756` | each token refresh subscribes again and drops the handle to the old set |
 | M005 `cloudfoundry/stratos` `service-summary-card.component.ts:14` | constructor subscribes to a stream on the root store |
-| M199 `SAP/spartacus` `my-preferred-store.component.ts:56` | the same, behind a feature flag |
+| M199 `SAP/spartacus` `my-preferred-store.component.ts:56` | the same, behind a flag that is on by default |
+| M330 `SAP/spartacus` `pickup-info-container.component.ts:30` | `take(1)` that never fires while the cart has nothing to pick up |
+| M416 `pure-admin/vue-pure-admin` `column/columns.tsx:58` | a `Sortable` never destroyed |
+| M276 `jitsi/jitsi-meet` `dropbox/functions.web.ts:27` | rare path: popup closed without signing in |
+| M066 `NervJS/taro-ui` `tabs/index.tsx:118` | rare path: unmount in mid-swipe |
+| M041 `airyland/vux` `popup.js:69` | rare path: another popup keeps the shared mask alive |
+| M202 `oruga-ui/oruga` `useInputHandler.ts:375` | rare path: invalid input unmounted inside a fieldset that stays |
+| M210 `ionic-team/ionic-framework` `popover.tsx:395` | rare path: nested popovers under one that stays |
+| M358 `shopware/shopware` `event-aware-analytics-event.js:86` | rare path: consent switched off and on in one page |
 
-Five of the eight are listeners on `window` or `document`. Three of those (M035,
-M223, M381) have a teardown that misses the listener: code that looks cleaned up.
-No one-shot `setTimeout` is a leak, and it is the largest group in both detectors.
+**Seven of the 15 have a teardown that misses this registration** (M035, M041, M202,
+M210, M223, M276, M381): looking for a cleanup call would pass them, and looking for
+a missing one would not explain them. No one-shot `setTimeout` is a leak, and it is
+the largest group in both detectors.
 
-**Estimate** (`scripts/estimate.js`, `results/estimate-step2.json`, same method as
-Resource Leaks):
+### Item 6 — Estimate (2026-12-29)
 
-| Product paths, watchers aside | Locations | Leaks in sample | Estimated leaks | 95% interval |
+`scripts/estimate.js`, `results/estimate-step2.json`. Two-phase: a location that was
+read only once counts through the 80 that were read twice.
+
+| Product paths, watchers aside | Locations | Leaks seen | Share that leaks | 95% interval |
 |---|---|---|---|---|
-| Reported by either | 31,548 | 8 of 420 | 710 (2.3%) | up to 5.6% |
-| Study 03 | 25,316 | 8 of 329 | 672 (2.7%) | up to 6.5% |
-| core-engine | 18,038 | 3 of 222 | 331 (1.8%) | up to 6.6% |
+| Reported by either | 31,581 | 15 | 6.5% | 2.4–11.8% |
+| The same, rare paths left out | 31,581 | 9 | 2.4% | 0.9–4.4% |
+| Study 03 | 25,316 | 13 | 7.4% | 2.4–13.9% |
+| core-engine | 18,071 | 9 | 9.2% | 2.4–18.2% |
 
-Over all 44,834 locations Study 03 reported, watchers and non-product paths
-included, about **1.5%** are leaks (674). With 8 leaks in the sample the figure is
-rough: read it as low single digits, not as 1.5 against 1.3 for Resource Leaks.
+Over all 44,834 locations Study 03 reported, tests and watchers included, about
+4.2% leak. **These replace the 1.5% of the first pass, which was wrong.** They are
+rough: two rare-path leaks (M041, M358) carry almost half of the 6.5%, because each
+stands for about 500 locations. M358 is also the least certain label
+(the second labeller had low confidence and it was not run); without it the figure
+is 4.8%. What holds across all the intervals is that more than 80% of what either
+detector reports in product code is not a leak.
 
-Still to do before any of this is quoted:
+The method also differs from Resource Leaks (1.3%), which did not weight for missed
+leaks, so the two should not be set side by side.
 
-1. A blind second labeller on the 8 `tp`, the 2 `unsure`, the 4 watcher leaks and
-   a random share of the rest, then adjudication.
-2. Runtime copies of the leaks in Chromium, React and Angular included.
-3. The 97 VueUse calls made outside a scope (item 2).
+Open: **a second reading of the other 350 locations.** It would find most of the
+leaks still missed and replace the large weights, and is the only thing that would
+narrow the interval much.
 
 Open: **`.vue` files in core-engine.** Reading them means changing the shared
 walker, which moves other categories' published figures. To be decided in Stage 2.
@@ -390,6 +437,8 @@ node scripts/split-round0.js                 # results/split-round0.json
 node scripts/vue-watchers.js                 # results/vue-watchers.json
 node scripts/sample.js                       # eval/sample.json, eval/to-label.json
 node scripts/contexts.js 1 40                # what the labeller reads, by sample number
+node scripts/blind.js <dir>                  # the second labeller's set; key in eval/blind-key.json
+node scripts/agreement.js                    # results/agreement-step2.json
 node scripts/estimate.js                     # results/estimate-step2.json, from eval/labels.tsv
-(cd runtime && npm install && node run.js)   # results/runtime-vue.json
+(cd runtime && npm install --legacy-peer-deps && node run.js && node run-leaks.js && node run-leaks.js vueuse)
 ```

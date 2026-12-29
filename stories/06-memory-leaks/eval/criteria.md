@@ -140,3 +140,17 @@ Cases the criteria left open, settled as they came up. None made a `tp`.
 - **`broken-cleanup` on the component's own element** stays `fp-owned`: it does
   not remove the listener, but the element goes too.
 - **A class-level finding** (Angular) is `tp` if any subscription in the class is.
+
+### Amendment 2026-12-29 (after the blind second labeller)
+
+- **A path is a path.** The criteria set no threshold for how likely it is, and
+  the first pass had quietly applied one. A leak that needs an uncommon action or
+  state (a popup closed without signing in, an unmount in mid-swipe) is `tp`, with
+  the note `rare-path`. Figures are given with and without them. The note is a
+  judgement, made by one labeller at adjudication.
+- **An element the component does not own** (an ancestor, a mask shared by several
+  popups) is not covered by the own-element rule.
+- **A third-party object with its own teardown** (a `Sortable`) that is never torn
+  down counts, if the library keeps a reference to it.
+- **`untilDestroyed`** is `fp-released`. A loop with a stop condition is
+  `fp-oneshot` or `fp-completes`; nothing depends on which.

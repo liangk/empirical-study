@@ -1,0 +1,80 @@
+{
+  "chromium": "159.0.8154.112",
+  "vue": "3.5.28",
+  "vueuse": "14.2.1",
+  "elementPlus": "2.13.2",
+  "elementPlusLatest": "2.14.10",
+  "cycles": 50,
+  "cases": [
+    {
+      "case": "element-plus el-table, fit=false (scanned version)",
+      "source": "pattern",
+      "listenersLeft": 50,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "element-plus el-table, fit=true, the default (scanned version)",
+      "source": "pattern",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "element-plus el-table, fit=false (latest)",
+      "source": "pattern",
+      "listenersLeft": 0,
+      "expectedToLeak": null,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": null
+    },
+    {
+      "case": "useLocalStorage in a router guard, per navigation (directus)",
+      "source": "pattern",
+      "listenersLeft": 50,
+      "expectedToLeak": true,
+      "mounted": 0,
+      "alive": 0,
+      "left": "listener",
+      "agrees": true
+    },
+    {
+      "case": "onClickOutside on open, never stopped (zammad selects)",
+      "source": "pattern",
+      "listenersLeft": 100,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "onClickOutside on open, stopped on close",
+      "source": "pattern",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "useElementBounding on open (zammad popover, nuxt/ui chat)",
+      "source": "pattern",
+      "listenersLeft": 100,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    }
+  ]
+}

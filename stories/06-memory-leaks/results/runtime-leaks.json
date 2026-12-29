@@ -1,0 +1,297 @@
+{
+  "chromium": "159.0.8154.112",
+  "react": "19.3.1",
+  "vue": "3.5.28",
+  "vue2": "2.7.16",
+  "angular": "21.2.28",
+  "rxjs": "7.8.2",
+  "cycles": 50,
+  "cases": [
+    {
+      "case": "M141 tinacms useEditState",
+      "source": "original",
+      "listenersLeft": 50,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 0,
+      "left": "listener",
+      "agrees": true
+    },
+    {
+      "case": "M141 with a cleanup",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M223 directus v-context-menu",
+      "source": "original",
+      "listenersLeft": 50,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M223 removing the same function",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M276 jitsi authorize, popup closed",
+      "source": "copy",
+      "listenersLeft": 50,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M276 aborted on unmount",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M381 vuesax tooltip touchstart",
+      "source": "copy",
+      "listenersLeft": 50,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M381 touchstart removed too",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M066 taro-ui tabs, unmounted mid-swipe",
+      "source": "copy",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M066 cleared in componentWillUnmount",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M005 stratos service card",
+      "source": "copy",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M005 with takeUntilDestroyed",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M199 spartacus preferred store",
+      "source": "copy",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M199 with takeUntilDestroyed",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M330 spartacus pickup info, cart with nothing to pick up",
+      "source": "copy",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M330 with takeUntilDestroyed",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M416 vue-pure-admin Sortable, never destroyed",
+      "source": "copy",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M416 with destroy()",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M202 oruga observer on an ancestor fieldset",
+      "source": "copy",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M202 disconnected on unmount",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "React: setTimeout in an effect, not cleared, fired",
+      "source": "control",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "React: listener on own element, not removed",
+      "source": "control",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "React: ResizeObserver on own element, not disconnected",
+      "source": "control",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "React: IntersectionObserver on own element, not disconnected",
+      "source": "control",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "React: window listener removed by an abort signal",
+      "source": "control",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "React: window listener with an early return and no cleanup",
+      "source": "control",
+      "listenersLeft": 50,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "Angular: take(1) on a store, no unsubscribe",
+      "source": "control",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "Angular: subscribe to own subject, no unsubscribe",
+      "source": "control",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    }
+  ],
+  "vendure": {
+    "sent": 50,
+    "completed": 50,
+    "listenersLeft": 50,
+    "callerDataAlive": 0
+  }
+}

@@ -1,0 +1,21 @@
+blind_id	id	first	second	final	reason
+B001	W:dcloudio/uni-app:packages/uni-app-harmony/src/service/api/location/locationChange.ts:53	fp-not-registration	fp-released	fp-not-registration	a local function that happens to be called watch
+B005	M246	fp-oneshot	fp-completes	fp-oneshot	a frame or timer loop with a stop condition; either label is a false positive
+B012	M210	unsure	tp	tp	anonymous listener on the parent popover, never removed; one per nested popover created while the parent lives. rare-path
+B017	M342	fp-released	fp-framework	fp-released	untilDestroyed is a library operator the component wires in, so fp-released; no effect on any figure
+B027	M411	fp-released	fp-framework	fp-released	untilDestroyed is a library operator the component wires in, so fp-released; no effect on any figure
+B039	M183	fp-oneshot	fp-released	fp-released	cleared on touch move and touch end
+B041	M358	fp-lifetime	tp	tp	subscribes the page-long Listing emitter and disable() only sets a flag; again each time consent is switched off and on. rare-path
+B057	M274	fp-released	fp-framework	fp-released	untilDestroyed is a library operator the component wires in, so fp-released; no effect on any figure
+B060	M416	fp-not-registration	tp	tp	the mount hook creates a Sortable that is never destroyed; sortablejs keeps its element in a module array until destroy(); per mount. runtime: confirmed
+B063	M439	fp-oneshot	fp-not-registration	fp-not-registration	a requestAnimationFrame polyfill for JSDOM
+B066	M214	fp-released	tp	tp	every token_refresh starts a new set of subscriptions and overwrites the only handle that stops the old one; the websocket client holds them; per refresh
+B078	M041	fp-owned	tp	tp	listener on a mask shared by all popups, never removed; stays while any other popup exists; per popup. rare-path
+B080	M240	fp-released	fp-framework	fp-released	untilDestroyed is a library operator the component wires in, so fp-released; no effect on any figure
+B082	M195	fp-oneshot	fp-released	fp-released	componentWillUnmount disposes the Async helper
+B085	M330	unsure	fp-completes	tp	take(1) never fires while the cart has nothing to pick up, so the store keeps the subscription; per instance. runtime: confirmed
+B088	M064	fp-oneshot	fp-completes	fp-oneshot	a frame or timer loop with a stop condition; either label is a false positive
+B090	M414	fp-released	fp-framework	fp-released	untilDestroyed is a library operator the component wires in, so fp-released; no effect on any figure
+B091	M258	fp-oneshot	fp-completes	fp-oneshot	a frame or timer loop with a stop condition; either label is a false positive
+B092	M335	fp-oneshot	fp-not-registration	fp-not-registration	a wrapper method that is its own definition of setTimeout
+B098	M202	fp-released	tp	tp	observer also watches ancestor fieldsets and nothing disconnects it on unmount; a fieldset that stays holds it; per input that is invalid when unmounted. runtime: confirmed. rare-path

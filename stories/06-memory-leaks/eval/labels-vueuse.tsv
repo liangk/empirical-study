@@ -1,0 +1,15 @@
+repo	file	line	label	note
+directus/directus	app/src/router.ts	135	tp	useLocalStorage in the global beforeEach guard: one storage listener on window per navigation. runtime: pattern confirmed
+directus/directus	app/src/modules/content/index.ts	74	tp	the same in a route beforeEnter
+zammad/zammad	app/frontend/apps/desktop/components/CommonFlyout/CommonFlyout.vue	227	tp	after an await in onMounted; the watcher leak at line 229 is the same one
+zammad/zammad	app/frontend/apps/desktop/components/CommonPopover/CommonPopover.vue	350	tp	useElementBounding on every open: scroll and resize listeners on window. runtime: pattern confirmed
+zammad/zammad	app/frontend/apps/desktop/components/CommonPopover/CommonPopover.vue	368	tp	onClickOutside on every open, stopped only when a prop says so. runtime: pattern confirmed
+zammad/zammad	app/frontend/apps/desktop/components/CommonSelect/CommonSelect.vue	141	tp	onClickOutside on every open, never stopped. runtime: pattern confirmed
+zammad/zammad	app/frontend/apps/desktop/components/Form/fields/FieldTreeSelect/FieldTreeSelectInputDropdown.vue	138	tp	the same
+nuxt/ui	src/runtime/components/ChatMessages.vue	239	tp	useElementBounding inside a function that runs per message and per window resize. runtime: pattern confirmed
+element-plus/element-plus	packages/components/table/src/table/style-helper.ts	218	tp	bound after await nextTick() in onMounted; with fit=false the resize listener on window is never removed. runtime: confirmed with the published 2.13.2, gone in 2.14.10
+element-plus/element-plus	packages/components/scrollbar/src/scrollbar.vue	221	tp	only when noresize is switched off after mount. rare-path
+element-plus/element-plus	packages/hooks/use-prevent-global/index.ts	19	tp	only when unmounted while the indicator is on. rare-path
+zammad/zammad	app/frontend/apps/desktop/components/CommonTable/CommonAdvancedTable.vue	194	tp	only when the storage key changes after mount. rare-path
+elk-zone/elk	app/composables/users.ts	197	tp	per sign-out. rare-path
+elk-zone/elk	app/composables/users.ts	199	tp	per sign-out. rare-path
