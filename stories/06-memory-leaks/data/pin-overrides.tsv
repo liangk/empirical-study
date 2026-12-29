@@ -1,0 +1,20 @@
+index	repo	commit	committed_at	found_by
+35	tooljet/tooljet	269ffeddc2e2fa6ebe783367025e2184d40a3ee8	2026-02-13T19:57:28+05:30	branch develop; the default is now main
+49	daily-co/daily-js	f7132c063bf9b61064949fa6bbd490fdcd615a21	2026-01-29T19:12:48+00:00	branch daily-js-releases (0.87.0), 4 commits before its tip
+72	storybook-js/storybook	a57390dcecae8a28932eba4a57358ec29d22f64f	2026-02-15T16:38:21+00:00	side line, merged into next later
+99	lobehub/lobe-chat	8b0d1ec9e3ffd5c0851f66c7ac89cf502bea3016	2026-02-16T00:49:33+08:00	side line, merged into the default later
+107	vuetifyjs/vuetify	0d3fea9e79e01a8086c4a6210df024205f8b5362	2026-02-11T22:09:10+01:00	side line, merged into master later
+110	tusen-ai/naive-ui	8fa253f2529a193062ce8850723743d082d1f033	2026-02-11T02:55:45+08:00	main before a side line was fast-forwarded over it
+125	requarks/wiki	d14b0a5509f1592e962b6d87324423eeb3903b1b	2026-02-11T21:40:25-05:00	branch behind v2.5.312, then the default; the default is now scarlett
+137	bagisto/bagisto	0208057ad647a5259c46cfa5c9862ccc9a7cc51b	2026-02-13T14:57:06+05:30	branch 2.3; the default is now 2.5
+148	dcloudio/uni-app	016a87ebce230acd3e0e5733124edeb3750563d1	2026-02-10T20:40:41+08:00	branch next; the default is now uni-app-x
+155	analogjs/analog	fc9e738fadaeddff0503188b42883af6cb28ee22	2026-02-14T14:56:08-06:00	side line, merged into the default later
+158	vmware-clarity/ng-clarity	1122417acb565777d2229a3c4f949d5fe4a53a0d	2026-02-05T15:59:09+02:00	branch 17.x; the commit is no longer on main
+210	davidkpiano/xstate	2406e138fa250b874c26e86f8d37afc2b8b3726f	2026-02-12T14:54:08-05:00	main; the default is now next
+242	bigbluebutton/bigbluebutton	35bb833f0d31a050aa2b281c3d64e1a8cff7e960	2026-02-11T15:15:54-05:00	side line, merged into the default later
+244	signalapp/Signal-Desktop	e2b62a445c09a78ae1ba53fa1ad7fed09e5585cd	2026-02-12T12:34:50-08:00	branch 8.0.x; the same file list as main then
+252	vendure-ecommerce/vendure	1a676519e56b973f360850281e7e0d86180dcf8b	2026-02-15T08:44:26+01:00	side line, merged into master later
+307	vuejs/apollo	fb027e6adf4d4129fb26f8c918060771a0afd59b	2025-03-11T14:31:15+01:00	branch v4; the default is now v5
+347	vueuse/head	a49da8c9bde453f59f65af155362a688bbfdbe08	2026-02-14T15:07:08+11:00	commit no longer on main; found on branch docs/skilld-snippet
+385	netlify/netlify-cms	c84c8dc84310e7c8922a68fec28fc19b5c8db4ba	2026-02-15T00:40:38+00:00	commit no longer on main; found on branch readme-sponsors
+488	ngneat/edit-in-place	85644478dfc60e104fea6bf3aba563fc477a6ca2	2023-12-07T18:06:54+01:00	branch master of the copy; its default is a restore branch

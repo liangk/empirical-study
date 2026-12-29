@@ -1,0 +1,62 @@
+{
+  "failed": 15587,
+  "reason": {
+    "jsx": 11627,
+    "flow": 2944,
+    "other": 1016
+  },
+  "repositories": 105,
+  "most": [
+    {
+      "repo": "vercel/next.js",
+      "failed": 3844
+    },
+    {
+      "repo": "mui/material-ui",
+      "failed": 3082
+    },
+    {
+      "repo": "facebook/react",
+      "failed": 1905
+    },
+    {
+      "repo": "facebook/react-native",
+      "failed": 1413
+    },
+    {
+      "repo": "grommet/grommet",
+      "failed": 641
+    },
+    {
+      "repo": "atlassian/react-beautiful-dnd",
+      "failed": 602
+    },
+    {
+      "repo": "woocommerce/woocommerce",
+      "failed": 518
+    },
+    {
+      "repo": "angular/angular",
+      "failed": 517
+    },
+    {
+      "repo": "carbon-design-system/carbon",
+      "failed": 453
+    },
+    {
+      "repo": "adobe/react-spectrum",
+      "failed": 241
+    }
+  ],
+  "findingsLostInReactRepos": {
+    "total": 1454,
+    "byType": {
+      "missing_timer_cleanup": 544,
+      "missing_effect_cleanup": 222,
+      "missing_event_listener_removal": 413,
+      "missing_observer_disconnect": 203,
+      "missing_raf_cancel": 39,
+      "missing_subscription_cleanup": 33
+    }
+  }
+}

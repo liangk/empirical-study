@@ -1,0 +1,17 @@
+url	primary	scanned_as	reason
+https://github.com/TanStack/query	react	react,vue	298 .jsx/.tsx files, 20 .vue; React Query is the original package
+https://github.com/directus/directus	vue	react,vue	550 .vue files, no .jsx/.tsx
+https://github.com/hoppscotch/hoppscotch	vue	react,vue	360 .vue files, no .jsx/.tsx
+https://github.com/socketio/socket.io	react	react,vue	no framework: component files only under examples/; keeps its first listing
+https://github.com/payloadcms/payload	react	react,vue	1,790 .tsx files, no .vue
+https://github.com/keystonejs/keystone	react	react,vue	344 .tsx files, no .vue
+https://github.com/sanity-io/sanity	react	react,vue	1,708 .tsx files, no .vue
+https://github.com/tinacms/tinacms	react	react,vue	402 .tsx files, no .vue
+https://github.com/BuilderIO/builder	react	react,vue	631 .jsx/.tsx files, 113 .vue (half of them one example app)
+https://github.com/storybookjs/storybook	react	react,angular	821 .jsx/.tsx files, 31 .component.ts; the manager UI is React
+https://github.com/vitest-dev/vitest	vue	react,vue	the UI package (packages/ui) is Vue; .jsx/.tsx only in tests and examples
+https://github.com/tailwindlabs/headlessui	react	react,vue	168 .jsx/.tsx files, 35 .vue
+https://github.com/bagisto/bagisto	vue	vue,react	Vue 3 components inside Blade templates; no .vue or .jsx/.tsx files
+https://github.com/ionic-team/ionic-framework	angular	angular,react,vue	core is Stencil web components, which no detector targets; Angular is the original binding and its first listing
+https://github.com/vendure-ecommerce/vendure	react	react,angular	465 .tsx files in the React dashboard, 277 .component.ts in the older Angular admin UI
+https://github.com/OnsenUI/OnsenUI	vue	vue,angular	94 .vue files in two Vue bindings, 49 .jsx in the React one, no Angular source
