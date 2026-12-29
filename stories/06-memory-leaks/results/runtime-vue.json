@@ -1,0 +1,216 @@
+{
+  "chromium": "159.0.8154.112",
+  "vue": "3.5.28",
+  "vueuse": "14.2.1",
+  "cycles": 50,
+  "cases": [
+    {
+      "case": "watch in setup, on a store",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "watchEffect in setup, on a store",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "watch in onMounted, on a store",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "watch in a timer callback, on own state",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "watch after await in onMounted, on own state",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "watch in a timer callback, on a store",
+      "mounted": 50,
+      "alive": 50,
+      "retained": true,
+      "expected": true,
+      "agrees": true
+    },
+    {
+      "case": "watch after await in onMounted, on a store",
+      "mounted": 50,
+      "alive": 50,
+      "retained": true,
+      "expected": true,
+      "agrees": true
+    },
+    {
+      "case": "watch in a callback, on a computed over a store (directus map)",
+      "mounted": 50,
+      "alive": 50,
+      "retained": true,
+      "expected": true,
+      "agrees": true
+    },
+    {
+      "case": "useLocalStorage in setup",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "useLocalStorage after await in onMounted (zammad flyout)",
+      "mounted": 50,
+      "alive": 50,
+      "retained": true,
+      "expected": true,
+      "agrees": true
+    },
+    {
+      "case": "v-element-bounding",
+      "mounted": 50,
+      "alive": 50,
+      "retained": true,
+      "expected": true,
+      "agrees": true
+    },
+    {
+      "case": "v-mouse-in-element",
+      "mounted": 50,
+      "alive": 50,
+      "retained": true,
+      "expected": true,
+      "agrees": true
+    },
+    {
+      "case": "v-element-size",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "v-element-hover",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "v-element-visibility",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "window.addEventListener in onMounted, never removed",
+      "mounted": 50,
+      "alive": 50,
+      "retained": true,
+      "expected": true,
+      "agrees": true
+    },
+    {
+      "case": "useEventListener(window) in setup",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "setInterval in onMounted, never cleared",
+      "mounted": 50,
+      "alive": 50,
+      "retained": true,
+      "expected": true,
+      "agrees": true
+    },
+    {
+      "case": "useIntervalFn in setup",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "setTimeout in onMounted, never cleared, fired",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "addEventListener on own element, never removed",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "ResizeObserver on own element, never disconnected",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "IntersectionObserver on own element, never disconnected",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "MutationObserver on own element, never disconnected",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    },
+    {
+      "case": "ResizeObserver on document.body, never disconnected",
+      "mounted": 50,
+      "alive": 50,
+      "retained": true,
+      "expected": true,
+      "agrees": true
+    },
+    {
+      "case": "useResizeObserver on own element in setup",
+      "mounted": 50,
+      "alive": 0,
+      "retained": false,
+      "expected": false,
+      "agrees": true
+    }
+  ]
+}

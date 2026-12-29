@@ -1,0 +1,11 @@
+{
+  "name": "memory-leaks-runtime",
+  "private": true,
+  "dependencies": {
+    "@vueuse/components": "14.2.1",
+    "@vueuse/core": "14.2.1",
+    "esbuild": "^0.25.0",
+    "playwright": "^1.60.0",
+    "vue": "3.5.28"
+  }
+}

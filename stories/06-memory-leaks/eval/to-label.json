@@ -1,0 +1,3522 @@
+[
+ {
+  "id": "M001",
+  "index": "73",
+  "repo": "codesandbox/codesandbox-client",
+  "commit": "3f091b459f93f757eda33f5625d28122e9d03c7d",
+  "file": "packages/sandbox-hooks/errors/index.js",
+  "line": 137
+ },
+ {
+  "id": "M002",
+  "index": "109",
+  "repo": "vueComponent/ant-design-vue",
+  "commit": "e2984586649cf965220f05180cae91614b6f56c4",
+  "file": "components/_util/hooks/useBreakpoint.ts",
+  "line": 12
+ },
+ {
+  "id": "M003",
+  "index": "267",
+  "repo": "toeverything/AFFiNE",
+  "commit": "42f2d2b337a657963e5a0ea5225a4eb7f04942bd",
+  "file": "packages/frontend/core/src/modules/quicksearch/views/cmdk.tsx",
+  "line": 136
+ },
+ {
+  "id": "M004",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "feature-libs/asm/root/services/asm-auth-http-header.service.ts",
+  "line": 30
+ },
+ {
+  "id": "M005",
+  "index": "426",
+  "repo": "cloudfoundry/stratos",
+  "commit": "b9037bf6a668aac1d89453815092fa78db3dc049",
+  "file": "src/frontend/packages/cloud-foundry/src/shared/components/cards/service-summary-card/service-summary-card.component.ts",
+  "line": 14
+ },
+ {
+  "id": "M006",
+  "index": "114",
+  "repo": "quasarframework/quasar",
+  "commit": "ebdfa7cff6b8d30086706f1e06e54806ea4404e9",
+  "file": "ui/src/utils/throttle/throttle.js",
+  "line": 7
+ },
+ {
+  "id": "M007",
+  "index": "97",
+  "repo": "makeplane/plane",
+  "commit": "e92b835869678be5b99c6445ee87a41b3df19914",
+  "file": "apps/space/core/hooks/use-intersection-observer.tsx",
+  "line": 25
+ },
+ {
+  "id": "M008",
+  "index": "112",
+  "repo": "vueuse/vueuse",
+  "commit": "339d2e82a406ed659a18cea2f43e873eb67dcee8",
+  "file": "packages/core/useDraggable/index.ts",
+  "line": 267
+ },
+ {
+  "id": "M009",
+  "index": "190",
+  "repo": "ionic-team/ionic-framework",
+  "commit": "6490797851cede3bfda893a19b10f165259ec988",
+  "file": "core/src/components/popover/utils.ts",
+  "line": 215
+ },
+ {
+  "id": "M010",
+  "index": "158",
+  "repo": "vmware-clarity/ng-clarity",
+  "commit": "1122417acb565777d2229a3c4f949d5fe4a53a0d",
+  "file": "projects/addons/a11y/resize/element-resize.service.ts",
+  "line": 22
+ },
+ {
+  "id": "M011",
+  "index": "90",
+  "repo": "tamagui/tamagui",
+  "commit": "5949754c6fa1011470d3e81b6d09d1a3a2b30080",
+  "file": "code/tamagui.dev/features/studio/theme/StudioAIBar.tsx",
+  "line": 120
+ },
+ {
+  "id": "M012",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "projects/storefrontlib/cms-components/myaccount/my-coupons/coupon-card/coupon-card.component.ts",
+  "line": 24
+ },
+ {
+  "id": "M013",
+  "index": "43",
+  "repo": "excalidraw/excalidraw",
+  "commit": "89a9badc27d30947882be7f2d6230d95141dd18b",
+  "file": "packages/excalidraw/wysiwyg/textWysiwyg.tsx",
+  "line": 707
+ },
+ {
+  "id": "M014",
+  "index": "247",
+  "repo": "hedgedoc/hedgedoc",
+  "commit": "6d964c33d2147731c96d4149bda56c8c3e7a6a84",
+  "file": "commons/src/message-transporters/message-transporter.ts",
+  "line": 246
+ },
+ {
+  "id": "M015",
+  "index": "226",
+  "repo": "n8n-io/n8n",
+  "commit": "619a11b7a1642696bce74f3c73457ce7aed31070",
+  "file": "packages/nodes-base/utils/connection-pool-manager.ts",
+  "line": 67
+ },
+ {
+  "id": "M016",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/settings/email-history/email-history.component.ts",
+  "line": 66
+ },
+ {
+  "id": "M017",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/shared/src/lib/tasks/add-task-dialog/add-task-dialog.component.ts",
+  "line": 32
+ },
+ {
+  "id": "M018",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-components/src/vue/picker-view/index.tsx",
+  "line": 134
+ },
+ {
+  "id": "M019",
+  "index": "59",
+  "repo": "clauderic/dnd-kit",
+  "commit": "8b4822aed04a30cee5689c324c876fff167f0bd5",
+  "file": "packages/dom/src/core/plugins/scrolling/AutoScroller.ts",
+  "line": 39
+ },
+ {
+  "id": "M020",
+  "index": "107",
+  "repo": "vuetifyjs/vuetify",
+  "commit": "0d3fea9e79e01a8086c4a6210df024205f8b5362",
+  "file": "packages/vuetify/src/composables/goto.ts",
+  "line": 113
+ },
+ {
+  "id": "M021",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "projects/storefrontlib/shared/components/ng-select-a11y/ng-select-a11y.directive.ts",
+  "line": 133
+ },
+ {
+  "id": "M022",
+  "index": "190",
+  "repo": "ionic-team/ionic-framework",
+  "commit": "6490797851cede3bfda893a19b10f165259ec988",
+  "file": "core/src/components/input-otp/input-otp.tsx",
+  "line": 628
+ },
+ {
+  "id": "M023",
+  "index": "29",
+  "repo": "vercel/swr",
+  "commit": "acd241eb66d2a4381afe1d51a977809079f4c67a",
+  "file": "examples/prefetch-preload/pages/api/data.js",
+  "line": 11
+ },
+ {
+  "id": "M024",
+  "index": "248",
+  "repo": "overleaf/overleaf",
+  "commit": "551d7b39086efc3ee3e4e791e718a5df6a43b2d2",
+  "file": "services/web/modules/launchpad/frontend/js/pages/launchpad.ts",
+  "line": 83
+ },
+ {
+  "id": "M025",
+  "index": "40",
+  "repo": "hoppscotch/hoppscotch",
+  "commit": "ff906b7c969c84dd42f913fed594fbd96d16463d",
+  "file": "packages/hoppscotch-common/src/services/persistence/index.ts",
+  "line": 425
+ },
+ {
+  "id": "M026",
+  "index": "147",
+  "repo": "lusaxweb/vuesax-next",
+  "commit": "0976043042498b9337bd3fd611f777e1788f3ba7",
+  "file": "packages/vuesax/src/components/vsSelect/Base/vsSelect.ts",
+  "line": 420
+ },
+ {
+  "id": "M027",
+  "index": "279",
+  "repo": "streamich/react-use",
+  "commit": "9ef95352e459dd2920b0492c63c39863024ee852",
+  "file": "src/useMeasureDirty.ts",
+  "line": 32
+ },
+ {
+  "id": "M028",
+  "index": "391",
+  "repo": "alibaba/weex",
+  "commit": "e58af0d75e1bebb1faa77b78f11facf24edf53dc",
+  "file": "packages/weex-js-framework/index.js",
+  "line": 12655
+ },
+ {
+  "id": "M029",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/platform/plugins/shared/ml/public/application/jobs/new_job/pages/components/pick_fields_step/components/split_cards/animate_split_hook.ts",
+  "line": 19
+ },
+ {
+  "id": "M030",
+  "index": "109",
+  "repo": "vueComponent/ant-design-vue",
+  "commit": "e2984586649cf965220f05180cae91614b6f56c4",
+  "file": "components/vc-virtual-list/ScrollBar.tsx",
+  "line": 105
+ },
+ {
+  "id": "M031",
+  "index": "15",
+  "repo": "shadcn-ui/ui",
+  "commit": "2ef58bd75d6d9300e155908062c8504c40017a78",
+  "file": "deprecated/www/registry/default/internal/sink/components/progress-demo.tsx",
+  "line": 10
+ },
+ {
+  "id": "M032",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-mp-baidu/lib/automator.js",
+  "line": 15
+ },
+ {
+  "id": "M033",
+  "index": "140",
+  "repo": "zammad/zammad",
+  "commit": "87841e3b70d64b555d3d75ba21054e1858fcc03a",
+  "file": "app/frontend/shared/utils/startAndEndEventsDNDPlugin.ts",
+  "line": 24
+ },
+ {
+  "id": "M034",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-components/src/helpers/useUserAction.ts",
+  "line": 27
+ },
+ {
+  "id": "M035",
+  "index": "252",
+  "repo": "vendure-ecommerce/vendure",
+  "commit": "1a676519e56b973f360850281e7e0d86180dcf8b",
+  "file": "packages/ui-devkit/src/client/devkit-client-api.ts",
+  "line": 180
+ },
+ {
+  "id": "M036",
+  "index": "226",
+  "repo": "n8n-io/n8n",
+  "commit": "619a11b7a1642696bce74f3c73457ce7aed31070",
+  "file": "packages/cli/src/services/pruning/executions-pruning.service.ts",
+  "line": 91
+ },
+ {
+  "id": "M037",
+  "index": "326",
+  "repo": "airyland/vux",
+  "commit": "d66ec01d2a76f549fe335f53529d5693e084b15a",
+  "file": "src/plugins/wechat/1.3.0.js",
+  "line": 662
+ },
+ {
+  "id": "M038",
+  "index": "176",
+  "repo": "compodoc/compodoc",
+  "commit": "03df881c7394dc079e94641d5aea35b55affd140",
+  "file": "src/resources/js/libs/prism.js",
+  "line": 44
+ },
+ {
+  "id": "M039",
+  "index": "231",
+  "repo": "palantir/blueprint",
+  "commit": "0e8d92e7ba223fa45db8330b0b318a1a3c62c5a5",
+  "file": "packages/landing-app/src/logo.ts",
+  "line": 1251
+ },
+ {
+  "id": "M040",
+  "index": "107",
+  "repo": "vuetifyjs/vuetify",
+  "commit": "0d3fea9e79e01a8086c4a6210df024205f8b5362",
+  "file": "packages/vuetify/src/components/VNumberInput/hold.ts",
+  "line": 19
+ },
+ {
+  "id": "M041",
+  "index": "326",
+  "repo": "airyland/vux",
+  "commit": "d66ec01d2a76f549fe335f53529d5693e084b15a",
+  "file": "src/components/popup/popup.js",
+  "line": 69
+ },
+ {
+  "id": "M042",
+  "index": "16",
+  "repo": "mantinedev/mantine",
+  "commit": "9c9b2c20b91b327bf9b0ff34ab4e0ac0cdd0bee3",
+  "file": "packages/@mantine/hooks/src/use-intersection/use-intersection.ts",
+  "line": 27
+ },
+ {
+  "id": "M043",
+  "index": "246",
+  "repo": "tldraw/tldraw",
+  "commit": "2bce131eeafd24205fc7ed58bf5de206b466a21e",
+  "file": "packages/editor/src/lib/hooks/usePassThroughWheelEvents.ts",
+  "line": 12
+ },
+ {
+  "id": "M044",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "src/core/packages/chrome/navigation/src/hooks/use_raf_debounced.ts",
+  "line": 28
+ },
+ {
+  "id": "M045",
+  "index": "134",
+  "repo": "vuejs/devtools",
+  "commit": "3416c3839f68a3e618cc8d598410be4d5e07328d",
+  "file": "packages/firefox-extension/src/devtools-background.ts",
+  "line": 5
+ },
+ {
+  "id": "M046",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/departments/departments-mutation/departments-mutation.component.ts",
+  "line": 8
+ },
+ {
+  "id": "M047",
+  "index": "226",
+  "repo": "n8n-io/n8n",
+  "commit": "619a11b7a1642696bce74f3c73457ce7aed31070",
+  "file": "packages/frontend/editor-ui/src/features/execution/logs/composables/usePopOutWindow.ts",
+  "line": 93
+ },
+ {
+  "id": "M048",
+  "index": "274",
+  "repo": "backstage/backstage",
+  "commit": "a57b6a448e8aa8c1b1622d92a87f6ea99ca3a1b2",
+  "file": "plugins/catalog-backend-module-incremental-ingestion/src/module/WrapperProviders.ts",
+  "line": 148
+ },
+ {
+  "id": "M049",
+  "index": "158",
+  "repo": "vmware-clarity/ng-clarity",
+  "commit": "1122417acb565777d2229a3c4f949d5fe4a53a0d",
+  "file": "projects/angular/src/popover/dropdown/dropdown-item.ts",
+  "line": 69
+ },
+ {
+  "id": "M050",
+  "index": "112",
+  "repo": "vueuse/vueuse",
+  "commit": "339d2e82a406ed659a18cea2f43e873eb67dcee8",
+  "file": "packages/core/useRafFn/index.ts",
+  "line": 86
+ },
+ {
+  "id": "M051",
+  "index": "479",
+  "repo": "aws-amplify/amplify-js",
+  "commit": "689fd8844e33d6edb840cfb2064d17846fbda3ff",
+  "file": "packages/analytics/src/providers/personalize/utils/autoTrackMedia.ts",
+  "line": 122
+ },
+ {
+  "id": "M052",
+  "index": "190",
+  "repo": "ionic-team/ionic-framework",
+  "commit": "6490797851cede3bfda893a19b10f165259ec988",
+  "file": "core/src/components/picker-column/picker-column.tsx",
+  "line": 155
+ },
+ {
+  "id": "M053",
+  "index": "78",
+  "repo": "jestjs/jest",
+  "commit": "f459dd6377127410ded569cd4aa176834c4ec845",
+  "file": "packages/jest-fake-timers/src/__tests__/legacyFakeTimers.test.ts",
+  "line": 1552
+ },
+ {
+  "id": "M054",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-h5/dist-x-vapor/uni-h5.cjs.js",
+  "line": 697
+ },
+ {
+  "id": "M055",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "commit": "8bd1e5a855700dc1f132ad8fbad2dd03d19364fa",
+  "file": "apps/browser/src/dirt/phishing-detection/services/phishing-data.service.ts",
+  "line": 133
+ },
+ {
+  "id": "M056",
+  "index": "248",
+  "repo": "overleaf/overleaf",
+  "commit": "551d7b39086efc3ee3e4e791e718a5df6a43b2d2",
+  "file": "services/web/frontend/js/features/review-panel/components/review-panel-current-file.tsx",
+  "line": 280
+ },
+ {
+  "id": "M057",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "feature-libs/user/profile/components/registration-verification-token-form/verify-register-verification-token-form.component.ts",
+  "line": 305
+ },
+ {
+  "id": "M058",
+  "index": "66",
+  "repo": "sanity-io/sanity",
+  "commit": "46dcb6232351f2fef3120f18e45464ae67d49af3",
+  "file": "packages/sanity/src/presentation/PostMessageTelemetry.tsx",
+  "line": 15
+ },
+ {
+  "id": "M059",
+  "index": "282",
+  "repo": "NativeScript/NativeScript",
+  "commit": "a2305b80cb1a9c4a1acfddfc4a2cf968fc7cddf2",
+  "file": "packages/vite/runtime/core-aliases-early.ts",
+  "line": 204
+ },
+ {
+  "id": "M060",
+  "index": "14",
+  "repo": "radix-ui/primitives",
+  "commit": "22473d16404bfd446305db5b6c9308aece99fdec",
+  "file": "packages/react/one-time-password-field/src/one-time-password-field.tsx",
+  "line": 754
+ },
+ {
+  "id": "M061",
+  "index": "246",
+  "repo": "tldraw/tldraw",
+  "commit": "2bce131eeafd24205fc7ed58bf5de206b466a21e",
+  "file": "packages/editor/src/lib/hooks/useCanvasEvents.ts",
+  "line": 163
+ },
+ {
+  "id": "M062",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "commit": "8bd1e5a855700dc1f132ad8fbad2dd03d19364fa",
+  "file": "apps/desktop/src/main/updater.main.ts",
+  "line": 53
+ },
+ {
+  "id": "M063",
+  "index": "90",
+  "repo": "tamagui/tamagui",
+  "commit": "5949754c6fa1011470d3e81b6d09d1a3a2b30080",
+  "file": "code/ui/dismissable/src/Dismissable.tsx",
+  "line": 100
+ },
+ {
+  "id": "M064",
+  "index": "31",
+  "repo": "grafana/grafana",
+  "commit": "56521f416c5daa7159038aacb9e2d5cb3f3820a7",
+  "file": "packages/grafana-ui/src/components/uPlot/plugins/KeyboardPlugin.tsx",
+  "line": 89
+ },
+ {
+  "id": "M065",
+  "index": "125",
+  "repo": "requarks/wiki",
+  "commit": "d14b0a5509f1592e962b6d87324423eeb3903b1b",
+  "file": "client/components/admin/admin-system.vue",
+  "line": 71
+ },
+ {
+  "id": "M066",
+  "index": "328",
+  "repo": "NervJS/taro-ui",
+  "commit": "73a514a9ea44a3c90a0743635a8db4089c19c144",
+  "file": "packages/taro-ui/rn/components/tabs/index.tsx",
+  "line": 118
+ },
+ {
+  "id": "M067",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "src/platform/packages/shared/kbn-dom-drag-drop/src/droppable.tsx",
+  "line": 432
+ },
+ {
+  "id": "M068",
+  "index": "267",
+  "repo": "toeverything/AFFiNE",
+  "commit": "42f2d2b337a657963e5a0ea5225a4eb7f04942bd",
+  "file": "packages/frontend/core/src/desktop/pages/subscribe/index.tsx",
+  "line": 114
+ },
+ {
+  "id": "M069",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "feature-libs/checkout/base/components/checkout-delivery-address/checkout-delivery-address.component.ts",
+  "line": 194
+ },
+ {
+  "id": "M070",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/invoices/invoices.component.ts",
+  "line": 217
+ },
+ {
+  "id": "M071",
+  "index": "235",
+  "repo": "microsoft/fluentui",
+  "commit": "16db0e6234dd1ad6cb234333b75d55f42a85b1c6",
+  "file": "packages/react-docsite-components/src/components/ApiReferencesTable/ApiReferencesTableSet.tsx",
+  "line": 53
+ },
+ {
+  "id": "M072",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "commit": "daab6132f6b62dcb3470c913da1ae125106c3df2",
+  "file": "products/conversations/frontend/scenes/ticket/supportTicketSceneLogic.ts",
+  "line": 369
+ },
+ {
+  "id": "M073",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-app-vue/lib/service.runtime.esm.js",
+  "line": 8481
+ },
+ {
+  "id": "M074",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "commit": "daab6132f6b62dcb3470c913da1ae125106c3df2",
+  "file": "frontend/src/toolbar/product-tours/productToursLogic.ts",
+  "line": 733
+ },
+ {
+  "id": "M075",
+  "index": "99",
+  "repo": "lobehub/lobe-chat",
+  "commit": "8b0d1ec9e3ffd5c0851f66c7ac89cf502bea3016",
+  "file": "src/app/[variants]/(main)/settings/skill/features/KlavisSkillItem.tsx",
+  "line": 77
+ },
+ {
+  "id": "M076",
+  "index": "255",
+  "repo": "woocommerce/woocommerce",
+  "commit": "1f8753ab56664adcdbb50df506b4293b646837bf",
+  "file": "plugins/woocommerce/client/blocks/assets/js/blocks/cart-checkout-shared/hacks.ts",
+  "line": 52
+ },
+ {
+  "id": "M077",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "feature-libs/product-configurator/common/components/configurator-cart-entry-bundle-info/configurator-cart-entry-bundle-info.component.ts",
+  "line": 28
+ },
+ {
+  "id": "M078",
+  "index": "18",
+  "repo": "tremorlabs/tremor",
+  "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+  "file": "src/components/ComboChart/ComboChart.tsx",
+  "line": 285
+ },
+ {
+  "id": "M079",
+  "index": "493",
+  "repo": "ionic-team/stencil",
+  "commit": "5c0fec905f35de461844025ccd5a7a66ca730898",
+  "file": "src/dev-server/client/events.ts",
+  "line": 26
+ },
+ {
+  "id": "M080",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "commit": "8bd1e5a855700dc1f132ad8fbad2dd03d19364fa",
+  "file": "apps/web/src/app/layouts/product-switcher/shared/product-switcher.service.ts",
+  "line": 312
+ },
+ {
+  "id": "M081",
+  "index": "411",
+  "repo": "taiga-family/taiga-ui",
+  "commit": "783e1ea8e4a6c8a0c6da3a683f0574cfeb669439",
+  "file": "projects/kit/components/items-with-more/items-with-more.service.ts",
+  "line": 11
+ },
+ {
+  "id": "M082",
+  "index": "98",
+  "repo": "langgenius/dify",
+  "commit": "ba12960975ab4ed750bb0b7e737d96a60829f835",
+  "file": "web/app/components/datasets/documents/detail/batch-modal/csv-uploader.tsx",
+  "line": 182
+ },
+ {
+  "id": "M083",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "commit": "daab6132f6b62dcb3470c913da1ae125106c3df2",
+  "file": "products/conversations/frontend/components/SidePanel/sidepanelTicketsLogic.ts",
+  "line": 253
+ },
+ {
+  "id": "M084",
+  "index": "302",
+  "repo": "nuxt/devtools",
+  "commit": "0216c08694fa78b3e338421a6f575c2bd46bbb35",
+  "file": "packages/devtools/src/runtime/plugins/view/client.ts",
+  "line": 224
+ },
+ {
+  "id": "M085",
+  "index": "77",
+  "repo": "vercel/hyper",
+  "commit": "2a7bb18259d975f27b30b502af1be7576f6f5656",
+  "file": "bin/yarn-standalone.js",
+  "line": 86192
+ },
+ {
+  "id": "M086",
+  "index": "152",
+  "repo": "angular/components",
+  "commit": "f5c586925eb9a1cc00a9b2e22860be1f69ef9184",
+  "file": "src/material/button/button-base.ts",
+  "line": 222
+ },
+ {
+  "id": "M087",
+  "index": "274",
+  "repo": "backstage/backstage",
+  "commit": "a57b6a448e8aa8c1b1622d92a87f6ea99ca3a1b2",
+  "file": "plugins/techdocs/src/reader/components/useReaderState.test.tsx",
+  "line": 543
+ },
+ {
+  "id": "M088",
+  "index": "112",
+  "repo": "vueuse/vueuse",
+  "commit": "339d2e82a406ed659a18cea2f43e873eb67dcee8",
+  "file": "packages/integrations/useCookies/index.test.ts",
+  "line": 64
+ },
+ {
+  "id": "M089",
+  "index": "493",
+  "repo": "ionic-team/stencil",
+  "commit": "5c0fec905f35de461844025ccd5a7a66ca730898",
+  "file": "src/sys/node/node-worker-controller.ts",
+  "line": 62
+ },
+ {
+  "id": "M090",
+  "index": "43",
+  "repo": "excalidraw/excalidraw",
+  "commit": "89a9badc27d30947882be7f2d6230d95141dd18b",
+  "file": "examples/with-script-in-browser/utils.ts",
+  "line": 73
+ },
+ {
+  "id": "M091",
+  "index": "383",
+  "repo": "strapi/strapi",
+  "commit": "e5475e965ebee98a8b25d9315d522dbbe2c00942",
+  "file": "packages/core/core/src/services/webhook-runner.ts",
+  "line": 71
+ },
+ {
+  "id": "M092",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "commit": "8bd1e5a855700dc1f132ad8fbad2dd03d19364fa",
+  "file": "apps/browser/src/key-management/biometrics/background-browser-biometrics.service.ts",
+  "line": 40
+ },
+ {
+  "id": "M093",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "commit": "daab6132f6b62dcb3470c913da1ae125106c3df2",
+  "file": "frontend/src/layout/panel-layout/panelLayoutLogic.tsx",
+  "line": 180
+ },
+ {
+  "id": "M094",
+  "index": "313",
+  "repo": "epicmaxco/vuestic-ui",
+  "commit": "f57d66bf1a808ac11fea964e5524bc1f4dfbf7e0",
+  "file": "packages/ui/src/composables/std/utils/useThrottleValue.ts",
+  "line": 19
+ },
+ {
+  "id": "M095",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/platform/plugins/shared/observability_ai_assistant/server/service/client/index.ts",
+  "line": 489
+ },
+ {
+  "id": "M096",
+  "index": "42",
+  "repo": "mattermost/mattermost",
+  "commit": "96899133c0945b67555c12e2060764dfaff58043",
+  "file": "webapp/channels/src/components/common/hooks/useSectionNavigation.ts",
+  "line": 23
+ },
+ {
+  "id": "M097",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-vue-devtools/lib/front/devtools.js",
+  "line": 55141
+ },
+ {
+  "id": "M098",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/solutions/observability/plugins/synthetics/public/apps/synthetics/hooks/use_dimensions.tsx",
+  "line": 16
+ },
+ {
+  "id": "M099",
+  "index": "159",
+  "repo": "NG-ZORRO/ng-zorro-antd",
+  "commit": "d99675f5afa0a9af48eb2a5bc374aeb3d5284da9",
+  "file": "components/tabs/tab-nav-bar.component.ts",
+  "line": 232
+ },
+ {
+  "id": "M100",
+  "index": "40",
+  "repo": "hoppscotch/hoppscotch",
+  "commit": "ff906b7c969c84dd42f913fed594fbd96d16463d",
+  "file": "packages/hoppscotch-sh-admin/src/composables/stream.ts",
+  "line": 113
+ },
+ {
+  "id": "M101",
+  "index": "114",
+  "repo": "quasarframework/quasar",
+  "commit": "ebdfa7cff6b8d30086706f1e06e54806ea4404e9",
+  "file": "ui/src/components/form/QForm.js",
+  "line": 173
+ },
+ {
+  "id": "M102",
+  "index": "259",
+  "repo": "Shopify/hydrogen",
+  "commit": "130e6eaa466e63cb160c4146e7640b3c48f1567f",
+  "file": "packages/hydrogen/src/analytics-manager/AnalyticsProvider.test.tsx",
+  "line": 267
+ },
+ {
+  "id": "M103",
+  "index": "1",
+  "repo": "vercel/next.js",
+  "commit": "779ed0a53c53d2f5e7b8193d4f6a5a2af513bec3",
+  "file": "packages/next/src/lib/memory/gc-observer.ts",
+  "line": 8
+ },
+ {
+  "id": "M104",
+  "index": "41",
+  "repo": "RocketChat/Rocket.Chat",
+  "commit": "11e1c51f0867a35c69ce9b6eeca25dbbe2c71872",
+  "file": "apps/meteor/client/views/cloud/CloudAnnouncementsRegion.tsx",
+  "line": 26
+ },
+ {
+  "id": "M105",
+  "index": "255",
+  "repo": "woocommerce/woocommerce",
+  "commit": "1f8753ab56664adcdbb50df506b4293b646837bf",
+  "file": "plugins/woocommerce/client/blocks/assets/js/base/components/cart-checkout/totals/discount/stories/index.stories.tsx",
+  "line": 96
+ },
+ {
+  "id": "M106",
+  "index": "101",
+  "repo": "nuxt/nuxt",
+  "commit": "b3abbdcdc22f425488b491935e68717bfe143c4f",
+  "file": "packages/vite/src/vite-node.ts",
+  "line": 178
+ },
+ {
+  "id": "M107",
+  "index": "269",
+  "repo": "facebook/lexical",
+  "commit": "05fc02ada3392303c80b7bcb7ad3de34ba5ebfb7",
+  "file": "packages/lexical-playground/src/ui/DropDown.tsx",
+  "line": 205
+ },
+ {
+  "id": "M108",
+  "index": "123",
+  "repo": "pure-admin/vue-pure-admin",
+  "commit": "f8087a34911b7699a51e6a88b508d919804d7888",
+  "file": "src/views/table/high/header/columns.tsx",
+  "line": 40
+ },
+ {
+  "id": "M109",
+  "index": "267",
+  "repo": "toeverything/AFFiNE",
+  "commit": "42f2d2b337a657963e5a0ea5225a4eb7f04942bd",
+  "file": "packages/frontend/core/src/modules/editor/entities/editor.ts",
+  "line": 346
+ },
+ {
+  "id": "M110",
+  "index": "226",
+  "repo": "n8n-io/n8n",
+  "commit": "619a11b7a1642696bce74f3c73457ce7aed31070",
+  "file": "packages/frontend/editor-ui/src/app/composables/useAutoScrollOnDrag.ts",
+  "line": 36
+ },
+ {
+  "id": "M111",
+  "index": "23",
+  "repo": "TanStack/query",
+  "commit": "d7213f7ce87a8d6de81516f8a52390916c14b616",
+  "file": "packages/query-devtools/src/Devtools.tsx",
+  "line": 126
+ },
+ {
+  "id": "M112",
+  "index": "267",
+  "repo": "toeverything/AFFiNE",
+  "commit": "42f2d2b337a657963e5a0ea5225a4eb7f04942bd",
+  "file": "blocksuite/affine/blocks/surface/src/renderer/tool-overlay.ts",
+  "line": 26
+ },
+ {
+  "id": "M113",
+  "index": "455",
+  "repo": "salesforce/akita",
+  "commit": "9997049301febe22b4e9cdd2a3637bada2356aaf",
+  "file": "packages/ng-playground/src/app/movies/movies/movies.component.ts",
+  "line": 11
+ },
+ {
+  "id": "M114",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "src/core/test-helpers/model-versions/src/test_bed/elasticsearch.ts",
+  "line": 25
+ },
+ {
+  "id": "M115",
+  "index": "152",
+  "repo": "angular/components",
+  "commit": "f5c586925eb9a1cc00a9b2e22860be1f69ef9184",
+  "file": "src/cdk/text-field/autosize.ts",
+  "line": 167
+ },
+ {
+  "id": "M116",
+  "index": "159",
+  "repo": "NG-ZORRO/ng-zorro-antd",
+  "commit": "d99675f5afa0a9af48eb2a5bc374aeb3d5284da9",
+  "file": "components/tabs/tab-body.component.ts",
+  "line": 82
+ },
+ {
+  "id": "M117",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/core/src/lib/components/sidebar-menu/menu-items/concrete/children-menu-item/children-menu-item.component.ts",
+  "line": 8
+ },
+ {
+  "id": "M118",
+  "index": "96",
+  "repo": "baptisteArno/typebot.io",
+  "commit": "75eaf4b0166ab004a4609e46c75ffbc31e725939",
+  "file": "packages/embeds/js/src/features/blocks/inputs/textInput/components/VoiceRecorder.tsx",
+  "line": 85
+ },
+ {
+  "id": "M119",
+  "index": "282",
+  "repo": "NativeScript/NativeScript",
+  "commit": "a2305b80cb1a9c4a1acfddfc4a2cf968fc7cddf2",
+  "file": "apps/automated/src/timer/timer-tests.ts",
+  "line": 67
+ },
+ {
+  "id": "M120",
+  "index": "494",
+  "repo": "NativeScript/angular",
+  "commit": "ad11b43b75cdfec416567715d51c57936259f866",
+  "file": "apps/nativescript-demo-ng/src/app/item/items.component.ts",
+  "line": 36
+ },
+ {
+  "id": "M121",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/plugins/integration-zapier-ui/src/lib/components/zapier-authorize/zapier-authorize.component.ts",
+  "line": 65
+ },
+ {
+  "id": "M122",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-vue-devtools/lib/web/backend.js",
+  "line": 1955
+ },
+ {
+  "id": "M123",
+  "index": "327",
+  "repo": "didi/cube-ui",
+  "commit": "77c342462be8f97c62f37e33abbe4824756bf057",
+  "file": "test/unit/specs/tab-bar.spec.js",
+  "line": 102
+ },
+ {
+  "id": "M124",
+  "index": "246",
+  "repo": "tldraw/tldraw",
+  "commit": "2bce131eeafd24205fc7ed58bf5de206b466a21e",
+  "file": "packages/editor/src/lib/TldrawEditor.tsx",
+  "line": 562
+ },
+ {
+  "id": "M125",
+  "index": "120",
+  "repo": "jeecgboot/jeecg-boot",
+  "commit": "3105865cc070527bd866f55afac89ee527701f35",
+  "file": "jeecg-boot/jeecg-module-system/jeecg-system-biz/src/main/resources/static/generic/web/viewer.js",
+  "line": 6969
+ },
+ {
+  "id": "M126",
+  "index": "18",
+  "repo": "tremorlabs/tremor",
+  "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+  "file": "src/components/AreaChart/AreaChart.tsx",
+  "line": 210
+ },
+ {
+  "id": "M127",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/employees/event-types/event-type.component.ts",
+  "line": 103
+ },
+ {
+  "id": "M128",
+  "index": "134",
+  "repo": "vuejs/devtools",
+  "commit": "3416c3839f68a3e618cc8d598410be4d5e07328d",
+  "file": "packages/core/src/rpc/global.ts",
+  "line": 247
+ },
+ {
+  "id": "M129",
+  "index": "92",
+  "repo": "supabase/supabase",
+  "commit": "26c615ca4a6fa325769d24618b50b26f7303b15f",
+  "file": "apps/www/components/Solutions/AIBuildersLogos.tsx",
+  "line": 72
+ },
+ {
+  "id": "M130",
+  "index": "27",
+  "repo": "apollographql/apollo-client",
+  "commit": "8a6e12c7f3069b0879318fb9d82366d610073245",
+  "file": "src/react/hooks/useBackgroundQuery.ts",
+  "line": 483
+ },
+ {
+  "id": "M131",
+  "index": "151",
+  "repo": "angular/angular",
+  "commit": "815e1a03a958c3e6f5670c8f64955805fe3944a9",
+  "file": "packages/platform-browser/src/dom/events/hammer_gestures.ts",
+  "line": 251
+ },
+ {
+  "id": "M132",
+  "index": "294",
+  "repo": "usememos/memos",
+  "commit": "122ac9427339d33d8db652648a06fa6305bce47d",
+  "file": "web/src/components/MemoEditor/Editor/useSuggestions.ts",
+  "line": 135
+ },
+ {
+  "id": "M133",
+  "index": "41",
+  "repo": "RocketChat/Rocket.Chat",
+  "commit": "11e1c51f0867a35c69ce9b6eeca25dbbe2c71872",
+  "file": "packages/livechat/src/components/uiKit/message/ButtonElement/stories.tsx",
+  "line": 33
+ },
+ {
+  "id": "M134",
+  "index": "329",
+  "repo": "ElemeFE/mint-ui",
+  "commit": "c875541634c15f1f2e47e69f1e857eccdbe25e23",
+  "file": "packages/swipe/src/swipe.vue",
+  "line": 124
+ },
+ {
+  "id": "M135",
+  "index": "68",
+  "repo": "BuilderIO/builder",
+  "commit": "027079e70c095874ce2a59a128922703a2e5913c",
+  "file": "packages/sdks/src/functions/evaluate/edge-runtime/acorn-interpreter.ts",
+  "line": 115
+ },
+ {
+  "id": "M136",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-h5/lib/automator.js",
+  "line": 16
+ },
+ {
+  "id": "M137",
+  "index": "37",
+  "repo": "calcom/cal.com",
+  "commit": "9d4cb08c556af66e14c3ba44961b86de2650e6e6",
+  "file": "companion/extension/entrypoints/content.ts",
+  "line": 3654
+ },
+ {
+  "id": "M138",
+  "index": "396",
+  "repo": "OnsenUI/OnsenUI",
+  "commit": "9c5fc900009efe30e2a074e997c00f7145c62ce5",
+  "file": "react-onsenui/src/components/RouterNavigator.jsx",
+  "line": 166
+ },
+ {
+  "id": "M139",
+  "index": "108",
+  "repo": "primefaces/primevue",
+  "commit": "7673c5b20d8704651d7b4739dd0b2d3c61053a42",
+  "file": "packages/primevue/src/textarea/Textarea.vue",
+  "line": 15
+ },
+ {
+  "id": "M140",
+  "index": "226",
+  "repo": "n8n-io/n8n",
+  "commit": "619a11b7a1642696bce74f3c73457ce7aed31070",
+  "file": "packages/frontend/editor-ui/src/app/workers/coordinator/index.ts",
+  "line": 97
+ },
+ {
+  "id": "M141",
+  "index": "67",
+  "repo": "tinacms/tinacms",
+  "commit": "e032602f1019902e49b8f604f24b537307263c2f",
+  "file": "packages/tinacms/src/react.tsx",
+  "line": 184
+ },
+ {
+  "id": "M142",
+  "index": "73",
+  "repo": "codesandbox/codesandbox-client",
+  "commit": "3f091b459f93f757eda33f5625d28122e9d03c7d",
+  "file": "packages/app/src/sandbox/compile.ts",
+  "line": 475
+ },
+ {
+  "id": "M143",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/plugins/public-layout-ui/src/lib/components/appointment-form/appointment-form.component.ts",
+  "line": 39
+ },
+ {
+  "id": "M144",
+  "index": "99",
+  "repo": "lobehub/lobe-chat",
+  "commit": "8b0d1ec9e3ffd5c0851f66c7ac89cf502bea3016",
+  "file": "apps/desktop/src/main/controllers/NotificationCtr.ts",
+  "line": 162
+ },
+ {
+  "id": "M145",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/settings/roles-permissions/roles-permissions.component.ts",
+  "line": 75
+ },
+ {
+  "id": "M146",
+  "index": "190",
+  "repo": "ionic-team/ionic-framework",
+  "commit": "6490797851cede3bfda893a19b10f165259ec988",
+  "file": "core/src/utils/keyboard/keyboard.ts",
+  "line": 62
+ },
+ {
+  "id": "M147",
+  "index": "296",
+  "repo": "marktext/marktext",
+  "commit": "aa71e33e07845419533d767ad0d260a7c267cec7",
+  "file": "src/muya/lib/ui/linkTools/index.js",
+  "line": 48
+ },
+ {
+  "id": "M148",
+  "index": "159",
+  "repo": "NG-ZORRO/ng-zorro-antd",
+  "commit": "d99675f5afa0a9af48eb2a5bc374aeb3d5284da9",
+  "file": "components/input-number/input-number.component.ts",
+  "line": 521
+ },
+ {
+  "id": "M149",
+  "index": "106",
+  "repo": "element-plus/element-plus",
+  "commit": "0192470da631247ff43f43a9493dd1f69fb15843",
+  "file": "packages/directives/repeat-click/index.ts",
+  "line": 58
+ },
+ {
+  "id": "M150",
+  "index": "276",
+  "repo": "marmelab/react-admin",
+  "commit": "d761b1a48a5d5065ab800b2cfc90283432a31f1c",
+  "file": "packages/ra-ui-materialui/src/input/AutocompleteInput.stories.tsx",
+  "line": 1315
+ },
+ {
+  "id": "M151",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-core/src/view/bridge/subscribeViewMethod.ts",
+  "line": 14
+ },
+ {
+  "id": "M152",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/desktop-timer/src/app/app.component.ts",
+  "line": 91
+ },
+ {
+  "id": "M153",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/plugins/integration-zapier-ui/src/lib/components/zapier-actions/zapier-actions.component.ts",
+  "line": 11
+ },
+ {
+  "id": "M154",
+  "index": "77",
+  "repo": "vercel/hyper",
+  "commit": "2a7bb18259d975f27b30b502af1be7576f6f5656",
+  "file": "bin/yarn-standalone.js",
+  "line": 140972
+ },
+ {
+  "id": "M155",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/plugins/job-proposal-ui/src/lib/proposal-template/components/proposal-template/proposal-template.component.ts",
+  "line": 117
+ },
+ {
+  "id": "M156",
+  "index": "356",
+  "repo": "formkit/formkit",
+  "commit": "2780ff9c999254e35db8ac37856808ec655011f4",
+  "file": "packages/addons/src/plugins/autoAnimatePlugin.ts",
+  "line": 27
+ },
+ {
+  "id": "M157",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-h5/dist-x-vapor/uni-h5.es.js",
+  "line": 26443
+ },
+ {
+  "id": "M158",
+  "index": "152",
+  "repo": "angular/components",
+  "commit": "f5c586925eb9a1cc00a9b2e22860be1f69ef9184",
+  "file": "src/material/tooltip/tooltip.ts",
+  "line": 862
+ },
+ {
+  "id": "M159",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/shared/src/lib/language/language-selector/language-selector.component.ts",
+  "line": 12
+ },
+ {
+  "id": "M160",
+  "index": "1",
+  "repo": "vercel/next.js",
+  "commit": "779ed0a53c53d2f5e7b8193d4f6a5a2af513bec3",
+  "file": "packages/next/src/compiled/react-server-dom-webpack-experimental/cjs/react-server-dom-webpack-server.edge.production.js",
+  "line": 2209
+ },
+ {
+  "id": "M161",
+  "index": "140",
+  "repo": "zammad/zammad",
+  "commit": "87841e3b70d64b555d3d75ba21054e1858fcc03a",
+  "file": "app/frontend/apps/desktop/pages/ticket/components/TicketDetailView/useArticleContainerScroll.ts",
+  "line": 146
+ },
+ {
+  "id": "M162",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-components/src/vue/progress/index.tsx",
+  "line": 145
+ },
+ {
+  "id": "M163",
+  "index": "35",
+  "repo": "ToolJet/ToolJet",
+  "commit": "269ffeddc2e2fa6ebe783367025e2184d40a3ee8",
+  "file": "frontend/src/Editor/Components/StarRating/index.js",
+  "line": 42
+ },
+ {
+  "id": "M164",
+  "index": "140",
+  "repo": "zammad/zammad",
+  "commit": "87841e3b70d64b555d3d75ba21054e1858fcc03a",
+  "file": "app/frontend/shared/utils/pwa.ts",
+  "line": 42
+ },
+ {
+  "id": "M165",
+  "index": "152",
+  "repo": "angular/components",
+  "commit": "f5c586925eb9a1cc00a9b2e22860be1f69ef9184",
+  "file": "src/material/slider/slider.ts",
+  "line": 546
+ },
+ {
+  "id": "M166",
+  "index": "494",
+  "repo": "NativeScript/angular",
+  "commit": "ad11b43b75cdfec416567715d51c57936259f866",
+  "file": "apps/nativescript-demo-ng/src/app/item3/items.component.ts",
+  "line": 63
+ },
+ {
+  "id": "M167",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/platform/plugins/shared/observability_ai_assistant/public/service/create_chat_service.ts",
+  "line": 175
+ },
+ {
+  "id": "M168",
+  "index": "396",
+  "repo": "OnsenUI/OnsenUI",
+  "commit": "9c5fc900009efe30e2a074e997c00f7145c62ce5",
+  "file": "onsenui/bindings/angular1/js/onsen.js",
+  "line": 42
+ },
+ {
+  "id": "M169",
+  "index": "75",
+  "repo": "vitest-dev/vitest",
+  "commit": "0583f067eb6e6e5544b0fb603b0469bf50d69ab3",
+  "file": "packages/mocker/src/browser/utils.ts",
+  "line": 18
+ },
+ {
+  "id": "M170",
+  "index": "267",
+  "repo": "toeverything/AFFiNE",
+  "commit": "42f2d2b337a657963e5a0ea5225a4eb7f04942bd",
+  "file": "blocksuite/affine/blocks/surface/src/tool/default-tool.ts",
+  "line": 62
+ },
+ {
+  "id": "M171",
+  "index": "224",
+  "repo": "Infisical/infisical",
+  "commit": "48646e67a32198884150f0c2bdc200fbd35b525d",
+  "file": "backend/src/ee/services/pki-discovery/pki-discovery-fns.ts",
+  "line": 456
+ },
+ {
+  "id": "M172",
+  "index": "195",
+  "repo": "react-hook-form/react-hook-form",
+  "commit": "4933dcc6d74424e7590e628d113df7396734ac7a",
+  "file": "src/logic/createFormControl.ts",
+  "line": 1055
+ },
+ {
+  "id": "M173",
+  "index": "1",
+  "repo": "vercel/next.js",
+  "commit": "779ed0a53c53d2f5e7b8193d4f6a5a2af513bec3",
+  "file": "packages/next/src/client/dev/on-demand-entries-client.ts",
+  "line": 12
+ },
+ {
+  "id": "M174",
+  "index": "223",
+  "repo": "formbricks/formbricks",
+  "commit": "08ac490512cdd61c8cd9b3572135c9b5193e9d24",
+  "file": "apps/web/modules/ui/components/id-badge/index.tsx",
+  "line": 50
+ },
+ {
+  "id": "M175",
+  "index": "152",
+  "repo": "angular/components",
+  "commit": "f5c586925eb9a1cc00a9b2e22860be1f69ef9184",
+  "file": "src/dev-app/focus-trap/focus-trap-demo.ts",
+  "line": 66
+ },
+ {
+  "id": "M176",
+  "index": "109",
+  "repo": "vueComponent/ant-design-vue",
+  "commit": "e2984586649cf965220f05180cae91614b6f56c4",
+  "file": "components/vc-virtual-list/ScrollBar.tsx",
+  "line": 86
+ },
+ {
+  "id": "M177",
+  "index": "44",
+  "repo": "liveblocks/liveblocks",
+  "commit": "811a3c43f4a52bed185c34f4fe04b3e7826b7d8d",
+  "file": "examples/nextjs-comments-video/src/utils.ts",
+  "line": 95
+ },
+ {
+  "id": "M178",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-h5/src/service/api/media/previewImage/ImagePreview.tsx",
+  "line": 65
+ },
+ {
+  "id": "M179",
+  "index": "426",
+  "repo": "cloudfoundry/stratos",
+  "commit": "b9037bf6a668aac1d89453815092fa78db3dc049",
+  "file": "src/frontend/packages/core/src/shared/services/metrics-range-selector-manager.service.ts",
+  "line": 146
+ },
+ {
+  "id": "M180",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "commit": "daab6132f6b62dcb3470c913da1ae125106c3df2",
+  "file": "frontend/src/scenes/feature-flags/BulkDeleteResultsModal.tsx",
+  "line": 129
+ },
+ {
+  "id": "M181",
+  "index": "245",
+  "repo": "vector-im/element-web",
+  "commit": "2a450e25207b99549496bd83a984059d4bd13a35",
+  "file": "src/components/views/audio_messages/LegacySeekBar.tsx",
+  "line": 47
+ },
+ {
+  "id": "M182",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/platform/packages/shared/kbn-inference-endpoint-ui-common/src/components/inference_service_form_fields.tsx",
+  "line": 533
+ },
+ {
+  "id": "M183",
+  "index": "358",
+  "repo": "framework7io/framework7",
+  "commit": "2a6cdd7a2bb43ad57331c98221872ef31d72e176",
+  "file": "src/core/modules/touch/touch.js",
+  "line": 219
+ },
+ {
+  "id": "M184",
+  "index": "246",
+  "repo": "tldraw/tldraw",
+  "commit": "2bce131eeafd24205fc7ed58bf5de206b466a21e",
+  "file": "packages/store/src/lib/Store.test.ts",
+  "line": 431
+ },
+ {
+  "id": "M185",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-app-plus/src/service/api/network/uploadFile.ts",
+  "line": 18
+ },
+ {
+  "id": "M186",
+  "index": "47",
+  "repo": "novuhq/novu",
+  "commit": "3248d0eabc76b716d645721884db1821333f5c36",
+  "file": "apps/dashboard/src/components/command-palette/command-palette-provider.tsx",
+  "line": 43
+ },
+ {
+  "id": "M187",
+  "index": "234",
+  "repo": "carbon-design-system/carbon",
+  "commit": "5fe0541f47bf1843559c9c747b1ed81dad765cd9",
+  "file": "packages/utilities/src/carousel/swipeEvents.ts",
+  "line": 111
+ },
+ {
+  "id": "M188",
+  "index": "267",
+  "repo": "toeverything/AFFiNE",
+  "commit": "42f2d2b337a657963e5a0ea5225a4eb7f04942bd",
+  "file": "blocksuite/affine/widgets/drag-handle/src/watchers/edgeless-watcher.ts",
+  "line": 337
+ },
+ {
+  "id": "M189",
+  "index": "116",
+  "repo": "PanJiaChen/vue-element-admin",
+  "commit": "6858a9ad67483025f6a9432a926beb9327037be3",
+  "file": "src/layout/components/TagsView/ScrollPane.vue",
+  "line": 17
+ },
+ {
+  "id": "M190",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-h5/dist-x-vapor/uni-h5.es.js",
+  "line": 9060
+ },
+ {
+  "id": "M191",
+  "index": "327",
+  "repo": "didi/cube-ui",
+  "commit": "77c342462be8f97c62f37e33abbe4824756bf057",
+  "file": "lib/select/index.js",
+  "line": 4037
+ },
+ {
+  "id": "M192",
+  "index": "254",
+  "repo": "shopware/shopware",
+  "commit": "9337e630e240f55bb19a06663d6b9b170c301dda",
+  "file": "src/Storefront/Resources/app/storefront/src/plugin/forms/form-handler.plugin.js",
+  "line": 127
+ },
+ {
+  "id": "M193",
+  "index": "101",
+  "repo": "nuxt/nuxt",
+  "commit": "b3abbdcdc22f425488b491935e68717bfe143c4f",
+  "file": "packages/nuxt/src/app/components/client-only.ts",
+  "line": 29
+ },
+ {
+  "id": "M194",
+  "index": "152",
+  "repo": "angular/components",
+  "commit": "f5c586925eb9a1cc00a9b2e22860be1f69ef9184",
+  "file": "src/dev-app/google-map/google-map-demo.ts",
+  "line": 278
+ },
+ {
+  "id": "M195",
+  "index": "235",
+  "repo": "microsoft/fluentui",
+  "commit": "16db0e6234dd1ad6cb234333b75d55f42a85b1c6",
+  "file": "packages/react/src/components/MarqueeSelection/MarqueeSelection.base.tsx",
+  "line": 196
+ },
+ {
+  "id": "M196",
+  "index": "241",
+  "repo": "jitsi/jitsi-meet",
+  "commit": "56f77926044fa005a2489bff8d91dfce7150a59e",
+  "file": "react/features/overlay/components/web/AbstractPageReloadOverlay.tsx",
+  "line": 173
+ },
+ {
+  "id": "M197",
+  "index": "159",
+  "repo": "NG-ZORRO/ng-zorro-antd",
+  "commit": "d99675f5afa0a9af48eb2a5bc374aeb3d5284da9",
+  "file": "components/core/animation/collapse.ts",
+  "line": 69
+ },
+ {
+  "id": "M198",
+  "index": "327",
+  "repo": "didi/cube-ui",
+  "commit": "77c342462be8f97c62f37e33abbe4824756bf057",
+  "file": "src/components/recycle-list/recycle-list.vue",
+  "line": 58
+ },
+ {
+  "id": "M199",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "feature-libs/pickup-in-store/components/container/my-preferred-store/my-preferred-store.component.ts",
+  "line": 56
+ },
+ {
+  "id": "M200",
+  "index": "42",
+  "repo": "mattermost/mattermost",
+  "commit": "96899133c0945b67555c12e2060764dfaff58043",
+  "file": "webapp/channels/src/components/post_view/post_flag_icon/post_flag_icon.tsx",
+  "line": 50
+ },
+ {
+  "id": "M201",
+  "index": "306",
+  "repo": "nuxt/ui",
+  "commit": "773feb004525648a6441b6c5fef5deecc5b72c04",
+  "file": "src/runtime/composables/useEditorMenu.ts",
+  "line": 303
+ },
+ {
+  "id": "M202",
+  "index": "357",
+  "repo": "oruga-ui/oruga",
+  "commit": "9cbaab4134e009101668b9c86c6169591299b4fd",
+  "file": "packages/oruga/src/composables/useInputHandler.ts",
+  "line": 375
+ },
+ {
+  "id": "M203",
+  "index": "259",
+  "repo": "Shopify/hydrogen",
+  "commit": "130e6eaa466e63cb160c4146e7640b3c48f1567f",
+  "file": "packages/hydrogen/src/analytics-manager/PerfKit.tsx",
+  "line": 40
+ },
+ {
+  "id": "M204",
+  "index": "158",
+  "repo": "vmware-clarity/ng-clarity",
+  "commit": "1122417acb565777d2229a3c4f949d5fe4a53a0d",
+  "file": "projects/addons/a11y/zoom/zoom-level.service.ts",
+  "line": 56
+ },
+ {
+  "id": "M205",
+  "index": "211",
+  "repo": "metabase/metabase",
+  "commit": "63bae84a2d700869fa42e92d8e15c52745073121",
+  "file": "frontend/src/metabase/home/components/HomeGreeting/HomeGreeting.tsx",
+  "line": 64
+ },
+ {
+  "id": "M206",
+  "index": "252",
+  "repo": "vendure-ecommerce/vendure",
+  "commit": "1a676519e56b973f360850281e7e0d86180dcf8b",
+  "file": "packages/core/src/job-queue/in-memory-job-queue-strategy.ts",
+  "line": 53
+ },
+ {
+  "id": "M207",
+  "index": "396",
+  "repo": "OnsenUI/OnsenUI",
+  "commit": "9c5fc900009efe30e2a074e997c00f7145c62ce5",
+  "file": "css-components-previewer/src/components/app-page.js",
+  "line": 64
+ },
+ {
+  "id": "M208",
+  "index": "114",
+  "repo": "quasarframework/quasar",
+  "commit": "ebdfa7cff6b8d30086706f1e06e54806ea4404e9",
+  "file": "app-webpack/exports/bex/background.mjs",
+  "line": 71
+ },
+ {
+  "id": "M209",
+  "index": "97",
+  "repo": "makeplane/plane",
+  "commit": "e92b835869678be5b99c6445ee87a41b3df19914",
+  "file": "packages/editor/src/core/hooks/use-file-upload.ts",
+  "line": 111
+ },
+ {
+  "id": "M210",
+  "index": "190",
+  "repo": "ionic-team/ionic-framework",
+  "commit": "6490797851cede3bfda893a19b10f165259ec988",
+  "file": "core/src/components/popover/popover.tsx",
+  "line": 395
+ },
+ {
+  "id": "M211",
+  "index": "291",
+  "repo": "standardnotes/app",
+  "commit": "5e53ec3ff7bc0ba56209a50c4af5886c1d3eeb3c",
+  "file": "packages/web/src/javascripts/Components/SuperEditor/Plugins/ToolbarPlugin/ToolbarPlugin.tsx",
+  "line": 563
+ },
+ {
+  "id": "M212",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/agent/src/main/preload/custom-title-bar.ts",
+  "line": 126
+ },
+ {
+  "id": "M213",
+  "index": "77",
+  "repo": "vercel/hyper",
+  "commit": "2a7bb18259d975f27b30b502af1be7576f6f5656",
+  "file": "bin/yarn-standalone.js",
+  "line": 85768
+ },
+ {
+  "id": "M214",
+  "index": "40",
+  "repo": "hoppscotch/hoppscotch",
+  "commit": "ff906b7c969c84dd42f913fed594fbd96d16463d",
+  "file": "packages/hoppscotch-selfhost-web/src/platform/collections/web/index.ts",
+  "line": 756
+ },
+ {
+  "id": "M215",
+  "index": "158",
+  "repo": "vmware-clarity/ng-clarity",
+  "commit": "1122417acb565777d2229a3c4f949d5fe4a53a0d",
+  "file": "projects/angular/src/forms/common/abstract-container.ts",
+  "line": 45
+ },
+ {
+  "id": "M216",
+  "index": "226",
+  "repo": "n8n-io/n8n",
+  "commit": "619a11b7a1642696bce74f3c73457ce7aed31070",
+  "file": "packages/frontend/editor-ui/src/app/stores/settings.store.ts",
+  "line": 319
+ },
+ {
+  "id": "M217",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/platform/plugins/private/reporting/common/poller.ts",
+  "line": 56
+ },
+ {
+  "id": "M218",
+  "index": "151",
+  "repo": "angular/angular",
+  "commit": "815e1a03a958c3e6f5670c8f64955805fe3944a9",
+  "file": "packages/upgrade/static/src/upgrade_module.ts",
+  "line": 252
+ },
+ {
+  "id": "M219",
+  "index": "66",
+  "repo": "sanity-io/sanity",
+  "commit": "46dcb6232351f2fef3120f18e45464ae67d49af3",
+  "file": "packages/sanity/src/presentation/util/debounce.ts",
+  "line": 8
+ },
+ {
+  "id": "M220",
+  "index": "67",
+  "repo": "tinacms/tinacms",
+  "commit": "e032602f1019902e49b8f604f24b537307263c2f",
+  "file": "packages/@tinacms/app/src/lib/graphql-reducer.ts",
+  "line": 604
+ },
+ {
+  "id": "M221",
+  "index": "225",
+  "repo": "windmill-labs/windmill",
+  "commit": "ba80570357d1360571721556420f17cfd6af3992",
+  "file": "frontend/src/lib/githubApp.ts",
+  "line": 169
+ },
+ {
+  "id": "M222",
+  "index": "80",
+  "repo": "tailwindlabs/headlessui",
+  "commit": "7c06d2b536226384bf706087450c9624ce8e3810",
+  "file": "packages/@headlessui-vue/src/components/menu/menu.ts",
+  "line": 48
+ },
+ {
+  "id": "M223",
+  "index": "36",
+  "repo": "directus/directus",
+  "commit": "551ce1174d2c203a886718bd8d8453c39a34f409",
+  "file": "app/src/directives/context-menu.ts",
+  "line": 9
+ },
+ {
+  "id": "M224",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/core/src/lib/services/currency/currency.service.ts",
+  "line": 9
+ },
+ {
+  "id": "M225",
+  "index": "1",
+  "repo": "vercel/next.js",
+  "commit": "779ed0a53c53d2f5e7b8193d4f6a5a2af513bec3",
+  "file": "packages/next/src/compiled/react-server-dom-turbopack-experimental/cjs/react-server-dom-turbopack-server.node.production.js",
+  "line": 1052
+ },
+ {
+  "id": "M226",
+  "index": "159",
+  "repo": "NG-ZORRO/ng-zorro-antd",
+  "commit": "d99675f5afa0a9af48eb2a5bc374aeb3d5284da9",
+  "file": "components/icon/page/index.ts",
+  "line": 632
+ },
+ {
+  "id": "M227",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/pipelines/pipelines.component.ts",
+  "line": 157
+ },
+ {
+  "id": "M228",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-vue-devtools/lib/web/backend.js",
+  "line": 6112
+ },
+ {
+  "id": "M229",
+  "index": "226",
+  "repo": "n8n-io/n8n",
+  "commit": "619a11b7a1642696bce74f3c73457ce7aed31070",
+  "file": "packages/nodes-base/nodes/EmailReadImap/v1/EmailReadImapV1.node.ts",
+  "line": 616
+ },
+ {
+  "id": "M230",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-app-harmony/src/view/framework/subscriber/index.ts",
+  "line": 11
+ },
+ {
+  "id": "M231",
+  "index": "121",
+  "repo": "ElemeFE/element",
+  "commit": "c345bb453bf11badb4831a6a3f600c9372b3a336",
+  "file": "src/utils/resize-event.js",
+  "line": 23
+ },
+ {
+  "id": "M232",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "feature-libs/user/account/components/verification-token-form/verification-token-form.component.ts",
+  "line": 203
+ },
+ {
+  "id": "M233",
+  "index": "190",
+  "repo": "ionic-team/ionic-framework",
+  "commit": "6490797851cede3bfda893a19b10f165259ec988",
+  "file": "core/src/components/infinite-scroll/infinite-scroll.tsx",
+  "line": 187
+ },
+ {
+  "id": "M234",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/platform/plugins/shared/observability_ai_assistant/server/service/util/flush_buffer.ts",
+  "line": 48
+ },
+ {
+  "id": "M235",
+  "index": "23",
+  "repo": "TanStack/query",
+  "commit": "d7213f7ce87a8d6de81516f8a52390916c14b616",
+  "file": "packages/preact-query/src/useQueries.ts",
+  "line": 273
+ },
+ {
+  "id": "M236",
+  "index": "266",
+  "repo": "codex-team/editor.js",
+  "commit": "9f942ca72a1ff130d2b5d7f1820bf913633a24d2",
+  "file": "src/components/block/index.ts",
+  "line": 843
+ },
+ {
+  "id": "M237",
+  "index": "226",
+  "repo": "n8n-io/n8n",
+  "commit": "619a11b7a1642696bce74f3c73457ce7aed31070",
+  "file": "packages/frontend/editor-ui/src/app/plugins/cache.test.ts",
+  "line": 354
+ },
+ {
+  "id": "M238",
+  "index": "449",
+  "repo": "teambit/bit",
+  "commit": "bd46e140e00b4c6dbecdd35e82489e00bd913dd5",
+  "file": "scopes/preview/preview/preview.preview.runtime.tsx",
+  "line": 195
+ },
+ {
+  "id": "M239",
+  "index": "158",
+  "repo": "vmware-clarity/ng-clarity",
+  "commit": "1122417acb565777d2229a3c4f949d5fe4a53a0d",
+  "file": "projects/angular/src/utils/focus/focus.service.ts",
+  "line": 14
+ },
+ {
+  "id": "M240",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/theme/src/lib/components/theme-sidebar/changelog/changelog.component.ts",
+  "line": 27
+ },
+ {
+  "id": "M241",
+  "index": "160",
+  "repo": "valor-software/ngx-bootstrap",
+  "commit": "2b60ddd1b84afe95adaad14fa985b97f52b4c17b",
+  "file": "src/carousel/carousel.component.ts",
+  "line": 794
+ },
+ {
+  "id": "M242",
+  "index": "141",
+  "repo": "Lissy93/dashy",
+  "commit": "721f519c9bc9114f10a6db0e21c5144d92464945",
+  "file": "src/directives/LongPress.js",
+  "line": 61
+ },
+ {
+  "id": "M243",
+  "index": "23",
+  "repo": "TanStack/query",
+  "commit": "d7213f7ce87a8d6de81516f8a52390916c14b616",
+  "file": "packages/query-broadcast-client-experimental/src/index.ts",
+  "line": 30
+ },
+ {
+  "id": "M244",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "feature-libs/order/core/facade/order-return-request.service.ts",
+  "line": 27
+ },
+ {
+  "id": "M245",
+  "index": "235",
+  "repo": "microsoft/fluentui",
+  "commit": "16db0e6234dd1ad6cb234333b75d55f42a85b1c6",
+  "file": "packages/utilities/src/focus.ts",
+  "line": 543
+ },
+ {
+  "id": "M246",
+  "index": "492",
+  "repo": "ionic-team/capacitor",
+  "commit": "a441280d7c6b310ca516d6fb2736c09525987774",
+  "file": "core/cordova.js",
+  "line": 986
+ },
+ {
+  "id": "M247",
+  "index": "40",
+  "repo": "hoppscotch/hoppscotch",
+  "commit": "ff906b7c969c84dd42f913fed594fbd96d16463d",
+  "file": "packages/hoppscotch-selfhost-web/src/platform/settings/web/index.ts",
+  "line": 75
+ },
+ {
+  "id": "M248",
+  "index": "1",
+  "repo": "vercel/next.js",
+  "commit": "779ed0a53c53d2f5e7b8193d4f6a5a2af513bec3",
+  "file": "packages/next/src/compiled/react-server-dom-turbopack/cjs/react-server-dom-turbopack-server.node.development.js",
+  "line": 2603
+ },
+ {
+  "id": "M249",
+  "index": "113",
+  "repo": "varletjs/varlet",
+  "commit": "4f822db191123b80aef8648e13d2af8f0dafdb59",
+  "file": "packages/varlet-ui/src/ripple/index.ts",
+  "line": 162
+ },
+ {
+  "id": "M250",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "projects/core/src/cms/facade/cms.service.ts",
+  "line": 198
+ },
+ {
+  "id": "M251",
+  "index": "41",
+  "repo": "RocketChat/Rocket.Chat",
+  "commit": "11e1c51f0867a35c69ce9b6eeca25dbbe2c71872",
+  "file": "ee/packages/network-broker/src/EnterpriseCheck.ts",
+  "line": 42
+ },
+ {
+  "id": "M252",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/shared/src/lib/report/payment-report-grid/payment-report-grid.component.ts",
+  "line": 52
+ },
+ {
+  "id": "M253",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/shared/src/lib/sidebar/sidebar.component.ts",
+  "line": 156
+ },
+ {
+  "id": "M254",
+  "index": "41",
+  "repo": "RocketChat/Rocket.Chat",
+  "commit": "11e1c51f0867a35c69ce9b6eeca25dbbe2c71872",
+  "file": "apps/meteor/client/views/room/MessageList/hooks/useJumpToMessage.ts",
+  "line": 70
+ },
+ {
+  "id": "M255",
+  "index": "81",
+  "repo": "expo/expo",
+  "commit": "5dad7f775ae874f424f88ae1402a8c48be56e376",
+  "file": "apps/native-component-list/src/screens/GL/GLWrap.tsx",
+  "line": 53
+ },
+ {
+  "id": "M256",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/plugins/integration-make-com-ui/src/lib/components/make/make.component.ts",
+  "line": 151
+ },
+ {
+  "id": "M257",
+  "index": "255",
+  "repo": "woocommerce/woocommerce",
+  "commit": "1f8753ab56664adcdbb50df506b4293b646837bf",
+  "file": "plugins/woocommerce/client/admin/client/settings/conflict-error-slotfill.js",
+  "line": 106
+ },
+ {
+  "id": "M258",
+  "index": "113",
+  "repo": "varletjs/varlet",
+  "commit": "4f822db191123b80aef8648e13d2af8f0dafdb59",
+  "file": "packages/varlet-ui/src/utils/elements.ts",
+  "line": 226
+ },
+ {
+  "id": "M259",
+  "index": "40",
+  "repo": "hoppscotch/hoppscotch",
+  "commit": "ff906b7c969c84dd42f913fed594fbd96d16463d",
+  "file": "packages/hoppscotch-common/src/helpers/shortcode/ShortcodeListAdapter.ts",
+  "line": 156
+ },
+ {
+  "id": "M260",
+  "index": "20",
+  "repo": "ariakit/ariakit",
+  "commit": "ad7a961733a444b20b58f6bca74e728464bcb007",
+  "file": "packages/ariakit-react-core/src/collection/collection-renderer.tsx",
+  "line": 742
+ },
+ {
+  "id": "M261",
+  "index": "252",
+  "repo": "vendure-ecommerce/vendure",
+  "commit": "1a676519e56b973f360850281e7e0d86180dcf8b",
+  "file": "packages/dev-server/test-plugins/reviews/ui/components/product-review-detail/product-review-detail.component.ts",
+  "line": 108
+ },
+ {
+  "id": "M262",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/shared/src/lib/workspaces/workspaces.component.ts",
+  "line": 186
+ },
+ {
+  "id": "M263",
+  "index": "159",
+  "repo": "NG-ZORRO/ng-zorro-antd",
+  "commit": "d99675f5afa0a9af48eb2a5bc374aeb3d5284da9",
+  "file": "components/transfer/transfer-list.component.ts",
+  "line": 37
+ },
+ {
+  "id": "M264",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-h5/dist-x/uni-h5.cjs.js",
+  "line": 690
+ },
+ {
+  "id": "M265",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/dashboard/human-resources/human-resources.component.ts",
+  "line": 74
+ },
+ {
+  "id": "M266",
+  "index": "327",
+  "repo": "didi/cube-ui",
+  "commit": "77c342462be8f97c62f37e33abbe4824756bf057",
+  "file": "lib/select/index.js",
+  "line": 3233
+ },
+ {
+  "id": "M267",
+  "index": "492",
+  "repo": "ionic-team/capacitor",
+  "commit": "a441280d7c6b310ca516d6fb2736c09525987774",
+  "file": "android/capacitor/src/main/assets/native-bridge.js",
+  "line": 612
+ },
+ {
+  "id": "M268",
+  "index": "1",
+  "repo": "vercel/next.js",
+  "commit": "779ed0a53c53d2f5e7b8193d4f6a5a2af513bec3",
+  "file": "test/e2e/app-dir/cache-components-errors/fixtures/dev-cache-bypass/app/other/page.tsx",
+  "line": 31
+ },
+ {
+  "id": "M269",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "src/core/packages/metrics/server-internal/src/metrics_service.ts",
+  "line": 93
+ },
+ {
+  "id": "M270",
+  "index": "98",
+  "repo": "langgenius/dify",
+  "commit": "ba12960975ab4ed750bb0b7e737d96a60829f835",
+  "file": "web/app/components/develop/code.tsx",
+  "line": 215
+ },
+ {
+  "id": "M271",
+  "index": "107",
+  "repo": "vuetifyjs/vuetify",
+  "commit": "0d3fea9e79e01a8086c4a6210df024205f8b5362",
+  "file": "packages/vuetify/src/composables/layout.ts",
+  "line": 252
+ },
+ {
+  "id": "M272",
+  "index": "155",
+  "repo": "analogjs/analog",
+  "commit": "fc9e738fadaeddff0503188b42883af6cb28ee22",
+  "file": "packages/router/src/lib/server.component.ts",
+  "line": 36
+ },
+ {
+  "id": "M273",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/plugins/job-proposal-ui/src/lib/proposal-template/components/proposal-template/proposal-template.component.ts",
+  "line": 421
+ },
+ {
+  "id": "M274",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/plugins/job-proposal-ui/src/lib/proposal/components/proposal-details/proposal-details.component.ts",
+  "line": 43
+ },
+ {
+  "id": "M275",
+  "index": "215",
+  "repo": "cube-js/cube",
+  "commit": "9dea1fc6735e7be86e76fcfd5fbc62d769257799",
+  "file": "packages/cubejs-playground/src/components/LivePreviewContext/LivePreviewContextProvider.tsx",
+  "line": 134
+ },
+ {
+  "id": "M276",
+  "index": "241",
+  "repo": "jitsi/jitsi-meet",
+  "commit": "56f77926044fa005a2489bff8d91dfce7150a59e",
+  "file": "react/features/dropbox/functions.web.ts",
+  "line": 27
+ },
+ {
+  "id": "M277",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/integrations/components/integration-list/list.component.ts",
+  "line": 75
+ },
+ {
+  "id": "M278",
+  "index": "156",
+  "repo": "primefaces/primeng",
+  "commit": "f11b0ceabc3855914cee14e483f18fba36c2061f",
+  "file": "packages/primeng/src/scrollpanel/scrollpanel.ts",
+  "line": 230
+ },
+ {
+  "id": "M279",
+  "index": "267",
+  "repo": "toeverything/AFFiNE",
+  "commit": "42f2d2b337a657963e5a0ea5225a4eb7f04942bd",
+  "file": "packages/frontend/core/src/modules/workspace/impls/workspace.ts",
+  "line": 93
+ },
+ {
+  "id": "M280",
+  "index": "307",
+  "repo": "vuejs/apollo",
+  "commit": "fb027e6adf4d4129fb26f8c918060771a0afd59b",
+  "file": ".test-todo/test-ssr-composition/apollo-server/resolvers.js",
+  "line": 54
+ },
+ {
+  "id": "M281",
+  "index": "34",
+  "repo": "appsmithorg/appsmith",
+  "commit": "81165f493cf82c1f81396379e2aa911e87685409",
+  "file": "app/client/src/layoutSystems/anvil/sectionSpaceDistributor/useSpaceDistributionEvents.ts",
+  "line": 138
+ },
+ {
+  "id": "M282",
+  "index": "192",
+  "repo": "dexie/Dexie.js",
+  "commit": "df787913c4ef3a62c4e1efd77a8664aa67cddf6c",
+  "file": "src/helpers/promise.js",
+  "line": 740
+ },
+ {
+  "id": "M283",
+  "index": "403",
+  "repo": "angular/flex-layout",
+  "commit": "84ac0ed3fe49263e405f2a449323fb73a798ff84",
+  "file": "projects/libs/flex-layout/core/media-marshaller/media-marshaller.ts",
+  "line": 44
+ },
+ {
+  "id": "M284",
+  "index": "107",
+  "repo": "vuetifyjs/vuetify",
+  "commit": "0d3fea9e79e01a8086c4a6210df024205f8b5362",
+  "file": "packages/vuetify/src/components/VColorPicker/VColorPickerCanvas.tsx",
+  "line": 110
+ },
+ {
+  "id": "M285",
+  "index": "221",
+  "repo": "chatwoot/chatwoot",
+  "commit": "fd5ac2a8a3a048b2ec062c0f75d2ecd68faaecb2",
+  "file": "app/javascript/v3/views/login/Index.vue",
+  "line": 143
+ },
+ {
+  "id": "M286",
+  "index": "149",
+  "repo": "alibaba/formily",
+  "commit": "d9a46442a575aa5f0fc1bd945e34d9a85d191d0e",
+  "file": "packages/core/src/models/Form.ts",
+  "line": 545
+ },
+ {
+  "id": "M287",
+  "index": "90",
+  "repo": "tamagui/tamagui",
+  "commit": "5949754c6fa1011470d3e81b6d09d1a3a2b30080",
+  "file": "code/ui/v2-toast/src/ToastViewport.tsx",
+  "line": 176
+ },
+ {
+  "id": "M288",
+  "index": "152",
+  "repo": "angular/components",
+  "commit": "f5c586925eb9a1cc00a9b2e22860be1f69ef9184",
+  "file": "src/components-examples/cdk/a11y/focus-monitor-focus-via/focus-monitor-focus-via-example.ts",
+  "line": 32
+ },
+ {
+  "id": "M289",
+  "index": "156",
+  "repo": "primefaces/primeng",
+  "commit": "f11b0ceabc3855914cee14e483f18fba36c2061f",
+  "file": "apps/showcase/service/appconfigservice.ts",
+  "line": 54
+ },
+ {
+  "id": "M290",
+  "index": "54",
+  "repo": "remotion-dev/remotion",
+  "commit": "8304d68960bfe5adc05369dc58335c0f7ca41f99",
+  "file": "packages/template-prompt-to-motion-graphics/src/app/generate/page.tsx",
+  "line": 105
+ },
+ {
+  "id": "M291",
+  "index": "14",
+  "repo": "radix-ui/primitives",
+  "commit": "22473d16404bfd446305db5b6c9308aece99fdec",
+  "file": "packages/react/password-toggle-field/src/password-toggle-field.tsx",
+  "line": 284
+ },
+ {
+  "id": "M292",
+  "index": "154",
+  "repo": "angular/angular-cli",
+  "commit": "737095bdc5df5f7f6d2da82da6aad42573b1bf63",
+  "file": "packages/angular_devkit/core/src/virtual-fs/host/record_spec.ts",
+  "line": 158
+ },
+ {
+  "id": "M293",
+  "index": "456",
+  "repo": "ngneat/hotkeys",
+  "commit": "c61076b79f33823c749065016c0eac13c3161167",
+  "file": "src/app/app.component.ts",
+  "line": 54
+ },
+ {
+  "id": "M294",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "commit": "35bb833f0d31a050aa2b281c3d64e1a8cff7e960",
+  "file": "bigbluebutton-html5/imports/ui/components/whiteboard/component.jsx",
+  "line": 1105
+ },
+ {
+  "id": "M295",
+  "index": "224",
+  "repo": "Infisical/infisical",
+  "commit": "48646e67a32198884150f0c2bdc200fbd35b525d",
+  "file": "frontend/src/hooks/api/pkiSyncs/mutations.tsx",
+  "line": 199
+ },
+ {
+  "id": "M296",
+  "index": "248",
+  "repo": "overleaf/overleaf",
+  "commit": "551d7b39086efc3ee3e4e791e718a5df6a43b2d2",
+  "file": "services/web/frontend/js/features/preview/hooks/use-resize-observer.ts",
+  "line": 11
+ },
+ {
+  "id": "M297",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/import-export/import-export.component.ts",
+  "line": 33
+ },
+ {
+  "id": "M298",
+  "index": "176",
+  "repo": "compodoc/compodoc",
+  "commit": "03df881c7394dc079e94641d5aea35b55affd140",
+  "file": "src/resources/js/sourceCode.js",
+  "line": 1
+ },
+ {
+  "id": "M299",
+  "index": "184",
+  "repo": "swimlane/ngx-datatable",
+  "commit": "4079192da740acc54282f92defcc8fed50b4d7d1",
+  "file": "src/app/selection/selection-multi.component.ts",
+  "line": 13
+ },
+ {
+  "id": "M300",
+  "index": "139",
+  "repo": "frappe/frappe",
+  "commit": "385be90daaab31ad1e2a12e8f4655766d1c64468",
+  "file": "frappe/public/js/frappe/utils/pretty_date.js",
+  "line": 104
+ },
+ {
+  "id": "M301",
+  "index": "34",
+  "repo": "appsmithorg/appsmith",
+  "commit": "81165f493cf82c1f81396379e2aa911e87685409",
+  "file": "app/client/src/widgets/TableWidgetV2/component/cellComponents/AutoToolTipComponent.tsx",
+  "line": 60
+ },
+ {
+  "id": "M302",
+  "index": "23",
+  "repo": "TanStack/query",
+  "commit": "d7213f7ce87a8d6de81516f8a52390916c14b616",
+  "file": "integrations/react-next-14/app/client-component.tsx",
+  "line": 10
+ },
+ {
+  "id": "M303",
+  "index": "107",
+  "repo": "vuetifyjs/vuetify",
+  "commit": "0d3fea9e79e01a8086c4a6210df024205f8b5362",
+  "file": "packages/vuetify/src/components/VSlideGroup/VSlideGroup.tsx",
+  "line": 147
+ },
+ {
+  "id": "M304",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "commit": "8bd1e5a855700dc1f132ad8fbad2dd03d19364fa",
+  "file": "libs/importer/src/components/lastpass/lastpass-direct-import.service.ts",
+  "line": 24
+ },
+ {
+  "id": "M305",
+  "index": "92",
+  "repo": "supabase/supabase",
+  "commit": "26c615ca4a6fa325769d24618b50b26f7303b15f",
+  "file": "apps/studio/data/table-rows/table-rows-query.ts",
+  "line": 91
+ },
+ {
+  "id": "M306",
+  "index": "75",
+  "repo": "vitest-dev/vitest",
+  "commit": "0583f067eb6e6e5544b0fb603b0469bf50d69ab3",
+  "file": "packages/vitest/src/integrations/wait.ts",
+  "line": 210
+ },
+ {
+  "id": "M307",
+  "index": "259",
+  "repo": "Shopify/hydrogen",
+  "commit": "130e6eaa466e63cb160c4146e7640b3c48f1567f",
+  "file": "packages/hydrogen/src/analytics-manager/ShopifyAnalytics.tsx",
+  "line": 119
+ },
+ {
+  "id": "M308",
+  "index": "153",
+  "repo": "nrwl/nx",
+  "commit": "d64e41dd992242bccd59b2c363e98fe1e5a92af6",
+  "file": "graph/ui-render-config/src/lib/theme-resolver.tsx",
+  "line": 29
+ },
+ {
+  "id": "M309",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "src/platform/packages/shared/kbn-unified-field-list/src/hooks/use_query_subscriber.ts",
+  "line": 62
+ },
+ {
+  "id": "M310",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/desktop-ui-lib/src/lib/settings/plugins/component/plugin-marketplace/plugin-marketplace-item/version-selector/version-selector.component.ts",
+  "line": 13
+ },
+ {
+  "id": "M311",
+  "index": "99",
+  "repo": "lobehub/lobe-chat",
+  "commit": "8b0d1ec9e3ffd5c0851f66c7ac89cf502bea3016",
+  "file": "src/server/services/queue/impls/local.ts",
+  "line": 53
+ },
+ {
+  "id": "M312",
+  "index": "473",
+  "repo": "ngneat/query",
+  "commit": "a9b226e7913c9783c92cf39fe1e2ff326d918994",
+  "file": "query/src/lib/mutation.ts",
+  "line": 116
+ },
+ {
+  "id": "M313",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "commit": "8bd1e5a855700dc1f132ad8fbad2dd03d19364fa",
+  "file": "apps/browser/src/autofill/services/autofill-overlay-content.service.ts",
+  "line": 1730
+ },
+ {
+  "id": "M314",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "commit": "daab6132f6b62dcb3470c913da1ae125106c3df2",
+  "file": "frontend/src/scenes/authentication/signup/signupForm/SignupForm.tsx",
+  "line": 38
+ },
+ {
+  "id": "M315",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/employees/timesheet/calendar/calendar/calendar.component.ts",
+  "line": 97
+ },
+ {
+  "id": "M316",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "feature-libs/organization/user-registration/components/verification-token-form/verification-token-form.component.ts",
+  "line": 180
+ },
+ {
+  "id": "M317",
+  "index": "156",
+  "repo": "primefaces/primeng",
+  "commit": "f11b0ceabc3855914cee14e483f18fba36c2061f",
+  "file": "packages/primeng/src/scrollpanel/scrollpanel.ts",
+  "line": 425
+ },
+ {
+  "id": "M318",
+  "index": "109",
+  "repo": "vueComponent/ant-design-vue",
+  "commit": "e2984586649cf965220f05180cae91614b6f56c4",
+  "file": "components/vc-trigger/Trigger.tsx",
+  "line": 312
+ },
+ {
+  "id": "M319",
+  "index": "94",
+  "repo": "webstudio-is/webstudio",
+  "commit": "c60f8d7edacf266726d7217f45e16238051a1c90",
+  "file": "apps/builder/app/shared/pages/use-switch-page.ts",
+  "line": 70
+ },
+ {
+  "id": "M320",
+  "index": "254",
+  "repo": "shopware/shopware",
+  "commit": "9337e630e240f55bb19a06663d6b9b170c301dda",
+  "file": "src/Administration/Resources/app/administration/src/app/component/entity/sw-category-tree-field/index.js",
+  "line": 216
+ },
+ {
+  "id": "M321",
+  "index": "426",
+  "repo": "cloudfoundry/stratos",
+  "commit": "b9037bf6a668aac1d89453815092fa78db3dc049",
+  "file": "src/frontend/packages/core/src/shared/components/file-input/file-input.component.ts",
+  "line": 53
+ },
+ {
+  "id": "M322",
+  "index": "252",
+  "repo": "vendure-ecommerce/vendure",
+  "commit": "1a676519e56b973f360850281e7e0d86180dcf8b",
+  "file": "packages/core/src/plugin/default-scheduler-plugin/default-scheduler-strategy.ts",
+  "line": 48
+ },
+ {
+  "id": "M323",
+  "index": "427",
+  "repo": "DanWahlin/Angular-JumpStart",
+  "commit": "bebc5431dfc65111a88bc2a5a27abf59888dd91d",
+  "file": "src/app/customer/customer-details/customer-details.component.ts",
+  "line": 10
+ },
+ {
+  "id": "M324",
+  "index": "44",
+  "repo": "liveblocks/liveblocks",
+  "commit": "811a3c43f4a52bed185c34f4fe04b3e7826b7d8d",
+  "file": "packages/liveblocks-yjs/src/provider.ts",
+  "line": 70
+ },
+ {
+  "id": "M325",
+  "index": "70",
+  "repo": "outline/outline",
+  "commit": "c54194f97a49076e91e1b6356a7220dc60b0f188",
+  "file": "server/services/web.ts",
+  "line": 58
+ },
+ {
+  "id": "M326",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/platform/plugins/shared/agent_builder/server/services/execution/execution_follower.ts",
+  "line": 26
+ },
+ {
+  "id": "M327",
+  "index": "139",
+  "repo": "frappe/frappe",
+  "commit": "385be90daaab31ad1e2a12e8f4655766d1c64468",
+  "file": "frappe/core/doctype/data_import/data_import.js",
+  "line": 48
+ },
+ {
+  "id": "M328",
+  "index": "34",
+  "repo": "appsmithorg/appsmith",
+  "commit": "81165f493cf82c1f81396379e2aa911e87685409",
+  "file": "app/client/src/layoutSystems/common/canvasArenas/StickyCanvasArena.tsx",
+  "line": 123
+ },
+ {
+  "id": "M329",
+  "index": "1",
+  "repo": "vercel/next.js",
+  "commit": "779ed0a53c53d2f5e7b8193d4f6a5a2af513bec3",
+  "file": "packages/next/src/server/app-render/staged-rendering.ts",
+  "line": 55
+ },
+ {
+  "id": "M330",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "feature-libs/pickup-in-store/components/container/pickup-info-container/pickup-info-container.component.ts",
+  "line": 30
+ },
+ {
+  "id": "M331",
+  "index": "313",
+  "repo": "epicmaxco/vuestic-ui",
+  "commit": "f57d66bf1a808ac11fea964e5524bc1f4dfbf7e0",
+  "file": "packages/ui/src/composables/std/browser/observer/useResizeObserver.ts",
+  "line": 47
+ },
+ {
+  "id": "M332",
+  "index": "175",
+  "repo": "SAP/spartacus",
+  "commit": "2e5bb1878e3ffcafd148505e4c08ea75ba963089",
+  "file": "projects/core/src/occ/services/occ-endpoints.service.ts",
+  "line": 31
+ },
+ {
+  "id": "M333",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/plugins/integration-github-ui/src/lib/components/installation/installation.component.ts",
+  "line": 146
+ },
+ {
+  "id": "M334",
+  "index": "493",
+  "repo": "ionic-team/stencil",
+  "commit": "5c0fec905f35de461844025ccd5a7a66ca730898",
+  "file": "src/dev-server/dev-server-client/client-web-socket.ts",
+  "line": 119
+ },
+ {
+  "id": "M335",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-core/src/view/plugin/componentWxs.ts",
+  "line": 209
+ },
+ {
+  "id": "M336",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/core/src/lib/tasks/related-issue-type/related-issue-type.subscriber.ts",
+  "line": 74
+ },
+ {
+  "id": "M337",
+  "index": "172",
+  "repo": "bitwarden/clients",
+  "commit": "8bd1e5a855700dc1f132ad8fbad2dd03d19364fa",
+  "file": "apps/browser/src/popup/services/popup-close-warning.service.ts",
+  "line": 6
+ },
+ {
+  "id": "M338",
+  "index": "267",
+  "repo": "toeverything/AFFiNE",
+  "commit": "42f2d2b337a657963e5a0ea5225a4eb7f04942bd",
+  "file": "blocksuite/framework/std/src/inline/utils/text.ts",
+  "line": 80
+ },
+ {
+  "id": "M339",
+  "index": "219",
+  "repo": "PostHog/posthog",
+  "commit": "daab6132f6b62dcb3470c913da1ae125106c3df2",
+  "file": "frontend/src/lib/components/HedgehogBuddy/HedgehogBuddy.tsx",
+  "line": 790
+ },
+ {
+  "id": "M340",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-vue-devtools/lib/front/devtools.js",
+  "line": 59310
+ },
+ {
+  "id": "M341",
+  "index": "150",
+  "repo": "youzan/vant",
+  "commit": "7f1c0e63d24b6b700006a24a4fc6ec1bdc1e9cd7",
+  "file": "packages/vant/src/field/Field.tsx",
+  "line": 689
+ },
+ {
+  "id": "M342",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/shared/src/lib/project-module/project-module-mutation/project-module-mutation.component.ts",
+  "line": 35
+ },
+ {
+  "id": "M343",
+  "index": "159",
+  "repo": "NG-ZORRO/ng-zorro-antd",
+  "commit": "d99675f5afa0a9af48eb2a5bc374aeb3d5284da9",
+  "file": "components/tabs/tab-body.component.ts",
+  "line": 87
+ },
+ {
+  "id": "M344",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/solutions/security/plugins/security_solution/server/lib/telemetry/async_sender.ts",
+  "line": 101
+ },
+ {
+  "id": "M345",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "commit": "35bb833f0d31a050aa2b281c3d64e1a8cff7e960",
+  "file": "bigbluebutton-html5/imports/ui/components/settings-loader/component.tsx",
+  "line": 40
+ },
+ {
+  "id": "M346",
+  "index": "290",
+  "repo": "facebook/react-native",
+  "commit": "51ec52e8068bd90cca20d9e5bfe369565fb0454f",
+  "file": "packages/react-native-babel-preset/src/__tests__/__fixtures__/output/default-dev.js",
+  "line": 171
+ },
+ {
+  "id": "M347",
+  "index": "159",
+  "repo": "NG-ZORRO/ng-zorro-antd",
+  "commit": "d99675f5afa0a9af48eb2a5bc374aeb3d5284da9",
+  "file": "components/core/services/drag.ts",
+  "line": 79
+ },
+ {
+  "id": "M348",
+  "index": "93",
+  "repo": "discourse/discourse",
+  "commit": "ba0a319dee4721a6e2d0223ba2fc579cdebf40c3",
+  "file": "frontend/discourse/app/lib/desktop-notifications.js",
+  "line": 110
+ },
+ {
+  "id": "M349",
+  "index": "401",
+  "repo": "angular/universal",
+  "commit": "e798d256de5e4377b704e63d993dc56ea35df97d",
+  "file": "modules/builders/testing/hello-world-app/src/main.ts",
+  "line": 11
+ },
+ {
+  "id": "M350",
+  "index": "248",
+  "repo": "overleaf/overleaf",
+  "commit": "551d7b39086efc3ee3e4e791e718a5df6a43b2d2",
+  "file": "services/web/frontend/js/features/form-helpers/password-visibility.ts",
+  "line": 25
+ },
+ {
+  "id": "M351",
+  "index": "327",
+  "repo": "didi/cube-ui",
+  "commit": "77c342462be8f97c62f37e33abbe4824756bf057",
+  "file": "lib/scroll-nav/index.js",
+  "line": 3745
+ },
+ {
+  "id": "M352",
+  "index": "99",
+  "repo": "lobehub/lobe-chat",
+  "commit": "8b0d1ec9e3ffd5c0851f66c7ac89cf502bea3016",
+  "file": "apps/desktop/src/main/core/infrastructure/BackendProxyProtocolManager.ts",
+  "line": 50
+ },
+ {
+  "id": "M353",
+  "index": "323",
+  "repo": "d2-projects/d2-admin",
+  "commit": "35d7aa1fc1fc8a9f35c707993fc7370393a41a48",
+  "file": "public/lib/UEditor/third-party/webuploader/webuploader.html5only.js",
+  "line": 1962
+ },
+ {
+  "id": "M354",
+  "index": "151",
+  "repo": "angular/angular",
+  "commit": "815e1a03a958c3e6f5670c8f64955805fe3944a9",
+  "file": "adev/src/content/tutorials/signals/steps/10-reacting-to-signal-changes-with-effect/answer/src/app/app.ts",
+  "line": 77
+ },
+ {
+  "id": "M355",
+  "index": "420",
+  "repo": "kolkov/angular-editor",
+  "commit": "0fc624ef7ceddf2350d9c08eda2737feeb31fdc5",
+  "file": "projects/angular-editor/src/lib/angular-editor.service.ts",
+  "line": 139
+ },
+ {
+  "id": "M356",
+  "index": "135",
+  "repo": "vuepress/vuepress-next",
+  "commit": "4d9ef001be12deefd4bfa951208879a0b87ff9f2",
+  "file": "packages/client/src/components/ClientOnly.ts",
+  "line": 15
+ },
+ {
+  "id": "M357",
+  "index": "75",
+  "repo": "vitest-dev/vitest",
+  "commit": "0583f067eb6e6e5544b0fb603b0469bf50d69ab3",
+  "file": "packages/vitest/src/integrations/wait.ts",
+  "line": 113
+ },
+ {
+  "id": "M358",
+  "index": "254",
+  "repo": "shopware/shopware",
+  "commit": "9337e630e240f55bb19a06663d6b9b170c301dda",
+  "file": "src/Storefront/Resources/app/storefront/src/plugin/google-analytics/event-aware-analytics-event.js",
+  "line": 86
+ },
+ {
+  "id": "M359",
+  "index": "73",
+  "repo": "codesandbox/codesandbox-client",
+  "commit": "3f091b459f93f757eda33f5625d28122e9d03c7d",
+  "file": "standalone-packages/monaco-editor/release/min/vs/editor/editor.main.js",
+  "line": 182
+ },
+ {
+  "id": "M360",
+  "index": "93",
+  "repo": "discourse/discourse",
+  "commit": "ba0a319dee4721a6e2d0223ba2fc579cdebf40c3",
+  "file": "frontend/discourse/app/instance-initializers/subscribe-user-notifications.js",
+  "line": 70
+ },
+ {
+  "id": "M361",
+  "index": "70",
+  "repo": "outline/outline",
+  "commit": "c54194f97a49076e91e1b6356a7220dc60b0f188",
+  "file": "app/hooks/useOnScreen.ts",
+  "line": 18
+ },
+ {
+  "id": "M362",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/platform/plugins/shared/observability_ai_assistant/public/service/complete.ts",
+  "line": 96
+ },
+ {
+  "id": "M363",
+  "index": "449",
+  "repo": "teambit/bit",
+  "commit": "bd46e140e00b4c6dbecdd35e82489e00bd913dd5",
+  "file": "scopes/react/ui/error-fallback/error-fallback.tsx",
+  "line": 21
+ },
+ {
+  "id": "M364",
+  "index": "93",
+  "repo": "discourse/discourse",
+  "commit": "ba0a319dee4721a6e2d0223ba2fc579cdebf40c3",
+  "file": "frontend/discourse/app/lib/lightbox.js",
+  "line": 71
+ },
+ {
+  "id": "M365",
+  "index": "187",
+  "repo": "akveo/nebular",
+  "commit": "060955469f72364b4c06d556b9cd206f238665f2",
+  "file": "src/framework/theme/components/tag/tag-list.component.ts",
+  "line": 202
+ },
+ {
+  "id": "M366",
+  "index": "48",
+  "repo": "highlight/highlight",
+  "commit": "ded1c4456fdbe26e367f0530261cf59260c4d804",
+  "file": "frontend/src/pages/Graphing/components/Panel.tsx",
+  "line": 49
+ },
+ {
+  "id": "M367",
+  "index": "74",
+  "repo": "microsoft/playwright",
+  "commit": "c6385e174b4bf2992914733c5bb63f95561c613d",
+  "file": "packages/playwright-core/src/server/chromium/crNetworkManager.ts",
+  "line": 71
+ },
+ {
+  "id": "M368",
+  "index": "190",
+  "repo": "ionic-team/ionic-framework",
+  "commit": "6490797851cede3bfda893a19b10f165259ec988",
+  "file": "core/src/components/popover/utils.ts",
+  "line": 348
+ },
+ {
+  "id": "M369",
+  "index": "137",
+  "repo": "bagisto/bagisto",
+  "commit": "0208057ad647a5259c46cfa5c9862ccc9a7cc51b",
+  "file": "packages/Webkul/Shop/src/Resources/assets/js/app.js",
+  "line": 122
+ },
+ {
+  "id": "M370",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "commit": "35bb833f0d31a050aa2b281c3d64e1a8cff7e960",
+  "file": "record-and-playback/presentation/playback/presentation/0.9.0/acornmediaplayer/jquery.acornmediaplayer.js",
+  "line": 928
+ },
+ {
+  "id": "M371",
+  "index": "164",
+  "repo": "tomastrajan/angular-ngrx-material-starter",
+  "commit": "3d95daa95b5a53798f33b390815bdccad733995e",
+  "file": "projects/angular-ngrx-material-starter/src/app/core/settings/settings.effects.ts",
+  "line": 47
+ },
+ {
+  "id": "M372",
+  "index": "120",
+  "repo": "jeecgboot/jeecg-boot",
+  "commit": "3105865cc070527bd866f55afac89ee527701f35",
+  "file": "jeecgboot-vue3/src/components/wordtpl/canvas-editor.js",
+  "line": 17822
+ },
+ {
+  "id": "M373",
+  "index": "254",
+  "repo": "shopware/shopware",
+  "commit": "9337e630e240f55bb19a06663d6b9b170c301dda",
+  "file": "src/Storefront/Resources/app/storefront/src/plugin/quantity-selector/quantity-selector.plugin.js",
+  "line": 67
+ },
+ {
+  "id": "M374",
+  "index": "134",
+  "repo": "vuejs/devtools",
+  "commit": "3416c3839f68a3e618cc8d598410be4d5e07328d",
+  "file": "packages/chrome-extension/src/devtools-background.ts",
+  "line": 5
+ },
+ {
+  "id": "M375",
+  "index": "253",
+  "repo": "spree/spree",
+  "commit": "4ab2917ada9d1135e495f1c65b7a3964a4af1e80",
+  "file": "backend/engines/admin/app/javascript/spree/admin/helpers/turbo_confirm.js",
+  "line": 37
+ },
+ {
+  "id": "M376",
+  "index": "1",
+  "repo": "vercel/next.js",
+  "commit": "779ed0a53c53d2f5e7b8193d4f6a5a2af513bec3",
+  "file": "test/e2e/app-dir/parallel-routes-root-param-dynamic-child/parallel-routes-root-param-dynamic-child.test.ts",
+  "line": 66
+ },
+ {
+  "id": "M377",
+  "index": "449",
+  "repo": "teambit/bit",
+  "commit": "bd46e140e00b4c6dbecdd35e82489e00bd913dd5",
+  "file": "components/ui/code-view/code-view.tsx",
+  "line": 86
+ },
+ {
+  "id": "M378",
+  "index": "64",
+  "repo": "payloadcms/payload",
+  "commit": "d450e99a2aebe3fb1be595b03a85131723ee301a",
+  "file": "packages/ui/src/elements/FolderView/DraggableWithClick/index.tsx",
+  "line": 69
+ },
+ {
+  "id": "M379",
+  "index": "66",
+  "repo": "sanity-io/sanity",
+  "commit": "46dcb6232351f2fef3120f18e45464ae67d49af3",
+  "file": "dev/test-studio/plugins/error-reporting-test/ErrorReportingTest.tsx",
+  "line": 129
+ },
+ {
+  "id": "M380",
+  "index": "115",
+  "repo": "oku-ui/primitives",
+  "commit": "3fadac8b47f1e9d91b9cd3cb5d23b0f3308f9278",
+  "file": "packages/core/src/presence/usePresence.ts",
+  "line": 97
+ },
+ {
+  "id": "M381",
+  "index": "147",
+  "repo": "lusaxweb/vuesax-next",
+  "commit": "0976043042498b9337bd3fd611f777e1788f3ba7",
+  "file": "packages/vuesax/src/components/vsTooltip/Base/vsTooltip.ts",
+  "line": 129
+ },
+ {
+  "id": "M382",
+  "index": "267",
+  "repo": "toeverything/AFFiNE",
+  "commit": "42f2d2b337a657963e5a0ea5225a4eb7f04942bd",
+  "file": "blocksuite/affine/blocks/database/src/data-source.ts",
+  "line": 212
+ },
+ {
+  "id": "M383",
+  "index": "248",
+  "repo": "overleaf/overleaf",
+  "commit": "551d7b39086efc3ee3e4e791e718a5df6a43b2d2",
+  "file": "services/web/frontend/js/features/ide-react/hooks/use-status-favicon.ts",
+  "line": 48
+ },
+ {
+  "id": "M384",
+  "index": "241",
+  "repo": "jitsi/jitsi-meet",
+  "commit": "56f77926044fa005a2489bff8d91dfce7150a59e",
+  "file": "react/features/conference/components/ConferenceTimer.tsx",
+  "line": 71
+ },
+ {
+  "id": "M385",
+  "index": "248",
+  "repo": "overleaf/overleaf",
+  "commit": "551d7b39086efc3ee3e4e791e718a5df6a43b2d2",
+  "file": "services/web/scripts/stripe/import_products_to_environment.mjs",
+  "line": 43
+ },
+ {
+  "id": "M386",
+  "index": "248",
+  "repo": "overleaf/overleaf",
+  "commit": "551d7b39086efc3ee3e4e791e718a5df6a43b2d2",
+  "file": "services/web/frontend/js/features/ide-react/connection/connection-manager.ts",
+  "line": 70
+ },
+ {
+  "id": "M387",
+  "index": "40",
+  "repo": "hoppscotch/hoppscotch",
+  "commit": "ff906b7c969c84dd42f913fed594fbd96d16463d",
+  "file": "packages/hoppscotch-common/src/platform/std/kernel-interceptors/extension/index.ts",
+  "line": 151
+ },
+ {
+  "id": "M388",
+  "index": "374",
+  "repo": "nuxt/nuxt.com",
+  "commit": "fc124a6e51b5c8f94c2cf5922814bd53df62f879",
+  "file": "app/composables/useFeedback.ts",
+  "line": 244
+ },
+ {
+  "id": "M389",
+  "index": "36",
+  "repo": "directus/directus",
+  "commit": "551ce1174d2c203a886718bd8d8453c39a34f409",
+  "file": "app/src/components/transition/expand-methods.ts",
+  "line": 115
+ },
+ {
+  "id": "M390",
+  "index": "185",
+  "repo": "swimlane/ngx-charts",
+  "commit": "e241d94221430000a8fddaa9eb4d8f2878ed8a38",
+  "file": "src/app/app.component.ts",
+  "line": 323
+ },
+ {
+  "id": "M391",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/desktop-ui-lib/src/lib/recap/shared/features/segmented-control/segmented-control.component.ts",
+  "line": 10
+ },
+ {
+  "id": "M392",
+  "index": "106",
+  "repo": "element-plus/element-plus",
+  "commit": "0192470da631247ff43f43a9493dd1f69fb15843",
+  "file": "packages/hooks/use-ordered-children/index.ts",
+  "line": 45
+ },
+ {
+  "id": "M393",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-mp-weixin/lib/automator.js",
+  "line": 15
+ },
+ {
+  "id": "M394",
+  "index": "37",
+  "repo": "calcom/cal.com",
+  "commit": "9d4cb08c556af66e14c3ba44961b86de2650e6e6",
+  "file": "companion/extension/entrypoints/content.ts",
+  "line": 1042
+ },
+ {
+  "id": "M395",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-h5/dist-x/uni-h5.es.js",
+  "line": 8166
+ },
+ {
+  "id": "M396",
+  "index": "134",
+  "repo": "vuejs/devtools",
+  "commit": "3416c3839f68a3e618cc8d598410be4d5e07328d",
+  "file": "packages/devtools-kit/src/messaging/presets/extension/client.ts",
+  "line": 27
+ },
+ {
+  "id": "M397",
+  "index": "232",
+  "repo": "grommet/grommet",
+  "commit": "085a6de6bc6471ff2e82c8b463e0f1a0b05a9bd4",
+  "file": "src/js/components/TextInput/__tests__/TextInput-test.tsx",
+  "line": 494
+ },
+ {
+  "id": "M398",
+  "index": "256",
+  "repo": "PrestaShop/PrestaShop",
+  "commit": "9696adaf638dfd672d551659050b02a46457a930",
+  "file": "admin-dev/filemanager/jPlayer/add-on/jquery.jplayer.inspector.js",
+  "line": 149
+ },
+ {
+  "id": "M399",
+  "index": "291",
+  "repo": "standardnotes/app",
+  "commit": "5e53ec3ff7bc0ba56209a50c4af5886c1d3eeb3c",
+  "file": "packages/web/src/javascripts/Components/Panes/usePaneGesture.ts",
+  "line": 38
+ },
+ {
+  "id": "M400",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/core/src/lib/services/analytics/analytics.service.ts",
+  "line": 18
+ },
+ {
+  "id": "M401",
+  "index": "68",
+  "repo": "BuilderIO/builder",
+  "commit": "027079e70c095874ce2a59a128922703a2e5913c",
+  "file": "packages/sdks/src/components/block/block.lite.tsx",
+  "line": 245
+ },
+ {
+  "id": "M402",
+  "index": "106",
+  "repo": "element-plus/element-plus",
+  "commit": "0192470da631247ff43f43a9493dd1f69fb15843",
+  "file": "packages/components/infinite-scroll/src/index.ts",
+  "line": 166
+ },
+ {
+  "id": "M403",
+  "index": "162",
+  "repo": "akveo/ngx-admin",
+  "commit": "dc6a442704bfef34b776b5eb15faf852d9e2f75c",
+  "file": "src/app/pages/extra-components/spinner/spinner.component.ts",
+  "line": 15
+ },
+ {
+  "id": "M404",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/employees/timesheet/daily/daily/daily.component.ts",
+  "line": 135
+ },
+ {
+  "id": "M405",
+  "index": "233",
+  "repo": "uber/baseweb",
+  "commit": "a0c3728ced600161547fd4f1f1842440f4195112",
+  "file": "documentation-site/pages/blog/introducing-base-map-markers/anchor-position-example.jsx",
+  "line": 27
+ },
+ {
+  "id": "M406",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/plugins/posthog-ui/src/lib/services/posthog.service.ts",
+  "line": 19
+ },
+ {
+  "id": "M407",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "packages/kbn-optimizer/src/worker/run_worker.ts",
+  "line": 63
+ },
+ {
+  "id": "M408",
+  "index": "153",
+  "repo": "nrwl/nx",
+  "commit": "d64e41dd992242bccd59b2c363e98fe1e5a92af6",
+  "file": "astro-docs/public/global-scripts.js",
+  "line": 160
+ },
+ {
+  "id": "M409",
+  "index": "120",
+  "repo": "jeecgboot/jeecg-boot",
+  "commit": "3105865cc070527bd866f55afac89ee527701f35",
+  "file": "jeecg-boot/jeecg-server-cloud/jeecg-visual/jeecg-cloud-xxljob/src/main/resources/static/plugins/codemirror/lib/codemirror.js",
+  "line": 3239
+ },
+ {
+  "id": "M410",
+  "index": "159",
+  "repo": "NG-ZORRO/ng-zorro-antd",
+  "commit": "d99675f5afa0a9af48eb2a5bc374aeb3d5284da9",
+  "file": "components/watermark/watermark.component.ts",
+  "line": 317
+ },
+ {
+  "id": "M411",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "apps/gauzy/src/app/pages/users/users.component.ts",
+  "line": 97
+ },
+ {
+  "id": "M412",
+  "index": "426",
+  "repo": "cloudfoundry/stratos",
+  "commit": "b9037bf6a668aac1d89453815092fa78db3dc049",
+  "file": "src/frontend/packages/store/src/monitors/internal-event.monitor.ts",
+  "line": 23
+ },
+ {
+  "id": "M413",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/desktop-lib/src/lib/offline/desktop-offline-mode-handler.ts",
+  "line": 103
+ },
+ {
+  "id": "M414",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/shared/src/lib/time-tracker/time-tracker/time-tracker.component.ts",
+  "line": 263
+ },
+ {
+  "id": "M415",
+  "index": "152",
+  "repo": "angular/components",
+  "commit": "f5c586925eb9a1cc00a9b2e22860be1f69ef9184",
+  "file": "src/material/dialog/dialog.ts",
+  "line": 195
+ },
+ {
+  "id": "M416",
+  "index": "123",
+  "repo": "pure-admin/vue-pure-admin",
+  "commit": "f8087a34911b7699a51e6a88b508d919804d7888",
+  "file": "src/views/table/high/drag/column/columns.tsx",
+  "line": 58
+ },
+ {
+  "id": "M417",
+  "index": "1",
+  "repo": "vercel/next.js",
+  "commit": "779ed0a53c53d2f5e7b8193d4f6a5a2af513bec3",
+  "file": "packages/next/src/compiled/@edge-runtime/primitives/load.js",
+  "line": 1265
+ },
+ {
+  "id": "M418",
+  "index": "15",
+  "repo": "shadcn-ui/ui",
+  "commit": "2ef58bd75d6d9300e155908062c8504c40017a78",
+  "file": "deprecated/www/hooks/use-mutation-observer.ts",
+  "line": 15
+ },
+ {
+  "id": "M419",
+  "index": "184",
+  "repo": "swimlane/ngx-datatable",
+  "commit": "4079192da740acc54282f92defcc8fed50b4d7d1",
+  "file": "src/app/basic/disabled-rows.component.ts",
+  "line": 13
+ },
+ {
+  "id": "M420",
+  "index": "382",
+  "repo": "vuestorefront/storefront-ui",
+  "commit": "191debbdf8eac5709e9eb7df9b4fb884914ed964",
+  "file": "packages/sfui/shared/focusVisibleManager/focusVisibleManager.ts",
+  "line": 141
+ },
+ {
+  "id": "M421",
+  "index": "7",
+  "repo": "TanStack/router",
+  "commit": "bab64df13be7bc06c578ad2108c639fcd68313cc",
+  "file": "e2e/react-start/basic/src/raw-stream-fns.ts",
+  "line": 176
+ },
+ {
+  "id": "M422",
+  "index": "81",
+  "repo": "expo/expo",
+  "commit": "5dad7f775ae874f424f88ae1402a8c48be56e376",
+  "file": "packages/expo-router/src/modal/web/ModalStack.tsx",
+  "line": 50
+ },
+ {
+  "id": "M423",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-h5/dist-x/uni-h5.cjs.js",
+  "line": 273
+ },
+ {
+  "id": "M424",
+  "index": "128",
+  "repo": "posva/pinia-colada",
+  "commit": "6404b6a79b88a4e04d9c19dc4b1d36edc3876110",
+  "file": "devtools/src/PCDevtoolsWrapper.vue",
+  "line": 33
+ },
+ {
+  "id": "M425",
+  "index": "242",
+  "repo": "bigbluebutton/bigbluebutton",
+  "commit": "35bb833f0d31a050aa2b281c3d64e1a8cff7e960",
+  "file": "bigbluebutton-html5/imports/ui/components/click-outside/component.jsx",
+  "line": 15
+ },
+ {
+  "id": "M426",
+  "index": "171",
+  "repo": "ever-co/ever-gauzy",
+  "commit": "d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f",
+  "file": "packages/ui-core/shared/src/lib/workspaces/workspaces.component.ts",
+  "line": 49
+ },
+ {
+  "id": "M427",
+  "index": "40",
+  "repo": "hoppscotch/hoppscotch",
+  "commit": "ff906b7c969c84dd42f913fed594fbd96d16463d",
+  "file": "packages/hoppscotch-selfhost-web/src/platform/history/web/index.ts",
+  "line": 155
+ },
+ {
+  "id": "M428",
+  "index": "27",
+  "repo": "apollographql/apollo-client",
+  "commit": "8a6e12c7f3069b0879318fb9d82366d610073245",
+  "file": "src/react/hooks/useLazyQuery.ts",
+  "line": 383
+ },
+ {
+  "id": "M429",
+  "index": "74",
+  "repo": "microsoft/playwright",
+  "commit": "c6385e174b4bf2992914733c5bb63f95561c613d",
+  "file": "tests/library/browsertype-connect.spec.ts",
+  "line": 711
+ },
+ {
+  "id": "M430",
+  "index": "465",
+  "repo": "ngneat/helipopper",
+  "commit": "07c26ffddd829319fda3777ed78cf1b1daae7097",
+  "file": "projects/ngneat/helipopper/src/lib/tippy.directive.ts",
+  "line": 630
+ },
+ {
+  "id": "M431",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-h5/src/service/api/route/preloadPage.ts",
+  "line": 36
+ },
+ {
+  "id": "M432",
+  "index": "158",
+  "repo": "vmware-clarity/ng-clarity",
+  "commit": "1122417acb565777d2229a3c4f949d5fe4a53a0d",
+  "file": "projects/angular/src/forms/combobox/combobox.ts",
+  "line": 55
+ },
+ {
+  "id": "M433",
+  "index": "153",
+  "repo": "nrwl/nx",
+  "commit": "d64e41dd992242bccd59b2c363e98fe1e5a92af6",
+  "file": "packages/nx/src/daemon/server/server.ts",
+  "line": 691
+ },
+ {
+  "id": "M434",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-h5-vue/dist-x/vue.runtime.esm.js",
+  "line": 10688
+ },
+ {
+  "id": "M435",
+  "index": "152",
+  "repo": "angular/components",
+  "commit": "f5c586925eb9a1cc00a9b2e22860be1f69ef9184",
+  "file": "src/components-examples/material/dialog/dialog-content/dialog-content-example.ts",
+  "line": 20
+ },
+ {
+  "id": "M436",
+  "index": "166",
+  "repo": "ngrx/platform",
+  "commit": "43c279b11c2de3779c1578d249042ce3a0890ec9",
+  "file": "projects/www/src/app/components/banner-animation.component.ts",
+  "line": 407
+ },
+ {
+  "id": "M437",
+  "index": "218",
+  "repo": "elastic/kibana",
+  "commit": "130ae4840cf9116e3648c39eb8247c4287be41dd",
+  "file": "x-pack/platform/packages/shared/kbn-elastic-assistant-shared-state/src/shared_state/augment_message_code_blocks.test.ts",
+  "line": 63
+ },
+ {
+  "id": "M438",
+  "index": "351",
+  "repo": "unocss/unocss",
+  "commit": "6c99b3201f6abaacb9db29ce327d5d957d1936ea",
+  "file": "packages-integrations/vite/src/client.ts",
+  "line": 47
+ },
+ {
+  "id": "M439",
+  "index": "70",
+  "repo": "outline/outline",
+  "commit": "c54194f97a49076e91e1b6356a7220dc60b0f188",
+  "file": "server/models/helpers/ProsemirrorHelper.tsx",
+  "line": 838
+ },
+ {
+  "id": "M440",
+  "index": "148",
+  "repo": "dcloudio/uni-app",
+  "commit": "016a87ebce230acd3e0e5733124edeb3750563d1",
+  "file": "packages/uni-vue-devtools/lib/front/devtools.js",
+  "line": 45241
+ }
+]

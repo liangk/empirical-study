@@ -13,7 +13,7 @@ holds them after the component is gone.
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 03 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's memory rules | Step 0 done 2026-12-28; Step 1 done 2026-12-29 (396 of 398 repositories reproduce exactly; 46,455 of 46,494 distinct findings) |
+| 1 | Reproduce Study 03 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's memory rules | Step 0 done 2026-12-28; Step 1 done 2026-12-29 (396 of 398 repositories reproduce exactly; 46,455 of 46,494 distinct findings); Step 2 in progress |
 | 2 | Bring core-engine's memory leak detection to full coverage and add a solution generator | Not started |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
@@ -219,10 +219,94 @@ core-engine 1.6.0, all six `memory/*` rules, on the same 396 trees:
 6,538 (25.6%) are in tests, examples, docs and similar paths. No `.vue` file was
 read.
 
-## Step 2 — Split round 0 and label a sample (next)
+## Step 2 — Split round 0 and label (in progress)
 
-1. Split the two finding sets by location: reported by both, by one, and why.
-2. Fix the strata and sample sizes, then label under `eval/criteria.md`.
+### Item 1 — The split (done 2026-12-29)
+
+`scripts/split-round0.js` reduces both sides to locations (repository + file +
+line + kind).
+
+| | Locations | In product paths |
+|---|---|---|
+| Study 03 | 44,834 | 27,676 |
+| core-engine | 21,929 | 18,071 |
+| Both | 14,402 | |
+| Either | 52,361 | 33,941 |
+
+Only 27.5% of locations are reported by both, although both descend from the same
+study. "Product" here excludes a slightly wider set of paths than Step 1's table
+(also `website/`, `samples/`, `templates/`, mocks).
+
+### Item 2 — Vue watchers, all of them (first pass done 2026-12-29)
+
+A reader wrote about the published article: Vue stops watchers created in a
+component's setup, leaks need a watcher made outside it, which is uncommon, and
+VueUse gives listeners, timers and observers the same treatment. The article has
+since carried a note on this, but still counts 3,989 watchers as potential leak
+sites. `scripts/vue-watchers.js` checks the claim on every Vue file, with
+TypeScript parsed.
+
+**Where the 2,927 distinct reported watchers are created:**
+
+| | Watchers |
+|---|---|
+| Where Vue stops them: setup 1,163, a composable 930, a store or `effectScope` 74, a lifecycle hook 50 | 2,217 (75.7%) |
+| In a callback or after an `await`: not bound to a component | 252 (8.6%), 174 of them in tests and examples |
+| Not Vue's `watch` at all (chokidar, local functions, methods) | 198 (6.8%) |
+| In another named function: depends on the caller | 171 (5.8%) |
+| Module top level: once per page | 89 (3.0%) |
+
+**How many leak.** Product code has 3,709 Vue watchers whose stop handle is not
+kept, those in files Study 03 could not parse included. 3,383 are created where Vue
+stops them. The other 326 locations (including two calls to a local function named
+`watch`) were read one by one (`eval/labels-watchers.tsv`): **4 leak**, 2 of them
+among the 2,927 Study 03 reported.
+
+| Leak | Why |
+|---|---|
+| `directus/directus` `layouts/map/components/map.vue:139` | made in `map.on('load')`; watches a computed over a store |
+| `zammad/zammad` `CommonFlyout.vue:229` | `useLocalStorage` after `await nextTick()`: its `storage` listener stays on `window` |
+| `vueuse/vueuse` `v-element-bounding`, `v-mouse-in-element` | directive hooks have no scope; window listeners stay. Gone in 15.1.0 |
+
+So the reader is right on both counts: Vue handles it, and the exceptions are
+rare. The exceptions also have a pattern. Being unbound is not enough: 87 of the
+326 are unbound or untraced but watch only the component's own state, and go away
+with it. The leaks are unbound **and** reach something that outlives the
+component.
+
+Limits: a composable (`use*`, `create*`) is taken to be called from setup, as the
+criteria say; the 951 of those were not traced to their callers. Helper functions
+were judged from their name and the code around the call. One labeller so far.
+
+**VueUse.** 36 of 117 Vue repositories other than VueUse itself depend on it
+(30.8%) and 32 call it. Across all 117 there are 624 calls to its cleanup-aware functions against
+2,408 raw `addEventListener`, `setInterval` and observer calls. So it does not
+remove the question for listeners and timers, which stay in the sample. 97 of the
+624 calls (15.5%) are not made directly in a scope, and are read with the sample.
+
+### Item 3 — Runtime check, Vue (done 2026-12-29)
+
+`runtime/` mounts and unmounts 26 small components 50 times each in Chromium, with
+Vue 3.5.28 and VueUse 14.2.1, forces GC and counts the instances whose callback is
+still held. All 26 come out as `eval/criteria.md` predicts, 50 of 50 or 0 of 50
+(`results/runtime-vue.json`). The two application leaks are confirmed as patterns,
+not in the running applications.
+
+### Item 4 — The sample (drawn 2026-12-29, not yet labelled)
+
+`scripts/sample.js`, seed 20261229: 440 locations, one random sample per framework and
+kind, product paths, reported by either detector.
+
+| | timeout | interval | listener | subscription | effect | lifecycle | frame | observer |
+|---|---|---|---|---|---|---|---|---|
+| React | 30 of 7,085 | 25 of 733 | 30 of 5,562 | 25 of 2,536 | 35 of 4,251 | — | 15 of 811 | 15 of 418 |
+| Vue | 15 of 2,423 | 20 of 186 | 25 of 2,056 | 15 of 216 | — | 15 of 302 | 10 of 262 | 10 of 131 |
+| Angular | 15 of 792 | 15 of 43 | 20 of 493 | 35 of 2,521 | — | 30 of 661 | 10 of 41 | 10 of 25 |
+
+Plus 20 from the 18,420 locations in non-product paths, to check the path rule. 33
+locations in kinds too small to sample are left out.
+
+Next: label the sample, then a blind second labeller, as in Resource Leaks.
 
 Open: **`.vue` files in core-engine.** Reading them means changing the shared
 walker, which moves other categories' published figures. To be decided in Stage 2.
@@ -248,4 +332,9 @@ node scripts/scan-all.js --parallel 2        # results/raw/*.json, about 25 minu
 node scripts/find-commit.js <index>          # only for one that does not reproduce
 node scripts/summarize.js                    # results/summary-step1.json
 node scripts/parse-failures.js               # results/parse-failures-step1.json
+
+node scripts/split-round0.js                 # results/split-round0.json
+node scripts/vue-watchers.js                 # results/vue-watchers.json
+node scripts/sample.js                       # eval/sample.json, eval/to-label.json
+(cd runtime && npm install && node run.js)   # results/runtime-vue.json
 ```

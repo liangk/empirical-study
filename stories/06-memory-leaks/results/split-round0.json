@@ -1,0 +1,165 @@
+{
+  "locations": 52361,
+  "both": 14402,
+  "study03Only": 30432,
+  "coreOnly": 7527,
+  "study03": 44834,
+  "core": 21929,
+  "productPaths": {
+    "study03": 27676,
+    "core": 18071,
+    "either": 33941
+  },
+  "byFrameworkAndKind": {
+    "angular effect": {
+      "both": 0,
+      "study03Only": 0,
+      "coreOnly": 1,
+      "product": 1
+    },
+    "angular frame": {
+      "both": 0,
+      "study03Only": 50,
+      "coreOnly": 0,
+      "product": 41
+    },
+    "angular interval": {
+      "both": 10,
+      "study03Only": 35,
+      "coreOnly": 34,
+      "product": 43
+    },
+    "angular lifecycle": {
+      "both": 0,
+      "study03Only": 854,
+      "coreOnly": 1,
+      "product": 661
+    },
+    "angular listener": {
+      "both": 72,
+      "study03Only": 179,
+      "coreOnly": 352,
+      "product": 493
+    },
+    "angular observer": {
+      "both": 0,
+      "study03Only": 0,
+      "coreOnly": 33,
+      "product": 25
+    },
+    "angular subscription": {
+      "both": 946,
+      "study03Only": 166,
+      "coreOnly": 1709,
+      "product": 2521
+    },
+    "angular timeout": {
+      "both": 420,
+      "study03Only": 173,
+      "coreOnly": 602,
+      "product": 792
+    },
+    "react effect": {
+      "both": 549,
+      "study03Only": 4412,
+      "coreOnly": 63,
+      "product": 4251
+    },
+    "react frame": {
+      "both": 0,
+      "study03Only": 1098,
+      "coreOnly": 0,
+      "product": 811
+    },
+    "react interval": {
+      "both": 282,
+      "study03Only": 793,
+      "coreOnly": 99,
+      "product": 733
+    },
+    "react lifecycle": {
+      "both": 0,
+      "study03Only": 0,
+      "coreOnly": 31,
+      "product": 27
+    },
+    "react listener": {
+      "both": 2587,
+      "study03Only": 3616,
+      "coreOnly": 795,
+      "product": 5562
+    },
+    "react observer": {
+      "both": 122,
+      "study03Only": 331,
+      "coreOnly": 75,
+      "product": 418
+    },
+    "react subscription": {
+      "both": 1236,
+      "study03Only": 2814,
+      "coreOnly": 538,
+      "product": 2536
+    },
+    "react timeout": {
+      "both": 5755,
+      "study03Only": 7869,
+      "coreOnly": 1600,
+      "product": 7085
+    },
+    "vue effect": {
+      "both": 0,
+      "study03Only": 0,
+      "coreOnly": 7,
+      "product": 5
+    },
+    "vue frame": {
+      "both": 0,
+      "study03Only": 303,
+      "coreOnly": 0,
+      "product": 262
+    },
+    "vue interval": {
+      "both": 45,
+      "study03Only": 200,
+      "coreOnly": 40,
+      "product": 186
+    },
+    "vue lifecycle": {
+      "both": 24,
+      "study03Only": 35,
+      "coreOnly": 266,
+      "product": 302
+    },
+    "vue listener": {
+      "both": 992,
+      "study03Only": 969,
+      "coreOnly": 580,
+      "product": 2056
+    },
+    "vue observer": {
+      "both": 43,
+      "study03Only": 109,
+      "coreOnly": 12,
+      "product": 131
+    },
+    "vue subscription": {
+      "both": 155,
+      "study03Only": 156,
+      "coreOnly": 33,
+      "product": 216
+    },
+    "vue timeout": {
+      "both": 1164,
+      "study03Only": 3343,
+      "coreOnly": 656,
+      "product": 2423
+    },
+    "vue watcher": {
+      "both": 0,
+      "study03Only": 2927,
+      "coreOnly": 0,
+      "product": 2360
+    }
+  }
+}

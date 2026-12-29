@@ -1,0 +1,103 @@
+{
+  "repositories": 118,
+  "reported": {
+    "total": 2927,
+    "byGroup": {
+      "bound": 2217,
+      "unbound": 252,
+      "not-vue": 198,
+      "other": 171,
+      "module": 89
+    },
+    "byPlace": {
+      "bound/setup": 1163,
+      "bound/composable": 930,
+      "unbound/callback": 241,
+      "not-vue/any": 198,
+      "other/function": 171,
+      "module/module": 89,
+      "bound/scope": 74,
+      "bound/hook": 50,
+      "unbound/after-await": 11
+    }
+  },
+  "allUnstored": {
+    "total": 4599,
+    "byGroup": {
+      "bound": 3820,
+      "unbound": 264,
+      "not-vue": 215,
+      "other": 211,
+      "module": 89
+    },
+    "byPlace": {
+      "bound/setup": 2690,
+      "bound/composable": 976,
+      "unbound/callback": 251,
+      "not-vue/any": 215,
+      "other/function": 211,
+      "module/module": 89,
+      "bound/hook": 78,
+      "bound/scope": 76,
+      "unbound/after-await": 13
+    }
+  },
+  "productUnstored": {
+    "total": 3837,
+    "byGroup": {
+      "bound": 3383,
+      "other": 189,
+      "not-vue": 128,
+      "unbound": 86,
+      "module": 51
+    },
+    "byPlace": {
+      "bound/setup": 2313,
+      "bound/composable": 951,
+      "other/function": 189,
+      "not-vue/any": 128,
+      "unbound/callback": 77,
+      "bound/hook": 75,
+      "module/module": 51,
+      "bound/scope": 44,
+      "unbound/after-await": 9
+    }
+  },
+  "stored": 187,
+  "callbackIn": {
+    "onParentReady": 21,
+    "onMapReady": 20,
+    "useToggleScope": 13,
+    "defineNuxtPlugin": 5,
+    "setupDevtoolsPlugin": 3,
+    "on": 2,
+    "nextTick": 2,
+    "watch": 2,
+    "defineAsyncApi": 2,
+    "customRef": 1,
+    "setTimeout": 1,
+    "onRpcConnected": 1,
+    "then": 1,
+    "watchOnce": 1,
+    "makeSharedComposable": 1,
+    "onDevtoolsClientConnected": 1
+  },
+  "vueuse": {
+    "repositories": 117,
+    "dependOnIt": 36,
+    "callIt": 32,
+    "vueuseCalls": 624,
+    "rawCalls": 2408,
+    "callsByPlace": {
+      "bound/setup": 324,
+      "bound/composable": 117,
+      "other/function": 71,
+      "module/module": 44,
+      "bound/hook": 24,
+      "unbound/callback": 24,
+      "bound/scope": 18,
+      "unbound/after-await": 2
+    },
+    "rawCallsInReposThatDependOnIt": 695
+  }
+}

@@ -103,8 +103,26 @@ browser contradicts is changed, with the note `runtime`.
   and `unsure` plus a random share of the rest, then adjudication, as in
   Resource Leaks.
 - Samples are seeded and drawn per stratum. Strata and sizes are fixed after
-  the round 0 split and before any sampled finding is read.
+  the round 0 split and before any sampled finding is read
+  (`scripts/sample.js`, 2026-12-29).
 
 ## Amendments
 
-None yet.
+### Amendment 2026-12-29 (before the sample was read): Vue scopes and VueUse
+
+Written after a reader's note on the published article and a first look at every
+watcher Vue does not stop (`eval/labels-watchers.tsv`).
+
+- **Bound means an active effect scope**, not only `setup()`: lifecycle hooks
+  before any `await`, `effectScope().run()`, setup stores and VueUse's
+  `useToggleScope`-style helpers count. Directive hooks do not: they run with no
+  active scope.
+- **VueUse** (`useEventListener`, `useIntervalFn`, observers and the rest) cleans
+  up only through that scope. Called in one: `fp-framework`. Called after an
+  `await`, in a callback or in a directive hook: judged as the raw API it wraps,
+  unless its stop handle is kept and called.
+- **A computed is not an owner.** A watcher on a computed is held by whatever the
+  computed reads.
+- **Observers on own elements** are released: checked in Chromium for Resize,
+  Intersection and Mutation observers (`results/runtime-vue.json`). The
+  assumption above stands.

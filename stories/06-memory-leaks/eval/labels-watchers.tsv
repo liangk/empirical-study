@@ -1,0 +1,327 @@
+repo	file	line	call	place	reported_by_study03	label	note
+directus/directus	app/src/directives/click-outside.ts	28	watch	other/function	yes	fp-owned	own value or props; map.vue runs inside onMounted
+directus/directus	app/src/extensions.ts	68	watch	other/function	yes	fp-lifetime	app start
+directus/directus	app/src/extensions.ts	82	watch	other/function	yes	fp-lifetime	app start
+directus/directus	app/src/interfaces/map/map.vue	194	watch	other/function	no	fp-owned	own value or props; map.vue runs inside onMounted
+directus/directus	app/src/interfaces/map/map.vue	195	watch	other/function	no	fp-owned	own value or props; map.vue runs inside onMounted
+directus/directus	app/src/interfaces/map/map.vue	196	watch	other/function	no	fp-owned	own value or props; map.vue runs inside onMounted
+directus/directus	app/src/layouts/map/components/map.vue	139	watch	unbound/callback	no	tp	made in map.on(load), so unbound; watches a computed over appStore.basemap; the store holds one per mount, with the map. runtime: pattern confirmed
+directus/directus	app/src/layouts/map/components/map.vue	140	watch	unbound/callback	no	fp-owned	watches props only
+directus/directus	app/src/layouts/map/components/map.vue	196	watch	other/function	no	fp-owned	watches props only
+directus/directus	app/src/layouts/map/components/map.vue	197	watch	other/function	no	fp-owned	watches props only
+directus/directus	app/src/layouts/map/components/map.vue	198	watch	other/function	no	fp-owned	watches props only
+directus/directus	app/src/layouts/map/components/map.vue	199	watch	other/function	no	fp-owned	watches props only
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/components/app/spotlight/index.vue	216	watch	other/function	no	fp-framework	helper or class built directly in setup
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/components/app/spotlight/index.vue	287	watch	other/function	no	fp-framework	helper or class built directly in setup
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/composables/ref.ts	41	watch	other/function	yes	fp-framework	helper or class built directly in setup
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/helpers/editor/extensions/HoppEnvironment.ts	405	watch	other/function	yes	fp-framework	helper or class built directly in setup
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/helpers/editor/extensions/HoppEnvironment.ts	490	watch	other/function	yes	fp-framework	helper or class built directly in setup
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/modules/interceptors.ts	27	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/modules/interceptors.ts	36	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/modules/kernel-interceptors.ts	46	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/modules/kernel-interceptors.ts	60	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/modules/theming.ts	38	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/modules/theming.ts	46	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/modules/theming.ts	67	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/platform/std/interceptors/agent/index.ts	343	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/platform/std/interceptors/agent/index.ts	366	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/platform/std/interceptors/agent/index.ts	433	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/platform/std/interceptors/agent/index.ts	482	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/platform/std/interceptors/agent/index.ts	490	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/platform/std/interceptors/agent/index.ts	498	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/services/current-environment-value.service.ts	174	watch	other/function	yes	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/services/inspection/index.ts	133	watch	other/function	yes	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/services/interceptor.service.ts	220	watch	other/function	yes	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/services/kernel-interceptor.service.ts	98	watchEffect	other/function	yes	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/services/secret-environment.service.ts	175	watch	other/function	yes	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/services/tab/tab.ts	56	watch	other/function	yes	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/services/team-collection.service.ts	183	watch	other/function	no	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/services/workspace.service.ts	70	watch	other/function	yes	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/services/workspace.service.ts	98	watch	other/function	yes	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-common/src/services/workspace.service.ts	124	watch	other/function	yes	fp-lifetime	app module or singleton service
+hoppscotch/hoppscotch	packages/hoppscotch-selfhost-web/src/main.ts	102	watch	other/function	yes	fp-lifetime	app module or singleton service
+vitest-dev/vitest	packages/ui/client/composables/client/index.ts	166	watch	module/module	yes	fp-lifetime	once per page of the tool, or inside onMounted
+vitest-dev/vitest	packages/ui/client/composables/navigation.ts	46	watch	unbound/callback	yes	fp-lifetime	once per page of the tool, or inside onMounted
+vitest-dev/vitest	packages/ui/client/composables/navigation.ts	74	watch	module/module	yes	fp-lifetime	once per page of the tool, or inside onMounted
+vuejs/core	packages/runtime-core/src/helpers/useModel.ts	45	watchSyncEffect	unbound/callback	no	fp-framework	customRef factory runs synchronously in setup
+vuejs/core	packages-private/dts-test/watch.test-d.ts	26	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	32	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	38	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	44	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	50	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	56	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	63	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	64	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	67	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	76	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	88	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	100	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	110	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	116	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	132	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	139	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	172	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	175	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	183	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	188	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	193	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	198	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	203	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/dts-test/watch.test-d.ts	210	watch	module/module	yes	fp-tooling	type tests and the template explorer
+vuejs/core	packages-private/template-explorer/src/index.ts	266	watchEffect	other/function	yes	fp-tooling	type tests and the template explorer
+element-plus/element-plus	packages/components/table/src/store/helper.ts	54	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+element-plus/element-plus	packages/components/table/src/table-column/watcher-helper.ts	31	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+element-plus/element-plus	packages/components/table/src/table-column/watcher-helper.ts	76	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+element-plus/element-plus	packages/components/table/src/table-column/watcher-helper.ts	92	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+element-plus/element-plus	packages/components/table/src/table-column/watcher-helper.ts	108	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VAppBar/VAppBar.tsx	132	watchEffect	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VFab/VFab.tsx	84	watchEffect	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VFooter/VFooter.tsx	69	watchEffect	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VNavigationDrawer/VNavigationDrawer.tsx	149	watch	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VNavigationDrawer/VNavigationDrawer.tsx	153	watch	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VNavigationDrawer/VNavigationDrawer.tsx	157	watch	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VNavigationDrawer/touch.ts	191	watchEffect	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VOverlay/locationStrategies.ts	93	watch	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VOverlay/locationStrategies.ts	252	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VOverlay/locationStrategies.ts	261	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VOverlay/locationStrategies.ts	471	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VOverlay/useActivator.tsx	279	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VOverlay/useActivator.tsx	289	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VProgressLinear/VProgressLinear.tsx	112	watchEffect	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/components/VSnackbar/VSnackbar.tsx	132	watchEffect	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/composables/defaults.ts	121	watchEffect	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/composables/proxiedModel.ts	45	watch	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/composables/theme.ts	488	watch	other/function	yes	fp-lifetime	plugin install
+vuetifyjs/vuetify	packages/vuetify/src/composables/theme.ts	493	watchEffect	other/function	yes	fp-lifetime	plugin install
+vuetifyjs/vuetify	packages/vuetify/src/composables/theme.ts	500	watch	other/function	yes	fp-lifetime	plugin install
+vuetifyjs/vuetify	packages/vuetify/src/composables/validation.ts	159	watch	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/composables/validation.ts	173	watch	unbound/callback	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuetifyjs/vuetify	packages/vuetify/src/locale/adapters/vue-i18n.ts	55	watch	other/function	yes	fp-lifetime	plugin install
+vuetifyjs/vuetify	packages/vuetify/src/util/helpers.ts	579	watchEffect	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vueComponent/ant-design-vue	components/_util/eagerComputed.ts	6	watchEffect	other/function	yes	fp-framework	composable exported as default, called in setup
+vueComponent/ant-design-vue	components/config-provider/index.tsx	65	watchEffect	module/module	yes	fp-lifetime	module level
+vueComponent/ant-design-vue	components/modal/useModal/index.tsx	73	watch	other/function	yes	fp-owned	own state, or a source with nothing reactive in it
+vueComponent/ant-design-vue	components/vc-cascader/OptionList/useActive.ts	19	watch	other/function	yes	fp-framework	composable exported as default, called in setup
+vueComponent/ant-design-vue	components/vc-cascader/OptionList/useKeyboard.ts	26	watchEffect	other/function	yes	fp-framework	composable exported as default, called in setup
+vueComponent/ant-design-vue	components/vc-table/stickyScrollBar.tsx	158	watch	unbound/callback	yes	fp-owned	own state, or a source with nothing reactive in it
+vueComponent/ant-design-vue	components/vc-tree-select/hooks/useCache.ts	14	watch	other/function	yes	fp-framework	composable exported as default, called in setup
+vueComponent/ant-design-vue	components/vc-tree-select/hooks/useCheckedKeys.ts	19	watchEffect	other/function	yes	fp-framework	composable exported as default, called in setup
+vueComponent/ant-design-vue	components/vc-tree-select/hooks/useDataEntities.ts	13	watchEffect	other/function	yes	fp-framework	composable exported as default, called in setup
+vueComponent/ant-design-vue	components/vc-trigger/Popup/useVisibleStatus.ts	58	watch	other/function	yes	fp-framework	composable exported as default, called in setup
+tusen-ai/naive-ui	src/_mixins/use-rtl.ts	33	watchEffect	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vueuse/vueuse	packages/.vitepress/theme/components/CodeToggle.vue	7	watchEffect	module/module	yes	fp-tooling	documentation site
+vueuse/vueuse	packages/core/computedAsync/index.ts	101	watchEffect	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/vueuse	packages/core/useElementBounding/directive.ts	27	watch	other/function	yes	tp	directive hooks run with no active scope; useElementBounding leaves scroll and resize listeners on window per element. runtime: confirmed in 14.2.1, gone in 15.1.0
+vueuse/vueuse	packages/core/useElementHover/directive.ts	16	watch	other/function	yes	fp-owned	unbound, but watches state tied to its own element
+vueuse/vueuse	packages/core/useElementHover/directive.ts	21	watch	other/function	yes	fp-owned	unbound, but watches state tied to its own element
+vueuse/vueuse	packages/core/useElementSize/directive.ts	23	watch	other/function	yes	fp-owned	unbound, but watches state tied to its own element
+vueuse/vueuse	packages/core/useElementVisibility/directive.ts	18	watch	other/function	yes	fp-owned	unbound, but watches state tied to its own element
+vueuse/vueuse	packages/core/useElementVisibility/directive.ts	23	watch	other/function	yes	fp-owned	unbound, but watches state tied to its own element
+vueuse/vueuse	packages/core/useFetch/index.ts	592	watch	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/vueuse	packages/core/useMouseInElement/directive.ts	19	watch	other/function	yes	tp	as v-element-bounding: listeners on window per element. runtime: confirmed in 14.2.1, gone in 15.1.0
+vueuse/vueuse	packages/core/useScrollLock/directive.ts	17	watch	other/function	yes	fp-owned	unbound, but watches state tied to its own element
+vueuse/vueuse	packages/rxjs/from/index.ts	9	watch	other/function	yes	fp-released	returns the stop handle as the teardown
+vueuse/vueuse	packages/shared/computedEager/index.ts	27	watchEffect	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/vueuse	packages/shared/computedWithControl/index.ts	50	watch	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/vueuse	packages/shared/refDebounced/index.ts	20	watch	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/vueuse	packages/shared/refThrottled/index.ts	26	watch	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/vueuse	packages/shared/watchIgnorable/index.ts	110	watch	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/vueuse	packages/shared/watchIgnorable/index.ts	128	watch	other/function	yes	fp-framework	composable or helper called in setup
+varletjs/varlet	packages/varlet-ui-playground/src/store.ts	224	watchEffect	other/function	yes	fp-tooling	playground
+quasarframework/quasar	ui/src/components/img/QImg.js	265	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/components/input/use-mask.js	90	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/components/input/use-mask.js	92	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/components/input/use-mask.js	103	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/components/input/use-mask.js	107	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/components/uploader/uploader-core.js	169	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-anchor/use-anchor.js	181	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-anchor/use-anchor.js	188	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-anchor/use-anchor.js	196	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-fullscreen/use-fullscreen.js	22	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-fullscreen/use-fullscreen.js	26	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-fullscreen/use-fullscreen.js	32	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-model-toggle/use-model-toggle.js	128	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-model-toggle/use-model-toggle.js	131	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-panel/use-panel.js	117	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-validate/use-validate.js	65	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-validate/use-validate.js	87	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-validate/use-validate.js	99	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/private.use-validate/use-validate.js	101	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/use-form/use-form-child.js	14	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/use-id/use-id.js	39	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+quasarframework/quasar	ui/src/composables/use-meta/use-meta.js	22	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vbenjs/vue-vben-admin	apps/web-antd/src/bootstrap.ts	64	watchEffect	unbound/after-await	yes	fp-lifetime	app bootstrap or plugin setup
+vbenjs/vue-vben-admin	apps/web-antdv-next/src/bootstrap.ts	64	watchEffect	unbound/after-await	yes	fp-lifetime	app bootstrap or plugin setup
+vbenjs/vue-vben-admin	apps/web-ele/src/bootstrap.ts	67	watchEffect	unbound/after-await	yes	fp-lifetime	app bootstrap or plugin setup
+vbenjs/vue-vben-admin	apps/web-naive/src/bootstrap.ts	64	watchEffect	unbound/after-await	yes	fp-lifetime	app bootstrap or plugin setup
+vbenjs/vue-vben-admin	apps/web-tdesign/src/bootstrap.ts	67	watchEffect	unbound/after-await	yes	fp-lifetime	app bootstrap or plugin setup
+vbenjs/vue-vben-admin	packages/@core/preferences/src/preferences.ts	191	watch	other/function	yes	fp-lifetime	app bootstrap or plugin setup
+vbenjs/vue-vben-admin	packages/@core/ui-kit/form-ui/src/vben-use-form.vue	75	watch	unbound/after-await	no	fp-owned	own form values
+vbenjs/vue-vben-admin	packages/effects/common-ui/src/components/tippy/index.ts	42	watchEffect	other/function	yes	fp-lifetime	app bootstrap or plugin setup
+vbenjs/vue-vben-admin	packages/effects/plugins/src/vxe-table/init.ts	116	watch	other/function	yes	fp-lifetime	app bootstrap or plugin setup
+jeecgboot/jeecg-boot	jeecgboot-vue3/src/components/Form/src/hooks/useAdvanced.ts	46	watch	other/function	yes	fp-owned	own props
+jeecgboot/jeecg-boot	jeecgboot-vue3/src/components/Form/src/hooks/useForm.ts	46	watch	other/function	yes	fp-owned	own props
+jeecgboot/jeecg-boot	jeecgboot-vue3/src/components/Form/src/jeecg/components/JMarkdownEditor.vue	34	watch	other/function	no	fp-owned	own props
+jeecgboot/jeecg-boot	jeecgboot-vue3/src/components/Tinymce/src/Editor.vue	380	watch	other/function	no	fp-owned	own props
+jeecgboot/jeecg-boot	jeecgboot-vue3/src/components/Tinymce/src/Editor.vue	387	watch	other/function	no	fp-owned	own props
+vuejs/pinia	packages/pinia/src/devtools/plugin.ts	401	watch	unbound/callback	yes	fp-tooling	devtools integration
+vuejs/vuex	src/store-util.js	272	watch	other/function	yes	fp-lifetime	app plugin, store or singleton
+logaretm/vee-validate	packages/vee-validate/src/useField.ts	299	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+logaretm/vee-validate	packages/vee-validate/src/useField.ts	316	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+logaretm/vee-validate	packages/vee-validate/src/useField.ts	366	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+logaretm/vee-validate	packages/vee-validate/src/utils/common.ts	274	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+logaretm/vee-validate	packages/vee-validate/src/utils/common.ts	288	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+slidevjs/slidev	packages/client/composables/useDrawings.ts	109	watch	unbound/callback	yes	fp-lifetime	app plugin, store or singleton
+slidevjs/slidev	packages/client/logic/dark.ts	31	watch	module/module	yes	fp-lifetime	app plugin, store or singleton
+slidevjs/slidev	packages/client/logic/slides.ts	34	watchEffect	other/function	yes	fp-framework	helper called in setup
+slidevjs/slidev	packages/client/logic/slides.ts	39	watch	other/function	yes	fp-framework	helper called in setup
+slidevjs/slidev	packages/client/modules/v-drag.ts	23	watch	other/function	yes	fp-released	stop handle kept and called in unmounted
+slidevjs/slidev	packages/client/setup/monaco.ts	123	watchEffect	unbound/after-await	yes	fp-lifetime	app plugin, store or singleton
+slidevjs/slidev	packages/client/setup/root.ts	88	watch	other/function	yes	fp-lifetime	app plugin, store or singleton
+slidevjs/slidev	packages/client/state/syncState.ts	118	watch	other/function	yes	fp-lifetime	app plugin, store or singleton
+elk-zone/elk	app/plugins/setup-global-effects.client.ts	8	watchEffect	unbound/callback	yes	fp-lifetime	app plugin, store or singleton
+elk-zone/elk	app/plugins/setup-global-effects.client.ts	12	watchEffect	unbound/callback	yes	fp-lifetime	app plugin, store or singleton
+elk-zone/elk	app/plugins/setup-global-effects.client.ts	15	watchEffect	unbound/callback	yes	fp-lifetime	app plugin, store or singleton
+elk-zone/elk	app/plugins/setup-i18n.ts	25	watch	unbound/after-await	yes	fp-lifetime	app plugin, store or singleton
+vuejs/devtools	packages/client/src/App.vue	28	watchEffect	unbound/callback	no	fp-lifetime	once per page of the tool, or inside onMounted
+vuejs/devtools	packages/client/src/composables/graph.ts	97	watch	module/module	yes	fp-lifetime	once per page of the tool, or inside onMounted
+vuejs/devtools	packages/client/src/composables/graph.ts	463	watch	module/module	yes	fp-lifetime	once per page of the tool, or inside onMounted
+vuejs/devtools	packages/client/src/composables/state.ts	64	watch	module/module	yes	fp-lifetime	once per page of the tool, or inside onMounted
+vuejs/devtools	packages/client/src/composables/state.ts	74	watch	module/module	yes	fp-lifetime	once per page of the tool, or inside onMounted
+vuejs/devtools	packages/client/src/pages/graph.vue	30	watch	other/function	no	fp-lifetime	once per page of the tool, or inside onMounted
+vuejs/devtools	packages/client/src/pages/graph.vue	51	watch	other/function	no	fp-lifetime	once per page of the tool, or inside onMounted
+vuepress/vuepress-next	packages/client/src/devtools/setupDevtools.ts	97	watch	unbound/callback	yes	fp-tooling	devtools integration
+zammad/zammad	app/frontend/apps/desktop/components/CommonConfirmationDialog/initializeConfirmationDialog.ts	36	watch	other/function	yes	fp-lifetime	app initialiser
+zammad/zammad	app/frontend/apps/desktop/components/CommonFlyout/CommonFlyout.vue	229	watch	unbound/after-await	no	tp	after await nextTick() in onMounted; useLocalStorage there is unbound too and leaves a storage listener on window, which holds the ref and this callback, once per mount. runtime: pattern confirmed
+zammad/zammad	app/frontend/apps/desktop/pages/ticket/components/TicketDetailView/TicketDetailViewContent.vue	492	watch	unbound/callback	no	fp-owned	watches the form's or component's own state
+zammad/zammad	app/frontend/apps/desktop/pages/ticket/components/TicketDetailView/TicketDetailViewContent.vue	563	watch	other/function	no	fp-owned	watches the form's or component's own state
+zammad/zammad	app/frontend/apps/mobile/composables/useHeader.ts	27	watch	module/module	yes	fp-lifetime	app initialiser
+zammad/zammad	app/frontend/shared/components/Form/Form.vue	1209	watch	unbound/callback	no	fp-owned	watches the form's or component's own state
+zammad/zammad	app/frontend/shared/components/Form/Form.vue	1262	watch	other/function	no	fp-owned	watches the form's or component's own state
+zammad/zammad	app/frontend/shared/components/Form/fields/FieldEditor/extensions/AiAssistantTextTools.ts	195	watch	other/function	yes	fp-owned	watches the form's or component's own state
+zammad/zammad	app/frontend/shared/composables/useMetaTitle.ts	28	watch	other/function	yes	fp-lifetime	app initialiser
+zammad/zammad	app/frontend/shared/composables/useSelectOptions.ts	214	watch	other/function	yes	fp-owned	watches the form's or component's own state
+zammad/zammad	app/frontend/shared/composables/useSelectOptions.ts	265	watch	other/function	yes	fp-owned	watches the form's or component's own state
+zammad/zammad	app/frontend/shared/initializer/storeSubscriptions.ts	16	watch	other/function	yes	fp-lifetime	app initialiser
+zammad/zammad	app/frontend/shared/initializer/storeSubscriptions.ts	19	watch	unbound/callback	yes	fp-lifetime	app initialiser
+zammad/zammad	app/frontend/shared/initializer/storeSubscriptions.ts	27	watch	unbound/callback	yes	fp-lifetime	app initialiser
+zammad/zammad	app/frontend/shared/initializer/storeSubscriptions.ts	45	watch	other/function	yes	fp-lifetime	app initialiser
+zammad/zammad	app/frontend/shared/server/connection.ts	111	watch	other/function	yes	fp-lifetime	app initialiser
+massCodeIO/massCode	src/renderer/components/editor/Editor.vue	220	watch	other/function	no	fp-framework	init() runs synchronously in onMounted
+massCodeIO/massCode	src/renderer/components/editor/Editor.vue	233	watch	other/function	no	fp-framework	init() runs synchronously in onMounted
+massCodeIO/massCode	src/renderer/components/editor/Editor.vue	241	watch	other/function	no	fp-framework	init() runs synchronously in onMounted
+massCodeIO/massCode	src/renderer/components/editor/Editor.vue	250	watch	other/function	no	fp-framework	init() runs synchronously in onMounted
+massCodeIO/massCode	src/renderer/components/editor/Editor.vue	259	watch	other/function	no	fp-framework	init() runs synchronously in onMounted
+massCodeIO/massCode	src/renderer/components/editor/code-image/CodeImage.vue	61	watch	other/function	no	fp-framework	init() runs synchronously in onMounted
+massCodeIO/massCode	src/renderer/components/editor/code-image/CodeImage.vue	67	watch	other/function	no	fp-framework	init() runs synchronously in onMounted
+massCodeIO/massCode	src/renderer/components/editor/code-image/CodeImage.vue	75	watch	other/function	no	fp-framework	init() runs synchronously in onMounted
+massCodeIO/massCode	src/renderer/components/editor/json-visualizer/DialogInfo.vue	57	watch	other/function	no	fp-framework	init() runs synchronously in onMounted
+massCodeIO/massCode	src/renderer/components/editor/json-visualizer/DialogInfo.vue	68	watch	other/function	no	fp-framework	init() runs synchronously in onMounted
+massCodeIO/massCode	src/renderer/composables/useApp.ts	79	watch	module/module	yes	fp-lifetime	app plugin, store or singleton
+massCodeIO/massCode	src/renderer/composables/useApp.ts	87	watch	module/module	yes	fp-lifetime	app plugin, store or singleton
+massCodeIO/massCode	src/renderer/composables/useEditor.ts	10	watch	module/module	yes	fp-lifetime	app plugin, store or singleton
+massCodeIO/massCode	src/renderer/composables/useFolders.ts	100	watch	module/module	yes	fp-lifetime	app plugin, store or singleton
+massCodeIO/massCode	src/renderer/composables/useTheme.ts	9	watch	module/module	yes	fp-lifetime	app plugin, store or singleton
+CorentinTh/it-tools	src/composable/computed/catchedComputed.ts	10	watchEffect	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+CorentinTh/it-tools	src/composable/computedRefreshable.ts	16	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+CorentinTh/it-tools	src/composable/computedRefreshable.ts	36	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+CorentinTh/it-tools	src/stores/style.store.ts	12	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+dcloudio/uni-app	packages/uni-app-harmony/src/service/api/location/locationChange.ts	53	watch	unbound/callback	yes	fp-not-registration	a local function called watch
+dcloudio/uni-app	packages/uni-app-harmony/src/service/api/location/locationChange.ts	91	watch	unbound/callback	yes	fp-not-registration	a local function called watch
+dcloudio/uni-app	packages/uni-app-harmony/src/view/components/map/MapCircle.tsx	100	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-harmony/src/view/components/map/MapMarker.tsx	462	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-harmony/src/view/components/map/MapPolyline.tsx	126	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-harmony/src/view/components/map/index.tsx	341	watch	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-harmony/src/view/components/map/map-polygon/index.tsx	142	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/helpers/useCover.ts	187	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/helpers/useCover.ts	193	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/helpers/useCover.ts	200	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/ad/index.tsx	61	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/ad/index.tsx	66	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/ad/index.tsx	74	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/live-pusher/index.tsx	84	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/live-pusher/index.tsx	89	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/live-pusher/index.tsx	94	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/MapCircle.tsx	100	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/MapMarker.tsx	462	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/MapPolyline.tsx	126	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map-polygon/index.tsx	142	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map-web.tsx	340	watch	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map.tsx	215	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map.tsx	220	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map.tsx	225	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map.tsx	228	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map.tsx	234	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map.tsx	243	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map.tsx	250	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map.tsx	257	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/map/map.tsx	264	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/video/index.tsx	222	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/video/index.tsx	227	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/components/video/index.tsx	232	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-app-plus/src/view/framework/dom/elements/UniElement.ts	65	watch	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-components/src/vue/list-view/index.tsx	691	watch	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/dist-x/uni-h5.cjs.js	9164	watch	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/dist-x/uni-h5.cjs.js	10952	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/dist-x/uni-h5.cjs.js	11157	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/dist-x/uni-h5.cjs.js	11264	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/dist-x/uni-h5.cjs.js	11468	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/dist-x-vapor/uni-h5.cjs.js	9155	watch	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/dist-x-vapor/uni-h5.cjs.js	10934	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/dist-x-vapor/uni-h5.cjs.js	11139	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/dist-x-vapor/uni-h5.cjs.js	11246	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/dist-x-vapor/uni-h5.cjs.js	11450	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/framework/setup/page.ts	399	watch	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/framework/setup/page.ts	412	watch	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/view/components/map/MapCircle.tsx	100	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/view/components/map/MapMarker.tsx	462	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/view/components/map/MapPolyline.tsx	126	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/view/components/map/index.tsx	342	watch	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/view/components/map/map-polygon/index.tsx	143	watch	unbound/callback	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/view/components/web-view/index-x.tsx	53	watchEffect	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/view/components/web-view/index-x.tsx	61	watchEffect	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/view/components/web-view/index.tsx	71	watchEffect	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+dcloudio/uni-app	packages/uni-h5/src/view/components/web-view/index.tsx	79	watchEffect	other/function	yes	fp-owned	watches the component's own props, attrs or page state
+youzan/vant	packages/vant/src/composables/on-popup-reopen.ts	10	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+youzan/vant	packages/vant-cli/site/mobile/router.js	98	watch	module/module	yes	fp-tooling	documentation site
+nuxt/devtools	packages/devtools/client/setup/vue-devtools.ts	38	watchEffect	other/function	yes	fp-lifetime	once per page of the tool, or inside onMounted
+nuxt/devtools	packages/devtools/src/runtime/plugins/devtools.client.ts	52	watchEffect	unbound/callback	yes	fp-lifetime	once per page of the tool, or inside onMounted
+nuxt/devtools	packages/devtools/src/runtime/plugins/view/client.ts	437	watch	other/function	yes	fp-lifetime	once per page of the tool, or inside onMounted
+vuejs/apollo	packages/vue-apollo-composable/src/useQuery.ts	612	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuejs/apollo	packages/vue-apollo-composable/src/util/loadingTracking.ts	67	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+vuejs/router	packages/router/src/devtools.ts	141	watch	unbound/callback	yes	fp-tooling	devtools integration
+epicmaxco/vuestic-ui	packages/nuxt/src/runtime/plugin.ts	82	watch	unbound/callback	yes	fp-lifetime	plugin install
+epicmaxco/vuestic-ui	packages/ui/src/composables/std/internal/props/useLengthProp.ts	38	watch	unbound/callback	yes	fp-framework	shared composable or helper called in setup
+epicmaxco/vuestic-ui	packages/ui/src/utils/watch-async.ts	9	watch	other/function	yes	fp-framework	shared composable or helper called in setup
+vuejs/composition-api	test-dts/watch.test-d.tsx	8	watch	module/module	yes	fp-tooling	type tests
+vuejs/composition-api	test-dts/watch.test-d.tsx	14	watch	module/module	yes	fp-tooling	type tests
+vuejs/composition-api	test-dts/watch.test-d.tsx	27	watch	module/module	yes	fp-tooling	type tests
+vuejs/composition-api	test-dts/watch.test-d.tsx	39	watch	module/module	yes	fp-tooling	type tests
+vuejs/composition-api	test-dts/watch.test-d.tsx	52	watch	module/module	yes	fp-tooling	type tests
+vuejs/composition-api	test-dts/watch.test-d.tsx	61	watch	module/module	yes	fp-tooling	type tests
+vuejs/composition-api	test-dts/watch.test-d.tsx	71	watch	module/module	yes	fp-tooling	type tests
+vuejs/composition-api	test-dts/watch.test-d.tsx	87	watch	module/module	yes	fp-tooling	type tests
+vuelidate/vuelidate	packages/vuelidate/src/core.js	481	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+logaretm/villus	packages/villus/src/useQuery.ts	185	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+harlan-zw/nuxt-simple-robots	client/composables/rpc.ts	18	watchEffect	unbound/callback	yes	fp-lifetime	once per page of the tool, or inside onMounted
+vueuse/motion	src/features/eventListeners.ts	91	watch	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/motion	src/features/lifeCycleHooks.ts	7	watch	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/motion	src/features/syncVariants.ts	6	watch	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/motion	src/reactiveStyle.ts	20	watch	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/motion	src/reactiveTransform.ts	28	watch	other/function	yes	fp-framework	composable or helper called in setup
+vueuse/motion	src/utils/element.ts	10	watch	other/function	yes	fp-framework	composable or helper called in setup
+vuejs/vue-rx	src/methods/watchAsObservable.js	17	watch	other/function	yes	fp-owned	watches the component's own expression, unsubscribed with it
+unjs/unhead	packages/vue/src/components.ts	76	watchEffect	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+unjs/unhead	packages/vue/src/composables.ts	45	watchEffect	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+unjs/unhead	packages/vue/src/legacy.ts	95	watchEffect	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+unjs/unhead	packages/vue/src/legacy.ts	101	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+unocss/unocss	interactive/app/composables/state.ts	57	watch	module/module	yes	fp-tooling	documentation app
+formkit/formkit	packages/vue/src/FormKitSchema.ts	214	watchEffect	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+formkit/formkit	packages/vue/src/bindings.ts	524	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+formkit/formkit	packages/vue/src/composables/useInput.ts	352	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+histoire-dev/histoire	packages/histoire-app/src/app/sandbox.ts	86	watch	module/module	yes	fp-lifetime	once per page of the tool, or inside onMounted
+histoire-dev/histoire	packages/histoire-app/src/app/util/dark.ts	19	watch	module/module	yes	fp-lifetime	once per page of the tool, or inside onMounted
+nuxt-modules/i18n	src/runtime/plugins/i18n.ts	69	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+shopware/frontends	packages/composables/src/usePrice/usePrice.ts	82	watch	other/function	yes	fp-framework	in a scope: useToggleScope, a shared composable, or a helper that setup calls directly
+alibaba/weex	runtime/frameworks/legacy/vm/compiler.js	308	watch	other/function	yes	fp-owned	weex's own watcher on its own vm
+alibaba/weex	runtime/frameworks/legacy/vm/index.js	127	watch	other/function	yes	fp-owned	weex's own watcher on its own vm
