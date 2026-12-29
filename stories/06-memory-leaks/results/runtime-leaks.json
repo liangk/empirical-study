@@ -5,6 +5,8 @@
   "vue2": "2.7.16",
   "angular": "21.2.28",
   "rxjs": "7.8.2",
+  "vueuse": "14.2.1",
+  "sortablejs": "1.15.7",
   "cycles": 50,
   "cases": [
     {
@@ -199,6 +201,166 @@
     },
     {
       "case": "M202 disconnected on unmount",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M008 VueUse useDraggable, unmounted mid-drag",
+      "source": "package",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M008 dropped before unmount",
+      "source": "control",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M187 carbon swipe events after destroy",
+      "source": "original",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M187 removing the same function",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M002 ant-design-vue useBreakpoint, theme changed",
+      "source": "original",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M002 theme not changed",
+      "source": "control",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M167 kibana ChatService",
+      "source": "copy",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M167 unsubscribed on abort",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M323 Angular-JumpStart parent route params",
+      "source": "copy",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M323 with takeUntilDestroyed",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M051 amplify media timer",
+      "source": "copy",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M051 cleared on unmount",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M013 excalidraw text editor, wheel click after submit",
+      "source": "copy",
+      "listenersLeft": 100,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M013 removed with capture",
+      "source": "fixed",
+      "listenersLeft": 0,
+      "expectedToLeak": false,
+      "mounted": 50,
+      "alive": 0,
+      "left": "nothing",
+      "agrees": true
+    },
+    {
+      "case": "M118 typebot recorder, closed while asking",
+      "source": "copy",
+      "listenersLeft": 0,
+      "expectedToLeak": true,
+      "mounted": 50,
+      "alive": 50,
+      "left": "component",
+      "agrees": true
+    },
+    {
+      "case": "M118 checking after the await",
       "source": "fixed",
       "listenersLeft": 0,
       "expectedToLeak": false,

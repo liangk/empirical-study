@@ -1,0 +1,67 @@
+blind_id	id	first	second	final	reason
+C002	M028	fp-released	unsure	fp-released	file over 2 MB, not kept; read once only
+C003	M358	tp	fp-lifetime	tp	control: the guard is per event object, and new ones are made each time
+C011	M213	fp-tooling	unsure	fp-tooling	file over 2 MB, not kept; read once only
+C015	M249	fp-released	fp-owned	fp-released	both are false positives; first label kept, not adjudicated
+C052	M071	fp-tooling	fp-released	fp-tooling	both are false positives; first label kept, not adjudicated
+C054	M085	fp-tooling	unsure	fp-tooling	file over 2 MB, not kept; read once only
+C057	M152	fp-lifetime	fp-completes	fp-lifetime	both are false positives; first label kept, not adjudicated
+C062	M031	fp-released	fp-tooling	fp-released	both are false positives; first label kept, not adjudicated
+C063	M154	fp-tooling	unsure	fp-tooling	file over 2 MB, not kept; read once only
+C073	M051	fp-owned	tp	tp	media elements get no unload event, so the listener that should clear the 3 s timer never runs and the timer holds the element; per tracked element. runtime: confirmed
+D012	M020	fp-oneshot	fp-completes	fp-oneshot	both are false positives; first label kept, not adjudicated
+D018	M200	fp-released	fp-owned	fp-released	both are false positives; first label kept, not adjudicated
+D019	M308	fp-released	fp-lifetime	fp-released	both are false positives; first label kept, not adjudicated
+D021	M114	fp-tooling	fp-not-registration	fp-tooling	both are false positives; first label kept, not adjudicated
+D024	M135	fp-oneshot	fp-released	fp-oneshot	both are false positives; first label kept, not adjudicated
+D028	M095	fp-owned	fp-released	fp-owned	both are false positives; first label kept, not adjudicated
+D035	M044	fp-oneshot	fp-released	fp-oneshot	both are false positives; first label kept, not adjudicated
+D038	M103	fp-lifetime	fp-tooling	fp-lifetime	both are false positives; first label kept, not adjudicated
+D044	M433	fp-lifetime	fp-tooling	fp-lifetime	both are false positives; first label kept, not adjudicated
+D048	M241	fp-released	tp	tp	with noPause the pause() that ends the interval after destroy does nothing; timer queue; per carousel. rare-path
+D054	M427	fp-released	tp	tp	every token_refresh starts new subscriptions and overwrites the only handle that stops the old ones; websocket client; per refresh (as M214)
+D063	M329	fp-released	fp-owned	fp-released	both are false positives; first label kept, not adjudicated
+D068	M247	fp-released	tp	tp	the same as M427, for settings
+D070	M187	fp-released	tp	tp	broken-cleanup: destroy removes newly built handlers and then adds another set to the caller's container; per init and destroy on one container. runtime: confirmed. rare-path
+D071	M167	fp-lifetime	tp	tp	each ChatService subscribes the plugin-level scope$ in its constructor and never unsubscribes; per service.start(). runtime: confirmed
+E002	M359	fp-released	unsure	fp-released	file over 2 MB, not kept; read once only
+E005	M340	fp-tooling	unsure	fp-tooling	file over 2 MB, not kept; read once only
+E011	M431	fp-tooling	fp-lifetime	fp-tooling	both are false positives; first label kept, not adjudicated
+E016	M424	fp-not-registration	fp-tooling	fp-not-registration	both are false positives; first label kept, not adjudicated
+E032	M434	fp-owned	fp-released	fp-owned	both are false positives; first label kept, not adjudicated
+E036	M106	fp-oneshot	fp-tooling	fp-oneshot	both are false positives; first label kept, not adjudicated
+E043	M281	fp-released	tp	tp	unmounted in mid-drag: the effect cleanup removes only mousedown, and onMouseUp gives up when the ref is null; document; per drag. rare-path
+E044	M142	fp-released	fp-lifetime	fp-released	both are false positives; first label kept, not adjudicated
+E048	M328	fp-released	fp-owned	fp-released	both are false positives; first label kept, not adjudicated
+E055	M351	fp-oneshot	fp-released	fp-oneshot	both are false positives; first label kept, not adjudicated
+E056	M157	fp-not-registration	tp	tp	if the map script fails to load, the module-level callback list is never emptied; per map mounted after that. rare-path
+E064	M191	fp-oneshot	fp-released	fp-oneshot	both are false positives; first label kept, not adjudicated
+F004	M008	fp-released	tp	tp	unmounted in mid-drag near the edge: nothing stops the auto-scroll interval on scope dispose; timer queue; per use. runtime: confirmed with the published 14.2.1. rare-path
+F031	M347	fp-released	fp-lifetime	fp-released	both are false positives; first label kept, not adjudicated
+F034	M410	fp-released	fp-owned	fp-released	both are false positives; first label kept, not adjudicated
+F036	M148	fp-oneshot	tp	tp	destroyed while a step button is held: the timeout re-arms itself for ever; per instance. rare-path
+F039	M396	fp-tooling	fp-oneshot	fp-tooling	both are false positives; first label kept, not adjudicated
+F043	M013	fp-released	tp	tp	broken-cleanup: pointerdown is added with capture and removed without, so after submit a wheel or menu click adds blur again and handleSubmit returns early; window; per edit. runtime: confirmed
+F045	M021	fp-released	fp-owned	fp-released	both are false positives; first label kept, not adjudicated
+F054	M294	fp-oneshot	fp-completes	fp-oneshot	both are false positives; first label kept, not adjudicated
+F062	M050	fp-oneshot	fp-released	fp-oneshot	both are false positives; first label kept, not adjudicated
+F064	M004	fp-completes	fp-lifetime	fp-completes	both are false positives; first label kept, not adjudicated
+F068	M283	fp-released	fp-lifetime	fp-released	both are false positives; first label kept, not adjudicated
+G015	M171	fp-oneshot	fp-released	fp-oneshot	both are false positives; first label kept, not adjudicated
+G017	M323	fp-owned	tp	tp	subscribes the parent route's params, which outlive the tab; per tab switch. runtime: confirmed
+G019	M214	tp	fp-released	tp	control: the stop handle is overwritten before it is called (batch 2 found this in the sibling files)
+G020	M110	fp-oneshot	fp-released	fp-oneshot	both are false positives; first label kept, not adjudicated
+G022	M002	fp-released	tp	tp	broken-cleanup: after a theme change onUnmounted unsubscribes from a new object, so the old matchMedia listeners stay; per mounted instance. runtime: confirmed. rare-path
+G027	M140	fp-lifetime	tp	tp	registers again after a cancelled unload or a bfcache restore and adds another anonymous listener; document; per registration. rare-path
+G030	M039	fp-owned	fp-lifetime	fp-owned	both are false positives; first label kept, not adjudicated
+G034	M089	fp-oneshot	fp-tooling	fp-oneshot	both are false positives; first label kept, not adjudicated
+G036	M082	fp-released	fp-owned	fp-released	both are false positives; first label kept, not adjudicated
+G038	M296	fp-owned	fp-released	fp-owned	both are false positives; first label kept, not adjudicated
+G047	M270	fp-oneshot	fp-released	fp-oneshot	both are false positives; first label kept, not adjudicated
+G053	M318	fp-oneshot	fp-released	fp-oneshot	both are false positives; first label kept, not adjudicated
+G056	M107	fp-released	fp-tooling	fp-released	both are false positives; first label kept, not adjudicated
+G058	M377	fp-released	fp-owned	fp-released	both are false positives; first label kept, not adjudicated
+G060	M118	fp-oneshot	tp	tp	closed while the microphone prompt is open: recording starts after the cleanup and the frame loop never ends; per attempt. runtime: confirmed. rare-path
+G068	M238	fp-lifetime	tp	tp	reportSize() makes a new ResizeObserver on documentElement at every render(), never disconnected; per hash change
+G069	M059	fp-oneshot	fp-tooling	fp-oneshot	both are false positives; first label kept, not adjudicated
+G071	M176	fp-oneshot	fp-released	fp-oneshot	both are false positives; first label kept, not adjudicated

@@ -1,4 +1,4 @@
-// The eight leaks of eval/labels.tsv, each next to the same code cleaned up.
+// The leaks of eval/labels.tsv that can be run on their own, each next to the same code cleaned up.
 // `tree:` imports are the projects' own files at the scanned commit (needs KEEP);
 // the others are minimal copies, because the original needs its whole app.
 import '@angular/compiler';
@@ -13,6 +13,11 @@ import Vue2 from 'vue2';
 import { BehaviorSubject, publishReplay, refCount, filter, map, distinctUntilChanged, shareReplay, switchMap, of, take, tap } from 'rxjs';
 import Sortable from 'sortablejs';
 import { combineLatest, mergeMap } from 'rxjs';
+import { computed, onMounted, onScopeDispose, onUnmounted, ref } from 'vue';
+import { useDraggable } from '@vueuse/core';
+import { registerSwipeEvents } from 'tree:234/packages/utilities/src/carousel/swipeEvents.ts';
+import useBreakpoint from 'tree:109/components/_util/hooks/useBreakpoint.ts';
+import { themeToken } from 'theme-stub';
 import ContextMenu from 'tree:36/app/src/directives/context-menu.ts';
 import { useEditState } from 'tree:67/packages/tinacms/src/react.tsx';
 import { graphQlQuery, setTargetOrigin } from 'tree:252/packages/ui-devkit/src/client/devkit-client-api.ts';
@@ -83,6 +88,33 @@ const sortable = (fixed) => () => vue3((held) => { let s; return () => h('ul', {
 // oruga: the observer also watches a fieldset around the input, which stays mounted.
 const fieldset = (fixed) => () => { const F = document.body.appendChild(document.createElement('fieldset')); return react((held) => { useEffect(() => { const o = new MutationObserver(() => use(held)); o.observe(F, { attributeFilter: ['disabled'] }); return () => { if (fixed) o.disconnect(); }; }, []); return null; }); };
 
+
+// ---- second blind reading --------------------------------------------------------
+// VueUse: unmounted while dragging near the edge of a scrolling container.
+const pointer = (type, target, x) => target.dispatchEvent(new PointerEvent(type, { bubbles: true, button: 0, clientX: x, clientY: 50 }));
+const draggable = (drop) => () => {
+  const box = document.body.appendChild(document.createElement('div')); box.style.cssText = 'position:fixed;left:0;top:0;width:200px;height:200px;overflow:auto'; box.innerHTML = '<div style="width:900px;height:900px"></div>';
+  const [mount, unmount] = vue3((held) => { const el = ref(); useDraggable(el, { containerElement: box, autoScroll: true, onMove: () => use(held) }); onScopeDispose(() => use(held)); return () => h('p', { ref: el, style: 'position:fixed;left:100px;top:40px;width:20px;height:20px;margin:0' }); });
+  return [async () => { await mount(); const p = [...document.querySelectorAll('p')].pop(); pointer('pointerdown', p, 105); pointer('pointermove', window, 190); await nextTick(); await sleep(20); if (drop) { pointer('pointerup', window, 190); await nextTick(); } }, unmount];
+};
+// carbon: destroyEvents() runs the first line; the container is the caller's and stays.
+const swipe = (fixed) => () => { const box = document.createElement('div'); (window.boxes ??= []).push(box); let held;
+  return [() => { held = newHeld(); const mine = held; box.next = null; const go = () => use(mine); if (!fixed) registerSwipeEvents(box, go, go, false); else { box.go = go; box.addEventListener('wheel', go); } }, () => { const mine = held; const go = () => use(mine); if (!fixed) registerSwipeEvents(box, go, go, true); else box.removeEventListener('wheel', box.go), box.go = null; held = null; }]; };
+// ant-design-vue: the theme token changes while the component is mounted.
+const breakpoint = (change) => () => { const [mount, unmount] = vue3((held) => { const screens = useBreakpoint(); screens.held = held; return () => h('i', screens.value.xs); }); return [async () => { await mount(); if (change) { themeToken.value = { ...themeToken.value }; await nextTick(); } }, unmount]; };
+// kibana: one ChatService per service.start(), all on the plugin's scope$.
+const scope$ = new BehaviorSubject(['all']);
+const chat = (fixed) => () => react((held) => { useEffect(() => { const c = new AbortController(); class ChatService { constructor() { this.held = held; this.sub = scope$.subscribe(() => this.initialize()); if (fixed) c.signal.addEventListener('abort', () => this.sub.unsubscribe()); } initialize() { use(this.held); } } new ChatService(); return () => c.abort(); }, []); return null; });
+// Angular-JumpStart: the parent route stays while its tabs switch.
+const parentParams = new BehaviorSubject({ id: '1' });
+const tab = (fixed) => () => angular((self) => { const d = inject(DestroyRef); parentParams.pipe(fixed ? takeUntilDestroyed(d) : tap()).subscribe(() => use(self.held)); });
+// amplify: media elements get no unload event, so this never clears the timer.
+const media = (fixed) => () => react((held) => { const r = useRef(); useEffect(() => { const el = r.current; const timer = setInterval(() => use(held), 3000); el.addEventListener('unload', () => clearInterval(timer)); return () => { if (fixed) clearInterval(timer); }; }, []); return <video ref={r} />; });
+// excalidraw: pointerdown is added with capture and removed without; a later wheel click then re-adds blur.
+const wysiwyg = (fixed) => () => { let submit; return [() => { const held = newHeld(); let destroyed = false; const handleSubmit = () => { if (destroyed) return; destroyed = true; window.removeEventListener('pointerdown', onPointerDown, fixed); window.removeEventListener('blur', handleSubmit); use(held); }; const onPointerDown = (e) => { if (e.button === 1) window.addEventListener('blur', handleSubmit); }; window.addEventListener('pointerdown', onPointerDown, { capture: true }); submit = handleSubmit; }, () => { submit(); submit = null; window.dispatchEvent(new PointerEvent('pointerdown', { button: 1 })); }]; };
+// typebot: closed while the microphone prompt is still open.
+const recorder = (fixed) => () => vue3((held) => { let id, gone = false; const draw = () => { use(held); id = requestAnimationFrame(draw); }; onMounted(async () => { await sleep(30); if (fixed && gone) return; id = requestAnimationFrame(draw); }); onUnmounted(() => { gone = true; cancelAnimationFrame(id); }); return () => null; });
+
 // [id, source, expected retained, make]
 const list = [
   ['M141 tinacms useEditState', 'original', true, () => react((held) => <EditState held={held} />)],
@@ -106,6 +138,23 @@ const list = [
   ['M416 with destroy()', 'fixed', false, sortable(true)],
   ['M202 oruga observer on an ancestor fieldset', 'copy', true, fieldset(false)],
   ['M202 disconnected on unmount', 'fixed', false, fieldset(true)],
+  // Found by the second blind reading of the other 350
+  ['M008 VueUse useDraggable, unmounted mid-drag', 'package', true, draggable(false)],
+  ['M008 dropped before unmount', 'control', false, draggable(true)],
+  ['M187 carbon swipe events after destroy', 'original', true, swipe(false)],
+  ['M187 removing the same function', 'fixed', false, swipe(true)],
+  ['M002 ant-design-vue useBreakpoint, theme changed', 'original', true, breakpoint(true)],
+  ['M002 theme not changed', 'control', false, breakpoint(false)],
+  ['M167 kibana ChatService', 'copy', true, chat(false)],
+  ['M167 unsubscribed on abort', 'fixed', false, chat(true)],
+  ['M323 Angular-JumpStart parent route params', 'copy', true, tab(false)],
+  ['M323 with takeUntilDestroyed', 'fixed', false, tab(true)],
+  ['M051 amplify media timer', 'copy', true, media(false)],
+  ['M051 cleared on unmount', 'fixed', false, media(true)],
+  ['M013 excalidraw text editor, wheel click after submit', 'copy', true, wysiwyg(false)],
+  ['M013 removed with capture', 'fixed', false, wysiwyg(true)],
+  ['M118 typebot recorder, closed while asking', 'copy', true, recorder(false)],
+  ['M118 checking after the await', 'fixed', false, recorder(true)],
   // What the labels call harmless, in React and Angular
   ['React: setTimeout in an effect, not cleared, fired', 'control', false, () => react((held) => { useEffect(() => { setTimeout(() => use(held), 5); }, []); return null; })],
   ['React: listener on own element, not removed', 'control', false, () => react((held) => { const r = useRef(); useEffect(() => { r.current.addEventListener('click', () => use(held)); }, []); return <p ref={r}>x</p>; })],

@@ -1,17 +1,17 @@
 id	repo	file	line	label	note
 M001	codesandbox/codesandbox-client	packages/sandbox-hooks/errors/index.js	137	fp-lifetime	
-M002	vueComponent/ant-design-vue	components/_util/hooks/useBreakpoint.ts	12	fp-released	
+M002	vueComponent/ant-design-vue	components/_util/hooks/useBreakpoint.ts	12	tp	broken-cleanup: after a theme change onUnmounted unsubscribes from a new object, so the old matchMedia listeners stay; per mounted instance. runtime: confirmed. rare-path
 M003	toeverything/AFFiNE	packages/frontend/core/src/modules/quicksearch/views/cmdk.tsx	136	fp-oneshot	
 M004	SAP/spartacus	feature-libs/asm/root/services/asm-auth-http-header.service.ts	30	fp-completes	
 M005	cloudfoundry/stratos	src/frontend/packages/cloud-foundry/src/shared/components/cards/service-summary-card/service-summary-card.component.ts	14	tp	no removal; service$ is a chain on the NgRx store, which outlives the page; per card. runtime: confirmed
 M006	quasarframework/quasar	ui/src/utils/throttle/throttle.js	7	fp-oneshot	
 M007	makeplane/plane	apps/space/core/hooks/use-intersection-observer.tsx	25	fp-released	
-M008	vueuse/vueuse	packages/core/useDraggable/index.ts	267	fp-released	
+M008	vueuse/vueuse	packages/core/useDraggable/index.ts	267	tp	unmounted in mid-drag near the edge: nothing stops the auto-scroll interval on scope dispose; timer queue; per use. runtime: confirmed with the published 14.2.1. rare-path
 M009	ionic-team/ionic-framework	core/src/components/popover/utils.ts	215	fp-released	
 M010	vmware-clarity/ng-clarity	projects/addons/a11y/resize/element-resize.service.ts	22	fp-released	
 M011	tamagui/tamagui	code/tamagui.dev/features/studio/theme/StudioAIBar.tsx	120	fp-released	
 M012	SAP/spartacus	projects/storefrontlib/cms-components/myaccount/my-coupons/coupon-card/coupon-card.component.ts	24	fp-completes	
-M013	excalidraw/excalidraw	packages/excalidraw/wysiwyg/textWysiwyg.tsx	707	fp-released	
+M013	excalidraw/excalidraw	packages/excalidraw/wysiwyg/textWysiwyg.tsx	707	tp	broken-cleanup: pointerdown is added with capture and removed without, so after submit a wheel or menu click adds blur again and handleSubmit returns early; window; per edit. runtime: confirmed
 M014	hedgedoc/hedgedoc	commons/src/message-transporters/message-transporter.ts	246	fp-released	
 M015	n8n-io/n8n	packages/nodes-base/utils/connection-pool-manager.ts	67	fp-lifetime	
 M016	ever-co/ever-gauzy	apps/gauzy/src/app/pages/settings/email-history/email-history.component.ts	66	fp-released	
@@ -49,7 +49,7 @@ M047	n8n-io/n8n	packages/frontend/editor-ui/src/features/execution/logs/composab
 M048	backstage/backstage	plugins/catalog-backend-module-incremental-ingestion/src/module/WrapperProviders.ts	148	fp-lifetime	
 M049	vmware-clarity/ng-clarity	projects/angular/src/popover/dropdown/dropdown-item.ts	69	fp-oneshot	
 M050	vueuse/vueuse	packages/core/useRafFn/index.ts	86	fp-oneshot	
-M051	aws-amplify/amplify-js	packages/analytics/src/providers/personalize/utils/autoTrackMedia.ts	122	fp-owned	
+M051	aws-amplify/amplify-js	packages/analytics/src/providers/personalize/utils/autoTrackMedia.ts	122	tp	media elements get no unload event, so the listener that should clear the 3 s timer never runs and the timer holds the element; per tracked element. runtime: confirmed
 M052	ionic-team/ionic-framework	core/src/components/picker-column/picker-column.tsx	155	fp-owned	observer-own-element
 M053	jestjs/jest	packages/jest-fake-timers/src/__tests__/legacyFakeTimers.test.ts	1552	fp-tooling	
 M054	dcloudio/uni-app	packages/uni-h5/dist-x-vapor/uni-h5.cjs.js	697	fp-released	
@@ -116,7 +116,7 @@ M114	elastic/kibana	src/core/test-helpers/model-versions/src/test_bed/elasticsea
 M115	angular/components	src/cdk/text-field/autosize.ts	167	fp-released	
 M116	NG-ZORRO/ng-zorro-antd	components/tabs/tab-body.component.ts	82	fp-oneshot	
 M117	ever-co/ever-gauzy	packages/ui-core/core/src/lib/components/sidebar-menu/menu-items/concrete/children-menu-item/children-menu-item.component.ts	8	fp-released	
-M118	baptisteArno/typebot.io	packages/embeds/js/src/features/blocks/inputs/textInput/components/VoiceRecorder.tsx	85	fp-oneshot	
+M118	baptisteArno/typebot.io	packages/embeds/js/src/features/blocks/inputs/textInput/components/VoiceRecorder.tsx	85	tp	closed while the microphone prompt is open: recording starts after the cleanup and the frame loop never ends; per attempt. runtime: confirmed. rare-path
 M119	NativeScript/NativeScript	apps/automated/src/timer/timer-tests.ts	67	fp-tooling	
 M120	NativeScript/angular	apps/nativescript-demo-ng/src/app/item/items.component.ts	36	fp-tooling	
 M121	ever-co/ever-gauzy	packages/plugins/integration-zapier-ui/src/lib/components/zapier-authorize/zapier-authorize.component.ts	65	fp-released	
@@ -138,7 +138,7 @@ M136	dcloudio/uni-app	packages/uni-h5/lib/automator.js	16	fp-tooling
 M137	calcom/cal.com	companion/extension/entrypoints/content.ts	3654	fp-owned	
 M138	OnsenUI/OnsenUI	react-onsenui/src/components/RouterNavigator.jsx	166	fp-released	
 M139	primefaces/primevue	packages/primevue/src/textarea/Textarea.vue	15	fp-oneshot	
-M140	n8n-io/n8n	packages/frontend/editor-ui/src/app/workers/coordinator/index.ts	97	fp-lifetime	
+M140	n8n-io/n8n	packages/frontend/editor-ui/src/app/workers/coordinator/index.ts	97	tp	registers again after a cancelled unload or a bfcache restore and adds another anonymous listener; document; per registration. rare-path
 M141	tinacms/tinacms	packages/tinacms/src/react.tsx	184	tp	effect returns nothing; anonymous message listener on window; per component using the hook. runtime: confirmed
 M142	codesandbox/codesandbox-client	packages/app/src/sandbox/compile.ts	475	fp-released	
 M143	ever-co/ever-gauzy	packages/plugins/public-layout-ui/src/lib/components/appointment-form/appointment-form.component.ts	39	fp-released	
@@ -146,7 +146,7 @@ M144	lobehub/lobe-chat	apps/desktop/src/main/controllers/NotificationCtr.ts	162	
 M145	ever-co/ever-gauzy	apps/gauzy/src/app/pages/settings/roles-permissions/roles-permissions.component.ts	75	fp-released	
 M146	ionic-team/ionic-framework	core/src/utils/keyboard/keyboard.ts	62	fp-lifetime	
 M147	marktext/marktext	src/muya/lib/ui/linkTools/index.js	48	fp-oneshot	
-M148	NG-ZORRO/ng-zorro-antd	components/input-number/input-number.component.ts	521	fp-oneshot	
+M148	NG-ZORRO/ng-zorro-antd	components/input-number/input-number.component.ts	521	tp	destroyed while a step button is held: the timeout re-arms itself for ever; per instance. rare-path
 M149	element-plus/element-plus	packages/directives/repeat-click/index.ts	58	fp-released	
 M150	marmelab/react-admin	packages/ra-ui-materialui/src/input/AutocompleteInput.stories.tsx	1315	fp-tooling	
 M151	dcloudio/uni-app	packages/uni-core/src/view/bridge/subscribeViewMethod.ts	14	fp-released	
@@ -155,7 +155,7 @@ M153	ever-co/ever-gauzy	packages/plugins/integration-zapier-ui/src/lib/component
 M154	vercel/hyper	bin/yarn-standalone.js	140972	fp-tooling	
 M155	ever-co/ever-gauzy	packages/plugins/job-proposal-ui/src/lib/proposal-template/components/proposal-template/proposal-template.component.ts	117	fp-released	
 M156	formkit/formkit	packages/addons/src/plugins/autoAnimatePlugin.ts	27	fp-released	
-M157	dcloudio/uni-app	packages/uni-h5/dist-x-vapor/uni-h5.es.js	26443	fp-not-registration	
+M157	dcloudio/uni-app	packages/uni-h5/dist-x-vapor/uni-h5.es.js	26443	tp	if the map script fails to load, the module-level callback list is never emptied; per map mounted after that. rare-path
 M158	angular/components	src/material/tooltip/tooltip.ts	862	fp-released	
 M159	ever-co/ever-gauzy	packages/ui-core/shared/src/lib/language/language-selector/language-selector.component.ts	12	fp-released	
 M160	vercel/next.js	packages/next/src/compiled/react-server-dom-webpack-experimental/cjs/react-server-dom-webpack-server.edge.production.js	2209	fp-oneshot	
@@ -165,7 +165,7 @@ M163	ToolJet/ToolJet	frontend/src/Editor/Components/StarRating/index.js	42	fp-on
 M164	zammad/zammad	app/frontend/shared/utils/pwa.ts	42	fp-lifetime	
 M165	angular/components	src/material/slider/slider.ts	546	fp-released	
 M166	NativeScript/angular	apps/nativescript-demo-ng/src/app/item3/items.component.ts	63	fp-tooling	
-M167	elastic/kibana	x-pack/platform/plugins/shared/observability_ai_assistant/public/service/create_chat_service.ts	175	fp-lifetime	
+M167	elastic/kibana	x-pack/platform/plugins/shared/observability_ai_assistant/public/service/create_chat_service.ts	175	tp	each ChatService subscribes the plugin-level scope$ in its constructor and never unsubscribes; per service.start(). runtime: confirmed
 M168	OnsenUI/OnsenUI	onsenui/bindings/angular1/js/onsen.js	42	fp-lifetime	
 M169	vitest-dev/vitest	packages/mocker/src/browser/utils.ts	18	fp-tooling	
 M170	toeverything/AFFiNE	blocksuite/affine/blocks/surface/src/tool/default-tool.ts	62	fp-released	
@@ -185,7 +185,7 @@ M183	framework7io/framework7	src/core/modules/touch/touch.js	219	fp-released	cle
 M184	tldraw/tldraw	packages/store/src/lib/Store.test.ts	431	fp-tooling	
 M185	dcloudio/uni-app	packages/uni-app-plus/src/service/api/network/uploadFile.ts	18	fp-owned	
 M186	novuhq/novu	apps/dashboard/src/components/command-palette/command-palette-provider.tsx	43	fp-released	
-M187	carbon-design-system/carbon	packages/utilities/src/carousel/swipeEvents.ts	111	fp-released	
+M187	carbon-design-system/carbon	packages/utilities/src/carousel/swipeEvents.ts	111	tp	broken-cleanup: destroy removes newly built handlers and then adds another set to the caller's container; per init and destroy on one container. runtime: confirmed. rare-path
 M188	toeverything/AFFiNE	blocksuite/affine/widgets/drag-handle/src/watchers/edgeless-watcher.ts	337	fp-released	
 M189	PanJiaChen/vue-element-admin	src/layout/components/TagsView/ScrollPane.vue	17	fp-owned	broken-cleanup: added with capture, removed without; on an element the component renders
 M190	dcloudio/uni-app	packages/uni-h5/dist-x-vapor/uni-h5.es.js	9060	fp-lifetime	
@@ -236,16 +236,16 @@ M234	elastic/kibana	x-pack/platform/plugins/shared/observability_ai_assistant/se
 M235	TanStack/query	packages/preact-query/src/useQueries.ts	273	fp-released	
 M236	codex-team/editor.js	src/components/block/index.ts	843	fp-released	
 M237	n8n-io/n8n	packages/frontend/editor-ui/src/app/plugins/cache.test.ts	354	fp-tooling	
-M238	teambit/bit	scopes/preview/preview/preview.preview.runtime.tsx	195	fp-lifetime	
+M238	teambit/bit	scopes/preview/preview/preview.preview.runtime.tsx	195	tp	reportSize() makes a new ResizeObserver on documentElement at every render(), never disconnected; per hash change
 M239	vmware-clarity/ng-clarity	projects/angular/src/utils/focus/focus.service.ts	14	fp-owned	
 M240	ever-co/ever-gauzy	packages/ui-core/theme/src/lib/components/theme-sidebar/changelog/changelog.component.ts	27	fp-released	
-M241	valor-software/ngx-bootstrap	src/carousel/carousel.component.ts	794	fp-released	
+M241	valor-software/ngx-bootstrap	src/carousel/carousel.component.ts	794	tp	with noPause the pause() that ends the interval after destroy does nothing; timer queue; per carousel. rare-path
 M242	Lissy93/dashy	src/directives/LongPress.js	61	fp-released	
 M243	TanStack/query	packages/query-broadcast-client-experimental/src/index.ts	30	fp-released	
 M244	SAP/spartacus	feature-libs/order/core/facade/order-return-request.service.ts	27	fp-completes	
 M245	microsoft/fluentui	packages/utilities/src/focus.ts	543	fp-oneshot	
 M246	ionic-team/capacitor	core/cordova.js	986	fp-oneshot	
-M247	hoppscotch/hoppscotch	packages/hoppscotch-selfhost-web/src/platform/settings/web/index.ts	75	fp-released	
+M247	hoppscotch/hoppscotch	packages/hoppscotch-selfhost-web/src/platform/settings/web/index.ts	75	tp	the same as M427, for settings
 M248	vercel/next.js	packages/next/src/compiled/react-server-dom-turbopack/cjs/react-server-dom-turbopack-server.node.development.js	2603	fp-released	
 M249	varletjs/varlet	packages/varlet-ui/src/ripple/index.ts	162	fp-released	
 M250	SAP/spartacus	projects/core/src/cms/facade/cms.service.ts	198	fp-completes	
@@ -279,7 +279,7 @@ M277	ever-co/ever-gauzy	apps/gauzy/src/app/pages/integrations/components/integra
 M278	primefaces/primeng	packages/primeng/src/scrollpanel/scrollpanel.ts	230	fp-oneshot	
 M279	toeverything/AFFiNE	packages/frontend/core/src/modules/workspace/impls/workspace.ts	93	fp-owned	
 M280	vuejs/apollo	.test-todo/test-ssr-composition/apollo-server/resolvers.js	54	fp-tooling	
-M281	appsmithorg/appsmith	app/client/src/layoutSystems/anvil/sectionSpaceDistributor/useSpaceDistributionEvents.ts	138	fp-released	
+M281	appsmithorg/appsmith	app/client/src/layoutSystems/anvil/sectionSpaceDistributor/useSpaceDistributionEvents.ts	138	tp	unmounted in mid-drag: the effect cleanup removes only mousedown, and onMouseUp gives up when the ref is null; document; per drag. rare-path
 M282	dexie/Dexie.js	src/helpers/promise.js	740	fp-oneshot	
 M283	angular/flex-layout	projects/libs/flex-layout/core/media-marshaller/media-marshaller.ts	44	fp-released	
 M284	vuetifyjs/vuetify	packages/vuetify/src/components/VColorPicker/VColorPickerCanvas.tsx	110	fp-released	
@@ -321,7 +321,7 @@ M319	webstudio-is/webstudio	apps/builder/app/shared/pages/use-switch-page.ts	70	
 M320	shopware/shopware	src/Administration/Resources/app/administration/src/app/component/entity/sw-category-tree-field/index.js	216	fp-released	
 M321	cloudfoundry/stratos	src/frontend/packages/core/src/shared/components/file-input/file-input.component.ts	53	fp-released	
 M322	vendure-ecommerce/vendure	packages/core/src/plugin/default-scheduler-plugin/default-scheduler-strategy.ts	48	fp-released	
-M323	DanWahlin/Angular-JumpStart	src/app/customer/customer-details/customer-details.component.ts	10	fp-owned	
+M323	DanWahlin/Angular-JumpStart	src/app/customer/customer-details/customer-details.component.ts	10	tp	subscribes the parent route's params, which outlive the tab; per tab switch. runtime: confirmed
 M324	liveblocks/liveblocks	packages/liveblocks-yjs/src/provider.ts	70	fp-released	
 M325	outline/outline	server/services/web.ts	58	fp-lifetime	
 M326	elastic/kibana	x-pack/platform/plugins/shared/agent_builder/server/services/execution/execution_follower.ts	26	fp-oneshot	
@@ -425,7 +425,7 @@ M423	dcloudio/uni-app	packages/uni-h5/dist-x/uni-h5.cjs.js	273	fp-released
 M424	posva/pinia-colada	devtools/src/PCDevtoolsWrapper.vue	33	fp-not-registration	
 M425	bigbluebutton/bigbluebutton	bigbluebutton-html5/imports/ui/components/click-outside/component.jsx	15	fp-released	
 M426	ever-co/ever-gauzy	packages/ui-core/shared/src/lib/workspaces/workspaces.component.ts	49	fp-released	
-M427	hoppscotch/hoppscotch	packages/hoppscotch-selfhost-web/src/platform/history/web/index.ts	155	fp-released	
+M427	hoppscotch/hoppscotch	packages/hoppscotch-selfhost-web/src/platform/history/web/index.ts	155	tp	every token_refresh starts new subscriptions and overwrites the only handle that stops the old ones; websocket client; per refresh (as M214)
 M428	apollographql/apollo-client	src/react/hooks/useLazyQuery.ts	383	fp-released	
 M429	microsoft/playwright	tests/library/browsertype-connect.spec.ts	711	fp-tooling	
 M430	ngneat/helipopper	projects/ngneat/helipopper/src/lib/tippy.directive.ts	630	fp-released	

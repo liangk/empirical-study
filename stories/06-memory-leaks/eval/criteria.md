@@ -154,3 +154,14 @@ Cases the criteria left open, settled as they came up. None made a `tp`.
   down counts, if the library keeps a reference to it.
 - **`untilDestroyed`** is `fp-released`. A loop with a stop condition is
   `fp-oneshot` or `fp-completes`; nothing depends on which.
+
+### Amendment 2026-12-29 (second blind reading of the other 350)
+
+No rule changed. The labellers' copy left out the examples above that would have
+pointed at known leaks. Settled at adjudication:
+
+- **A callback queued in a module-level list** until a script loads is a
+  registration; if the load can fail and the list is never emptied, `tp`.
+- **`route.parent`** is not the component's own `ActivatedRoute`: it can outlive it.
+- **A cleanup that ran before the registration was made** (unmounted during an
+  `await`) does not remove it.

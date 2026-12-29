@@ -13,7 +13,7 @@ holds them after the component is gone.
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 03 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's memory rules | Step 0 done 2026-12-28; Step 1 done 2026-12-29 (396 of 398 repositories reproduce exactly; 46,455 of 46,494 distinct findings); Step 2 in progress |
+| 1 | Reproduce Study 03 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's memory rules | Step 0 done 2026-12-28; Step 1 done 2026-12-29 (396 of 398 repositories reproduce exactly; 46,455 of 46,494 distinct findings); Step 2 labels and estimate done 2026-12-29 (about 3.5% of the reported locations are leaks), core-engine rules open |
 | 2 | Bring core-engine's memory leak detection to full coverage and add a solution generator | Not started |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
@@ -305,17 +305,19 @@ still held and of the listeners left on `window`, `document` and the root elemen
 
 - `runtime/run.js` (`results/runtime-vue.json`): 26 small Vue and VueUse
   components. All come out as `eval/criteria.md` predicts.
-- `runtime/run-leaks.js` (`results/runtime-leaks.json`): the leaks of item 5 next to
-  the same code cleaned up, and 8 React and Angular controls. tinacms, directus and
-  vendure run the projects' own files; the others are minimal copies. Every leak
-  leaves something behind and every fixed version leaves nothing.
+- `runtime/run-leaks.js` (`results/runtime-leaks.json`): 19 of the 31 leaks of
+  item 5, nearly all next to the same code cleaned up or used without the fault,
+  and 8 React and Angular controls. tinacms, directus, vendure, carbon and
+  ant-design-vue run the projects' own files and VueUse the published package; the
+  others are minimal copies. Every leak leaves something behind and every
+  counterpart leaves nothing.
 - `runtime/run-leaks.js vueuse` (`results/runtime-vueuse.json`): the VueUse cases of
   item 2, `el-table` as published on npm.
 
 **Leaks differ in size.** Most keep the whole component. M141 (tinacms) and M035
 (vendure) leave one listener each time but let the component's or caller's data go,
-because the callback closes over almost nothing. M041, M210, M214 and M358 were not
-run.
+because the callback closes over almost nothing. Not run: M041, M140, M148, M157,
+M210, M214, M238, M241, M247, M281, M358, M427.
 
 ### Item 4 — The sample (drawn 2026-12-29)
 
@@ -331,82 +333,118 @@ kind, product paths, reported by either detector.
 Plus 20 from the 18,420 locations in non-product paths, to check the path rule. 33
 locations in kinds too small to sample are left out.
 
-### Item 5 — Labels (two passes, done 2026-12-29)
+### Item 5 — Labels (done 2026-12-29)
 
-**First pass.** All 440 locations, one labeller: 8 `tp`, 2 `unsure`
-(`eval/labels-pass1.tsv`).
+Every one of the 440 locations was read twice, the second time blind.
 
-**Blind second labeller.** 100 locations (`scripts/blind.js`): every `tp` and
-`unsure`, the 4 watcher leaks, and 86 at random from the rest. The second labeller
-was a separate Claude agent that had the criteria and the code, not the labels.
+| Reading | Set | Leaks added |
+|---|---|---|
+| First (`eval/labels-pass1.tsv`) | 440 | 8, and 2 `unsure` |
+| Second, one labeller (`scripts/blind.js`) | 100: every `tp` and `unsure`, the 4 watcher leaks, 86 at random | 7, the 2 `unsure` among them |
+| Second, five labellers (`scripts/blind-rest.js`) | the other 350, and the 15 leaks known by then as a control | 16 |
 
-| | |
-|---|---|
-| Same label | 80 of 100, kappa 0.76 |
-| Same answer to "is it a leak" | 94 of 100, kappa 0.77 (Resource Leaks: 0.92) |
-| First-pass leaks found again | 12 of 12 |
-| Extra leaks claimed | 6 |
+The second labellers were separate Claude agents that had the criteria and the
+code, not the labels. On the 100, agreement on "is it a leak" was 94%, kappa 0.77
+(Resource Leaks: 0.92). On the 350 they gave the first pass's label 286 times.
 
-**Adjudication** (`eval/adjudication-2026-12-29.tsv`), from the code and, where it
-could be done, a runtime copy. The adjudicator was the first labeller, so this step
-was not blind. Result: all 6 claims stand, and M330, which both had
-otherwise, is a leak as well. **The first pass had missed 5 of the 80 it was
-re-checked on.** It had weighed how likely a path was, which the criteria do not
-allow, and twice it had not looked far enough.
+**The first pass was not good enough: it found 10 of the 31 leaks, 2 of them as
+`unsure`.** It read the call and the cleanup, and too often stopped when it saw
+one. Asked to check that the cleanup removes *this* registration on *every* path,
+the second reading found the rest.
 
-Final labels (`eval/labels.tsv`): `fp-released` 171, `fp-oneshot` 80, `fp-tooling`
-76, `fp-lifetime` 43, `fp-owned` 23, `fp-completes` 18, **`tp` 15**,
-`fp-not-registration` 13, `fp-framework` 1.
+**What may still be missing.** The five labellers were not told about the control
+and found 13 of its 15. So a few leaks are probably still unlabelled, and the
+estimate is if anything low. Six files over 2 MB were not kept and have been read
+once only.
+
+**Adjudication** (`eval/adjudication-2026-12-29.tsv`,
+`eval/adjudication-rest-2026-12-29.tsv`) was done by the first labeller from the
+code and, where it could be done, a runtime copy, so it was not blind. All 6 and
+all 16 claims stood. Where the two labels were both false positives in the second
+set (42), the first was kept: no figure depends on it.
+
+One of the five saw four item ids of another batch through a shared scratch file,
+but no labels or code.
+
+Final labels (`eval/labels.tsv`): `fp-released` 163, `fp-oneshot` 78, `fp-tooling`
+76, `fp-lifetime` 40, **`tp` 31**, `fp-owned` 21, `fp-completes` 18,
+`fp-not-registration` 12, `fp-framework` 1.
+
+**Leaks in ordinary use (16)**
 
 | Leak | What stays |
 |---|---|
+| M013 `excalidraw/excalidraw` `textWysiwyg.tsx:707` | `pointerdown` is added with capture and removed without; later clicks add `blur` again |
 | M035 `vendure-ecommerce/vendure` `devkit-client-api.ts:180` | teardown leaves the `message` listener, one per message sent |
 | M141 `tinacms/tinacms` `react.tsx:184` | `useEditState` returns no cleanup |
+| M167 `elastic/kibana` `create_chat_service.ts:175` | each `ChatService` subscribes a plugin-level subject and never unsubscribes |
+| M238 `teambit/bit` `preview.preview.runtime.tsx:195` | a new `ResizeObserver` on `documentElement` at every render |
+| M051 `aws-amplify/amplify-js` `autoTrackMedia.ts:122` | the timer is cleared on `unload`, which media elements never fire |
 | M223 `directus/directus` `context-menu.ts:9` | the cleanup removes a newly built function, so nothing |
 | M381 `lusaxweb/vuesax-next` `vsTooltip.ts:129` | `touchstart` is missing from the teardown |
-| M214 `hoppscotch/hoppscotch` `collections/web/index.ts:756` | each token refresh subscribes again and drops the handle to the old set |
+| M416 `pure-admin/vue-pure-admin` `column/columns.tsx:58` | a `Sortable` never destroyed |
+| M214, M247, M427 `hoppscotch/hoppscotch` collections, settings, history sync | each token refresh subscribes again and drops the handle to the old set |
 | M005 `cloudfoundry/stratos` `service-summary-card.component.ts:14` | constructor subscribes to a stream on the root store |
 | M199 `SAP/spartacus` `my-preferred-store.component.ts:56` | the same, behind a flag that is on by default |
 | M330 `SAP/spartacus` `pickup-info-container.component.ts:30` | `take(1)` that never fires while the cart has nothing to pick up |
-| M416 `pure-admin/vue-pure-admin` `column/columns.tsx:58` | a `Sortable` never destroyed |
-| M276 `jitsi/jitsi-meet` `dropbox/functions.web.ts:27` | rare path: popup closed without signing in |
-| M066 `NervJS/taro-ui` `tabs/index.tsx:118` | rare path: unmount in mid-swipe |
-| M041 `airyland/vux` `popup.js:69` | rare path: another popup keeps the shared mask alive |
-| M202 `oruga-ui/oruga` `useInputHandler.ts:375` | rare path: invalid input unmounted inside a fieldset that stays |
-| M210 `ionic-team/ionic-framework` `popover.tsx:395` | rare path: nested popovers under one that stays |
-| M358 `shopware/shopware` `event-aware-analytics-event.js:86` | rare path: consent switched off and on in one page |
+| M323 `DanWahlin/Angular-JumpStart` `customer-details.component.ts:10` | subscribes the parent route's params, which outlive the tab (a sample app) |
 
-**Seven of the 15 have a teardown that misses this registration** (M035, M041, M202,
-M210, M223, M276, M381): looking for a cleanup call would pass them, and looking for
-a missing one would not explain them. No one-shot `setTimeout` is a leak, and it is
-the largest group in both detectors.
+**Leaks on rare paths (15)**
+
+| Leak | Path |
+|---|---|
+| M008 `vueuse/vueuse` `useDraggable/index.ts:267` | unmounted in mid-drag near the edge with `autoScroll`; the interval then throws every 16 ms |
+| M118 `baptisteArno/typebot.io` `VoiceRecorder.tsx:85` | closed while the microphone prompt is open |
+| M281 `appsmithorg/appsmith` `useSpaceDistributionEvents.ts:138` | unmounted in mid-drag |
+| M148 `NG-ZORRO/ng-zorro-antd` `input-number.component.ts:521` | destroyed while a step button is held |
+| M066 `NervJS/taro-ui` `tabs/index.tsx:118` | unmounted in mid-swipe |
+| M002 `vueComponent/ant-design-vue` `useBreakpoint.ts:12` | theme changed while mounted |
+| M241 `valor-software/ngx-bootstrap` `carousel.component.ts:794` | destroyed with `noPause` set |
+| M187 `carbon-design-system/carbon` `swipeEvents.ts:111` | carousel destroyed while its container stays; destroy adds listeners |
+| M140 `n8n-io/n8n` `coordinator/index.ts:97` | cancelled unload or bfcache restore |
+| M157 `dcloudio/uni-app` `uni-h5.es.js:26443` | map script fails to load |
+| M276 `jitsi/jitsi-meet` `dropbox/functions.web.ts:27` | popup closed without signing in |
+| M041 `airyland/vux` `popup.js:69` | another popup keeps the shared mask alive |
+| M202 `oruga-ui/oruga` `useInputHandler.ts:375` | invalid input unmounted inside a fieldset that stays |
+| M210 `ionic-team/ionic-framework` `popover.tsx:395` | nested popovers under one that stays |
+| M358 `shopware/shopware` `event-aware-analytics-event.js:86` | consent switched off and on in one page |
+
+**Most leaks are a cleanup that fails, not one that is missing.** 20 of the 31 are
+in code that has a removal or a teardown which misses this registration: M002,
+M008, M013, M035, M041, M051, M066, M118, M148, M187, M202, M210, M214, M223, M241,
+M247, M276, M281, M381, M427. In the other 11 nothing tries. (One reader's
+grouping.) A detector that looks for a missing cleanup call is looking for the
+smaller group. No one-shot `setTimeout` is a leak, and it is the largest group in
+both detectors; M148 is a timeout that re-arms itself.
+
+**Left out by the criteria.** M179 (`stratos`) and M259 (`hoppscotch`) have a
+teardown method that a caller forgets on some screens. "Removal elsewhere counts"
+makes both `fp-released`, though the poll in M179 does run on.
 
 ### Item 6 — Estimate (2026-12-29)
 
-`scripts/estimate.js`, `results/estimate-step2.json`. Two-phase: a location that was
-read only once counts through the 80 that were read twice.
+`scripts/estimate.js`, `results/estimate-step2.json`: the same method as Resource
+Leaks. The point estimates were recomputed separately in Python and agree.
 
-| Product paths, watchers aside | Locations | Leaks seen | Share that leaks | 95% interval |
-|---|---|---|---|---|
-| Reported by either | 31,581 | 15 | 6.5% | 2.4–11.8% |
-| The same, rare paths left out | 31,581 | 9 | 2.4% | 0.9–4.4% |
-| Study 03 | 25,316 | 13 | 7.4% | 2.4–13.9% |
-| core-engine | 18,071 | 9 | 9.2% | 2.4–18.2% |
+| Product paths, watchers aside | Locations | Leaks seen | Share that leaks | 95% interval | Without rare paths |
+|---|---|---|---|---|---|
+| Reported by either | 31,548 | 31 | **6.7%** | 2.9–10.5% | 3.1% (0.1–6.5%) |
+| Study 03 | 25,316 | 22 | **6.3%** | 2.0–10.5% | 2.9% (0.0–6.7%) |
+| core-engine | 18,038 | 22 | **7.8%** | 2.4–13.2% | 4.3% (0.1–9.3%) |
 
 Over all 44,834 locations Study 03 reported, tests and watchers included, about
-4.2% leak. **These replace the 1.5% of the first pass, which was wrong.** They are
-rough: two rare-path leaks (M041, M358) carry almost half of the 6.5%, because each
-stands for about 500 locations. M358 is also the least certain label
-(the second labeller had low confidence and it was not run); without it the figure
-is 4.8%. What holds across all the intervals is that more than 80% of what either
-detector reports in product code is not a leak.
+**3.5%** leak (1,588). These replace two earlier figures: 1.5% after the first pass,
+which had missed most leaks, and 4.2% from the 100 read twice.
 
-The method also differs from Resource Leaks (1.3%), which did not weight for missed
-leaks, so the two should not be set side by side.
+- **Holds under every interval: more than 85% of what either detector reports in
+  product code is not a leak.**
+- React 7.0%, Vue 6.7%, Angular 5.4%, with intervals that overlap almost entirely:
+  no difference between frameworks is shown.
+- Listeners are where the leaks are: 6 of 30 sampled in React, 3 of 25 in Vue. Of 60
+  sampled timeouts, 1.
 
-Open: **a second reading of the other 350 locations.** It would find most of the
-leaks still missed and replace the large weights, and is the only thing that would
-narrow the interval much.
+The remaining width comes from the sample size, not the labels. Only more locations
+would narrow it, and for listeners first.
 
 Open: **`.vue` files in core-engine.** Reading them means changing the shared
 walker, which moves other categories' published figures. To be decided in Stage 2.
@@ -438,6 +476,7 @@ node scripts/vue-watchers.js                 # results/vue-watchers.json
 node scripts/sample.js                       # eval/sample.json, eval/to-label.json
 node scripts/contexts.js 1 40                # what the labeller reads, by sample number
 node scripts/blind.js <dir>                  # the second labeller's set; key in eval/blind-key.json
+node scripts/blind-rest.js <dir>             # the second set, 5 batches; key in eval/blind-rest-key.json
 node scripts/agreement.js                    # results/agreement-step2.json
 node scripts/estimate.js                     # results/estimate-step2.json, from eval/labels.tsv
 (cd runtime && npm install --legacy-peer-deps && node run.js && node run-leaks.js && node run-leaks.js vueuse)

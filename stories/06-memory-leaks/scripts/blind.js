@@ -5,7 +5,7 @@
  * Usage: node scripts/blind.js <outdir>
  *
  * Every tp and unsure from both label files, 80 at random from the rest of
- * labels.tsv, and 6 at random from the rest of labels-watchers.tsv so that a
+ * labels-pass1.tsv, and 6 at random from the rest of labels-watchers.tsv so that a
  * watcher does not give itself away: 100 in all. Renumbered and shuffled.
  * <outdir>/items.json is what the labeller gets; the key stays here in
  * eval/blind-key.json.
@@ -20,7 +20,7 @@ const shuffle = (xs) => { const a = [...xs]; for (let i = a.length - 1; i > 0; i
 
 const items = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'eval', 'to-label.json'), 'utf8')).map((x) => [x.id, x]));
 const pins = new Map(tsv('study03-commits.tsv').map((p) => [p.url.replace('https://github.com/', ''), p]));
-const main = read('labels.tsv').map((r) => ({ from: r.id, index: items.get(r.id).index, repo: r.repo, file: r.file, line: Number(r.line), inScript: true, label: r.label }));
+const main = read('labels-pass1.tsv').map((r) => ({ from: r.id, index: items.get(r.id).index, repo: r.repo, file: r.file, line: Number(r.line), inScript: true, label: r.label }));
 const watch = read('labels-watchers.tsv').map((r) => ({ from: `W:${r.repo}:${r.file}:${r.line}`, index: pins.get(r.repo).index, repo: r.repo, file: r.file, line: Number(r.line), inScript: false, label: r.label }));
 const key = (x) => ['tp', 'unsure'].includes(x.label);
 const picked = shuffle([...main.filter(key), ...watch.filter(key), ...shuffle(main.filter((x) => !key(x))).slice(0, 80), ...shuffle(watch.filter((x) => !key(x))).slice(0, 6)])

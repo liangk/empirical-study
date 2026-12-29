@@ -1,0 +1,366 @@
+id	label	confidence	note
+C001	fp-oneshot	high	1 s setTimeout in mount effect, fires once
+C002	unsure	high	file missing
+C003	fp-lifetime	medium	guarded by _listingSubscribed (line 76,94); analytics event is created once per page by google-analytics.plugin.js registerDefaultEvents; Listing plugin instance owns $emitter
+C004	fp-lifetime	high	singleton handler; trigger() only from ipcTimer (desktop-ipc.ts:468), guarded by isAlreadyRun in index.ts; restart_app resets the flag but then calls app.exit
+C005	fp-released	high	store.selectedOrganization$ piped through untilDestroyed(this); component has @UntilDestroy
+C006	fp-released	medium	effect returns observer.disconnect(); fresh default options re-run it but each run is cleaned up; only used in the docs site
+C007	fp-tooling	high	test file
+C008	fp-lifetime	high	called once from root AppComponent.ngOnInit (app.component.ts:83); also never runs, enabled is always false
+C009	tp	medium	path: take(1) is last, after mergeMap(combineLatest): no pickup entries (combineLatest([]) never emits) or destroy before store details load; no ngOnDestroy; holder: root ActiveCartService.activeCart$ on the ngrx store; repeats per mount (outlet component)
+C010	fp-released	high	class: every subscription (user$, templates, migrate) uses untilDestroyed
+C011	unsure	high	file missing
+C012	fp-released	high	class: store, translate and form subscriptions in ngOnInit all use untilDestroyed
+C013	fp-oneshot	high	2 s setTimeout after import finishes, fires once
+C014	fp-released	high	this.sub unsubscribed in ngOnDestroy via safeUnsubscribe; ngOnInit runs once
+C015	fp-owned	high	blur listener on the directive's own el, module-level handler; unmounted() does not remove it but the element goes too
+C016	fp-released	high	_refresh$ untilDestroyed(this) ends this subscription
+C017	fp-oneshot	high	sleep() promise timer inside a bounded retry loop
+C018	fp-released	high	_subscribe returns the subject's .unsubscribe to the caller
+C019	fp-released	high	nbMenuService.onItemClick() piped through untilDestroyed
+C020	fp-released	high	permissions$ untilDestroyed(this) ends this subscription
+C021	fp-released	high	pagination$ untilDestroyed(this) ends this subscription
+C022	fp-released	high	dialogRef.onClose.pipe(untilDestroyed(this))
+C023	fp-oneshot	high	zero-delay setTimeout inside a promise, server-side
+C024	fp-released	medium	class: both subscriptions use untilDestroyed; also a root service listening to its own find$
+C025	fp-oneshot	high	setTimeout helper, 100 ms default, fires once
+C026	fp-released	high	route.params piped through untilDestroyed (the queryParams one above is ActivatedRoute, owned)
+C027	fp-released	high	class: only subscription, store.preferredLanguage$ in constructor, uses untilDestroyed
+C028	fp-released	high	class: only subscription, router.events, uses untilDestroyed
+C029	fp-released	high	route.queryParamMap untilDestroyed(this) ends this subscription
+C030	fp-released	high	ref callback disconnects the previous observer on null/new element (lines 16-19); observer-own-element
+C031	fp-released	high	class: only subscription, store.selectedOrganization$, uses untilDestroyed
+C032	tp	high	rare-path; path: unmount between touchstart and touchend, componentWillUnmount only nulls tabHeaderRef and never calls clearMoveState; holder: timer queue (100 ms setInterval capturing this); repeats per touch/mount of a swipeable AtTabs
+C033	fp-oneshot	high	zero-delay setTimeout in a statusChanges callback; the outer subscription is unsubscribed in ngOnDestroy
+C034	fp-released	high	effect returns clearTimeout(timer)
+C035	fp-released	high	subject$ untilDestroyed(this) ends this subscription; base class subscription also uses it
+C036	fp-oneshot	high	single requestAnimationFrame, previous one cancelled
+C037	fp-released	high	this line's dialog onClose uses untilDestroyed; note: a different subscription, nbMenuService.onItemClick() at line 88 in ngAfterViewInit, has no removal
+C038	fp-oneshot	high	moveBar's requestAnimationFrame, fires once per call, not re-armed
+C039	fp-tooling	medium	unocss devtools client injected by the vite dev server; also module top level
+C040	fp-oneshot	medium	1 s setTimeout per player event; jPlayer inspector debug add-on, not loaded anywhere in admin-dev
+C041	fp-tooling	high	Nuxt DevTools client; listener on an inspector element made once (cached in inspector)
+C042	fp-released	high	ResizeObserver on documentElement; unobserve in ngOnDestroy (line 50,66)
+C043	fp-released	high	class: route params, store and HTTP subscriptions all use untilDestroyed
+C044	fp-released	high	nbMenuService.onItemClick() piped through untilDestroyed
+C045	fp-oneshot	high	500 ms hideTimer, cleared before re-arm
+C046	fp-lifetime	high	class: root service; router.events guarded by _routeTrackingAttached, window listeners guarded by initialized
+C047	fp-released	high	subject$ untilDestroyed(this) ends this subscription
+C048	fp-released	high	combineLatest of store streams piped through untilDestroyed
+C049	fp-lifetime	medium	module-level subscribers Map keyed by callback.toString() (AnalyticsProvider.tsx:194), so a remount replaces rather than adds; rendered by the app-wide Analytics.Provider
+C050	fp-released	high	getOAuthConfig HTTP request, also piped through untilDestroyed
+C051	fp-released	high	translateService.onLangChange piped through untilDestroyed
+C052	fp-released	high	componentWillUnmount removes the same this._onHashChange from window
+C053	fp-released	high	Observable teardown added before the timer calls clearInterval (line 17-20); share() is refcounted
+C054	unsure	high	file missing
+C055	fp-tooling	medium	ngx-datatable demo app; only subscription is a one-shot dataService.load
+C056	fp-released	low	destroy()/endWindowPoll in the same class clears it, and the criteria count a teardown method even if uncalled; but MetricsParentRangeSelectorComponent.ngOnDestroy never calls destroy() (only metrics-range-selector.component.ts:104 does), so there the 10 s poll does run on
+C057	fp-completes	medium	poll clears itself once the ping succeeds or a userId exists; root component; no sender of server_ping_restart in the desktop-timer main process
+C058	fp-released	high	store.selectedOrganization$ untilDestroyed(this) ends this subscription
+C059	fp-owned	medium	class: key listeners are removed by detachListeners() (called by the dropdown and button-group handlers); the nextObs.subscribe in move() is on ReplaySubjects of handlers in the same dropdown tree
+C060	fp-completes	high	class: only subscription is from(promise)
+C061	fp-released	high	store.user$ untilDestroyed(this) ends this subscription
+C062	fp-tooling	medium	docs-site demo component; its effect also clears the timeout
+C063	unsure	high	file missing
+C064	fp-oneshot	high	300 ms setTimeout, fires once
+C065	fp-tooling	medium	PrimeNG showcase app; also a zero-delay one-shot in a root service
+C066	fp-released	high	combineLatest of store streams piped through untilDestroyed
+C067	fp-tooling	medium	ngx-datatable demo app; only subscription is a one-shot dataService.load
+C068	fp-lifetime	high	module top-level setInterval, once per page
+C069	fp-oneshot	high	requestAnimationFrame only when newly marked (MarkedExecution); trigger does not re-arm
+C070	fp-released	high	effect returns clearTimeout(id)
+C071	fp-oneshot	high	requestAnimationFrame per mousemove, fires once
+C072	fp-released	high	class: only subscription, query.select(), uses untilDestroyed
+C073	tp	medium	path: never removed, and media elements get no unload event so clearInterval(timer) never runs; holder: timer queue via the 3 s setInterval (line 116), whose closure holds element and its listeners; repeats per MediaAutoTrack record() call (record.ts:96)
+D001	fp-oneshot	high	setTimeout(callback,0) idle-callback fallback, fires once
+D002	fp-released	high	beforeUnmount removes same cache.onVisibilityChange from document, sidepanelTicketsLogic.ts:256-260
+D003	fp-tooling	high	testing hello-world-app fixture; also a single bootstrap listener
+D004	fp-tooling	high	jest test file
+D005	fp-released	high	effect cleanup unobserves the element, useOnScreen.ts:27-31
+D006	fp-oneshot	high	effect holds one uncleared 1000 ms setTimeout, not re-armed
+D007	tp	medium	path: anonymous ionPopoverWillDismiss listener never removed, disconnectedCallback (popover.tsx:359) ignores it; holder: ancestor parentPopover element, which the child does not own; repeats: each nested popover instance mounted inside a parent popover that stays
+D008	fp-released	high	handles kept in sessionInfo.eventListeners, removed in removeSession, crNetworkManager.ts:95-100
+D009	fp-released	high	effect returns clearTimeout(t), SignupForm.tsx:43
+D010	fp-tooling	high	spec file
+D011	fp-not-registration	high	onMounted only updates the value and calls nextTick, nothing registered
+D012	fp-completes	high	rAF loop stops at progress>=1 or, if unreachable, progress>2, goto.ts:125-131
+D013	fp-owned	high	listener on lightboxEl.pswp.element, created per open and destroyed on close; broken-cleanup (removes keyDownHandler, not the arrow, lightbox.js:78)
+D014	fp-released	high	beforeUnmount disconnects cache.mutationObserver and clears its timeout
+D015	fp-tooling	high	e2e test
+D016	fp-released	high	beforeDestroy removes same bound handleResize from window, vsSelect.ts:424-428
+D017	fp-released	high	stop() clears _timeoutId and _isRunning=false ends the chain, poller.ts:88-100
+D018	fp-owned	high	listeners on the component's own button; broken-cleanup possible (buttonRef.current is null at unmount) but the element goes too
+D019	fp-lifetime	medium	module-level singleton observer created once behind if(!vscodeDarkOberserver) (theme-resolver.tsx:83), re-observed not recreated; disconnected when theme is not system
+D020	fp-completes	medium	response$ is one streamed HTTP chat request (shareReplay), ends or errors with the response or abort signal
+D021	fp-not-registration	high	jest.setTimeout sets the test timeout, not a timer; also test helper
+D022	fp-tooling	high	vi.waitUntil runs in tests; interval is also cleared on resolve, reject or timeout
+D023	fp-released	high	useSyncExternalStore subscribe returns subscription.unsubscribe, useLazyQuery.ts:389-391
+D024	fp-released	medium	vendored JS-Interpreter: Fc returns the RegExp worker setTimeout handle, callers clearTimeout it on message; one-shot otherwise
+D025	fp-lifetime	high	singleton PersistenceService, setupLater runs once from initialization.service.ts:126
+D026	fp-not-registration	high	onMounted only sets isMounted=true
+D027	fp-released	high	effect cleanup removes the handleMessage of the same render, graphql-reducer.ts:607-608
+D028	fp-released	medium	subscription.unsubscribe() in finally, client/index.ts:499-501; if the request errors the source has ended anyway
+D029	fp-lifetime	high	undici diagnostics channel subscription made once in a cached __commonJS module body, only with NODE_DEBUG
+D030	fp-oneshot	high	awaited delay(ms) in a poll loop bounded by terminal status and by total and idle timeouts, execution_follower.ts:88-98
+D031	fp-oneshot	low	the call at 245 is a single requestAnimationFrame (angular branch); its callback runs bindAnimations, whose document scroll listener (animator.ts bindScrollInViewAnimation) has a broken-cleanup (added with capture, removed without) and does leak, but that is another call
+D032	fp-tooling	high	vi.waitFor runs in tests; interval is also cleared on resolve or timeout
+D033	fp-lifetime	high	registerPWAHooks called once from entrypoints/mobile.ts:7
+D034	fp-released	high	cache.disposables.add with key: disconnects on replace and logic unmount, kea-disposables.ts
+D035	fp-released	high	layout effect cancels the frame on unmount, use_raf_debounced.ts:42; one-shot
+D036	fp-released	high	teardown() unsubscribes /client_settings with same bound handler; made once per app
+D037	fp-released	high	onWatcherCleanup removes the same handlers from the node, usePresence.ts:101-105; own element
+D038	fp-tooling	medium	used only by next build memory debugging (cli/next-build.ts:96); module-level single observer with stopObservingGc
+D039	fp-released	high	cleanup removes same stable callbacks with same capture flag, Panel.tsx:53-56
+D040	fp-tooling	high	jest test
+D041	fp-oneshot	high	setTimeout 0 to finish the halt after abort
+D042	fp-released	high	tearDownNode removes the same dragend handler, startAndEndEventsDNDPlugin.ts:42-54; node-owned listener
+D043	fp-released	medium	clearInterval on source error and complete, flush_buffer.ts:58-67; no teardown on unsubscribe, but source is a finite LLM response stream
+D044	fp-tooling	high	nx daemon (dev tooling), one unref'd interval in startServer per process
+D045	fp-released	high	useStreamStatic returns stopper that unsubscribes, stream.ts:103-107,129
+D046	fp-released	high	effect returns subscription.unsubscribe, use_query_subscriber.ts:76; early return registers nothing
+D047	fp-released	high	effect cleanup unobserves elementRef
+D048	tp	medium	rare-path: [noPause]=true; path: ngOnDestroy only sets destroyed (carousel.component.ts:174), interval normally stops itself via pause() once slides are gone, but pause() is a no-op with noPause (:394); holder: timer queue; repeats: per carousel instance
+D049	fp-released	high	effect returns clearTimeout(timeout), inference_service_form_fields.tsx:541
+D050	fp-released	high	unbind removes el.$longPressHandler from the bound element, LongPress.js:66; own element
+D051	fp-released	high	holdStop clears timeout and interval on pointerup, blur, restart and onScopeDispose, hold.ts:23-30
+D052	fp-not-registration	high	onMounted only resets two flags
+D053	fp-released	high	abortBlob removed on done, on error and on abort; signal is per request
+D054	tp	medium	rare-path: token_refresh while logged in; path: startListeningToSubscriptions overwrites stopSubscriptions without calling it (lib/sync/index.ts), so the earlier GQL sub is never unsubscribed; holder: module-level subscriptionClient -> result$; repeats: every login/token_refresh event (history/web/index.ts:59-62)
+D055	fp-tooling	high	kbn-optimizer build worker, one unref'd interval per process
+D056	fp-oneshot	high	single rAF, previous one cancelled on each watcher run
+D057	fp-tooling	high	example app API route; one-shot
+D058	fp-released	high	cleanup removes same handlers from document.body, use-file-upload.ts:123-126
+D059	fp-released	high	effect returns clearTimeout(id), useBackgroundQuery.ts:492
+D060	fp-oneshot	high	setTimeout 0 in drop handler
+D061	tp	high	path: constructor subscribes service$ with no teardown or take; holder: root ngrx Store through EntityService.waitForEntity$ (publishReplay+refCount stays subscribed); repeats: per mount in the service summary route
+D062	fp-released	high	cleanup calls observer.disconnect(), useSectionNavigation.ts:54-56
+D063	fp-owned	medium	{once:true} listener on an AbortController signal created for the same render; controller and signal go together
+D064	fp-lifetime	high	onServiceInit of a singleton dioc service, once per page
+D065	fp-released	high	stop() clears collectInterval, metrics_service.ts:138-141; also once per server
+D066	fp-released	medium	dispose() unsubscribes rxjs and wonka subs, ShortcodeListAdapter.ts:50-57,76-81; note share/index.vue calls it only on logout, not on unmount
+D067	fp-tooling	high	next dev client ping, started once from page-bootstrap
+D068	tp	medium	rare-path: token_refresh while logged in; path: startListeningToSubscriptions overwrites stopSubscriptions without calling it (lib/sync/index.ts), so the earlier settings GQL sub is never unsubscribed; holder: module-level subscriptionClient -> result$; repeats: every login/token_refresh event (settings/web/index.ts:33-36)
+D069	fp-lifetime	high	setupNotifications runs once via init() from the app instance initializer, subscribe-user-notifications.js:77
+D070	tp	low	broken-cleanup: path: destroy=true removes freshly created handlers then adds a new set (swipeEvents.ts:91-117); holder: caller-supplied carouselContainer, not owned by the carousel instance; repeats: each initCarousel()/destroyEvents() on the same container (public API, no caller in repo)
+D071	tp	high	path: scope$.subscribe in constructor never unsubscribed, abort signal not wired to it; holder: plugin-level service's scope$ BehaviorSubject (create_service.ts:44); repeats: a new ChatService per service.start(), e.g. each ConversationView mount or insight
+D072	tp	high	path: touchstart never removed, beforeDestroy (vsTooltip.ts:132) removes only resize and mousedown; holder: window; repeats: per tooltip instance
+D073	fp-released	high	effect cleanup unobserves the ref, use_dimensions.tsx:36-40; observer-own-element
+E001	fp-not-registration	high	mount hook only sets a local ref mounted=true (client-only.ts:29); nothing registered
+E002	unsure	low	file missing
+E003	fp-oneshot	high	60ms debounced setTimeout refresh in bundled BScroll, fires once; the observer itself is disconnected on destroy (3247)
+E004	fp-lifetime	high	setInterval in service ctor; constructed once at main.background.ts:1519, background singleton
+E005	unsure	low	file missing
+E006	fp-tooling	high	babel preset test fixture output (__tests__/__fixtures__)
+E007	fp-released	high	unsubscribeViewMethod(pageId) removes it (line 23); uni-h5 setup/index.ts:227-229 calls it on page teardown
+E008	fp-released	high	clear() clears delay and interval on mouseup and in unmounted (lines 39-48, 75)
+E009	fp-tooling	medium	minified uni-app automated-testing runtime; its one setInterval also self-clears after 2s, the rest is module-level setup
+E010	fp-lifetime	high	constructed once at main.background.ts:892; background-process singleton polling
+E011	fp-lifetime	high	module top-level DOMContentLoaded listener, dev only, fires once
+E012	fp-oneshot	high	setTimeout 0 adds a class once after view init (tag-list.component.ts:202)
+E013	tp	medium	path: Sortable.create at columns.tsx:46 result dropped, no destroy() anywhere; holder: sortablejs module-level sortables array keeps el -> instance -> onEnd closure; repeats: each mount of the routed view (sortablejs source not in tree, known behaviour of 1.x)
+E014	fp-released	high	invokeViewMethodKeepAlive returns the unsubscribe function (lines 699-701)
+E015	fp-released	high	effect cleanup clears intervalRef before every rerun and on unmount (AreaChart.tsx:226)
+E016	fp-tooling	medium	pinia-colada devtools wrapper; the mount hook only adds a style element by id and a one-shot idle callback
+E017	fp-released	high	enable() calls disable() first and disable() unsubscribes (lines 17, 39); single app-level provider
+E018	fp-released	high	stable arrow-property handler removed by removeRebuildSubFrameOffsetsListeners, called from destroy() (1839)
+E019	fp-owned	high	observer-own-element: IntersectionObserver observes this.el, the component's host (picker-column.tsx:155)
+E020	fp-lifetime	high	providedIn root service, constructor subscribes once to the broadcaster (line 50)
+E021	tp	high	broken-cleanup: unmounted passes a fresh deactivateContextMenu() closure to removeEventListener (line 18 vs 9), never removed; holder: document.documentElement keeps contextMenu; repeats: every element mounted with v-context-menu (NavigationItem.vue:101, files-navigation-folder.vue:204)
+E022	fp-released	high	effect cleanup removes both listeners with same refs and clears the timeout (lines 96-100)
+E023	fp-tooling	medium	ngrx docs website (projects/www); also observer-own-element on hostRef, so not a leak either way
+E024	fp-completes	high	poll clears itself once lastSync is set (line 315); also a providedIn root service, started once in ctor
+E025	fp-lifetime	high	document listeners added once behind module-level inited flag (lines 18-40); per-component state removed on unmount
+E026	fp-tooling	high	unit test file
+E027	tp	high	path: anonymous touchmove listener on shared .vux-popup-mask never removed; destroy() (100-107) keeps the mask while another popup uuid is on it; holder: shared mask in document.body; repeats: each hideOnBlur popup mounted while another exists
+E028	fp-not-registration	high	mount hook only defines a value property and attaches props on own root element (134-152)
+E029	fp-oneshot	high	rAF loop converges on offset and returns when within 0.5 (swipe.vue:162-175)
+E030	fp-tooling	medium	mp-weixin automated-testing runtime; interval self-clears after 2s, socket set up once by a module-level timer
+E031	fp-tooling	medium	ngx-charts demo app (src/app) root AppComponent; interval made once
+E032	fp-released	high	disconnectedCallback disconnects _ob (10669-10672); it also observes the element itself
+E033	fp-released	high	destroyObserver(el) in unmounted disconnects it (181); if unmount precedes the nextTick it observes only the directive's own el
+E034	fp-lifetime	medium	fill registered once per page load (getPlugin guard line 196, settings-embed/index.tsx:75); jQuery listener on server-rendered select of a wp-admin page, Fill never unmounts
+E035	fp-owned	high	mousedown/mouseup listeners on the component's own rootRef element (70, 75)
+E036	fp-tooling	medium	Nuxt dev-server vite-node IPC client; one-shot retry timer bounded by MAX_RETRY_ATTEMPTS
+E037	fp-tooling	high	unit test spec
+E038	fp-released	high	effect returns clearInterval cleanup (44-46) and the effect disposer is the plugin's destroy
+E039	fp-released	medium	module-level single observer, guarded by !observer, disconnects itself when pendingIds is empty (29-32); never more than one alive
+E040	fp-oneshot	high	single rAF inside a ResizeObserver that beforeUnmount disconnects (33)
+E041	fp-tooling	high	storybook story
+E042	fp-not-registration	medium	mount hook only patches insertBefore on the parent node and fills a WeakMap owned by the composable instance; no listener, timer or watcher
+E043	tp	medium	rare-path: handle unmounted mid-drag; effect cleanup (331-338) removes only mousedown, and onMouseUp skips removal when ref.current is null; holder: document mousemove/mouseup keep the closure; repeats per handle dragged and unmounted (preview toggle, zone deleted, SectionSpaceDistributor returns null)
+E044	fp-lifetime	high	called only if firstLoad (compile.ts:997), then firstLoad=false; one observer per sandbox page, disconnected on unload
+E045	fp-released	high	cleanupMenu (113) and destroy (blurHandler removal) use same ref; callers run menu.destroy() in onBeforeUnmount (EditorMentionMenu.vue)
+E046	fp-released	high	pass-through returning the subscription id, with unsubscribe(id) beside it; heart cleared in onUnmount (573)
+E047	fp-lifetime	high	module top-level setInterval
+E048	fp-owned	high	observer-own-element: observes only slidingArenaRef, rendered by this component (188); extra observers built on rerender observe nothing
+E049	fp-lifetime	high	module-level passive-support probe, evaluated once with an empty callback
+E050	fp-released	high	beforeDestroy removes same method, same target (recycle-list.vue:122)
+E051	fp-released	high	effect cleanup clears intervalRef (ComboChart.tsx:291)
+E052	fp-released	high	removeResizeListener disconnects __ro__ when the last listener goes (33-35); observer lives on the observed element
+E053	fp-tooling	high	vendored prism.js asset of generated compodoc documentation pages
+E054	fp-framework	high	watchEffect created synchronously inside onMounted, bound to the instance scope (Vue runtime useCssVars)
+E055	fp-released	high	destroy() cancels probeTimer (4068); loop also stops when isInTransition is false
+E056	tp	low	rare-path: map script fails to load; loadMaps pushes the mount callback into callbacksMap (20778/20780) and onerror (20806) never clears it; holder: module-level callbacksMap keeps the component closure; repeats: every Map mount after the failure. On normal load the array is emptied (20788)
+E057	fp-released	high	effect returns cleanup removing both listeners with same refs (580-583)
+E058	fp-tooling	high	bundled vue-devtools backend; startUpdateTimer also clears the previous timer first
+E059	fp-owned	high	listener on slotItem, an element created in the same call and discarded with its menu
+E060	fp-lifetime	high	store subscribe called once at module top level (checkout/edit.tsx:39)
+E061	fp-oneshot	high	setTimeout 0 dispatching readystatechange once
+E062	fp-lifetime	high	updaterMain.init() called once at app bootstrap (desktop main.ts:346)
+E063	fp-lifetime	high	mount hook of the uni-app root App component (setupApp); window listeners last as long as the page
+E064	fp-released	medium	destroy() cancels animateTimer when transitions are off, the mode that uses _animate; loop also ends at destTime (4011)
+E065	fp-released	high	cleanup removes same onWheel from the same captured element, capture unchanged (38)
+E066	fp-tooling	medium	demo app root component of the hotkeys library (src/app), run once
+E067	fp-owned	high	click listener on contentWrapper, created here and discarded with the menu
+E068	fp-released	high	effect cleanup removes same onPointerMove from the same body (197)
+E069	fp-tooling	high	script asset of generated compodoc documentation; also a one-time top-level listener
+E070	fp-not-registration	high	mount hook only copies table data into a local ref (40-44)
+E071	fp-owned	high	subscribe assigns the worker on a WorkerQueue created by the same instance (69-71, worker-queue.ts)
+E072	fp-oneshot	high	single requestAnimationFrame per complete() call, not re-armed
+E073	fp-tooling	high	bundled vue-devtools backend; interval also stops itself after 30 retries or on init-complete
+F001	fp-released	high	returned fn runs deregister (cancel flag before load, mc.off+destroy after), hammer_gestures.ts:230-288
+F002	fp-completes	high	60 s countdown clears itself at waitTime<=0, :183-184; detectChanges on a destroyed Ivy view is a no-op
+F003	fp-lifetime	high	providedIn root service, one getActive() subscription in constructor :50-54
+F004	tp	high	rare-path; path: unmount mid-drag near the edge, stopAutoScroll only called from end()/checkAutoScroll, no scope dispose in useDraggable; holder: timer queue (setInterval 16ms); repeats: per composable use/mount
+F005	fp-completes	high	getPageContext().pipe(take(1)) :200, store-backed state
+F006	fp-completes	high	polls popup, clears itself when wn.closed :135-136
+F007	fp-tooling	high	storybook story data provider
+F008	fp-released	high	effect cleanup calls both unsubscribe functions :43-46
+F009	tp	high	path: Observable teardown only posts 'cancellation', handleReply never removed (:177-183); holder: window; repeats: every sendMessage call (query, mutate, notify, :44,78,119,148)
+F010	fp-released	high	effect returns the unsubscribe function of navigation.addListener :51-53
+F011	fp-completes	medium	openDialog().pipe(take(1)) :64 ends on dialogClose; COUPON is inlineRoot without multi so a second open renders nothing while one is pending
+F012	fp-completes	high	all subscriptions are takeUserId(), which has take(1) on a ReplaySubject (user-id.service.ts:57-59)
+F013	fp-released	high	onBeforeUnmount disconnects the observer :51
+F014	fp-released	high	ref callback cleanup disconnects the observer :87-88
+F015	fp-oneshot	high	plain one-shot throttle timeout, not re-armed
+F016	fp-completes	high	rate-limit countdown clears itself at 0 :206-207
+F017	fp-owned	high	observer-own-element; MutationObserver on the inline editor root, cached in a WeakMap keyed by that element (text.ts:20)
+F018	fp-oneshot	high	zero-delay setTimeout per $interval tick :252
+F019	fp-released	high	pushed to unsubscribers, run by destroy()
+F020	fp-oneshot	high	single rAF in effect, not re-armed
+F021	fp-released	high	added to widget.disposables :336-340
+F022	fp-tooling	high	test server under .test-todo
+F023	fp-completes	high	rate-limit countdown clears itself at 0 :308-309
+F024	fp-tooling	high	unit test
+F025	fp-released	high	onCleanup inside onMount calls unsubscribe :130-132
+F026	fp-released	medium	destroy() calls removeInputEvents() :683,856; inputs dropped earlier are the block's own elements
+F027	fp-tooling	high	storybook story
+F028	fp-tooling	high	jest unit test
+F029	fp-tooling	medium	css-components-previewer dev previewer app; also a one-shot rAF
+F030	fp-tooling	medium	Expo's native-component-list demo app; also stopped by componentWillUnmount (_gl undefined, cancelAnimationFrame) :20-24
+F031	fp-lifetime	high	root service; registered only when handleRegistry is empty :47, never torn down but once per page
+F032	fp-oneshot	high	single rAF to select input text
+F033	fp-tooling	high	documentation-site blog example (interval is indeed never cleared, :27)
+F034	fp-owned	high	listeners on a local Image created in the same call :280; cleanup on load/error
+F035	fp-completes	high	heartbeat interval stops on success or after 30 tries :242,248-249
+F036	tp	medium	rare-path; path: component destroyed while the step button is held, stopAutoStep only on mouseup/mouseleave :127, no onDestroy clear; holder: timer queue via loopStep re-arming :519-522 (emit on destroyed output only warns in Angular 21); repeats: per instance
+F037	fp-tooling	medium	akita ng-playground demo app; only subscription is getMovies() :29
+F038	fp-oneshot	high	1 ms one-shot tick in vendored webuploader
+F039	fp-oneshot	medium	reconnect timeout armed once per port disconnect :27; channel created once per devtools panel
+F040	fp-owned	high	own ViewChildren changes plus click on own checkboxes :290-308
+F041	fp-oneshot	high	single rAF to restore focus
+F042	fp-owned	high	this.meta is created by the same instance :88; docMetaAdded is its own Subject (meta.ts:20)
+F043	tp	high	broken-cleanup; path: pointerdown added with capture :813 but removed without :659, so after submit the stale onPointerDown (wheel click or shape-actions click) re-adds blur, and handleSubmit returns early on isDestroyed :593 without cleanup; holder: window; repeats: per text edit session
+F044	tp	high	path: effect :184-193 adds an inline message listener and returns no cleanup; holder: window; repeats: per mount of useEditState
+F045	fp-owned	high	observer-own-element; observes the directive host element, also disconnects on first mutation :169
+F046	fp-tooling	high	adev tutorial answer; also cleared in effect onCleanup :82
+F047	fp-released	high	componentWillUnmount clears _interval :199-203
+F048	tp	medium	rare-path; path: no disconnect on unmount (watcher is stopped with the scope, no onUnmounted) and :391 also observes ancestor fieldsets; holder: a fieldset that outlives the input; repeats: per mount of an invalid or function-validated input inside it
+F049	fp-released	high	useSyncExternalStore gets the unsubscribe function returned by observer.subscribe :271-273
+F050	fp-released	high	in this.disposables, dispose() :37-39
+F051	fp-released	high	pass-through: Observable constructor returns the inner subscription as teardown :33
+F052	fp-lifetime	high	root NgRx effects class registered in CoreModule (core.module.ts:128)
+F053	fp-lifetime	high	module top-level document listener
+F054	fp-completes	high	rAF loop bounded by maxTries 120 :1104
+F055	fp-oneshot	high	single batched rAF, resets _batch
+F056	fp-completes	high	interval clears itself once readyState>0 :929-933, armed on loadedmetadata
+F057	fp-tooling	high	excalidraw examples/ code; listener is also removed in the returned cleanup :81
+F058	fp-oneshot	high	1 s awaited timeout
+F059	fp-tooling	high	liveblocks examples/ app; also removed in effect cleanup :102
+F060	fp-released	high	pushed to unsubs :358, run by the returned function :378-383
+F061	fp-tooling	medium	integrations/ test app; 1 s one-shot in queryFn
+F062	fp-released	high	tryOnScopeDispose(pause) :108 cancels the frame and clears isActive
+F063	fp-released	high	returned function calls unsubscribe() and channel.close() :109-112
+F064	fp-lifetime	high	providedIn root service; base class stopProgress$ subscription also ends in ngOnDestroy, local one has take(1) :124
+F065	fp-completes	high	all translate() subscriptions use take(1); translate emits a value or fallback (i18next-translation.service.ts:66-80)
+F066	fp-lifetime	high	angular module.run bootstrap, DOMContentLoaded once
+F067	fp-oneshot	high	single rAF(realign)
+F068	fp-lifetime	high	providedIn root; one media subscription in constructor; per-element watchers released by releaseElement (base2.ts:68)
+F069	fp-oneshot	high	long-delay; 60 s one-shot timeout :44, not re-armed; fetch-only otherwise
+F070	fp-released	high	cleanup removes the same handlers object entries :144-148
+F071	fp-oneshot	high	single rAF in effect, not re-armed
+F072	fp-released	high	_stopEdgeScrolling before each re-arm :59, in dragEnd and deactivate() :220ff; controller unmounted() deactivates the current tool (tool-controller.ts:618)
+F073	fp-lifetime	medium	moleculer mixin started() hook, one interval per service for the life of the server process
+G001	fp-released	medium	unmount effect calls cleanup() (62-64) which clears pollIntervalRef; if started after unmount during the await, the pollTimeout (85-91) still clears it
+G002	tp	high	rare-path; path: popup closed or auth abandoned, handleAuth only removed inside the matching message (22); holder: window; repeat: every authorize() call (each Dropbox sign-in)
+G003	fp-released	high	beforeUnmount -> removeEvents removes touchmove from thumbRef, same fn/options (128-132)
+G004	fp-oneshot	high	2s setTimeout for a Promise.race, never re-armed
+G005	fp-completes	high	only subscribe is a one-shot HttpClient.request POST (86-115); effect() is framework-owned
+G006	fp-released	high	stopPruning clears softDeletionInterval (84), called on leader stepdown and @OnShutdown; service is a singleton
+G007	fp-owned	high	click listener on a button inside the plugin's own element (this._btnPlus from this.el)
+G008	fp-lifetime	medium	pdf.js viewer page init (webViewerInitialized), listener on static mainContainer, once per page
+G009	fp-tooling	high	one-off CLI script scripts/stripe
+G010	tp	high	path: ngOnInit subscribes preferredStore$ (125-179) without take/unsubscribe and no ngOnDestroy; holder: NgRx store via PreferredStoreService.getPreferredStore$; repeat: per mount; flag storeFinderFacadeCleanup defaults to true
+G011	fp-released	high	unlisten fns pushed to _eventCleanups, run in ngOnDestroy (442); also own host element
+G012	fp-released	high	unmounted -> destroyedComponent removes same keydown handler from document (227)
+G013	fp-owned	high	submit listener on the plugin's own form element
+G014	fp-oneshot	high	single rAF per ResizeObserver callback, previous one cancelled (30)
+G015	fp-released	high	clearTimeout in the resolver callback (462); otherwise a one-shot that fires at the DNS timeout
+G016	fp-released	medium	stopSendingOfReadyRequests clears it on READY_ANSWER, disconnect() and socket close (onDisconnecting); sole starter markAsReady runs once per connection
+G017	tp	medium	path: ngOnInit subscribes route.parent.params (31), never unsubscribed, no ngOnDestroy; holder: parent ActivatedRoute (CustomerComponent route, customer/routes.ts) which stays alive while tabs switch; repeat: each details<->orders/edit tab switch
+G018	fp-oneshot	high	10s timeout rejecting a promise, not re-armed
+G019	fp-released	medium	result$ is a per-call Subject fed only by the GQL sub; that sub is returned and unsubscribed by setupSubscriptions teardown (330)
+G020	fp-released	high	onScopeDispose and watch onCleanup call stopScrolling -> cancelAnimationFrame(frameId); loop also stops at scrollStep 0
+G021	fp-released	high	clearInterval(int) in finally around the whole async body
+G022	tp	medium	rare-path; path: responsiveObserve is a computed on the theme token (responsiveObserve.ts:27); if the token changes while mounted, onUnmounted unsubscribes from a NEW object and the old mql listeners stay; holder: window.matchMedia lists -> old subscribers map -> screens setter; repeat: each mount that sees a theme change
+G023	fp-tooling	high	angular/components dev-app demo; also a one-shot setTimeout
+G024	fp-released	high	effect returns removeEventListener with same fn and target (101)
+G025	fp-tooling	high	stencil dev-server client (dev tooling); listeners are also removed in queueReconnect (134-137)
+G026	fp-released	high	onScopeDispose disconnects the MutationObserver (171-173), created synchronously in the composable
+G027	tp	medium	rare-path; path: anonymous visibilitychange listener added by setupCleanupHandlers on every registerTab, never removed; holder: document; repeat: each re-registration after beforeunload/pagehide unregistered the tab (cancelled unload, bfcache restore) via 92/100
+G028	fp-completes	high	afterClosed() of the dialog ref emits once and completes on close
+G029	fp-tooling	high	NativeScript demo app; also a one-shot HttpClient.get
+G030	fp-lifetime	high	landing page: initializeLogo called once at module top level (index.tsx:24)
+G031	fp-released	high	effect cleanup removes window focus handler, same fn (183)
+G032	fp-tooling	high	components-examples docs example; afterClosed also completes
+G033	fp-oneshot	high	100ms setTimeout resolving a promise
+G034	fp-tooling	medium	stencil compiler worker controller (build tool); also a 10ms one-shot
+G035	fp-tooling	high	e2e test fixture; one-shot timer
+G036	fp-owned	high	drag listeners on dropRef, a div the component renders; cleanup reads dropRef.current, null at unmount (broken-cleanup on own element)
+G037	fp-released	high	destroy() clears this.timer (58); re-arm at 229 updates the same handle
+G038	fp-released	high	layout effect cleanup unobserves the captured element on the same observer (33-37); observer-own-element
+G039	fp-oneshot	high	nextFrame: two nested rAFs, not re-armed
+G040	fp-tooling	high	components-examples docs example; ngOnDestroy also stopMonitoring
+G041	fp-lifetime	high	module-level IIFE, once per page on static buttons
+G042	fp-released	high	effect cleanup removes same visibilitychange handler (52)
+G043	fp-tooling	high	dev/test-studio error test component; observer on own element
+G044	fp-oneshot	high	setTimeout 0 for print; inner mouseover listener is once:true
+G045	fp-lifetime	high	ConnectionManager created once in ConnectionProvider state (connection-context.tsx:44) in the IDE root context
+G046	fp-tooling	high	angular/components dev-app demo; script load/error listener on a per-call script element
+G047	fp-released	medium	cancelAnimationFrame(rafRef.current) on unmount (204); otherwise a one-shot rAF
+G048	fp-owned	high	listener on the div the component renders (318); effect cleanup swaps old updatePositions
+G049	fp-tooling	high	automated test code
+G050	fp-released	high	effect cleanup removes focus/blur from captured rootElement and container (596-601)
+G051	fp-oneshot	high	debounce timer, cleared on the next call and fires once
+G052	fp-completes	high	poll with maxPolls=150 calls stopInstallationCheck (173-175); also stopped on success and before a new start
+G053	fp-released	high	beforeUnmount clears mouseDownTimeout (132); otherwise a 0ms one-shot
+G054	fp-released	high	_listenerCleanups run in ngOnDestroy (183)
+G055	fp-tooling	high	unit test file
+G056	fp-tooling	medium	lexical-playground demo app; the click listener is also removed in effect cleanup (232)
+G057	fp-released	high	Observable teardown calls disposeSubscription (135), refCounted shareReplay
+G058	fp-owned	high	observer-own-element: IntersectionObserver on the highlighted-line element CodeView renders; cleanup skips when ref is null
+G059	fp-released	high	closeFunction returned to the caller clears reconnectionInterval (629-631)
+G060	tp	high	rare-path; path: unmount (or bot closed/input submitted) while getUserMedia is pending (91); onCleanup already ran, then recording starts and draw re-arms rAF for ever; holder: rAF queue (plus 1s interval at 97); repeat: each such mount/record attempt
+G061	fp-released	high	_cleanupClick called in ngOnDestroy (176); own host element
+G062	fp-lifetime	high	private constructor of a module singleton (getInstance)
+G063	fp-oneshot	high	2s delayed query invalidation
+G064	fp-oneshot	high	1s debounce flag timer, guarded against duplicates
+G065	fp-owned	high	scroll listener on the component's own el-scrollbar wrap; broken-cleanup: removed without capture=true
+G066	fp-oneshot	high	one setTimeout per scheduled message
+G067	fp-oneshot	high	throttle window timer
+G068	tp	medium	path: ResizeObserver in reportSize never disconnected and no handle kept; holder: document.documentElement (observed, lives with the page); repeat: every render(), i.e. each hashchange (401-403)
+G069	fp-tooling	high	dev-only vite/HMR runtime patch; poll also stops at 6s
+G070	fp-tooling	high	NativeScript demo app; dialog ref stream
+G071	fp-released	high	beforeUnmount clears visibleTimeout (79); otherwise a one-shot
+G072	fp-released	high	effect returns the unsubscribe function from comlink.on
+G073	fp-oneshot	high	20ms setTimeout in vendored CodeMirror onFocus

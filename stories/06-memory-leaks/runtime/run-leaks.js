@@ -28,6 +28,9 @@ const tree = { name: 'tree', setup(b) {
   b.onResolve({ filter: /^tree:/ }, (a) => ({ path: path.join(process.env.KEEP, a.path.slice(5)) }));
   b.onResolve({ filter: /^(rxjs(\/.*)?|react|vue)$/ }, (a) => (process.env.KEEP && a.resolveDir.startsWith(process.env.KEEP) ? b.resolve(a.path, { resolveDir: __dirname, kind: a.kind }) : undefined));
   b.onResolve({ filter: /^@vendure\/common/ }, () => ({ path: 'types', namespace: 'empty' }));
+  // ant-design-vue reads its theme token here: a ref that the case can change.
+  b.onResolve({ filter: /^theme-stub$|theme\/internal$/ }, () => ({ path: 'theme', namespace: 'stub' }));
+  b.onLoad({ filter: /.*/, namespace: 'stub' }, () => ({ contents: "import { shallowRef } from 'vue'; export const themeToken = shallowRef({}); export const useToken = () => [null, themeToken];", resolveDir: __dirname }));
   b.onLoad({ filter: /.*/, namespace: 'empty' }, () => ({ contents: '' }));
 } };
 (async () => {
@@ -37,7 +40,7 @@ const tree = { name: 'tree', setup(b) {
   await new Promise((r) => server.once('listening', r));
   const url = `http://127.0.0.1:${server.address().port}/`;
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM || undefined });
-  const open = async () => { const page = await browser.newPage(); page.on('pageerror', (e) => console.log('  page error:', e.message.slice(0, 200))); await page.goto(url); return [page, await page.context().newCDPSession(page)]; };
+  const open = async () => { const page = await browser.newPage(); const seen = new Set(); page.on('pageerror', (e) => { if (!seen.has(e.message)) console.log('  page error:', e.message.slice(0, 200)); seen.add(e.message); }); await page.goto(url); return [page, await page.context().newCDPSession(page)]; };
   const alive = async (page, cdp) => { for (let k = 0; k < 4; k++) { await cdp.send('HeapProfiler.collectGarbage'); await page.waitForTimeout(50); } return page.evaluate(() => window.alive()); };
   const [first] = await open();
   const cases = [];
@@ -60,6 +63,6 @@ const tree = { name: 'tree', setup(b) {
     console.log('M035 vendure sendMessage (original):', JSON.stringify(vendure));
   }
   const v = (p) => require(path.join(__dirname, 'node_modules', p, 'package.json')).version;
-  fs.writeFileSync(path.join(__dirname, '..', 'results', VUEUSE ? 'runtime-vueuse.json' : 'runtime-leaks.json'), JSON.stringify({ chromium: browser.version(), ...(VUEUSE ? { vue: v('vue'), vueuse: v('@vueuse/core'), elementPlus: v('element-plus'), elementPlusLatest: v('element-plus-latest') } : { react: v('react'), vue: v('vue'), vue2: v('vue2'), angular: v('@angular/core'), rxjs: v('rxjs') }), cycles: CYCLES, cases, vendure }, null, 2) + '\n');
+  fs.writeFileSync(path.join(__dirname, '..', 'results', VUEUSE ? 'runtime-vueuse.json' : 'runtime-leaks.json'), JSON.stringify({ chromium: browser.version(), ...(VUEUSE ? { vue: v('vue'), vueuse: v('@vueuse/core'), elementPlus: v('element-plus'), elementPlusLatest: v('element-plus-latest') } : { react: v('react'), vue: v('vue'), vue2: v('vue2'), angular: v('@angular/core'), rxjs: v('rxjs'), vueuse: v('@vueuse/core'), sortablejs: v('sortablejs') }), cycles: CYCLES, cases, vendure }, null, 2) + '\n');
   await browser.close(); server.close();
 })();
