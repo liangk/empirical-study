@@ -1,0 +1,89 @@
+{
+  "round": "r2",
+  "repositories": 404,
+  "files": 25590,
+  "total": 111,
+  "byRule": {
+    "memory/missing-effect-cleanup": 38,
+    "memory/missing-lifecycle-cleanup": 12,
+    "memory/missing-event-removal": 34,
+    "memory/missing-timer-cleanup": 11,
+    "memory/missing-subscription": 16
+  },
+  "labels": {
+    "fp-lifetime": {
+      "labelled": 40,
+      "reported": 0
+    },
+    "tp": {
+      "labelled": 31,
+      "reported": 3
+    },
+    "fp-oneshot": {
+      "labelled": 78,
+      "reported": 0
+    },
+    "fp-completes": {
+      "labelled": 18,
+      "reported": 0
+    },
+    "fp-released": {
+      "labelled": 163,
+      "reported": 0
+    },
+    "fp-not-registration": {
+      "labelled": 12,
+      "reported": 0
+    },
+    "fp-tooling": {
+      "labelled": 76,
+      "reported": 0
+    },
+    "fp-owned": {
+      "labelled": 21,
+      "reported": 0
+    },
+    "fp-framework": {
+      "labelled": 1,
+      "reported": 0
+    }
+  },
+  "tp": {
+    "reported": [
+      "M066",
+      "M223",
+      "M381"
+    ],
+    "notReported": [
+      "M002",
+      "M005",
+      "M008",
+      "M013",
+      "M035",
+      "M041",
+      "M051",
+      "M118",
+      "M140",
+      "M141",
+      "M148",
+      "M157",
+      "M167",
+      "M187",
+      "M199",
+      "M202",
+      "M210",
+      "M214",
+      "M238",
+      "M241",
+      "M247",
+      "M276",
+      "M281",
+      "M323",
+      "M330",
+      "M358",
+      "M416",
+      "M427"
+    ],
+    "vueFile": []
+  }
+}

@@ -13,8 +13,8 @@ holds them after the component is gone.
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 03 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's memory rules | Step 0 done 2026-12-28; Step 1 done 2026-12-29 (396 of 398 repositories reproduce exactly; 46,455 of 46,494 distinct findings); Step 2 labels and estimate done 2026-12-29 (about 3.5% of the reported locations are leaks), core-engine rules open |
-| 2 | Bring core-engine's memory leak detection to full coverage and add a solution generator | Not started |
+| 1 | Reproduce Study 03 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's memory rules | Step 0 done 2026-12-28; Step 1 done 2026-12-29 (396 of 398 repositories reproduce exactly; 46,455 of 46,494 distinct findings); Step 2 labels and estimate done 2026-12-29 (about 3.5% of the reported locations are leaks) |
+| 2 | Bring core-engine's memory leak detection to full coverage and add a solution generator | Rules recalibrated 2026-12-29 (24,347 findings to 111, 76 of them leaks); solution generator open |
 | 3 | Publish the research report on stackinsight.dev | Not started |
 
 ## What is known going in
@@ -92,7 +92,7 @@ not show that React, Vue, Angular or a browser holds it.
   an early `return;` and one inside a nested function.
 - Reported wrongly: a listener with an abort `signal`, `return
   store.subscribe(f)`, a one-shot `setTimeout`.
-- Not read at all: `.vue` files. `engine.ts` has no such extension.
+- Not read at all: `.vue` files. `engine.ts` has no such extension (kept so, Stage 2).
 
 # Stage 1 — Reproduce Study 03
 
@@ -219,7 +219,7 @@ core-engine 1.6.0, all six `memory/*` rules, on the same 396 trees:
 6,538 (25.6%) are in tests, examples, docs and similar paths. No `.vue` file was
 read.
 
-## Step 2 — Split round 0 and label (in progress)
+## Step 2 — Split round 0 and label (done 2026-12-29)
 
 ### Item 1 — The split (done 2026-12-29)
 
@@ -446,8 +446,78 @@ which had missed most leaks, and 4.2% from the 100 read twice.
 The remaining width comes from the sample size, not the labels. Only more locations
 would narrow it, and for listeners first.
 
-Open: **`.vue` files in core-engine.** Reading them means changing the shared
-walker, which moves other categories' published figures. To be decided in Stage 2.
+# Stage 2 — Calibrate the memory rules (2026-12-29)
+
+Decided 2026-12-29: **core-engine still does not read `.vue` files.** Reading them
+means changing the shared walker, which moves other categories' published figures.
+The cost is that most Vue components are not scanned; Vue code in `.ts` and `.js`
+is. As in Resource Leaks, only the rules change.
+
+The change is in `code-evolution-lab/packages/core-engine/src/rules/memory-rules.ts`,
+with tests in `src/__tests__/memory-stage2.test.ts` (518 of 518 pass).
+`scripts/eval-round.js` rescans the 404 kept trees with a build.
+
+**What changed.** The rules asked whether a cleanup word stood nearby. They now ask
+the three questions of the criteria, and report only when the file answers all of
+them:
+
+- **Held:** a listener or observer on `window`, `document`, `body` or `<html>`; an
+  interval; an Angular subscription to a store, `router.events`, the parent route or
+  a service's stream. One-shot timeouts and the component's own elements are out.
+- **Repeats:** made in an effect, a mount hook or a component class, or in a class
+  that removes listeners when it is destroyed. The app root, module level and code
+  behind an "already installed" flag are out.
+- **Not removed:** a removal counts only if it can work: same target, event,
+  function reference and capture flag, and for an interval one that runs at unmount.
+
+| Round | Change | Findings |
+|---|---|---|
+| r0 | core-engine 1.6.0 | 24,347 |
+| r1 | the three questions | 126 |
+| r2–r3 | functions that remove themselves, module-level functions, shadowed names, install-once flags; more component classes and factory functions | 111, 113 |
+| r4–r5 | intervals cleared by a listener on `document`; `const body = document.body` | 112, 111 |
+| r6 | count uses of a kept handle exactly (a bug the tests found) | 111 |
+
+r0 is below Step 1's 25,553 because files over 2 MB were not kept (1,159 findings,
+all in bundles).
+
+**Census of what is left** (`eval/census-r6.tsv`): all 111 read.
+
+| Rule | Findings | Leaks |
+|---|---|---|
+| missing-effect-cleanup | 39 | 22 |
+| missing-event-removal | 35 | 27 |
+| missing-subscription | 16 | 14 |
+| missing-lifecycle-cleanup | 12 | 4 |
+| missing-timer-cleanup | 9 | 9 |
+| missing-observer-disconnect | 0 | 0 |
+| **Total** | **111** | **76 (68%)** |
+
+Round 0's rate was about 8% in product code (Step 2). The 76 are in 34 repositories; 9 need a rare
+path. Of the 35 that are not leaks, 30 are in something mounted once for the life
+of the page, which one file cannot show.
+
+**24 of the 111 have a removal that cannot work**, and 22 of those are leaks. This
+is the pattern Step 2 found and the old rules could not see:
+
+- a different capture flag: Mattermost (twice), Metabase, tldraw, editor.js, Rocket.Chat
+- `.bind()` or an arrow function written twice: PostHog, tldraw, Spree, Immich
+
+And in files with no matching removal at all: Signal Desktop's cleanup calls
+`addEventListener` again, HedgeDoc adds on `window` and removes from `document`, and
+Dify's cleanup forgets one of three.
+
+**Limits.**
+
+- **The rules were tuned on the corpus they are scored on**, and the census has one
+  labeller, who also wrote the rules. 68% is the best case for new code.
+- **They miss most leaks.** Of the 31 in Step 2's sample they report 6 (M013, M066,
+  M141, M223, M323, M381). Most of the rest need another file, a type or
+  knowledge of a library. This is the trade Resource Leaks made too: report few, report true.
+- VueUse called outside a scope is not covered; most of those calls are in `.vue`.
+
+The rules stay on by default, at `high` (an interval cleared only by a handler:
+`medium`). `critical` is gone.
 
 ## Reproduce
 
@@ -478,6 +548,7 @@ node scripts/contexts.js 1 40                # what the labeller reads, by sampl
 node scripts/blind.js <dir>                  # the second labeller's set; key in eval/blind-key.json
 node scripts/blind-rest.js <dir>             # the second set, 5 batches; key in eval/blind-rest-key.json
 node scripts/agreement.js                    # results/agreement-step2.json
+CORE_ENGINE=<build>/dist/index.js node scripts/eval-round.js r6 --parallel 2    # Stage 2, results/rounds/
 node scripts/estimate.js                     # results/estimate-step2.json, from eval/labels.tsv
 (cd runtime && npm install --legacy-peer-deps && node run.js && node run-leaks.js && node run-leaks.js vueuse)
 ```
