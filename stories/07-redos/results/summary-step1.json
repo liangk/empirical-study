@@ -1,0 +1,95 @@
+{
+ "node": "v22.24.0",
+ "groups": {
+  "all": {
+   "regexes": 127588,
+   "distinct": 37285,
+   "safe": 118590,
+   "unknown": 152,
+   "vulnerable": 8846,
+   "not_confirmed": 2432,
+   "hangs": 6414,
+   "hangs_distinct": 2630,
+   "hangs_repos": 167,
+   "hangs_at": {
+    "100": 133,
+    "1000": 175,
+    "16384": 621,
+    "100000": 5485
+   },
+   "exponential": 150,
+   "polynomial": 6264,
+   "study": {
+    "reported": 11716,
+    "hangs": 1180,
+    "could_not_read": 524
+   },
+   "core": {
+    "reported": 1129,
+    "hangs": 394,
+    "critical": 381,
+    "critical_hangs": 110
+   }
+  },
+  "product": {
+   "regexes": 37819,
+   "distinct": 14943,
+   "safe": 35296,
+   "unknown": 25,
+   "vulnerable": 2498,
+   "not_confirmed": 568,
+   "hangs": 1930,
+   "hangs_distinct": 1291,
+   "hangs_repos": 135,
+   "hangs_at": {
+    "100": 20,
+    "1000": 50,
+    "16384": 201,
+    "100000": 1659
+   },
+   "exponential": 24,
+   "polynomial": 1906,
+   "study": {
+    "reported": 3920,
+    "hangs": 305,
+    "could_not_read": 235
+   },
+   "core": {
+    "reported": 270,
+    "hangs": 94,
+    "critical": 113,
+    "critical_hangs": 30
+   }
+  },
+  "other": {
+   "regexes": 89769,
+   "distinct": 24258,
+   "safe": 83294,
+   "unknown": 127,
+   "vulnerable": 6348,
+   "not_confirmed": 1864,
+   "hangs": 4484,
+   "hangs_distinct": 1475,
+   "hangs_repos": 131,
+   "hangs_at": {
+    "100": 113,
+    "1000": 125,
+    "16384": 420,
+    "100000": 3826
+   },
+   "exponential": 126,
+   "polynomial": 4358,
+   "study": {
+    "reported": 7796,
+    "hangs": 875,
+    "could_not_read": 289
+   },
+   "core": {
+    "reported": 859,
+    "hangs": 300,
+    "critical": 268,
+    "critical_hangs": 80
+   }
+  }
+ }
+}

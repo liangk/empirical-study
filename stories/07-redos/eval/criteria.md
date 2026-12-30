@@ -58,3 +58,18 @@ A `tp` is a vulnerability until the project says otherwise. Its repository, file
 attack string stay out of this repository and out of any article until the project has
 been told privately and has fixed it, or 90 days have passed. Only counts are published
 before that.
+
+## Amendments
+
+**2026-12-30, before any attack string ran in V8.** `recheck`'s counts were known (about
+50 exponential in 34,000 regexes), no regex had been read.
+
+- **`exponential` and `polynomial` are `recheck`'s names for the growth**, and V8 decides
+  whether it hangs. The first draft called a regex exponential if it hung at 100
+  characters, which the article's own `/^(token|token)+end$/` (exponential, hangs at 305)
+  fails. The length at which it hangs is recorded on its own.
+- **The lengths are 100, 1,000, 16,384 and 100,000 characters.** 16,384 is Node's default
+  limit for request headers: a regex on a header hangs only if it hangs there.
+- **The worker is killed at 1.2 seconds.** Longer says nothing more.
+- **Constant patterns** also include templates without expressions, `String.raw` and
+  constants joined with `+`. A pattern built from a variable is counted, not tested.

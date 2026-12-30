@@ -1,0 +1,10 @@
+{
+  "name": "@empirical-study/story-07-redos",
+  "private": true,
+  "description": "Tools for stories/07-redos",
+  "dependencies": {
+    "@babel/parser": "^7.28.5",
+    "@babel/traverse": "^7.28.5",
+    "recheck": "4.6.2"
+  }
+}

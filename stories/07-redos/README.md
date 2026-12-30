@@ -9,7 +9,7 @@ attacker reach them?
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 10 on its own corpus and commits, reconcile its numbers, and measure which regexes in the corpus really backtrack | Step 0 done 2026-12-30 |
+| 1 | Reproduce Study 10 on its own corpus and commits, reconcile its numbers, and measure which regexes in the corpus really backtrack | Steps 0 and 1 done 2026-12-30: 313 of 313 repositories reproduce; 1,930 of 37,819 product regexes hang. Next: Step 2, which of them an attacker can reach |
 | 2 | Recalibrate core-engine's `redos/*` rules and add a solution generator | Not started |
 | 3 | Publish the research report on stackinsight.dev, and correct the Study 10 article | Not started |
 
@@ -101,6 +101,65 @@ plain alternations and Nodemailer's `/^[^@]+@[^@]+$/` safe. Run in V8, its attac
 for over five seconds, at 33 characters for five of them. A finding counts only when
 V8 itself is slow, as `eval/criteria.md` says.
 
+## Step 1 — Every regex in the corpus, tested (2026-12-30)
+
+**Study 10 reproduces exactly.** `scripts/collect-regexes.js` fetched all 313
+repositories at their commits and ran the study's detector, unchanged: the same number
+of files and the same 9,480 findings in every one.
+
+**The regexes.** The same pass recorded every regex literal and every `RegExp()` with a
+constant pattern: 127,588, of which 37,285 are distinct. Another 5,844 are built from
+variables and were not tested. 4,850 of 368,320 files did not parse, most of them
+Babel's own fixtures for invalid syntax.
+
+**The test.** `scripts/test-regexes.js` gave each distinct regex to `recheck`, then ran
+every attack string it found in V8 with the method the code uses. A regex hangs if it
+takes over 1 second on at most 100,000 characters. Before it starts, the script checks
+that `/(a+)+$/` hangs and `/a+$/` does not, with six methods, and it stops if errors pile
+up. Its first run needed that: a mistake in the worker made all 4,132 tests end in an
+error, which without a look would have read as "nothing hangs", like Study 10's probe.
+
+| | All | Product code |
+|---|---:|---:|
+| Regexes | 127,588 | 37,819 |
+| `recheck` says safe | 118,590 | 35,296 |
+| `recheck` could not decide | 152 | 25 |
+| `recheck` says vulnerable, V8 stays under 1 second | 2,432 | 568 |
+| **Hangs** | **6,414 (5.0%)** | **1,930 (5.1%)** |
+| in repositories | 167 | 135 |
+| on 100 characters or fewer | 133 | 20 |
+| on 1,000 or fewer | 308 | 70 |
+| on 16,384 or fewer (Node's header limit) | 929 | 271 |
+| Exponential | 150 | 24 |
+
+Product code leaves out tests, examples, docs, scripts, vendored code and files with a
+line over 1,000 characters.
+
+**One product regex in 20 hangs, and nearly all of them are the slow kind.** 1,906 of
+the 1,930 are polynomial, and 1,659 need more than 16,384 characters: `/\s+$/` and
+`/\/+$/` are typical. 24 are exponential, in 10 repositories.
+
+**What the detectors make of them** (product code):
+
+| | Reported | Of those, hang | Of the 1,930 that hang, found |
+|---|---:|---:|---:|
+| Study 10's detector | 3,920 | 305 (7.8%) | 15.8% |
+| core-engine 1.7.0, `redos/dangerous-pattern` | 270 | 94 (34.8%) | 4.9% |
+| of which `critical` | 113 | 30 (26.5%) | 1.6% |
+
+Study 10's parser also could not read 524 of the regexes, those with named groups,
+lookbehind or inline flags, and skipped them with a line in the console.
+
+**Hanging is not yet a vulnerability.** The 24 exponential ones were read first. Most
+run on the developer's own code (bundler configuration, test reporters, CLI options) or
+in the user's own browser. Step 2 labels a sample against conditions 2 and 3 of
+`eval/criteria.md`. The list stays out of git (see Disclosure).
+
+**Limits.** Times are from Node 22 on a shared two-core machine: 64 distinct regexes
+hang by less than 0.15 seconds, and 100 miss by less than 0.2. A regex kept in a
+variable was run with `test`. `recheck` gives one attack string per regex, so a regex it
+calls vulnerable that V8 ran quickly might still hang on another.
+
 ## Reproduce
 
 ```bash
@@ -108,4 +167,11 @@ cd studies/10-redos && npm ci && cd ../../stories/07-redos
 node scripts/check-detector.js
 node scripts/build-corpus.js   # needs Study 10's results/, which is not in git
 node scripts/check-probe.js    # the same
+
+npm install
+export WORK=/some/folder/outside/git
+node scripts/collect-regexes.js           # about 25 minutes, 4 GB
+node scripts/test-regexes.js recheck      # about 20 minutes
+node scripts/test-regexes.js v8           # about 40 minutes
+CORE_ENGINE=<core-engine>/dist/index.js node scripts/summarize-step1.js
 ```
