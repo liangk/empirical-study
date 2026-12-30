@@ -10,8 +10,8 @@ can reach them was part of the question and was dropped (see Step 2).
 | Stage | Goal | Status |
 |---|---|---|
 | 1 | Reproduce Study 10 on its own corpus and commits, reconcile its numbers, and measure which regexes in the corpus really backtrack | Steps 0 and 1 done 2026-12-30: 313 of 313 repositories reproduce; 1,930 of 37,819 product regexes hang. Step 2 (which of them an attacker can reach) dropped |
-| 2 | Recalibrate core-engine's `redos/*` rules and add a solution generator | Rules done 2026-12-30: 131 of 133 findings hang. Next: the generator |
-| 3 | Publish the research report on stackinsight.dev, and correct the Study 10 article | Not started |
+| 2 | Recalibrate core-engine's `redos/*` rules and add a solution generator | Done 2026-12-30: 131 of 133 findings hang, 59 get a checked rewrite and 74 a note |
+| 3 | Publish the research report on stackinsight.dev, and correct the Study 10 article | Next |
 
 **Disclosure.** A regex that an attacker can hang is a vulnerability. Findings that
 measure as exploitable are not committed here, or named anywhere public, until the
@@ -218,6 +218,57 @@ minimum. The new rules skip tests, examples, scripts, configuration and minified
 - The two false ones are one regex found twice: digits inside braces, with lookbehinds
   that V8 rejects faster than the step count expects.
 
+## The solution generator (2026-12-30)
+
+A regex that is fast but matches something else is a bug that nobody would notice, so a
+rewrite is offered only if it passes three checks. Otherwise the finding gets a note with
+no code. `regex-rewrite.ts` tries small edits (drop a repeat inside a repeat, drop an
+alternative another one covers, keep a loop off the character that ends it), up to three
+in a row.
+
+1. **The same strings.** Both regexes are run as automata until every pair of states has
+   been compared (`regex-equivalence.ts`). That is a proof. It cannot decide lookarounds
+   and backreferences.
+2. **The same matches and groups**, on up to 20,000 texts. That is a test.
+3. **No runaway backtracking left**: under a second at 2,000 characters, with a margin of
+   four, on more kinds of text than the rule tries.
+
+If the code only calls `test()`, where the match starts and what the groups hold do not
+matter, and the rewrite only has to give the same yes or no.
+
+| Findings on the corpus | Rewritten | Note |
+|---|---:|---:|
+| Exponential (25) | 14 | 11 |
+| Polynomial (108) | 45 | 63 |
+| **All (133)** | **59 (44%)** | **74** |
+
+11 of the 59 rest on `test()` alone. `scripts/check-rewrites.js` checked the 41 distinct
+rewrites again (`results/rewrites.json`):
+
+| Check | Result |
+|---|---|
+| Same strings | 37 proved, 4 undecided, 0 different |
+| Same answers on 10.2 million new texts | 41 of 41 |
+| V8 at 2,000 characters, on the text that slowed the old regex | None over a second |
+| `recheck` attacks the new regex, V8 runs what it finds at 2,000 characters | 9 safe, 32 slow only when longer, none over a second |
+
+**The first version was wrong, and its own check did not see it.** It turned
+`(a{1,100})*b` into `(a{1,100})?b`, which differs from the 101st `a` on. No sample was that
+long, and the check that found "no difference in 22 million texts" used the same sampler.
+That is why the first check is now a proof. `recheck` found the other gap: rewrites that
+were still slow on two loops fed one after the other.
+
+**Limits.**
+
+- The margin and the texts in check 3 were extended until `recheck` found nothing more on
+  this corpus, so its zero is not independent.
+- Most rewrites of a polynomial regex are still quadratic. By the
+  generator's estimate they take a second at 10,000 to 32,000 characters instead of 2,000
+  or fewer, and the suggestion says so.
+- On request data the bar is 100,000 characters, which few rewrites clear, so those
+  findings mostly get a note.
+- The median regex takes 0.2 seconds, the slowest 25. Only `--solutions` runs it.
+
 ## Reproduce
 
 ```bash
@@ -233,4 +284,5 @@ node scripts/test-regexes.js recheck      # about 20 minutes
 node scripts/test-regexes.js v8           # about 40 minutes
 CORE_ENGINE=<core-engine>/dist/index.js node scripts/summarize-step1.js
 CORE_ENGINE=<core-engine>/dist/index.js node scripts/eval-round.js r1   # about 3 minutes
+CORE_ENGINE=<core-engine>/dist/index.js node scripts/check-rewrites.js  # about 10 minutes
 ```

@@ -1,0 +1,33 @@
+{
+ "findings": 133,
+ "rewritten": 59,
+ "note": 74,
+ "exponential": {
+  "findings": 25,
+  "rewritten": 14
+ },
+ "polynomial": {
+  "findings": 108,
+  "rewritten": 45
+ },
+ "only_test_compared": 11,
+ "distinct_rewrites": 41,
+ "language": {
+  "same": 37,
+  "different": 0,
+  "undecided": 4
+ },
+ "texts": 10181467,
+ "different": 0,
+ "slow_on_old_text": 0,
+ "recheck": {
+  "safe": 9,
+  "vulnerable": 32,
+  "unknown": 0
+ },
+ "slow_on_recheck_text": 0,
+ "generator_ms": {
+  "median": 178,
+  "max": 24780
+ }
+}
