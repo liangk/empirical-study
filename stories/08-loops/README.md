@@ -362,6 +362,19 @@ What the others are: 23 lists that stay small and 4 tools.
 - **No solution generator.** Each finding says which `Map` or `Set` to make. Rewriting code when
   half of the findings need no change would do more harm than good.
 
+## What a default scan is made of (2026-12-31)
+
+With the loop rules off, `scripts/default-scan.js` counted what a default scan of the 51
+applications reports (`results/default-scan.json`). Counts only, nothing was labelled. The npm
+READMEs of code-evolution-lab quote it.
+
+- **Most of it comes from rules nobody has checked.** Bundle, DOM and caching, which had no story
+  yet, make 21,133 of the 29,496 findings (72%). Kibana has a third of all findings. In the median
+  application the share is 60%.
+- **The score is 69 to 99**, median 94. It hardly tells the applications apart.
+- **ever-gauzy did not finish** in ten minutes and is left out. The caching rules walk a whole
+  function again for every call in it, and its generated migrations have up to 3 MB in one.
+
 # Stage 3 — The article and the correction (2026-12-31)
 
 The article is `content/loops-detection-story.md`. Study 04's article gets a correction at the
@@ -414,4 +427,5 @@ node --max-old-space-size=8000 scripts/stage2.js held-out   # about 2 minutes to
 node scripts/stage2-summary.js
 
 node runtime/article.js        # about a minute
+RAW=/some/folder node scripts/default-scan.js   # about 30 minutes
 ```
