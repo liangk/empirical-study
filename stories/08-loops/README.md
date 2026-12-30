@@ -11,7 +11,7 @@ without changing what they do?
 |---|---|---|
 | 1 | Reproduce Study 04 on its own corpus and commits, reconcile its numbers, and label what is real | Steps 0 and 1 done 2026-12-30: 20 of 20 repositories and all 2,238 findings reproduce. Step 2 done the same day: 51 applications added, 365 places labelled, 23 of them real. About 4% of core-engine 1.8.0's findings there are |
 | 2 | Recalibrate core-engine's `loop/*` rules | Done 2026-12-31. 24 of the 51 findings in the held-out applications are real (47%), under the half set beforehand, so all loop rules are off by default. No solution generator |
-| 3 | Publish the research report on stackinsight.dev, and correct the Study 04 article | |
+| 3 | Publish the research report on stackinsight.dev, and correct the Study 04 article | Written 2026-12-31: `content/loops-detection-story.md`, and a correction at the top of the Study 04 article |
 
 JavaScript and TypeScript only. Study 04's 20 Python repositories are left out.
 
@@ -362,6 +362,25 @@ What the others are: 23 lists that stay small and 4 tools.
 - **No solution generator.** Each finding says which `Map` or `Set` to make. Rewriting code when
   half of the findings need no change would do more harm than good.
 
+# Stage 3 — The article and the correction (2026-12-31)
+
+The article is `content/loops-detection-story.md`. Study 04's article gets a correction at the
+top, and its text and tables stay as published. The correction covers the figures listed in
+Step 0. Its Python half was not checked again.
+
+Two loops were timed again for the article, on rows as a database driver would return them
+(`runtime/article.js`, `results/article.json`):
+
+| | 100 | 1,000 | 10,000 |
+|---|---:|---:|---:|
+| Activepieces, cells of each record, 10 fields (T31) | 0.83 ms | 36 ms | 4,450 ms |
+| The same, grouped in a `Map` first | 0.06 ms | 0.22 ms | 3.2 ms |
+| Kibana, map of index buckets (P111) | 0.18 ms | 98 ms | 12,200 ms |
+| The same, assigned to the accumulator | 0.03 ms | 0.18 ms | 2.6 ms |
+
+10,000 records is Activepieces' own default limit for a table. On 31 December its default branch
+has the `Map`, while the Kibana copy and AFFiNE's search (P179) are still there.
+
 ## Reproduce
 
 ```bash
@@ -393,4 +412,6 @@ export CORE_ENGINE=<code-evolution-lab>/packages/core-engine/dist/index.js
 node --max-old-space-size=8000 scripts/stage2.js tune
 node --max-old-space-size=8000 scripts/stage2.js held-out   # about 2 minutes together
 node scripts/stage2-summary.js
+
+node runtime/article.js        # about a minute
 ```

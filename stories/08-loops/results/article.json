@@ -1,0 +1,33 @@
+{
+ "node": "v22.24.0",
+ "cases": {
+  "activepieces, records of a table, 10 fields": {
+   "100": {
+    "before_ms": 0.828,
+    "after_ms": 0.0557
+   },
+   "1000": {
+    "before_ms": 36.2,
+    "after_ms": 0.218
+   },
+   "10000": {
+    "before_ms": 4450,
+    "after_ms": 3.22
+   }
+  },
+  "kibana, map of index buckets": {
+   "100": {
+    "before_ms": 0.175,
+    "after_ms": 0.026
+   },
+   "1000": {
+    "before_ms": 97.8,
+    "after_ms": 0.181
+   },
+   "10000": {
+    "before_ms": 12200,
+    "after_ms": 2.57
+   }
+  }
+ }
+}
