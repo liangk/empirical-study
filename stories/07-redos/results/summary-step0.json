@@ -1,0 +1,163 @@
+{
+ "published": {
+  "rows": 329,
+  "findings": 9528,
+  "rows_with_findings": 176,
+  "files": 366407,
+  "by_pattern": {
+   "overlapping_alternatives": 9516,
+   "url_pattern": 9,
+   "email_pattern": 3
+  }
+ },
+ "distinct": {
+  "repositories": 313,
+  "findings": 9480,
+  "repositories_with_findings": 167,
+  "files": 361473,
+  "no_files": [
+   "pillarjs/qs",
+   "socketio/engine.io",
+   "socketio/engine.io-parser",
+   "ory/oathkeeper",
+   "MicrosoftDocs/azure-docs-sdk-node",
+   "influxdata/influxdb",
+   "apache/parquet-mr",
+   "apache/kafka",
+   "expressjs/csurf"
+  ],
+  "by_pattern": {
+   "overlapping_alternatives": 9468,
+   "url_pattern": 9,
+   "email_pattern": 3
+  },
+  "lines": 6697,
+  "in_tests_examples_docs": 5204,
+  "on_lines_over_500_chars": 3285,
+  "largest": [
+   [
+    "mongodb/node-mongodb-native",
+    2128
+   ],
+   [
+    "date-fns/date-fns",
+    1105
+   ],
+   [
+    "snyk/snyk",
+    948
+   ],
+   [
+    "moment/moment",
+    644
+   ],
+   [
+    "elastic/kibana",
+    417
+   ],
+   [
+    "node-red/node-red",
+    366
+   ]
+  ]
+ },
+ "repeated_rows": [
+  {
+   "row": 64,
+   "listed": "adonisjs/session",
+   "scanned": "expressjs/session",
+   "findings_counted_again": 2
+  },
+  {
+   "row": 113,
+   "listed": "medikoo/moleculer",
+   "scanned": "moleculerjs/moleculer",
+   "findings_counted_again": 1
+  },
+  {
+   "row": 114,
+   "listed": "loopbackio/loopback",
+   "scanned": "strongloop/loopback",
+   "findings_counted_again": 5
+  },
+  {
+   "row": 122,
+   "listed": "qs/qs",
+   "scanned": "qs/qs",
+   "findings_counted_again": 0
+  },
+  {
+   "row": 131,
+   "listed": "cli/cli",
+   "scanned": "heroku/cli",
+   "findings_counted_again": 9
+  },
+  {
+   "row": 158,
+   "listed": "npm/cli",
+   "scanned": "heroku/cli",
+   "findings_counted_again": 9
+  },
+  {
+   "row": 173,
+   "listed": "netlify/cli",
+   "scanned": "heroku/cli",
+   "findings_counted_again": 9
+  },
+  {
+   "row": 183,
+   "listed": "babel/cli",
+   "scanned": "heroku/cli",
+   "findings_counted_again": 9
+  },
+  {
+   "row": 190,
+   "listed": "vercel/ncc",
+   "scanned": "zeit/ncc",
+   "findings_counted_again": 3
+  },
+  {
+   "row": 234,
+   "listed": "jshttp/fresh",
+   "scanned": "jshttp/fresh",
+   "findings_counted_again": 1
+  },
+  {
+   "row": 235,
+   "listed": "jshttp/range-parser",
+   "scanned": "jshttp/range-parser",
+   "findings_counted_again": 0
+  },
+  {
+   "row": 242,
+   "listed": "babel/core",
+   "scanned": "adonisjs/core",
+   "findings_counted_again": 0
+  },
+  {
+   "row": 257,
+   "listed": "jshttp/proxy-addr",
+   "scanned": "expressjs/proxy-addr",
+   "findings_counted_again": 0
+  },
+  {
+   "row": 271,
+   "listed": "sheetjs/sheetjs",
+   "scanned": "sheetjs/sheetjs",
+   "findings_counted_again": 0
+  },
+  {
+   "row": 293,
+   "listed": "oauthjs/node-oauth2-server",
+   "scanned": "oauthjs/node-oauth2-server",
+   "findings_counted_again": 0
+  },
+  {
+   "row": 325,
+   "listed": "sindresorhus/got",
+   "scanned": "sindresorhus/got",
+   "findings_counted_again": 0
+  }
+ ],
+ "commit_after_scan": 0
+}

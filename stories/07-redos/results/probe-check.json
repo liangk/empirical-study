@@ -1,0 +1,28 @@
+{
+ "source_line": "scripts/test-performance.ts:197 testPattern(finding.pattern)",
+ "input": "'a' x 40 + 'Z'",
+ "strings_compiled": [
+  {
+   "compiled": "/overlapping_alternatives/",
+   "times": 9516,
+   "matches": false
+  },
+  {
+   "compiled": "/url_pattern/",
+   "times": 9,
+   "matches": false
+  },
+  {
+   "compiled": "/email_pattern/",
+   "times": 3,
+   "matches": false
+  }
+ ],
+ "tests": 9528,
+ "study_reported": {
+  "totalPatternsTested": 9528,
+  "vulnerablePatterns": 0,
+  "patternWithTimeouts": 0,
+  "vulnerabilityRate": "0.00%"
+ }
+}

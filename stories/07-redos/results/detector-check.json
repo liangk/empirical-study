@@ -1,0 +1,104 @@
+{
+ "examples": [
+  {
+   "regex": "/(a+)+$/",
+   "what": "nested quantifier",
+   "risky": true,
+   "reported": null,
+   "complexityScore": null
+  },
+  {
+   "regex": "/(a*)*$/",
+   "what": "nested quantifier, the article's BM-01",
+   "risky": true,
+   "reported": null,
+   "complexityScore": null
+  },
+  {
+   "regex": "/((a+)+)+$/",
+   "what": "nested groups, the article's BM-04",
+   "risky": true,
+   "reported": null,
+   "complexityScore": null
+  },
+  {
+   "regex": "/(a{1,100})*b/",
+   "what": "repeated bounded group, the article's BM-03",
+   "risky": true,
+   "reported": null,
+   "complexityScore": null
+  },
+  {
+   "regex": "/^([a-zA-Z0-9_%+-]+)+@([a-zA-Z0-9.-]+)+\\.[a-zA-Z]{2,}$/",
+   "what": "email validator, the article's BM-05",
+   "risky": true,
+   "reported": null,
+   "complexityScore": null
+  },
+  {
+   "regex": "/\\s+$/",
+   "what": "polynomial: unanchored trailing whitespace",
+   "risky": true,
+   "reported": null,
+   "complexityScore": null
+  },
+  {
+   "regex": "/a{100,}$/",
+   "what": "large repetition",
+   "risky": true,
+   "reported": null,
+   "complexityScore": null
+  },
+  {
+   "regex": "/(a|a)*$/",
+   "what": "overlapping alternatives, the article's BM-02",
+   "risky": true,
+   "reported": "overlapping_alternatives",
+   "complexityScore": 0
+  },
+  {
+   "regex": "/^(token|token)+end$/",
+   "what": "the article's BM-06",
+   "risky": true,
+   "reported": "overlapping_alternatives",
+   "complexityScore": 0
+  },
+  {
+   "regex": "/^(view|edit)?$/",
+   "what": "alternation, nothing repeated",
+   "risky": false,
+   "reported": "overlapping_alternatives",
+   "complexityScore": 0
+  },
+  {
+   "regex": "/(?:not a function|has no method)/",
+   "what": "alternation, nothing repeated",
+   "risky": false,
+   "reported": "overlapping_alternatives",
+   "complexityScore": 0
+  },
+  {
+   "regex": "/^(a|b)$/",
+   "what": "alternation, nothing repeated",
+   "risky": false,
+   "reported": "overlapping_alternatives",
+   "complexityScore": 0
+  },
+  {
+   "regex": "/^a|b$/",
+   "what": "alternation outside a group",
+   "risky": false,
+   "reported": null,
+   "complexityScore": null
+  },
+  {
+   "regex": "/^abc$/",
+   "what": "no choice at all",
+   "risky": false,
+   "reported": null,
+   "complexityScore": null
+  }
+ ],
+ "risky_missed": 7,
+ "safe_reported": 3
+}

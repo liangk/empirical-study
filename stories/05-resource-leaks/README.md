@@ -11,7 +11,7 @@ every fix against the labels.
 | Stage | Goal | Status |
 |---|---|---|
 | 1 | Reproduce Study 06 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's resource rules | Step 0 done 2026-10-20; Step 1 done 2026-12-24 (all 364 clones reproduce; 33,195 of 33,195 findings); Step 2 item 1 (round 0 split) and item 2 (labelling: 258 locations, blind second labeller on 100, kappa 0.92 on tp) done 2026-12-24 |
-| 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Done 2026-12-27: rules recalibrated (2,419 → 117 findings, both leaks kept, census 2 tp), then made experimental: off by default, severity low. Unreleased in core-engine |
+| 2 | Bring core-engine's resource leak detection to full coverage and add a solution generator | Done 2026-12-27: rules recalibrated (2,419 → 117 findings, both leaks kept, census 2 tp), then made experimental: off by default, severity low; released in core-engine 1.6.0. Solution generator: a note, no code, decided 2026-12-30 (item 6) |
 | 3 | Publish the research report on stackinsight.dev | Study 06 estimate done 2026-12-27 (about 1.3% of 33,195 are leaks); article draft in `content/` |
 
 ## What is known going in
@@ -648,6 +648,25 @@ findings, connection 88, stream 26, file handle 3. The five file-handle
 findings gone since r4 are all labelled false positives (commitizen C006
 and C007, release-it C050, a vendored ts-node copy S3008, node-gyp S3053).
 Both leaks are still reported: **2 of 117 (1.7%)**.
+
+## Item 6: solutions are a note, not code (2026-12-30)
+
+Stage 2's goal named a solution generator, and the stage was closed without one
+or a reason. Decided 2026-12-30: no rewrites. A resource finding gets one
+solution, type `resource-check`, marked high risk, with no code. It says what to
+check first (who closes the handle, does the code run more than once) and where a
+close would go if the handle is this code's own.
+
+- **2 of the 117 findings are leaks.** A rewrite would be offered for the other
+  115, which are correct as they stand.
+- **A wrong close does damage.** Most of the 115 are handles somebody else owns;
+  closing one in a `finally` breaks whoever still uses it.
+- **Two real cases are too few to check a generator against**, and blessed's fix
+  goes in another method (`destroy()`), not around the call.
+
+The rules' own recommendations said "wrap in try/finally" for every connection
+and file handle, the same advice in words, so they were rewritten too. In
+core-engine, unreleased; the private backend's 423-line generator is not ported.
 
 # Stage 3 — How many of Study 06's findings are leaks
 
