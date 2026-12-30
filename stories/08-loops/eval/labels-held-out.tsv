@@ -1,0 +1,151 @@
+id	repo	file	line	kind	what	first	second	second_why	label	note
+P004	tooljet/tooljet	frontend/src/_components/MultiSelectUser.jsx	73	method	some	fp-small	fp-small	random	fp-small	hand-made; selected users
+P005	toeverything/AFFiNE	packages/common/nbstore/src/impls/idb/indexer/data-struct.ts	126	await	AwaitExpression	fp-small			fp-small	fields of a fixed schema, same transaction
+P006	n8n-io/n8n	packages/nodes-base/nodes/SentryIo/SentryIo.node.ts	632	await	AwaitExpression	tp	tp	chosen	tp	needs-limit; one GET per input item, independent reads; items grow
+P009	lightdash/lightdash	packages/frontend/src/components/common/ShareSpaceModal/ShareSpaceModalContent.tsx	173	method	find	fp-small			fp-small	fixed options
+P010	subnub/myDrive	backend/services/chunk-service/chunk-service.ts	538	await	AwaitExpression	tp	tp	chosen	tp	needs-limit; files in a deleted folder removed one by one, each pass catches its own error
+P013	n8n-io/n8n	packages/nodes-base/nodes/UProc/ToolDescription.ts	33	loop	ForOfStatement	fp-small			fp-small	about ten groups in a fixed file
+P017	elastic/kibana	src/platform/packages/shared/kbn-mcp-dev-server/src/tools/find_dependency_references.ts	191	repeat	NewExpression	fp-tooling			fp-tooling	dev server
+P026	Countly/countly-server	api/lib/countly.common.js	1939	other	loop/regex-in-loop	fp-cheap	fp-cheap	random	fp-cheap	regex literal
+P029	laurent22/joplin	packages/tools/fuzzer/ActionRunner.ts	96	await	AwaitExpression	fp-tooling			fp-tooling	
+P031	PipedreamHQ/pipedream	components/notion/notion.app.mjs	396	await	AwaitExpression	fp-needed			fp-needed	cursor
+P033	reactioncommerce/reaction	packages/api-plugin-shipments/src/util/extendCommonOrder.js	82	loop	ForOfStatement	fp-needed			fp-needed	each pass changes the same object, and a comment says so
+P034	nocodb/nocodb	packages/nocodb/src/models/BaseUser.ts	332	loop	ForOfStatement	fp-small			fp-small	one item
+P035	nocodb/nocodb	packages/nocodb/src/services/meta-dependency/handler/column/column-delete-transitive-dependents-dependency.handler.ts	125	await	AwaitExpression	fp-small	fp-small	random	fp-small	fixed list
+P036	triggerdotdev/trigger.dev	references/realtime-hooks-test/src/trigger/stream-task.ts	58	await	AwaitExpression	fp-tooling	fp-tooling	random	fp-tooling	
+P038	tooljet/tooljet	frontend/src/AppBuilder/AppCanvas/Grid/Grid.jsx	371	method	find	fp-small			fp-small	hand-made; widgets
+P039	tooljet/tooljet	server/data-migrations/1644229722021-SetFxActiveToTrueForFxFieldsConvertedToUI.ts	32	includes	includes	fp-small			fp-small	fixed list
+P042	n8n-io/n8n	packages/@n8n/db/src/migrations/common/1773000000000-CreateCredentialDependencyTable.ts	142	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P045	PipedreamHQ/pipedream	components/datadog/datadog.app.mjs	249	repeat	NewExpression	fp-cheap	fp-cheap	random	fp-cheap	regexp, next to a request
+P049	louislam/uptime-kuma	extra/generate-changelog.mjs	127	await	AwaitExpression	fp-tooling			fp-tooling	
+P051	toeverything/AFFiNE	blocksuite/framework/std/src/event/dispatcher.ts	378	method	filter	fp-small			fp-small	one pass per nesting level
+P052	nocodb/nocodb	packages/nocodb/src/modules/jobs/jobs/at-import/at-import.processor.ts	2170	repeat	parse	fp-needed	fp-needed	random	fp-needed	own copy
+P054	Countly/countly-server	plugins/push/api/api-auto.js	182	includes	indexOf	fp-small			fp-small	hand-made; events of a trigger
+P058	elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/alert_rules/status_rule/status_rule_executor.ts	424	await	AwaitExpression	fp-cheap			fp-cheap	waits for nothing
+P060	n8n-io/n8n	packages/nodes-base/nodes/Zoom/Zoom.node.ts	218	await	AwaitExpression	fp-ordered	fp-ordered	chosen	fp-ordered	write-stops
+P065	calcom/cal.com	packages/features/eventtypes/lib/getEventTypeById.ts	155	method	find	tp	tp	chosen	tp	every child event type searches all team members; both grow with the team; index by user id
+P069	nocodb/nocodb	packages/nocodb/src/db/functionMappings/commonFns.ts	176	await	AwaitExpression	fp-small			fp-small	hand-made; arguments of a formula
+P070	PipedreamHQ/pipedream	components/microsoft_outlook/microsoft_outlook.app.mjs	127	includes	includes	fp-small			fp-small	categories of a message
+P071	n8n-io/n8n	packages/@n8n/db/src/migrations/common/1760020838000-UniqueRoleNames.ts	29	method	some	fp-small	fp-small	random	fp-small	hand-made; roles
+P072	logto-io/logto	packages/core/src/saml-application/SamlApplication/index.ts	404	loop	ForOfStatement	fp-small			fp-small	fixed list
+P073	baptisteArno/typebot.io	apps/builder/src/features/editor/providers/typebotActions/groups.ts	120	method	find	fp-small			fp-small	hand-made; variables
+P074	n8n-io/n8n	packages/cli/src/controllers/e2e.controller.ts	540	await	AwaitExpression	fp-tooling			fp-tooling	
+P075	triggerdotdev/trigger.dev	apps/webapp/app/components/primitives/TreeView/reducer.ts	346	method	find	tp	tp	chosen	tp	expanding a level: every node of the trace searches the nodes to expand; a trace has thousands; use a Set
+P079	n8n-io/n8n	packages/nodes-base/nodes/Merge/v2/utils.ts	65	copy	reduce	tp	tp	chosen	tp	copies all matches for each match; input rows grow; push
+P080	lightdash/lightdash	packages/common/src/utils/filters.ts	838	includes	includes	fp-small	fp-small	random	fp-small	hand-made; dashboard filters
+P082	Countly/countly-server	plugins/views/api/api.js	1085	loop	ForStatement	fp-small			fp-small	fixed list
+P083	outline/outline	server/migrations/20211221031430-create-pins.js	63	await	AwaitExpression	fp-ordered	fp-ordered	chosen	fp-ordered	write-stops
+P087	PipedreamHQ/pipedream	.github/actions/git-diff-on-components/src/index.js	312	includes	includes	fp-tooling			fp-tooling	
+P091	Countly/countly-server	frontend/express/public/javascripts/countly/vue/components/sidebar.js	50	includes	indexOf	fp-small			fp-small	hand-made; sidebar
+P093	elastic/kibana	x-pack/platform/plugins/shared/spaces/server/capabilities/capabilities_switcher.ts	122	other	loop/nested-array-methods	fp-needed			fp-needed	the item's own children
+P094	calcom/cal.com	apps/api/v2/src/modules/auth/decorators/get-team/get-team.decorator.ts	21	copy	reduce	fp-small			fp-small	fixed list
+P095	n8n-io/n8n	packages/nodes-base/nodes/Google/Sheet/v2/actions/sheet/create.operation.ts	91	includes	includes	fp-small	fp-small	random	fp-small	hand-made; sheets of a spreadsheet
+P098	PipedreamHQ/pipedream	components/wistia/sources/new-video/new-video.mjs	45	await	AwaitExpression	fp-needed			fp-needed	paging
+P103	nocodb/nocodb	packages/nocodb/src/services/datas.service.ts	543	method	find	fp-small	tp	random	tp	every group searches the list of counts; groups are the distinct values of a column; index by key
+P106	PipedreamHQ/pipedream	components/baselinker/actions/create-order/create-order.mjs	98	copy	reduce	fp-small			fp-small	hand-made; products typed in
+P109	PipedreamHQ/pipedream	components/google_sheets/actions/find-row/find-row.mjs	98	copy	reduce	tp	tp	chosen	tp	copies all matching rows for each match; sheet rows grow; push
+P111	elastic/kibana	x-pack/solutions/security/packages/ecs-data-quality-dashboard/impl/data_quality_panel/data_quality_details/storage_details/storage_treemap/utils/get_path_to_flattened_bucket_map.ts	14	copy	reduce	tp	tp	chosen	tp	copies the map for each index bucket; an Elasticsearch cluster has thousands; assign
+P112	calcom/cal.com	packages/features/schedules/lib/date-ranges.ts	433	loop	ForOfStatement	tp	tp	chosen	tp	every date range walks all busy times from the first; both grow with the period and the calendar; keep a pointer
+P115	elastic/kibana	x-pack/platform/plugins/shared/alerting/server/alerts_client/lib/alert_conflict_resolver.ts	175	loop	ForOfStatement	fp-small			fp-small	fixed list
+P121	laurent22/joplin	packages/server/src/models/ShareModel.ts	340	await	AwaitExpression	fp-needed			fp-needed	paging
+P122	laurent22/joplin	Assets/PluginDocTheme/assets/js/main.js	1	other	loop/nested-loops	fp-tooling			fp-tooling	vendored
+P124	elastic/kibana	x-pack/solutions/security/plugins/security_solution/public/siem_readiness/pages/tabs/quality/use_auto_check_indices.ts	240	await	AwaitExpression	fp-ordered			fp-ordered	one check at a time on purpose, with progress and abort
+P127	triggerdotdev/trigger.dev	apps/webapp/app/services/logger.server.ts	44	copy	reduce	fp-small			fp-small	arguments of a call
+P130	nocodb/nocodb	packages/nocodb/src/modules/jobs/jobs/export-import/import.service.ts	1390	includes	indexOf	fp-small			fp-small	hand-made; lookup columns
+P133	nocodb/nocodb	packages/nocodb/src/public/js/swagger-ui-bundle.js	2	other	loop/nested-loops	fp-tooling	fp-tooling	random	fp-tooling	vendored
+P139	outline/outline	server/queues/tasks/ImportMarkdownZipTask.ts	218	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P140	HabitRPG/habitica	migrations/archive/2019/20191210_pet_color_achievements.js	62	method	find	fp-not-loop			fp-not-loop	a database find
+P141	triggerdotdev/trigger.dev	apps/webapp/app/components/code/QueryResultsChart.tsx	812	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P143	lightdash/lightdash	packages/backend/src/services/AsyncQueryService/AsyncQueryService.ts	4654	includes	includes	fp-small			fp-small	hand-made; fields of a model
+P145	n8n-io/n8n	packages/@n8n/instance-ai/src/tools/workflows/setup-workflow.service.ts	205	method	find	fp-small	fp-small	random	fp-small	parameters with an issue
+P148	triggerdotdev/trigger.dev	apps/webapp/app/presenters/v3/ErrorGroupPresenter.server.ts	249	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P151	outline/outline	shared/editor/queries/table.ts	81	loop	ForStatement	fp-needed			fp-needed	one walk over the table's cells
+P152	triggerdotdev/trigger.dev	packages/core/src/v3/otel/diskIoMetrics.ts	24	other	loop/regex-in-loop	fp-cheap			fp-cheap	regex literal
+P153	n8n-io/n8n	packages/nodes-base/nodes/Splunk/v1/GenericFunctions.ts	226	copy	reduce	fp-small	fp-small	random	fp-small	fields of an entry
+P157	lightdash/lightdash	packages/backend/src/database/migrations/20220131130200_migrate_filters.ts	60	copy	reduce	fp-small			fp-small	hand-made; filters
+P159	elastic/kibana	src/platform/packages/shared/kbn-esql-utils/src/utils/append_to_query/append_where.ts	198	other	loop/nested-array-methods	fp-small			fp-small	hand-made; filter values
+P160	highlight/highlight	frontend/src/pages/IntegrationsPage/components/VercelIntegration/VercelIntegrationConfig.tsx	292	method	find	fp-small			fp-small	hand-made; projects
+P162	lightdash/lightdash	packages/backend/src/utils/QueryBuilder/PivotQueryBuilder.ts	142	repeat	NewExpression	fp-cheap	fp-cheap	random	fp-cheap	regexp
+P163	elastic/kibana	x-pack/platform/plugins/shared/stack_connectors/server/connector_types/cases_webhook/api.ts	43	await	AwaitExpression	fp-ordered	fp-ordered	chosen	fp-ordered	write-stops
+P164	elastic/kibana	x-pack/platform/plugins/shared/fleet/public/applications/integrations/sections/epm/screens/browse_integrations/hooks/index.tsx	88	method	some	fp-small			fp-small	filters
+P165	elastic/kibana	x-pack/platform/plugins/shared/ml/public/application/data_frame_analytics/pages/analytics_creation/hooks/use_index_data.ts	64	includes	includes	tp	tp	chosen	tp	every field of a data view searches the list of its fields; mappings have thousands; use a Set
+P169	calcom/cal.com	packages/features/watchlist/lib/service/OrganizationBlockingService.ts	119	loop	ForOfStatement	fp-small			fp-small	hand-made; blocked domains that match
+P171	reactioncommerce/reaction	packages/api-plugin-promotions-coupons/src/utils/updateOrderCoupon.js	32	await	AwaitExpression	fp-small	fp-small	random	fp-small	hand-made; promotions of an order
+P172	PipedreamHQ/pipedream	components/gmail/sources/new-email-received/new-email-received.mjs	575	includes	includes	fp-small			fp-small	labels
+P176	outline/outline	server/queues/tasks/ImportTask.ts	430	loop	ForOfStatement	tp	tp	chosen	tp	every imported document runs a replace for every other document; match all references once and look them up
+P179	toeverything/AFFiNE	packages/frontend/core/src/components/affine/page-history-modal/history-modal.tsx	154	method	findIndex	tp	tp	chosen	tp	the same findIndex for every row of the history; do it once before the map
+P182	PipedreamHQ/pipedream	components/zoho_recruit/actions/common/common.mjs	31	method	find	fp-small	fp-small	random	fp-small	hand-made; chosen fields
+P184	highlight/highlight	frontend/src/pages/ErrorsV2/SourcemapErrorDetails/SourcemapErrorDetails.tsx	247	copy	reduce	fp-small			fp-small	fixed list
+P186	nocodb/nocodb	packages/nocodb/src/db/sql-client/lib/pg/PgClient.ts	930	other	loop/regex-in-loop	fp-cheap			fp-cheap	regex literal
+P191	n8n-io/n8n	packages/@n8n/agents/src/sdk/mcp-client.ts	183	other	loop/sequential-await	fp-parallel	fp-parallel	random	fp-parallel	
+P196	HabitRPG/habitica	migrations/archive/2024/20240516_pet_group_achievements.js	79	await	AwaitExpression	fp-tooling			fp-tooling	one-off script
+P197	tooljet/tooljet	server/src/modules/apps/services/app-import-export.service.ts	2488	includes	includes	fp-small			fp-small	fixed list
+P198	elastic/kibana	x-pack/solutions/observability/plugins/infra/server/lib/alerting/log_threshold/log_threshold_executor.ts	1001	includes	includes	fp-small			fp-small	fixed list
+P199	lightdash/lightdash	packages/common/src/pivot/pivotQueryResults.ts	158	copy	reduce	fp-small			fp-small	pivot columns, capped at 200 by default
+P201	hoppscotch/hoppscotch	packages/hoppscotch-common/src/platform/std/kernel-interceptors/native/store.ts	109	copy	reduce	fp-small	fp-small	random	fp-small	three settings
+P202	elastic/kibana	x-pack/platform/plugins/shared/ml/public/alerting/anomaly_detection_rule/result_type_selector.tsx	59	includes	includes	fp-small	fp-small	random	fp-small	fixed list
+P203	PipedreamHQ/pipedream	components/asana/sources/tags-added-to-any-task/tags-added-to-any-task.mjs	65	other	loop/sequential-await	fp-parallel			fp-parallel	
+P205	nocodb/nocodb	packages/nc-gui/composables/useViewColumns.ts	206	method	findIndex	fp-small			fp-small	hand-made; columns
+P207	HabitRPG/habitica	migrations/archive/2020/20200402_webhooks_reenable.js	43	method	find	fp-not-loop			fp-not-loop	a database find
+P209	reactioncommerce/reaction	packages/api-plugin-products/src/mutations/updateProductsVisibility.js	22	await	AwaitExpression	tp	fp-cheap	chosen	fp-cheap	the permission check waits for no I/O
+P211	tooljet/tooljet	frontend/assets/libs/pyodide-0.23.2/pyodide.mjs	1	await	AwaitExpression	fp-tooling			fp-tooling	vendored
+P212	lightdash/lightdash	packages/backend/src/migrateOrRollbackDatabase.ts	152	await	AwaitExpression	fp-ordered	fp-tooling	chosen	fp-tooling	deployment script
+P213	triggerdotdev/trigger.dev	references/nextjs-realtime/src/trigger/openaiBatch.ts	71	await	AwaitExpression	fp-tooling	fp-tooling	random	fp-tooling	
+P215	tooljet/tooljet	frontend/src/Editor/QueryManager/Components/DataSourcePicker.jsx	178	other	loop/regex-in-loop	fp-cheap	fp-cheap	random	fp-cheap	regex literal
+P216	elastic/kibana	x-pack/solutions/security/plugins/entity_store/common/domain/euid/kql.ts	188	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P217	tooljet/tooljet	frontend/src/_helpers/utils.js	49	includes	includes	fp-small			fp-small	hand-made; constants
+P221	logto-io/logto	packages/core/src/routes/swagger/utils/general.ts	248	loop	ForOfStatement	fp-small			fp-small	hand-made; tags of the API document
+P223	baptisteArno/typebot.io	apps/landing-page/src/routes/_layout/templates/index.tsx	71	includes	includes	fp-small			fp-small	search filters
+P229	n8n-io/n8n	packages/testing/janitor/src/utils/paths.ts	41	includes	includes	fp-tooling			fp-tooling	
+P231	nocodb/nocodb	packages/nocodb/src/services/meta-dependency/handler/column/column-update-calendar-range-dependency.handler.ts	161	await	AwaitExpression	fp-small			fp-small	hand-made; views
+P237	elastic/kibana	x-pack/solutions/security/plugins/session_view/public/components/process_tree/helpers.ts	213	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P239	Countly/countly-server	frontend/express/public/javascripts/dom/jquery/jquery.js	2127	loop	ForInStatement	fp-tooling	fp-tooling	random	fp-tooling	vendored
+P245	elastic/kibana	x-pack/platform/plugins/shared/maps/public/classes/styles/vector/vector_style.tsx	314	method	some	fp-small			fp-small	style properties
+P246	lightdash/lightdash	packages/common/src/visualizations/CartesianChartDataModel.ts	449	includes	includes	fp-small			fp-small	hand-made; chart dimensions
+P248	toeverything/AFFiNE	packages/common/nbstore/src/impls/idb/v1/doc.ts	122	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P249	nocodb/nocodb	packages/nc-gui/composables/useKanbanViewStore.ts	212	method	findIndex	fp-small			fp-small	hand-made; options of a column
+P250	lightdash/lightdash	packages/backend/src/models/ContentModel/ContentModel.ts	153	method	find	fp-small	fp-small	random	fp-small	content types
+P253	laurent22/joplin	Assets/PluginDocTheme/assets/js/main.js	1	other	loop/nested-loops	fp-tooling	fp-tooling	random	fp-tooling	vendored
+P256	tooljet/tooljet	server/src/modules/apps/services/event.service.ts	226	await	AwaitExpression	fp-ordered	fp-ordered	random	fp-ordered	transaction
+P259	elastic/kibana	x-pack/platform/plugins/private/transform/public/app/sections/create_transform/components/group_by_list/list_form.tsx	39	method	filter	fp-needed			fp-needed	the output is all the others
+P268	triggerdotdev/trigger.dev	apps/webapp/app/components/code/QueryResultsChart.tsx	934	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P270	logto-io/logto	packages/console/src/pages/SignInExperience/PageContent/SignUpAndSignIn/SignInForm/ForgotPasswordMethodEditBox/index.tsx	46	includes	includes	fp-small	fp-small	random	fp-small	fixed list
+P272	highlight/highlight	frontend/src/pages/Player/Toolbar/DevToolsWindowV2/NetworkPage/NetworkPage.tsx	138	includes	includes	fp-small			fp-small	status filters
+P273	outline/outline	server/queues/processors/WebsocketsProcessor.ts	789	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P276	Countly/countly-server	plugins/sdk/frontend/public/javascripts/countly.models.js	59	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P278	laurent22/joplin	packages/lib/services/synchronizer/LockHandler.ts	365	await	AwaitExpression	fp-needed			fp-needed	waits for a lock
+P284	highlight/highlight	frontend/src/pages/Graphing/components/SqlEditor.tsx	260	other	loop/regex-in-loop	fp-cheap			fp-cheap	regex literal
+P288	PipedreamHQ/pipedream	components/thoughtly/common/utils.mjs	8	other	loop/json-parse-in-loop	fp-needed			fp-needed	another string each time
+P289	laurent22/joplin	packages/generator-joplin/generators/app/utils.js	15	includes	indexOf	fp-tooling			fp-tooling	
+P291	nocodb/nocodb	packages/nocodb-sdk/src/lib/dateTimeHelper.ts	70	loop	ForOfStatement	fp-small	fp-small	random	fp-small	fixed list
+P294	toeverything/AFFiNE	packages/frontend/core/src/blocksuite/database-block/properties/member/multi-member-select/index.tsx	55	includes	includes	fp-small			fp-small	hand-made; selected members
+P295	toeverything/AFFiNE	blocksuite/affine/shared/src/adapters/notion-html/delta-converter.ts	98	copy	reduce	tp	tp	chosen	tp	copies all text runs for each run; pasted code has one per token; push
+P296	PipedreamHQ/pipedream	components/userflow/actions/create-update-user/create-update-user.mjs	212	method	filter	fp-small			fp-small	groups typed in
+P297	triggerdotdev/trigger.dev	apps/webapp/app/components/code/ChartConfigPanel.tsx	352	method	filter	fp-small			fp-small	hand-made; chart columns
+P302	n8n-io/n8n	packages/nodes-base/nodes/Hubspot/V1/HubspotV1.node.ts	2068	other	loop/nested-loops	fp-needed			fp-needed	the item's own properties
+P303	calcom/cal.com	packages/features/bookings/lib/handleNewBooking/loadUsers.ts	145	method	find	fp-small			fp-small	hand-made; users named in a link
+P305	toeverything/AFFiNE	packages/common/nbstore/src/worker/consumer.ts	80	method	find	fp-small	fp-small	random	fp-small	storage types
+P306	laurent22/joplin	packages/lib/components/shared/side-menu-shared.ts	40	includes	includes	fp-small			fp-small	depth of a folder
+P307	outline/outline	app/components/Menu/transformer.tsx	286	copy	reduce	fp-small			fp-small	menu items
+P308	n8n-io/n8n	packages/nodes-base/nodes/Google/Sheet/v2/helpers/GoogleSheet.ts	625	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P316	lightdash/lightdash	packages/frontend/src/hooks/dashboard/useDashboardPerformanceWarning.ts	78	method	find	fp-small	fp-small	random	fp-small	hand-made; tabs
+P317	tooljet/tooljet	frontend/src/Editor/Container.jsx	930	method	find	fp-small			fp-small	hand-made; selected components
+P321	calcom/cal.com	apps/web/app/api/cron/changeTimeZone/route.ts	143	await	AwaitExpression	fp-ordered	fp-ordered	chosen	fp-ordered	write-stops
+P322	n8n-io/n8n	packages/testing/janitor/src/rules/duplicate-logic.rule.ts	137	method	find	fp-tooling			fp-tooling	
+P324	calcom/cal.com	apps/web/modules/data-table/components/segment/FilterSegmentSelect.tsx	177	method	filter	fp-small			fp-small	fixed list
+P326	nocodb/nocodb	packages/nocodb/src/db/sql-client/lib/order.ts	72	loop	ForStatement	fp-small	fp-needed	random	fp-needed	each step uses what the last one changed
+P328	Countly/countly-server	plugins/browser/frontend/public/javascripts/countly.models.js	127	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P331	ether/etherpad-lite	src/static/js/vendors/jquery.ts	9066	loop	ForInStatement	fp-tooling			fp-tooling	vendored
+P332	logto-io/logto	packages/core/src/routes/experience/classes/libraries/profile-validator.ts	242	copy	reduce	fp-small			fp-small	hand-made; profile fields
+P333	n8n-io/n8n	packages/nodes-base/nodes/Jira/GenericFunctions.ts	163	includes	includes	fp-small	fp-small	random	fp-small	events
+P337	elastic/kibana	x-pack/solutions/observability/plugins/slo/server/services/aggregations/get_timeslice_metric_indicator_aggregation.ts	111	copy	reduce	fp-small	fp-small	random	fp-small	metrics of a rule
+P340	elastic/kibana	x-pack/platform/packages/shared/kbn-data-forge/src/lib/replace_metrics_with_shapes.ts	22	loop	ForOfStatement	fp-tooling			fp-tooling	
+P346	reactioncommerce/reaction	packages/api-plugin-catalogs/src/mutations/publishProducts.js	34	loop	ForOfStatement	fp-needed			fp-needed	every pair, as written
+P347	n8n-io/n8n	packages/nodes-base/nodes/ItemLists/V3/actions/itemList/sort.operation.ts	180	loop	ForOfStatement	fp-small			fp-small	hand-made; sort fields
+P348	laurent22/joplin	packages/app-desktop/gui/WindowCommandsAndDialogs/commands/showSpellCheckerMenu.ts	35	includes	includes	fp-small	fp-small	random	fp-small	languages
+P352	logto-io/logto	packages/core/src/libraries/application.ts	104	method	some	fp-small	fp-small	random	fp-small	hand-made; scopes
+P353	toeverything/AFFiNE	packages/frontend/core/src/modules/comment/entities/doc-comment.ts	688	await	AwaitExpression	fp-needed	fp-needed	random	fp-needed	cursor
+P355	highlight/highlight	frontend/src/components/Search/LeftPanel/utils.ts	53	other	loop/regex-in-loop	fp-cheap			fp-cheap	regex literal
+P357	Countly/countly-server	api/lib/countly.common.js	2312	loop	ForStatement	fp-needed	fp-needed	random	fp-needed	every pair
+P363	calcom/cal.com	packages/features/form-builder/testUtils.ts	248	await	AwaitExpression	fp-tooling			fp-tooling	
+P364	PipedreamHQ/pipedream	components/mailbluster/app/mailbluster.app.ts	108	await	AwaitExpression	fp-needed	fp-needed	random	fp-needed	paging

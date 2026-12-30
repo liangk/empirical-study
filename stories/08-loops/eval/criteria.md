@@ -86,3 +86,32 @@ was written, and no loop had been counted in the new repositories.
   the `tune` half, and the figures that are published come from the `held-out` half too, shown
   apart. Labels in `held-out` are made before the rules change and not looked at while they do.
 - **No repository gives more than 10% of a stratum's sample.**
+
+### Amendment 2026-12-30 (after the first six places were seen, before any label)
+
+- **Hand-made or accumulated.** What a person adds one at a time to one thing (columns of a
+  table, fields of a form, nodes of a workflow, selected options) is `fp-small`, note
+  `hand-made`. What accumulates (users, rows, messages, files, records, imported data) can
+  grow. The note is kept so the figures can be given both ways.
+- **A write that stops at the first failure.** If a pass changes something outside the loop's
+  own memory and an error leaves the loop, the later passes never run today. In parallel they
+  would have started. That is `fp-ordered`, note `write-stops`. A read has no such effect, so
+  the same loop over reads is judged on the other conditions.
+- **One read per item** from the project's own database is `tp` with the note `n+1`: the fix
+  may be one query for all of them, not a `Promise.all`.
+- **Both sides of a scan** have to be able to grow. A long list searched against ten options
+  is `fp-small`.
+- **Copy** (`{ ...acc }`): one collection, and the cost is its square. The same size rule.
+
+### Amendment 2026-12-30 (during the first reading)
+
+- **`new RegExp` with the same text** is `fp-cheap`. V8 keeps compiled patterns, and 1,000
+  passes take 0.06 ms against 0.02 ms hoisted (Node 22). The line is 0.1 ms per 1,000 passes.
+  A pattern text so long that building it costs more (Prettier's CJK pattern, 1.6 ms per
+  1,000 on a stand-in of the same kind) stays `tp`.
+- **A deep copy per item** (`JSON.parse(JSON.stringify(x))`) is `fp-needed` if each pass keeps
+  or changes its own copy.
+- **`find` on a database handle or a model** is `fp-not-loop`: not an array's method.
+- **An `async` function that waits for nothing** is `fp-cheap`.
+- **The accumulator stays small** if its keys do (step names, settings), however many passes
+  there are: `fp-small`.

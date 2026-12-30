@@ -1,0 +1,216 @@
+id	repo	file	line	kind	what	first	second	second_why	label	note
+P001	novuhq/novu	apps/worker/src/app/workflow/services/active-jobs-metric.service.ts	104	await	AwaitExpression	fp-small			fp-small	fixed list of queues
+P002	activepieces/activepieces	packages/react-ui/src/app/builder/piece-properties/array-property.tsx	41	copy	reduce	fp-small			fp-small	hand-made
+P003	twentyhq/twenty	packages/twenty-front/src/modules/spreadsheet-import/utils/normalizeTableData.ts	57	method	find	fp-small			fp-small	hand-made; fields of an object
+P007	rollup/rollup	src/ModuleLoader.ts	148	method	find	tp	tp	chosen	tp	every entry module searches the list of entry modules; entry points grow with the input; index by module
+P008	growthbook/growthbook	packages/front-end/components/Forms/MultiSelectField.tsx	297	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P011	apitable/apitable	packages/room-server/src/fusion/services/databus/server.data.storage.provider.ts	136	repeat	parse	fp-not-loop	fp-not-loop	random	fp-not-loop	returns, so runs at most once
+P012	apitable/apitable	packages/datasheet/src/pc/components/konva_grid/hooks/use_grid_mouse_event.ts	470	loop	ForStatement	fp-needed	fp-small	random	fp-needed	every visible cell
+P014	lobehub/lobe-chat	packages/model-runtime/src/providers/togetherai/index.ts	33	method	find	tp	tp	chosen	tp	every provider model searches the built-in list of about 1,900 models, lower-casing both; index by lower-cased id
+P015	RocketChat/Rocket.Chat	apps/meteor/app/api/server/v1/e2e.ts	351	copy	reduce	fp-small			fp-small	the only caller sends a sample of a few rooms
+P016	novuhq/novu	apps/api/src/app/inbox/usecases/mark-many-notifications-as/mark-many-notifications-as.usecase.ts	125	loop	ForOfStatement	fp-small	fp-needed	random	fp-needed	every pair
+P018	twentyhq/twenty	packages/twenty-utils/fix-qa-issues.ts	164	loop	ForOfStatement	fp-tooling			fp-tooling	
+P019	appsmithorg/appsmith	app/client/src/widgets/wds/WDSTableWidget/widget/index.tsx	258	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P020	growthbook/growthbook	packages/back-end/src/services/features.ts	713	await	AwaitExpression	fp-small	fp-small	random	fp-small	hand-made; environments
+P021	parcel-bundler/parcel	packages/core/utils/src/schema.js	207	includes	includes	fp-small			fp-small	fixed list in a schema
+P022	novuhq/novu	libs/application-generic/src/services/storage/storage-helper.service.ts	23	other	loop/sequential-await	fp-parallel			fp-parallel	
+P023	twentyhq/twenty	packages/twenty-server/src/engine/core-modules/tool-generator/services/per-object-tool-generator.service.ts	40	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P024	parcel-bundler/parcel	packages/reporters/dev-server-sw/src/HMRServer.js	117	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P025	mrdoob/three.js	manual/resources/tools/geo-picking/shapefile.js	245	method	some	fp-tooling			fp-tooling	
+P027	infisical/infisical	backend/src/services/secret/secret-service.ts	3150	loop	ForOfStatement	fp-small			fp-small	two actions
+P028	apitable/apitable	packages/room-server/src/automation/services/robot.trigger.service.ts	54	await	AwaitExpression	fp-not-loop	fp-not-loop	random	fp-not-loop	returns, so runs at most once
+P030	posthog/posthog	frontend/src/scenes/hog-functions/list/hogFunctionTemplateListLogic.tsx	148	loop	ForOfStatement	fp-small			fp-small	hand-made; sub-templates
+P032	lobehub/lobe-chat	src/server/modules/AgentRuntime/RuntimeExecutors.ts	927	await	AwaitExpression	fp-small			fp-small	tool calls of one answer
+P037	RocketChat/Rocket.Chat	ee/packages/license/src/v2/convertToV3.ts	55	copy	reduce	fp-small			fp-small	modules of a licence
+P040	Budibase/budibase	packages/frontend-core/src/components/grid/stores/ui.ts	198	loop	ForStatement	fp-needed			fp-needed	every cell
+P041	ever-co/ever-gauzy	packages/core/src/lib/integration/utils.ts	145	method	find	fp-small			fp-small	fixed list
+P043	jestjs/jest	packages/jest-core/src/ReporterDispatcher.ts	59	await	AwaitExpression	fp-small			fp-small	reporters
+P044	webpack/webpack	tooling/print-cache-file.js	57	await	AwaitExpression	fp-tooling	fp-tooling	random	fp-tooling	
+P046	IMA-WorldHealth/bhima	server/controllers/admin/metadataReport/index.js	119	method	forEach	fp-small			fp-small	query keys
+P047	posthog/posthog	frontend/src/layout/navigation-3000/sidepanel/panels/access_control/ResourcesAccessControls.tsx	362	loop	ForOfStatement	fp-needed	fp-needed	random	fp-needed	every pair
+P048	infisical/infisical	backend/src/services/secret-import/secret-import-service.ts	940	method	filter	tp	fp-small	chosen	fp-small	a page of at most 100 secrets, set by the router
+P050	mrdoob/three.js	editor/js/libs/ternjs/doc_comment.js	157	includes	indexOf	fp-tooling			fp-tooling	vendored
+P053	infisical/infisical	backend/src/services/integration-auth/integration-sync-secret.ts	1765	copy	reduce	fp-small	fp-small	random	fp-small	Netlify contexts
+P055	twentyhq/twenty	packages/twenty-server/src/engine/metadata-modules/flat-entity/constant/all-universal-flat-entity-properties-to-compare-and-stringify.constant.ts	77	copy	reduce	fp-small	fp-small	random	fp-small	fixed list
+P056	infisical/infisical	frontend/src/pages/secret-scanning/SecretScanningFindingsPage/components/SecretScanningFindingsTable.tsx	311	includes	includes	fp-small			fp-small	hand-made; a page of ids
+P057	ever-co/ever-gauzy	packages/core/src/lib/user-organization/user-organization.seed.ts	15	loop	ForOfStatement	fp-needed	fp-tooling	random	fp-tooling	seed
+P059	parcel-bundler/parcel	packages/dev/query/src/cli.js	672	method	some	fp-tooling	fp-tooling	random	fp-tooling	
+P061	TryGhost/Ghost	ghost/core/core/server/services/stats/posts-stats-service.js	1263	method	find	fp-small			fp-small	a page of posts, five by default
+P062	prettier/prettier	src/language-html/embed/srcset.js	29	method	some	fp-small			fp-small	fixed list
+P063	webpack/webpack	lib/optimize/InnerGraph.js	181	loop	ForOfStatement	fp-needed			fp-needed	runs until nothing changes
+P064	sindresorhus/got	source/create.ts	148	await	AwaitExpression	fp-needed			fp-needed	paging with a back-off
+P066	overleaf/overleaf	services/web/frontend/js/features/share-project-modal/components/add-collaborators.tsx	88	method	find	fp-small	fp-small	random	fp-small	hand-made; invited contacts
+P067	apitable/apitable	packages/room-server/src/database/datasheet/services/datasheet.service.ts	388	await	AwaitExpression	tp	fp-small	chosen	fp-small	hand-made; the changed datasheet and those its link columns point to
+P068	rollup/rollup	src/ast/scopes/ReturnValueScope.ts	46	loop	ForOfStatement	fp-needed			fp-needed	the pass's own data
+P076	growthbook/growthbook	packages/front-end/pages/holdouts/index.tsx	86	copy	reduce	fp-small			fp-small	hand-made; projects
+P077	apitable/apitable	packages/room-server/src/database/ot/services/datasheet.ot.service.ts	2305	await	AwaitExpression	fp-ordered			fp-ordered	transaction
+P078	appsmithorg/appsmith	app/client/src/ce/workers/Evaluation/Actions.ts	192	loop	ForOfStatement	fp-small			fp-small	fixed list
+P081	IMA-WorldHealth/bhima	client/src/modules/multiple_payroll_indice/modals/search.modal.js	88	method	forEach	fp-small			fp-small	search filters
+P084	mrdoob/three.js	manual/resources/prettify.js	727	loop	ForStatement	fp-tooling			fp-tooling	vendored
+P085	parcel-bundler/parcel	packages/core/workers/src/WorkerFarm.js	337	await	AwaitExpression	fp-small			fp-small	shared references
+P086	rollup/rollup	src/utils/renderHelpers.ts	58	includes	indexOf	fp-needed			fp-needed	scans forward through a string
+P088	rollup/rollup	src/utils/FileEmitter.ts	334	method	some	fp-needed	fp-needed	random	fp-needed	retry on a collision
+P089	ever-co/ever-gauzy	packages/desktop-lib/src/lib/offline/dao/interval.dao.ts	138	other	loop/json-parse-in-loop	fp-needed	fp-needed	random	fp-needed	another string each time
+P090	vitejs/vite	packages/vite/src/node/config.ts	2674	await	AwaitExpression	fp-needed	fp-needed	random	fp-needed	each plugin sees the last one's result
+P092	infisical/infisical	frontend/src/components/permissions/AccessTree/utils/positionElements.ts	57	method	findIndex	fp-small	tp	random	fp-small	hand-made; parents with more than ten subfolders
+P096	novuhq/novu	apps/worker/src/config/worker-init.config.ts	58	copy	reduce	fp-small			fp-small	fixed list
+P097	vitejs/vite	packages/vite/src/node/plugin.ts	402	await	AwaitExpression	fp-small			fp-small	plugins
+P099	parcel-bundler/parcel	packages/runtimes/hmr/src/loaders/hmr-runtime.js	442	repeat	NewExpression	fp-cheap	fp-cheap	random	fp-cheap	regexp
+P100	chartjs/Chart.js	src/core/core.layouts.js	15	includes	indexOf	fp-small			fp-small	fixed list
+P101	immich-app/immich	server/src/services/metadata.service.ts	380	await	AwaitExpression	fp-small	fp-small	random	fp-small	a few candidates, stops at the first
+P102	appsmithorg/appsmith	app/client/src/widgets/ChartWidget/component/EChartsDatasetBuilder.ts	92	loop	ForStatement	fp-needed			fp-needed	every pair
+P104	Budibase/budibase	packages/server/src/api/controllers/table/bulkFormula.ts	88	method	find	fp-small			fp-small	hand-made; tables
+P105	activepieces/activepieces	packages/pieces/community/microsoft-sharepoint/src/lib/triggers/new-or-updated-folder.ts	48	other	loop/nested-loops	fp-needed	fp-needed	random	fp-needed	the page's own items
+P107	mrdoob/three.js	src/extras/lib/earcut.js	676	loop	ForStatement	fp-needed			fp-needed	
+P108	posthog/posthog	frontend/src/scenes/feature-flags/projects-grid/projectsGridLogic.ts	96	includes	includes	fp-small			fp-small	a page of flags
+P110	twentyhq/twenty	packages/twenty-server/src/engine/core-modules/user-workspace/user-workspace.service.ts	445	copy	reduce	fp-small	fp-small	random	fp-small	identity providers
+P113	twentyhq/twenty	packages/twenty-front/src/modules/workflow/workflow-diagram/utils/generateNodesAndEdgesForIfElseNode.ts	88	method	find	fp-small			fp-small	hand-made; workflow steps
+P114	mrdoob/three.js	manual/resources/threejs-material-table.js	256	method	forEach	fp-tooling			fp-tooling	
+P116	RocketChat/Rocket.Chat	apps/meteor/public/workers/index.js	66	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P117	RocketChat/Rocket.Chat	apps/meteor/app/lib/server/methods/updateMessage.ts	27	includes	includes	fp-small			fp-small	fixed list
+P118	ever-co/ever-gauzy	packages/core/src/lib/candidate-criterions-rating/candidate-criterion-rating.seed.ts	90	await	AwaitExpression	fp-tooling			fp-tooling	seed
+P119	parcel-bundler/parcel	packages/core/codeframe/src/codeframe.js	157	method	filter	fp-small	fp-small	random	fp-small	highlights of an error
+P120	posthog/posthog	products/visual_review/cli/src/index.ts	465	await	AwaitExpression	fp-tooling			fp-tooling	
+P123	infisical/infisical	backend/src/ee/services/secret-approval-policy/secret-approval-policy-service.ts	400	includes	includes	fp-small			fp-small	hand-made; bypassers of a policy
+P125	ajv-validator/ajv	lib/vocabularies/applicator/patternProperties.ts	53	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P126	IMA-WorldHealth/bhima	server/controllers/stock/core.js	1297	other	loop/nested-array-methods	fp-needed			fp-needed	
+P128	parcel-bundler/parcel	packages/core/utils/src/schema.js	249	includes	includes	fp-small			fp-small	fixed list in a schema
+P129	RocketChat/Rocket.Chat	apps/meteor/app/integrations/server/lib/validateOutgoingIntegration.ts	77	await	AwaitExpression	fp-small			fp-small	hand-made; channels of an integration
+P131	activepieces/activepieces	packages/react-ui/src/features/flows/lib/flow-hooks.tsx	430	loop	ForOfStatement	fp-small	fp-needed	random	fp-small	hand-made; flows of a template
+P132	ever-co/ever-gauzy	packages/core/src/lib/invite/invite.service.ts	253	method	filter	fp-small			fp-small	hand-made; invited addresses
+P134	lobehub/lobe-chat	apps/desktop/src/main/modules/fileSearch/impl/unix.ts	90	await	AwaitExpression	fp-small			fp-small	fixed list
+P135	parcel-bundler/parcel	packages/packagers/svg/src/SVGPackager.js	66	await	AwaitExpression	fp-small	tp	random	tp	needs-limit; one inline bundle per style attribute or script of an SVG; the other packagers do it in parallel with a queue
+P136	IMA-WorldHealth/bhima	server/controllers/payroll/reports/payslipGenerator.js	152	method	forEach	fp-small			fp-small	currencies
+P137	webpack/webpack	lib/Compiler.js	153	includes	includes	fp-small			fp-small	hashes of a file name
+P138	novuhq/novu	apps/dashboard/src/components/schema-editor/utils/check-variable-usage.ts	183	other	loop/regex-in-loop	fp-needed			fp-needed	another pattern each time
+P142	Budibase/budibase	packages/pro/src/sdk/features/features.ts	18	includes	includes	fp-small	fp-small	random	fp-small	features of a licence
+P144	webpack/webpack	tooling/generate-runtime-code.js	59	await	AwaitExpression	fp-tooling			fp-tooling	
+P146	posthog/posthog	frontend/src/scenes/feature-flags/FeatureFlagInstructions.tsx	179	includes	includes	fp-small	fp-small	random	fp-small	fixed list
+P147	infisical/infisical	backend/src/services/secret-v2-bridge/secret-v2-bridge-fns.ts	258	await	AwaitExpression	fp-ordered			fp-ordered	transaction, batches
+P149	fastify/fastify	lib/route.js	231	includes	includes	fp-small	fp-small	random	fp-small	HTTP methods
+P150	infisical/infisical	backend/src/services/app-connection/railway/railway-connection-public-client.ts	183	other	loop/nested-array-methods	fp-needed	fp-needed	random	fp-needed	the item's own children
+P154	chartjs/Chart.js	src/core/core.controller.js	1147	method	some	fp-small			fp-small	elements under the pointer
+P155	directus/directus	api/src/services/payload.ts	534	loop	ForOfStatement	fp-needed	fp-needed	random	fp-needed	every pair
+P156	posthog/posthog	nodejs/src/cdp/consumers/cdp-cyclotron-worker-hogflow.consumer.ts	34	other	loop/sequential-await	fp-parallel			fp-parallel	
+P158	growthbook/growthbook	packages/back-end/src/services/features.ts	2507	copy	reduce	fp-small			fp-small	hand-made; environments
+P161	chartjs/Chart.js	src/core/core.plugins.js	137	includes	indexOf	fp-small	fp-small	random	fp-small	plugins
+P166	ever-co/ever-gauzy	packages/core/src/lib/time-tracking/timesheet/timesheet.seed.ts	104	loop	ForStatement	fp-tooling			fp-tooling	seed
+P167	IMA-WorldHealth/bhima	client/src/js/services/util.js	258	includes	indexOf	fp-small	fp-small	random	fp-small	keys of an object
+P168	IMA-WorldHealth/bhima	server/controllers/finance/cost_center_allocation_registry.js	88	loop	ForStatement	fp-needed			fp-needed	every pair
+P170	webpack/webpack	lib/optimize/SplitChunksPlugin.js	1664	loop	ForOfStatement	unsure	fp-needed	chosen	fp-needed	each round changes the groups that are left
+P173	activepieces/activepieces	packages/shared/src/lib/flow-run/execution/execution-journal.ts	94	copy	reduce	fp-small			fp-small	keys are step names
+P174	growthbook/growthbook	packages/front-end/components/Experiment/ResultsTable.tsx	764	method	filter	fp-small			fp-small	fixed list
+P175	rollup/rollup	src/Graph.ts	194	loop	ForOfStatement	fp-not-loop			fp-not-loop	only in the first pass
+P177	recharts/recharts	src/animation/configUpdate.ts	71	copy	reduce	fp-small			fp-small	animated properties
+P178	growthbook/growthbook	packages/back-end/src/services/features.ts	1491	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P180	growthbook/growthbook	packages/front-end/hooks/useExperimentTableRows.ts	325	includes	includes	fp-small			fp-small	hand-made; metrics
+P181	overleaf/overleaf	services/project-history/app/js/ChunkTranslator.js	613	method	filter	tp	tp	chosen	tp	copies and filters all tracked changes for every change; both grow with the document; prefix sums and a binary search
+P183	Budibase/budibase	packages/builder/src/stores/builder/automations.ts	1132	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P185	twentyhq/twenty	packages/twenty-server/src/modules/workflow/workflow-runner/workflow-run-queue/cron/jobs/workflow-handle-staled-runs.cron.job.ts	61	await	AwaitExpression	tp	tp	chosen	tp	needs-limit; one check and one queue call per workspace, each pass catches its own error
+P187	activepieces/activepieces	packages/react-ui/src/app/builder/flow-canvas/index.tsx	158	method	find	fp-small	fp-small	random	fp-small	hand-made; steps of a flow
+P188	infisical/infisical	frontend/src/pages/project/RoleDetailsBySlugPage/components/ConditionsFields.tsx	172	includes	includes	fp-small	fp-small	random	fp-small	fixed list
+P189	NodeBB/NodeBB	src/posts/uploads.js	214	other	loop/sequential-await	fp-parallel	fp-parallel	random	fp-parallel	
+P190	prettier/prettier	src/language-markdown/utilities.js	85	repeat	NewExpression	tp	tp	chosen	tp	builds and looks up a very long pattern for every word; hoist
+P192	Budibase/budibase	packages/server/src/db/linkedRows/LinkController.ts	180	method	filter	fp-small			fp-small	hand-made; link columns
+P193	posthog/posthog	frontend/src/scenes/debug/QueryLogTable.tsx	39	repeat	NewExpression	fp-cheap	fp-cheap	random	fp-cheap	regexp
+P194	directus/directus	api/src/utils/calculate-field-depth.ts	49	includes	includes	fp-small			fp-small	fixed list
+P195	ever-co/ever-gauzy	packages/mcp-server/src/lib/common/api-client.ts	266	await	AwaitExpression	fp-small	fp-small	random	fp-small	fixed list, stops at the first
+P200	directus/directus	api/src/services/collections.ts	755	await	AwaitExpression	fp-small			fp-small	hand-made; relations
+P204	recharts/recharts	omnidoc/generateStorybookArgs.ts	325	method	find	fp-tooling	fp-tooling	random	fp-tooling	
+P206	growthbook/growthbook	packages/back-end/src/controllers/experiments.ts	645	repeat	parse	fp-needed	fp-needed	random	fp-needed	own copy
+P208	apitable/apitable	packages/room-server/src/database/cascader/services/datasheet.field.cascader.snapshot.service.ts	169	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P210	infisical/infisical	backend/src/services/secret-v2-bridge/secret-v2-bridge-service.ts	3028	loop	ForOfStatement	fp-small	fp-small	random	fp-small	two actions
+P214	webpack/webpack	lib/stats/DefaultStatsFactoryPlugin.js	646	method	some	fp-small			fp-small	logging filters
+P218	parcel-bundler/parcel	packages/bundlers/default/src/DefaultBundler.js	1609	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P219	rollup/rollup	cli/run/commandPlugins.ts	36	await	AwaitExpression	fp-small			fp-small	plugins
+P220	RocketChat/Rocket.Chat	apps/meteor/app/retention-policy/server/cronPruneMessages.ts	42	await	AwaitExpression	fp-small			fp-small	three room types
+P222	activepieces/activepieces	packages/pieces/community/tables/src/lib/actions/create-records.ts	51	method	find	fp-small	fp-small	random	fp-small	hand-made; fields of a table
+P224	Budibase/budibase	packages/server/src/api/controllers/table/bulkFormula.ts	102	await	AwaitExpression	fp-small			fp-small	hand-made; related tables
+P225	novuhq/novu	packages/framework/src/jsonSchemaFaker.js	814	loop	ForStatement	fp-tooling			fp-tooling	vendored
+P226	ever-co/ever-gauzy	packages/plugins/integration-hubstaff/src/lib/hubstaff.service.ts	127	copy	reduce	fp-small			fp-small	settings
+P227	lobehub/lobe-chat	packages/memory-user-memory/src/services/extractExecutor.ts	409	includes	includes	fp-small			fp-small	fixed list
+P228	jestjs/jest	packages/jest-core/src/runGlobalHook.ts	49	await	AwaitExpression	fp-small			fp-small	hand-made; global hooks
+P230	webpack/webpack	lib/optimize/RealContentHashPlugin.js	266	repeat	NewExpression	fp-cheap			fp-cheap	regexp, on an error path
+P232	Budibase/budibase	packages/string-templates/src/processors/index.ts	20	repeat	NewExpression	fp-cheap	fp-cheap	random	fp-cheap	regexp
+P233	ever-co/ever-gauzy	packages/core/src/lib/email-send/email.service.ts	347	includes	includes	fp-small	fp-not-loop	random	fp-small	fixed list
+P234	Budibase/budibase	packages/server/src/sdk/workspace/rows/attachments.ts	56	method	find	fp-not-loop	fp-not-loop	random	fp-not-loop	a database find
+P235	TryGhost/Ghost	ghost/core/core/server/services/posts/posts-service.js	378	loop	ForOfStatement	fp-needed	fp-needed	random	fp-needed	every pair
+P236	NodeBB/NodeBB	src/meta/templates.js	131	other	loop/sequential-await	fp-parallel	fp-parallel	random	fp-parallel	
+P238	prettier/prettier	src/main/multiparser.js	43	await	AwaitExpression	fp-needed			fp-needed	each pass sets the shared path
+P240	growthbook/growthbook	packages/front-end/pages/bandits/index.tsx	225	includes	includes	fp-small			fp-small	fixed list
+P241	TryGhost/Ghost	ghost/admin/app/components/gh-tags-token-input.js	54	includes	includes	fp-small			fp-small	hand-made; selected tags
+P242	novuhq/novu	apps/worker/src/app/workflow/usecases/send-message/send-message-push.usecase.ts	279	await	AwaitExpression	fp-ordered	fp-ordered	chosen	fp-ordered	write-stops
+P243	appsmithorg/appsmith	app/client/public/libraries/jsonwebtoken@8.5.1.js	2787	method	some	fp-tooling			fp-tooling	vendored
+P244	axios/axios	bin/pr.js	77	await	AwaitExpression	fp-tooling			fp-tooling	
+P247	umami-software/umami	src/queries/sql/reports/getFunnel.ts	272	other	loop/regex-in-loop	fp-cheap	fp-cheap	random	fp-cheap	regex literal
+P251	Budibase/budibase	packages/server/src/sdk/workspace/rows/search/internal/internal.ts	291	includes	includes	fp-small			fp-small	hand-made; columns
+P252	growthbook/growthbook	packages/front-end/components/Features/NamespaceUsageGraph.tsx	81	method	some	fp-small			fp-small	ranges of a namespace
+P254	novuhq/novu	libs/maily-core/src/editor/extensions/index.tsx	31	method	some	fp-small	fp-small	random	fp-small	editor extensions
+P255	vitejs/vite	packages/vite/src/node/plugins/manifest.ts	117	repeat	parse	fp-not-loop			fp-not-loop	assigned once
+P257	appsmithorg/appsmith	app/client/src/widgets/ListWidget/widget/derived.js	36	repeat	parse	fp-needed			fp-needed	own copy
+P258	ever-co/ever-gauzy	packages/core/src/lib/income/income.seed.ts	79	method	find	fp-tooling			fp-tooling	seed
+P260	RocketChat/Rocket.Chat	apps/uikit-playground/src/Components/PrototypeRender/PrototypeRender.tsx	62	includes	includes	fp-tooling			fp-tooling	playground
+P261	jestjs/jest	packages/jest-reporters/src/GitHubActionsReporter.ts	238	loop	ForOfStatement	fp-small			fp-small	hand-made; describe blocks of a test file
+P262	activepieces/activepieces	packages/pieces/community/chat-aid/src/lib/actions/ask-questions.ts	67	await	AwaitExpression	fp-needed			fp-needed	poll
+P263	wekan/wekan	client/lib/multiSelection.js	153	includes	indexOf	tp	tp	chosen	tp	every added card searches all selected cards, and add does not use the answer; whole lists are added at once
+P264	posthog/posthog	frontend/src/scenes/web-analytics/tabs/marketing-analytics/frontend/logic/marketingAnalyticsLogic.ts	915	includes	includes	fp-small			fp-small	hand-made; ad sources
+P265	recharts/recharts	omnidoc/generateApiDoc.ts	689	await	AwaitExpression	fp-tooling			fp-tooling	
+P266	jestjs/jest	packages/jest-resolve/src/nodeModulesPaths.ts	56	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P267	ever-co/ever-gauzy	apps/gauzy/src/app/pages/candidates/manage-candidate-interviews/interview-calendar/interview-calendar.component.ts	212	includes	includes	fp-small	fp-small	random	fp-small	hand-made; selected people
+P269	infisical/infisical	backend/src/ee/services/pam-discovery/active-directory/active-directory-discovery-factory.ts	1240	other	loop/nested-loops	fp-needed	fp-needed	random	fp-needed	the item's own children
+P271	directus/directus	api/src/services/utils.ts	75	await	AwaitExpression	fp-ordered	fp-ordered	chosen	fp-ordered	write-stops
+P274	mrdoob/three.js	manual/resources/tools/geo-picking/make-geo-picking-texture.js	205	await	AwaitExpression	fp-tooling			fp-tooling	
+P275	apitable/apitable	packages/datasheet/src/pc/components/robot/robot_detail/utils/index.tsx	29	copy	reduce	fp-small			fp-small	hand-made; actions of a robot
+P277	lobehub/lobe-chat	apps/desktop/src/main/modules/contentSearch/base.ts	224	repeat	NewExpression	fp-cheap			fp-cheap	regexp
+P279	Budibase/budibase	packages/backend-core/src/events/processors/async/DocumentUpdateProcessor.ts	25	await	AwaitExpression	fp-small			fp-small	processors
+P280	ever-co/ever-gauzy	packages/core/src/lib/user/user.seed.ts	83	await	AwaitExpression	fp-tooling	fp-tooling	random	fp-tooling	seed
+P281	rollup/rollup	cli/run/watchHooks.ts	13	copy	reduce	fp-small			fp-small	command-line options
+P282	infisical/infisical	backend/src/ee/services/group/group-service.ts	483	method	filter	tp	tp	chosen	tp	every group filters all members of all groups; walk the members once
+P283	lobehub/lobe-chat	src/app/(backend)/api/workflows/memory-user-memory/pipelines/chat-topic/process-topic/workflows/topic.ts	90	includes	includes	fp-small	fp-small	random	fp-small	one item
+P285	parcel-bundler/parcel	packages/dev/parcel-link/src/ParcelLinkConfig.js	85	copy	reduce	fp-tooling			fp-tooling	
+P286	recharts/recharts	src/cartesian/getEquidistantTicks.ts	92	loop	ForStatement	fp-needed			fp-needed	tries one step size after another
+P287	mrdoob/three.js	editor/js/Selector.js	35	includes	indexOf	fp-small	tp	random	fp-small	objects under the pointer; borderline
+P290	processing/p5.js	src/webgl/3d_primitives.js	2367	loop	ForStatement	fp-needed			fp-needed	
+P292	vitejs/vite	packages/vite/src/node/plugins/importMetaGlob.ts	704	method	every	fp-small			fp-small	segments of a path
+P293	rollup/rollup	src/utils/PluginDriver.ts	256	await	AwaitExpression	fp-small			fp-small	plugins that ask to run in order
+P298	webpack/webpack	lib/stats/DefaultStatsFactoryPlugin.js	1011	method	some	fp-small			fp-small	warning filters
+P299	apitable/apitable	packages/core/src/model/filter_data_structure_parse.ts	27	other	loop/nested-array-methods	fp-small			fp-small	fixed list
+P300	prettier/prettier	src/main/support.js	60	method	find	fp-small			fp-small	plugins
+P301	chartjs/Chart.js	src/core/core.controller.js	409	method	filter	tp	tp	chosen	tp	every metaset filters all datasets to look for its own; a library's argument; use a Set
+P304	directus/directus	api/src/database/get-ast-from-query/lib/parse-fields.ts	219	await	AwaitExpression	fp-small			fp-small	hand-made; relational fields
+P309	infisical/infisical	backend/src/keystore/keystore.ts	310	await	AwaitExpression	fp-ordered			fp-ordered	a delay on purpose
+P310	TryGhost/Ghost	ghost/admin/app/services/members-stats.js	100	method	find	fp-small			fp-small	thirty days
+P311	vitejs/vite	packages/vite/src/node/server/hmr.ts	540	method	some	fp-small	fp-small	random	fp-small	modules of one update
+P312	wekan/wekan	models/activities.js	245	other	loop/nested-array-methods	fp-needed			fp-needed	the item's own children
+P313	activepieces/activepieces	packages/pieces/community/shopify/src/lib/common/index.ts	84	await	AwaitExpression	fp-needed	fp-needed	random	fp-needed	cursor
+P314	vitejs/vite	packages/vite/src/node/config.ts	2673	loop	ForOfStatement	fp-needed	fp-needed	random	fp-needed	each plugin sees the last one's result
+P315	RocketChat/Rocket.Chat	apps/meteor/app/api/server/lib/isValidQuery.ts	48	method	some	fp-small			fp-small	fixed list
+P318	appsmithorg/appsmith	app/client/src/widgets/wds/WDSMenuButtonWidget/config/helper.ts	51	copy	reduce	fp-small			fp-small	hand-made; columns
+P319	processing/p5.js	src/webgl/3d_primitives.js	2781	loop	ForStatement	fp-needed			fp-needed	
+P320	jestjs/jest	packages/jest-config/src/normalize.ts	759	copy	reduce	fp-small			fp-small	hand-made; projects
+P323	IMA-WorldHealth/bhima	server/controllers/admin/fillFormsData.js	200	other	loop/nested-array-methods	fp-needed			fp-needed	the item's own children
+P325	activepieces/activepieces	packages/shared/src/lib/common/utils/object-utils.ts	15	includes	includes	fp-small	fp-small	random	fp-small	keys of an object
+P327	ever-co/ever-gauzy	packages/desktop-ui-lib/src/lib/settings/plugins/component/plugin-marketplace/services/filter-strategy.service.ts	81	includes	includes	fp-small	fp-small	random	fp-small	filters
+P329	NodeBB/NodeBB	src/topics/unread.js	257	await	AwaitExpression	fp-needed	fp-needed	random	fp-needed	paging until one is found
+P330	RocketChat/Rocket.Chat	apps/meteor/app/importer-csv/server/CsvImporter.ts	207	await	AwaitExpression	fp-ordered	fp-ordered	chosen	fp-ordered	write-stops
+P334	wekan/wekan	server/boardMigrationDetector.js	129	await	AwaitExpression	tp	tp	chosen	tp	n+1; one read per board, of boards that were just read
+P335	growthbook/growthbook	packages/back-end/src/util/features.ts	272	method	forEach	fp-needed			fp-needed	every pair
+P336	activepieces/activepieces	packages/pieces/community/systeme-io/src/lib/actions/create-contact.ts	290	await	AwaitExpression	fp-small	fp-small	random	fp-small	hand-made; tags typed in
+P338	infisical/infisical	backend/src/services/folder-commit/folder-commit-service.ts	1048	await	AwaitExpression	fp-ordered			fp-ordered	transaction
+P339	lobehub/lobe-chat	src/components/ChatGroupWizard/ChatGroupWizard.tsx	447	method	find	fp-small			fp-small	hand-made; selected agents
+P341	TryGhost/Ghost	ghost/core/core/server/services/members/members-api/repositories/member-repository.js	1356	method	find	fp-small	fp-small	random	fp-small	subscriptions of a member
+P342	directus/directus	api/src/services/graphql/schema/get-types.ts	164	other	loop/nested-array-methods	fp-small			fp-small	fixed list
+P343	apitable/apitable	packages/room-server/src/database/cascader/services/datasheet.field.cascader.service.ts	100	loop	ForOfStatement	fp-needed	fp-needed	random	fp-needed	every pair
+P344	recharts/recharts	src/util/CssPrefixUtils.ts	10	copy	reduce	fp-small	fp-small	random	fp-small	fixed list
+P345	activepieces/activepieces	packages/pieces/community/sendy/src/lib/api.ts	23	includes	includes	fp-small	fp-not-loop	random	fp-small	fixed list
+P349	twentyhq/twenty	packages/twenty-front/src/modules/activities/utils/getActivityTargetObjectRecords.ts	127	method	find	fp-small			fp-small	hand-made; objects
+P350	NodeBB/NodeBB	src/install.js	71	includes	includes	fp-small			fp-small	fixed list
+P351	growthbook/growthbook	packages/back-end/src/services/experiments.ts	4446	includes	includes	fp-small			fp-small	hand-made; metrics
+P354	vitejs/vite	packages/vite/src/node/server/openBrowser.ts	95	includes	includes	fp-small			fp-small	fixed list
+P356	Budibase/budibase	packages/string-templates/src/index.ts	437	loop	ForOfStatement	fp-small	fp-small	random	fp-small	strings to look for
+P358	IMA-WorldHealth/bhima	server/controllers/finance/shared.js	148	copy	reduce	fp-small			fp-small	a few queries
+P359	growthbook/growthbook	packages/shared/src/health/covariate-imbalance.ts	99	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P360	appsmithorg/appsmith	app/client/public/libraries/jsonwebtoken@8.5.1.js	6504	loop	ForStatement	fp-tooling			fp-tooling	vendored
+P361	growthbook/growthbook	packages/shared/src/snapshot-analysis-chunks.ts	170	loop	ForOfStatement	fp-needed			fp-needed	every column
+P362	chartjs/Chart.js	src/core/core.animations.js	27	loop	ForOfStatement	fp-needed			fp-needed	every pair
+P365	Budibase/budibase	packages/server/src/utilities/rowProcessor/attachments.ts	205	copy	reduce	fp-small			fp-small	hand-made; columns

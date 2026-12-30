@@ -9,7 +9,7 @@ without changing what they do?
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 04 on its own corpus and commits, reconcile its numbers, and label what is real | Steps 0 and 1 done 2026-12-30: 20 of 20 repositories and all 2,238 findings reproduce. Step 2: second corpus of 51 applications added and 365 places drawn; labels next |
+| 1 | Reproduce Study 04 on its own corpus and commits, reconcile its numbers, and label what is real | Steps 0 and 1 done 2026-12-30: 20 of 20 repositories and all 2,238 findings reproduce. Step 2 done the same day: 51 applications added, 365 places labelled, 23 of them real. About 4% of core-engine 1.8.0's findings there are |
 | 2 | Recalibrate core-engine's `loop/*` rules and add a solution generator | |
 | 3 | Publish the research report on stackinsight.dev, and correct the Study 04 article | |
 
@@ -217,7 +217,76 @@ stratum. The sheet does not say what core-engine reported.
 `other` is what core-engine reports and the script does not collect. It is there to check the
 script: those should come out as not real.
 
-### Item 4 — Labels: next
+### Item 4 — The labels (2026-12-30)
+
+All 365 places were read against `eval/criteria.md`. Two blind readers then took 133 of them
+again: every `tp` and `unsure`, every write that stops at a failure, and 100 at random from the
+rest. The two readings gave the same label on 117 of 133 (kappa 0.84), and agreed on real or
+not on 126 (kappa 0.83).
+
+Adjudication dropped 3 of the first reading's 24 and added 2 of the 100 random ones. So
+among the 232 places read once, about 2 in 100 may be real and missed.
+
+**23 of the 365 are real.** Why the others are not:
+
+| | Places |
+|---|---:|
+| One side stays small: a fixed list, or things a person adds one at a time | 179 |
+| The work is needed: every pair is the output, the item's own children, the next page | 67 |
+| Tests, tools, seeds, vendored code | 43 |
+| It costs next to nothing: a regex literal, `new RegExp` with the same text | 27 |
+| Order matters: a transaction, a delay on purpose, a write that stops at a failure | 13 |
+| It does not run once per pass, or already runs in parallel | 13 |
+
+**Size is the main reason, and the hardest for a rule to see.** The code looks the same for
+ten options and for ten thousand rows.
+
+| Kind | Real, of the applications' sample | 95% interval | Real, of Study 04's |
+|---|---:|---:|---:|
+| `find`, `filter`, `some`, ... | 7 of 60 | 6–22% | 2 of 15 |
+| Accumulator copied in a `reduce` | 4 of 30 | 5–30% | 0 of 5 |
+| `await` | 4 of 60 | 3–16% | 1 of 15 |
+| `includes`, `indexOf` | 2 of 50 | 1–14% | 0 of 10 |
+| Nested `for` | 2 of 50 | 1–14% | 0 of 15 |
+| `JSON.parse`, `new RegExp`, same input | 0 of 20 | 0–16% | 1 of 5 |
+| Anything else core-engine reports | 0 of 30 | 0–11% | — |
+
+**core-engine 1.8.0:** of its findings in the applications, about 4% are real (9 of the 173
+sampled, weighted by kind). It reports 9 of the 19 real places in the applications' sample and
+misses 10: four `find` or `findIndex` calls, both `includes`, and all four copies.
+
+### Item 5 — Measured (2026-12-30)
+
+`runtime/measure.js` runs 15 of the 23 as minimal copies of the projects' own loops, next to
+the fix, on made-up data. The output has to be the same (`results/measure.json`, Node 22). Two
+more share the shape of a case that was run, one is covered by the `new RegExp` timing in the
+criteria, and the five awaits were not run. The file also has P048, dropped at adjudication.
+
+| | At 100 items | At 1,000 | At 10,000 |
+|---|---:|---:|---:|
+| Slowest before the fix | 1.9 ms | 195 ms | 12 s |
+| Median before the fix | 0.03 ms | 2.4 ms | 127 ms |
+| Fix is faster by | 0.65 to 18 times | 2.9 to 824 times | 29 times or more |
+
+At 100 items one fix is slower than the loop, and most save hundredths of a millisecond.
+Every one passes the bar set in the criteria, twice as fast at 1,000.
+
+### What the labels rest on
+
+- **"Hand-made" things count as small**: columns, form fields, workflow nodes, selected
+  options. That decides 69 places. If all of them could grow, up to 92 of 365 would be real, not 23.
+- **A write that stops at the first failure is not counted**, because in parallel the later
+  writes would have started. That decides 7 awaits.
+- **Small numbers.** 19 real places in 300 from the applications. The intervals are wide, and
+  the limit per repository means the sample is not a plain random one.
+- **All readers were AI assistants.** The second ones were blind to the first labels, not to
+  the way such a reader thinks.
+- **The held-out labels have been read** by the assistant that made them. They are kept in a
+  file of their own (`eval/labels-held-out.tsv`), rules are to be changed on
+  `eval/labels-tune.tsv` alone, and the held-out half is scored once at the end.
+  `runtime/measure.js` has cases from both halves.
+- **The tuning half has 6 real places** (10 with Study 04's), and none of them is a copied
+  accumulator. More will have to be read there before a rule can be tuned.
 
 ## Reproduce
 
@@ -241,4 +310,7 @@ export APPS=/another/folder/outside/git  # must exist, 16 GB
 WORK=$APPS node scripts/build-apps.js    # about 25 minutes
 node --max-old-space-size=10000 scripts/candidates.js   # about 8 minutes
 node scripts/sample.js
+node scripts/context.js all     # the code around each place, for a labeller
+node scripts/estimate.js
+node runtime/measure.js        # about 1 minute
 ```

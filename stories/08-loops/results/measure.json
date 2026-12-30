@@ -1,0 +1,272 @@
+{
+ "node": "v22.24.0",
+ "cases": {
+  "P007": {
+   "100": {
+    "before_ms": 0.00698,
+    "after_ms": 0.00247,
+    "times": 2.83
+   },
+   "1000": {
+    "before_ms": 0.647,
+    "after_ms": 0.0249,
+    "times": 26
+   },
+   "10000": {
+    "before_ms": 66.3,
+    "after_ms": 0.664,
+    "times": 99.9
+   }
+  },
+  "P014": {
+   "100": {
+    "before_ms": 0.0988,
+    "after_ms": 0.00888,
+    "times": 11.1
+   },
+   "1000": {
+    "before_ms": 9.54,
+    "after_ms": 0.0976,
+    "times": 97.7
+   },
+   "10000": {
+    "before_ms": 1000,
+    "after_ms": 1.39,
+    "times": 721
+   }
+  },
+  "P048": {
+   "100": {
+    "before_ms": 0.255,
+    "after_ms": 0.0228,
+    "times": 11.2
+   },
+   "1000": {
+    "before_ms": 24.8,
+    "after_ms": 0.245,
+    "times": 101
+   },
+   "10000": {
+    "before_ms": 3330,
+    "after_ms": 3.7,
+    "times": 901
+   }
+  },
+  "P065": {
+   "100": {
+    "before_ms": 0.00921,
+    "after_ms": 0.0142,
+    "times": 0.65
+   },
+   "1000": {
+    "before_ms": 0.808,
+    "after_ms": 0.0697,
+    "times": 11.6
+   },
+   "10000": {
+    "before_ms": 52.5,
+    "after_ms": 1.14,
+    "times": 46.2
+   }
+  },
+  "P075": {
+   "100": {
+    "before_ms": 0.0289,
+    "after_ms": 0.0145,
+    "times": 2
+   },
+   "1000": {
+    "before_ms": 1.43,
+    "after_ms": 0.493,
+    "times": 2.9
+   },
+   "10000": {
+    "before_ms": 129,
+    "after_ms": 4.45,
+    "times": 29.1
+   }
+  },
+  "P079": {
+   "100": {
+    "before_ms": 0.0297,
+    "after_ms": 0.00168,
+    "times": 17.7
+   },
+   "1000": {
+    "before_ms": 2.39,
+    "after_ms": 0.0235,
+    "times": 102
+   },
+   "10000": {
+    "before_ms": 243,
+    "after_ms": 0.157,
+    "times": 1550
+   }
+  },
+  "P111": {
+   "100": {
+    "before_ms": 0.152,
+    "after_ms": 0.0123,
+    "times": 12.4
+   },
+   "1000": {
+    "before_ms": 138,
+    "after_ms": 0.2,
+    "times": 689
+   },
+   "10000": {
+    "before_ms": 12200,
+    "after_ms": 2.4,
+    "times": 5070
+   }
+  },
+  "P112": {
+   "100": {
+    "before_ms": 0.0212,
+    "after_ms": 0.0055,
+    "times": 3.86
+   },
+   "1000": {
+    "before_ms": 0.894,
+    "after_ms": 0.0892,
+    "times": 10
+   },
+   "10000": {
+    "before_ms": 96.1,
+    "after_ms": 0.9,
+    "times": 107
+   }
+  },
+  "P165": {
+   "100": {
+    "before_ms": 0.0375,
+    "after_ms": 0.0043,
+    "times": 8.72
+   },
+   "1000": {
+    "before_ms": 3.47,
+    "after_ms": 0.0464,
+    "times": 74.8
+   },
+   "10000": {
+    "before_ms": 102,
+    "after_ms": 0.803,
+    "times": 127
+   }
+  },
+  "P176": {
+   "100": {
+    "before_ms": 1.85,
+    "after_ms": 0.139,
+    "times": 13.3
+   },
+   "1000": {
+    "before_ms": 195,
+    "after_ms": 1.41,
+    "times": 138
+   }
+  },
+  "P179": {
+   "100": {
+    "before_ms": 0.0261,
+    "after_ms": 0.00199,
+    "times": 13.1
+   },
+   "1000": {
+    "before_ms": 2.78,
+    "after_ms": 0.0152,
+    "times": 183
+   },
+   "10000": {
+    "before_ms": 580,
+    "after_ms": 0.283,
+    "times": 2050
+   }
+  },
+  "P181": {
+   "100": {
+    "before_ms": 0.0832,
+    "after_ms": 0.0112,
+    "times": 7.46
+   },
+   "1000": {
+    "before_ms": 9.41,
+    "after_ms": 0.0559,
+    "times": 168
+   },
+   "10000": {
+    "before_ms": 926,
+    "after_ms": 0.641,
+    "times": 1440
+   }
+  },
+  "P263": {
+   "100": {
+    "before_ms": 0.0263,
+    "after_ms": 0.00283,
+    "times": 9.27
+   },
+   "1000": {
+    "before_ms": 5,
+    "after_ms": 0.00607,
+    "times": 824
+   },
+   "10000": {
+    "before_ms": 503,
+    "after_ms": 0.0423,
+    "times": 11900
+   }
+  },
+  "P282": {
+   "100": {
+    "before_ms": 0.0179,
+    "after_ms": 0.0081,
+    "times": 2.21
+   },
+   "1000": {
+    "before_ms": 0.392,
+    "after_ms": 0.0407,
+    "times": 9.63
+   },
+   "10000": {
+    "before_ms": 30.5,
+    "after_ms": 0.856,
+    "times": 35.6
+   }
+  },
+  "P295": {
+   "100": {
+    "before_ms": 0.0187,
+    "after_ms": 0.00481,
+    "times": 3.9
+   },
+   "1000": {
+    "before_ms": 0.532,
+    "after_ms": 0.00344,
+    "times": 155
+   },
+   "10000": {
+    "before_ms": 84.8,
+    "after_ms": 0.03,
+    "times": 2830
+   }
+  },
+  "P301": {
+   "100": {
+    "before_ms": 0.0145,
+    "after_ms": 0.00253,
+    "times": 5.71
+   },
+   "1000": {
+    "before_ms": 1.22,
+    "after_ms": 0.0303,
+    "times": 40.1
+   },
+   "10000": {
+    "before_ms": 125,
+    "after_ms": 0.653,
+    "times": 191
+   }
+  }
+ }
+}
