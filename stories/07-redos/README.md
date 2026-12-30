@@ -11,7 +11,7 @@ can reach them was part of the question and was dropped (see Step 2).
 |---|---|---|
 | 1 | Reproduce Study 10 on its own corpus and commits, reconcile its numbers, and measure which regexes in the corpus really backtrack | Steps 0 and 1 done 2026-12-30: 313 of 313 repositories reproduce; 1,930 of 37,819 product regexes hang. Step 2 (which of them an attacker can reach) dropped |
 | 2 | Recalibrate core-engine's `redos/*` rules and add a solution generator | Done 2026-12-30: 131 of 133 findings hang, 59 get a checked rewrite and 74 a note |
-| 3 | Publish the research report on stackinsight.dev, and correct the Study 10 article | Next |
+| 3 | Publish the research report on stackinsight.dev, and correct the Study 10 article | Article and correction drafted 2026-12-30 |
 
 **Disclosure.** A regex that an attacker can hang is a vulnerability. Findings that
 measure as exploitable are not committed here, or named anywhere public, until the
@@ -83,9 +83,10 @@ about any project's code.
 
 ### What stands
 
-The benchmarks. They time real regexes in a worker that is killed at five seconds, and
-the six patterns do hang. (The article says the timeout used `AbortController`. It
-didn't, and that could not interrupt a running regex.)
+The slow half of the benchmarks. They time real regexes in a worker that is killed at five
+seconds, and the six patterns do hang. (The article says the timeout used
+`AbortController`. It didn't, and that could not interrupt a running regex.) The safe half
+does not stand: see Stage 3.
 
 ### What Step 1 needs
 
@@ -269,6 +270,34 @@ were still slow on two loops fed one after the other.
   findings mostly get a note.
 - The median regex takes 0.2 seconds, the slowest 25. Only `--solutions` runs it.
 
+# Stage 3 — The article and the correction (2026-12-30)
+
+The article is `content/redos-detection-story.md`. Study 10's article gets a correction at
+the top, and its text and tables stay as published.
+
+**Study 10's safe versions had not been attacked.** `src/step1-benchmarks/run-all.ts` timed
+three of the six on another input: `test@example.com`, `tokentokenend`, and up to 100 `a`s
+with a `b`. `scripts/check-benchmarks.js` gives each the text that attacks its slow twin
+(`results/benchmark-check.json`):
+
+| Safe version | 10,000 | 100,000 | Same strings as the slow one |
+|---|---:|---:|---|
+| BM-01, BM-02 `/a*$/` | 34, 33 ms | 3.4 s | Yes |
+| BM-02 `/a+$/` | 33 ms | 3.3 s | No |
+| BM-03 `/a+b/` | 34 ms | 3.5 s | No |
+| BM-03 `/a{1,100}b/` | 1.9 ms | 19 ms | No |
+| BM-04 `/a+$/` | 33 ms | 3.7 s | Yes |
+| BM-05 | 0 ms | 0.1 ms | No |
+| BM-06 `/^token+end$/` | 0 ms | 0 ms | No, it repeats the `n` |
+
+**Some published cells differ from the raw results** (`results/bench-2026-05-17*.json` of
+Study 10): BM-01's safe version is 70 ms at 10,000, not 0; BM-03's safe column is BM-02's;
+BM-06 takes 6 ms at 80 and 87 ms at 100, not 0. Each cell is the median of up to 30 runs,
+not a single one.
+
+`/(user|username)+$/`, given there as an example of exponential backtracking, has only one
+way to split a text and does not hang.
+
 ## Reproduce
 
 ```bash
@@ -285,4 +314,5 @@ node scripts/test-regexes.js v8           # about 40 minutes
 CORE_ENGINE=<core-engine>/dist/index.js node scripts/summarize-step1.js
 CORE_ENGINE=<core-engine>/dist/index.js node scripts/eval-round.js r1   # about 3 minutes
 CORE_ENGINE=<core-engine>/dist/index.js node scripts/check-rewrites.js  # about 10 minutes
+CORE_ENGINE=<core-engine>/dist/index.js node scripts/check-benchmarks.js  # about 2 minutes
 ```

@@ -1,0 +1,124 @@
+{
+ "node": "v22.24.0",
+ "note": "milliseconds, median of 3",
+ "pairs": [
+  {
+   "id": "BM-01",
+   "slow": "(a*)*$",
+   "safe": "a*$",
+   "safe_was_timed_on": "same input",
+   "ms_on_the_attack": {
+    "1000": 0.4,
+    "10000": 33.6,
+    "100000": 3367.4
+   },
+   "same_strings": true,
+   "same_answer_from_test": true
+  },
+  {
+   "id": "BM-02",
+   "slow": "(a|a)*$",
+   "safe": "a*$",
+   "safe_was_timed_on": "same input",
+   "ms_on_the_attack": {
+    "1000": 0.4,
+    "10000": 33.4,
+    "100000": 3354.5
+   },
+   "same_strings": true,
+   "same_answer_from_test": true
+  },
+  {
+   "id": "BM-02",
+   "slow": "(a|a)*$",
+   "safe": "a+$",
+   "safe_was_timed_on": "same input",
+   "ms_on_the_attack": {
+    "1000": 0.4,
+    "10000": 32.5,
+    "100000": 3317.3
+   },
+   "same_strings": false,
+   "same_answer_from_test": false
+  },
+  {
+   "id": "BM-03",
+   "slow": "(a{1,100})*b",
+   "safe": "a+b",
+   "safe_was_timed_on": "up to 100 a and a b",
+   "ms_on_the_attack": {
+    "1000": 0.4,
+    "10000": 33.6,
+    "100000": 3481.5
+   },
+   "same_strings": false,
+   "same_answer_from_test": false
+  },
+  {
+   "id": "BM-03",
+   "slow": "(a{1,100})*b",
+   "safe": "a{1,100}b",
+   "safe_was_timed_on": "up to 100 a and a b",
+   "ms_on_the_attack": {
+    "1000": 0.2,
+    "10000": 1.9,
+    "100000": 18.5
+   },
+   "same_strings": false,
+   "same_answer_from_test": false
+  },
+  {
+   "id": "BM-04",
+   "slow": "((a+)+)+$",
+   "safe": "a+$",
+   "safe_was_timed_on": "same input",
+   "ms_on_the_attack": {
+    "1000": 0.5,
+    "10000": 32.5,
+    "100000": 3703.1
+   },
+   "same_strings": true,
+   "same_answer_from_test": true
+  },
+  {
+   "id": "BM-05",
+   "slow": "^([a-zA-Z0-9_%+-]+)+@([a-zA-Z0-9.-]+)+\\.[a-zA-Z]{2,}$",
+   "safe": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+   "safe_was_timed_on": "test@example.com",
+   "ms_on_the_attack": {
+    "1000": 0,
+    "10000": 0,
+    "100000": 0.1
+   },
+   "same_strings": false,
+   "same_answer_from_test": false
+  },
+  {
+   "id": "BM-06",
+   "slow": "^(token|token)+end$",
+   "safe": "^token+end$",
+   "safe_was_timed_on": "tokentokenend",
+   "ms_on_the_attack": {
+    "1000": 0,
+    "10000": 0,
+    "100000": 0
+   },
+   "same_strings": false,
+   "same_answer_from_test": false
+  }
+ ],
+ "boundaries": {
+  "BM-01": 25,
+  "BM-02": 25,
+  "BM-03": 25,
+  "BM-04": 17,
+  "BM-05": 41,
+  "BM-06": 121
+ },
+ "\\s+$": {
+  "100000": 3496.2
+ },
+ "^\\s+$": {
+  "100000": 0.1
+ }
+}
