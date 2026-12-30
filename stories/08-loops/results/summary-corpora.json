@@ -1,0 +1,770 @@
+{
+ "groups": {
+  "study04": {
+   "repositories": 20,
+   "product_files": 5195,
+   "unparsed": 0,
+   "candidates": {
+    "other": {
+     "places": 1020,
+     "core_engine": 1020
+    },
+    "includes": {
+     "places": 122,
+     "core_engine": 0
+    },
+    "loop": {
+     "places": 166,
+     "core_engine": 150
+    },
+    "repeat": {
+     "places": 5,
+     "core_engine": 5
+    },
+    "await": {
+     "places": 301,
+     "core_engine": 186
+    },
+    "method": {
+     "places": 75,
+     "core_engine": 12
+    },
+    "copy": {
+     "places": 18,
+     "core_engine": 0
+    }
+   },
+   "core_engine": {
+    "loop/nested-loops": 676,
+    "loop/regex-in-loop": 311,
+    "loop/nested-array-methods": 122,
+    "loop/sequential-await": 267,
+    "loop/json-parse-in-loop": 9
+   },
+   "at_a_place": {
+    "loop/regex-in-loop": 4,
+    "loop/sequential-await": 188,
+    "loop/nested-array-methods": 12,
+    "loop/nested-loops": 150,
+    "loop/json-parse-in-loop": 1
+   },
+   "core_engine_high": 367,
+   "generated": 20
+  },
+  "held-out": {
+   "repositories": 25,
+   "product_files": 128209,
+   "unparsed": 7,
+   "candidates": {
+    "method": {
+     "places": 3285,
+     "core_engine": 498
+    },
+    "copy": {
+     "places": 1492,
+     "core_engine": 0
+    },
+    "includes": {
+     "places": 3853,
+     "core_engine": 0
+    },
+    "await": {
+     "places": 12216,
+     "core_engine": 11931
+    },
+    "loop": {
+     "places": 714,
+     "core_engine": 647
+    },
+    "repeat": {
+     "places": 47,
+     "core_engine": 46
+    },
+    "other": {
+     "places": 10842,
+     "core_engine": 10842
+    }
+   },
+   "core_engine": {
+    "loop/sequential-await": 14537,
+    "loop/json-parse-in-loop": 813,
+    "loop/nested-loops": 3854,
+    "loop/nested-array-methods": 2808,
+    "loop/regex-in-loop": 2190
+   },
+   "at_a_place": {
+    "loop/sequential-await": 11947,
+    "loop/nested-loops": 663,
+    "loop/json-parse-in-loop": 15,
+    "loop/nested-array-methods": 498,
+    "loop/regex-in-loop": 36
+   },
+   "core_engine_high": 15775,
+   "generated": 419
+  },
+  "tune": {
+   "repositories": 26,
+   "product_files": 89140,
+   "unparsed": 13,
+   "candidates": {
+    "await": {
+     "places": 4868,
+     "core_engine": 4842
+    },
+    "includes": {
+     "places": 2867,
+     "core_engine": 0
+    },
+    "method": {
+     "places": 2680,
+     "core_engine": 557
+    },
+    "loop": {
+     "places": 350,
+     "core_engine": 337
+    },
+    "copy": {
+     "places": 403,
+     "core_engine": 0
+    },
+    "other": {
+     "places": 7155,
+     "core_engine": 7155
+    },
+    "repeat": {
+     "places": 18,
+     "core_engine": 18
+    }
+   },
+   "core_engine": {
+    "loop/sequential-await": 7548,
+    "loop/json-parse-in-loop": 320,
+    "loop/nested-loops": 1734,
+    "loop/nested-array-methods": 2107,
+    "loop/regex-in-loop": 1319
+   },
+   "at_a_place": {
+    "loop/sequential-await": 4846,
+    "loop/nested-array-methods": 562,
+    "loop/nested-loops": 338,
+    "loop/regex-in-loop": 15,
+    "loop/json-parse-in-loop": 3
+   },
+   "core_engine_high": 8094,
+   "generated": 546
+  }
+ },
+ "repositories": [
+  {
+   "repo": "lodash/lodash",
+   "group": "study04",
+   "product_files": 21,
+   "unparsed": 0,
+   "candidates": 0,
+   "core_engine": 0
+  },
+  {
+   "repo": "ramda/ramda",
+   "group": "study04",
+   "product_files": 398,
+   "unparsed": 0,
+   "candidates": 0,
+   "core_engine": 1
+  },
+  {
+   "repo": "ajv-validator/ajv",
+   "group": "study04",
+   "product_files": 110,
+   "unparsed": 0,
+   "candidates": 3,
+   "core_engine": 3
+  },
+  {
+   "repo": "d3/d3",
+   "group": "study04",
+   "product_files": 3,
+   "unparsed": 0,
+   "candidates": 0,
+   "core_engine": 3
+  },
+  {
+   "repo": "expressjs/express",
+   "group": "study04",
+   "product_files": 7,
+   "unparsed": 0,
+   "candidates": 2,
+   "core_engine": 0
+  },
+  {
+   "repo": "fastify/fastify",
+   "group": "study04",
+   "product_files": 50,
+   "unparsed": 0,
+   "candidates": 3,
+   "core_engine": 10,
+   "generated": 1
+  },
+  {
+   "repo": "sindresorhus/got",
+   "group": "study04",
+   "product_files": 24,
+   "unparsed": 0,
+   "candidates": 10,
+   "core_engine": 13
+  },
+  {
+   "repo": "axios/axios",
+   "group": "study04",
+   "product_files": 85,
+   "unparsed": 0,
+   "candidates": 8,
+   "core_engine": 14
+  },
+  {
+   "repo": "webpack/webpack",
+   "group": "study04",
+   "product_files": 709,
+   "unparsed": 0,
+   "candidates": 74,
+   "core_engine": 420,
+   "generated": 10
+  },
+  {
+   "repo": "parcel-bundler/parcel",
+   "group": "study04",
+   "product_files": 507,
+   "unparsed": 0,
+   "candidates": 170,
+   "core_engine": 43
+  },
+  {
+   "repo": "rollup/rollup",
+   "group": "study04",
+   "product_files": 320,
+   "unparsed": 0,
+   "candidates": 40,
+   "core_engine": 70
+  },
+  {
+   "repo": "vitejs/vite",
+   "group": "study04",
+   "product_files": 207,
+   "unparsed": 0,
+   "candidates": 106,
+   "core_engine": 167
+  },
+  {
+   "repo": "chartjs/Chart.js",
+   "group": "study04",
+   "product_files": 95,
+   "unparsed": 0,
+   "candidates": 13,
+   "core_engine": 13
+  },
+  {
+   "repo": "processing/p5.js",
+   "group": "study04",
+   "product_files": 95,
+   "unparsed": 0,
+   "candidates": 30,
+   "core_engine": 108,
+   "generated": 1
+  },
+  {
+   "repo": "mrdoob/three.js",
+   "group": "study04",
+   "product_files": 866,
+   "unparsed": 0,
+   "candidates": 95,
+   "core_engine": 253,
+   "generated": 8
+  },
+  {
+   "repo": "recharts/recharts",
+   "group": "study04",
+   "product_files": 534,
+   "unparsed": 0,
+   "candidates": 34,
+   "core_engine": 73
+  },
+  {
+   "repo": "sindresorhus/execa",
+   "group": "study04",
+   "product_files": 252,
+   "unparsed": 0,
+   "candidates": 9,
+   "core_engine": 11
+  },
+  {
+   "repo": "isaacs/node-glob",
+   "group": "study04",
+   "product_files": 7,
+   "unparsed": 0,
+   "candidates": 1,
+   "core_engine": 2
+  },
+  {
+   "repo": "jestjs/jest",
+   "group": "study04",
+   "product_files": 366,
+   "unparsed": 0,
+   "candidates": 72,
+   "core_engine": 120
+  },
+  {
+   "repo": "prettier/prettier",
+   "group": "study04",
+   "product_files": 539,
+   "unparsed": 0,
+   "candidates": 17,
+   "core_engine": 61
+  },
+  {
+   "repo": "nocodb/nocodb",
+   "group": "held-out",
+   "product_files": 1709,
+   "unparsed": 0,
+   "candidates": 1992,
+   "core_engine": 2501,
+   "generated": 3
+  },
+  {
+   "repo": "directus/directus",
+   "group": "tune",
+   "product_files": 1869,
+   "unparsed": 0,
+   "candidates": 512,
+   "core_engine": 517,
+   "generated": 1
+  },
+  {
+   "repo": "calcom/cal.com",
+   "group": "held-out",
+   "product_files": 4435,
+   "unparsed": 0,
+   "candidates": 493,
+   "core_engine": 432,
+   "generated": 3
+  },
+  {
+   "repo": "documenso/documenso",
+   "group": "tune",
+   "product_files": 1694,
+   "unparsed": 0,
+   "candidates": 238,
+   "core_engine": 208,
+   "generated": 4
+  },
+  {
+   "repo": "infisical/infisical",
+   "group": "tune",
+   "product_files": 6485,
+   "unparsed": 0,
+   "candidates": 1212,
+   "core_engine": 1703
+  },
+  {
+   "repo": "logto-io/logto",
+   "group": "held-out",
+   "product_files": 4505,
+   "unparsed": 0,
+   "candidates": 224,
+   "core_engine": 210,
+   "generated": 5
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "group": "held-out",
+   "product_files": 8313,
+   "unparsed": 0,
+   "candidates": 5452,
+   "core_engine": 6592,
+   "generated": 4
+  },
+  {
+   "repo": "novuhq/novu",
+   "group": "tune",
+   "product_files": 5052,
+   "unparsed": 2,
+   "candidates": 463,
+   "core_engine": 412,
+   "generated": 38
+  },
+  {
+   "repo": "posthog/posthog",
+   "group": "tune",
+   "product_files": 6175,
+   "unparsed": 0,
+   "candidates": 830,
+   "core_engine": 756,
+   "generated": 12
+  },
+  {
+   "repo": "reactioncommerce/reaction",
+   "group": "held-out",
+   "product_files": 1388,
+   "unparsed": 0,
+   "candidates": 262,
+   "core_engine": 252
+  },
+  {
+   "repo": "tooljet/tooljet",
+   "group": "held-out",
+   "product_files": 4419,
+   "unparsed": 1,
+   "candidates": 936,
+   "core_engine": 961,
+   "generated": 135
+  },
+  {
+   "repo": "triggerdotdev/trigger.dev",
+   "group": "held-out",
+   "product_files": 2065,
+   "unparsed": 0,
+   "candidates": 512,
+   "core_engine": 667,
+   "generated": 27
+  },
+  {
+   "repo": "umami-software/umami",
+   "group": "tune",
+   "product_files": 797,
+   "unparsed": 0,
+   "candidates": 33,
+   "core_engine": 39,
+   "generated": 9
+  },
+  {
+   "repo": "appsmithorg/appsmith",
+   "group": "tune",
+   "product_files": 5108,
+   "unparsed": 0,
+   "candidates": 363,
+   "core_engine": 599,
+   "generated": 13
+  },
+  {
+   "repo": "louislam/uptime-kuma",
+   "group": "held-out",
+   "product_files": 294,
+   "unparsed": 0,
+   "candidates": 83,
+   "core_engine": 107,
+   "generated": 1
+  },
+  {
+   "repo": "growthbook/growthbook",
+   "group": "tune",
+   "product_files": 2107,
+   "unparsed": 0,
+   "candidates": 796,
+   "core_engine": 800,
+   "generated": 2
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "group": "held-out",
+   "product_files": 3119,
+   "unparsed": 0,
+   "candidates": 957,
+   "core_engine": 615,
+   "generated": 5
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "group": "tune",
+   "product_files": 7298,
+   "unparsed": 6,
+   "candidates": 551,
+   "core_engine": 934,
+   "generated": 6
+  },
+  {
+   "repo": "NodeBB/NodeBB",
+   "group": "tune",
+   "product_files": 811,
+   "unparsed": 0,
+   "candidates": 370,
+   "core_engine": 625
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "group": "tune",
+   "product_files": 3109,
+   "unparsed": 0,
+   "candidates": 479,
+   "core_engine": 445,
+   "generated": 8
+  },
+  {
+   "repo": "Budibase/budibase",
+   "group": "tune",
+   "product_files": 1779,
+   "unparsed": 0,
+   "candidates": 539,
+   "core_engine": 631,
+   "generated": 2
+  },
+  {
+   "repo": "HabitRPG/habitica",
+   "group": "held-out",
+   "product_files": 269,
+   "unparsed": 0,
+   "candidates": 238,
+   "core_engine": 171,
+   "generated": 1
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "group": "tune",
+   "product_files": 1124,
+   "unparsed": 0,
+   "candidates": 215,
+   "core_engine": 94
+  },
+  {
+   "repo": "Countly/countly-server",
+   "group": "held-out",
+   "product_files": 792,
+   "unparsed": 0,
+   "candidates": 482,
+   "core_engine": 838,
+   "generated": 25
+  },
+  {
+   "repo": "Putaitu/hashbrown-cms",
+   "group": "tune",
+   "product_files": 270,
+   "unparsed": 0,
+   "candidates": 104,
+   "core_engine": 114,
+   "generated": 4
+  },
+  {
+   "repo": "activepieces/activepieces",
+   "group": "tune",
+   "product_files": 8583,
+   "unparsed": 0,
+   "candidates": 978,
+   "core_engine": 1209,
+   "generated": 5
+  },
+  {
+   "repo": "apitable/apitable",
+   "group": "tune",
+   "product_files": 4806,
+   "unparsed": 0,
+   "candidates": 389,
+   "core_engine": 326,
+   "generated": 159
+  },
+  {
+   "repo": "baptisteArno/typebot.io",
+   "group": "held-out",
+   "product_files": 1881,
+   "unparsed": 0,
+   "candidates": 188,
+   "core_engine": 159,
+   "generated": 21
+  },
+  {
+   "repo": "formbricks/formbricks",
+   "group": "tune",
+   "product_files": 1664,
+   "unparsed": 0,
+   "candidates": 314,
+   "core_engine": 240,
+   "generated": 5
+  },
+  {
+   "repo": "hedgedoc/hedgedoc",
+   "group": "tune",
+   "product_files": 1128,
+   "unparsed": 0,
+   "candidates": 17,
+   "core_engine": 36,
+   "generated": 4
+  },
+  {
+   "repo": "immich-app/immich",
+   "group": "tune",
+   "product_files": 706,
+   "unparsed": 4,
+   "candidates": 115,
+   "core_engine": 157,
+   "generated": 1
+  },
+  {
+   "repo": "ether/etherpad-lite",
+   "group": "held-out",
+   "product_files": 230,
+   "unparsed": 2,
+   "candidates": 83,
+   "core_engine": 155
+  },
+  {
+   "repo": "lobehub/lobe-chat",
+   "group": "tune",
+   "product_files": 4693,
+   "unparsed": 0,
+   "candidates": 437,
+   "core_engine": 502,
+   "generated": 4
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "group": "tune",
+   "product_files": 7746,
+   "unparsed": 1,
+   "candidates": 584,
+   "core_engine": 947,
+   "generated": 87
+  },
+  {
+   "repo": "highlight/highlight",
+   "group": "held-out",
+   "product_files": 2234,
+   "unparsed": 0,
+   "candidates": 123,
+   "core_engine": 242,
+   "generated": 27
+  },
+  {
+   "repo": "mojaloop/central-ledger",
+   "group": "tune",
+   "product_files": 368,
+   "unparsed": 0,
+   "candidates": 89,
+   "core_engine": 114
+  },
+  {
+   "repo": "outline/outline",
+   "group": "held-out",
+   "product_files": 1861,
+   "unparsed": 0,
+   "candidates": 284,
+   "core_engine": 352,
+   "generated": 7
+  },
+  {
+   "repo": "overleaf/overleaf",
+   "group": "tune",
+   "product_files": 2591,
+   "unparsed": 0,
+   "candidates": 339,
+   "core_engine": 477,
+   "generated": 7
+  },
+  {
+   "repo": "requarks/wiki",
+   "group": "held-out",
+   "product_files": 188,
+   "unparsed": 0,
+   "candidates": 86,
+   "core_engine": 102
+  },
+  {
+   "repo": "subnub/myDrive",
+   "group": "held-out",
+   "product_files": 251,
+   "unparsed": 0,
+   "candidates": 52,
+   "core_engine": 68,
+   "generated": 5
+  },
+  {
+   "repo": "timeoff-management/application",
+   "group": "held-out",
+   "product_files": 156,
+   "unparsed": 0,
+   "candidates": 10,
+   "core_engine": 27
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "group": "held-out",
+   "product_files": 5909,
+   "unparsed": 1,
+   "candidates": 570,
+   "core_engine": 668,
+   "generated": 51
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "group": "tune",
+   "product_files": 11595,
+   "unparsed": 0,
+   "candidates": 1065,
+   "core_engine": 917,
+   "generated": 98
+  },
+  {
+   "repo": "wekan/wekan",
+   "group": "tune",
+   "product_files": 397,
+   "unparsed": 0,
+   "candidates": 128,
+   "core_engine": 170,
+   "generated": 77
+  },
+  {
+   "repo": "laurent22/joplin",
+   "group": "held-out",
+   "product_files": 2168,
+   "unparsed": 0,
+   "candidates": 1146,
+   "core_engine": 1459,
+   "generated": 36
+  },
+  {
+   "repo": "thelounge/thelounge",
+   "group": "held-out",
+   "product_files": 187,
+   "unparsed": 0,
+   "candidates": 20,
+   "core_engine": 22
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "group": "held-out",
+   "product_files": 879,
+   "unparsed": 3,
+   "candidates": 132,
+   "core_engine": 109
+  },
+  {
+   "repo": "elastic/kibana",
+   "group": "held-out",
+   "product_files": 61239,
+   "unparsed": 0,
+   "candidates": 5539,
+   "core_engine": 5023,
+   "generated": 56
+  },
+  {
+   "repo": "badges/shields",
+   "group": "tune",
+   "product_files": 1185,
+   "unparsed": 0,
+   "candidates": 26,
+   "core_engine": 56
+  },
+  {
+   "repo": "PipedreamHQ/pipedream",
+   "group": "held-out",
+   "product_files": 19602,
+   "unparsed": 0,
+   "candidates": 1738,
+   "core_engine": 2460,
+   "generated": 7
+  },
+  {
+   "repo": "cnpm/cnpmjs.org",
+   "group": "held-out",
+   "product_files": 116,
+   "unparsed": 0,
+   "candidates": 5,
+   "core_engine": 10
+  }
+ ]
+}

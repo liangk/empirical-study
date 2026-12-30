@@ -1,0 +1,162 @@
+[
+ {
+  "group": "tune",
+  "kind": "await",
+  "places": 4868,
+  "repositories": 26,
+  "sampled": 30,
+  "sampled_repositories": 15
+ },
+ {
+  "group": "tune",
+  "kind": "loop",
+  "places": 350,
+  "repositories": 23,
+  "sampled": 25,
+  "sampled_repositories": 13
+ },
+ {
+  "group": "tune",
+  "kind": "method",
+  "places": 2680,
+  "repositories": 26,
+  "sampled": 30,
+  "sampled_repositories": 13
+ },
+ {
+  "group": "tune",
+  "kind": "includes",
+  "places": 2867,
+  "repositories": 26,
+  "sampled": 25,
+  "sampled_repositories": 13
+ },
+ {
+  "group": "tune",
+  "kind": "copy",
+  "places": 403,
+  "repositories": 22,
+  "sampled": 15,
+  "sampled_repositories": 11
+ },
+ {
+  "group": "tune",
+  "kind": "repeat",
+  "places": 18,
+  "repositories": 11,
+  "sampled": 10,
+  "sampled_repositories": 7
+ },
+ {
+  "group": "tune",
+  "kind": "other",
+  "places": 7155,
+  "repositories": 26,
+  "sampled": 15,
+  "sampled_repositories": 11
+ },
+ {
+  "group": "held-out",
+  "kind": "await",
+  "places": 12216,
+  "repositories": 24,
+  "sampled": 30,
+  "sampled_repositories": 15
+ },
+ {
+  "group": "held-out",
+  "kind": "loop",
+  "places": 714,
+  "repositories": 20,
+  "sampled": 25,
+  "sampled_repositories": 10
+ },
+ {
+  "group": "held-out",
+  "kind": "method",
+  "places": 3285,
+  "repositories": 24,
+  "sampled": 30,
+  "sampled_repositories": 13
+ },
+ {
+  "group": "held-out",
+  "kind": "includes",
+  "places": 3853,
+  "repositories": 24,
+  "sampled": 25,
+  "sampled_repositories": 12
+ },
+ {
+  "group": "held-out",
+  "kind": "copy",
+  "places": 1492,
+  "repositories": 21,
+  "sampled": 15,
+  "sampled_repositories": 11
+ },
+ {
+  "group": "held-out",
+  "kind": "repeat",
+  "places": 47,
+  "repositories": 10,
+  "sampled": 10,
+  "sampled_repositories": 8
+ },
+ {
+  "group": "held-out",
+  "kind": "other",
+  "places": 10842,
+  "repositories": 25,
+  "sampled": 15,
+  "sampled_repositories": 9
+ },
+ {
+  "group": "study04",
+  "kind": "await",
+  "places": 301,
+  "repositories": 12,
+  "sampled": 15,
+  "sampled_repositories": 10
+ },
+ {
+  "group": "study04",
+  "kind": "loop",
+  "places": 166,
+  "repositories": 12,
+  "sampled": 15,
+  "sampled_repositories": 9
+ },
+ {
+  "group": "study04",
+  "kind": "method",
+  "places": 75,
+  "repositories": 12,
+  "sampled": 15,
+  "sampled_repositories": 8
+ },
+ {
+  "group": "study04",
+  "kind": "includes",
+  "places": 122,
+  "repositories": 15,
+  "sampled": 10,
+  "sampled_repositories": 7
+ },
+ {
+  "group": "study04",
+  "kind": "copy",
+  "places": 18,
+  "repositories": 5,
+  "sampled": 5,
+  "sampled_repositories": 4
+ },
+ {
+  "group": "study04",
+  "kind": "repeat",
+  "places": 5,
+  "repositories": 5,
+  "sampled": 5,
+  "sampled_repositories": 5
+ }
+]

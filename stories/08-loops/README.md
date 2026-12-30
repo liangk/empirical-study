@@ -9,7 +9,7 @@ without changing what they do?
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 04 on its own corpus and commits, reconcile its numbers, and label what is real | Steps 0 and 1 done 2026-12-30: 20 of 20 repositories and all 2,238 findings reproduce. Step 2 (labels) next |
+| 1 | Reproduce Study 04 on its own corpus and commits, reconcile its numbers, and label what is real | Steps 0 and 1 done 2026-12-30: 20 of 20 repositories and all 2,238 findings reproduce. Step 2: second corpus of 51 applications added and 365 places drawn; labels next |
 | 2 | Recalibrate core-engine's `loop/*` rules and add a solution generator | |
 | 3 | Publish the research report on stackinsight.dev, and correct the Study 04 article | |
 
@@ -141,14 +141,83 @@ them `high`.
 variable first (`const kids = node.children`) counts as unrelated, and so does counting to
 four.
 
-## Step 2 — Labels: next
+## Step 2 — Which of them are real
 
-The candidates in product code are 668: 193 awaits in a loop body, the 393 places above,
-and 82 reported nested loops, array methods, `JSON.parse` and `new RegExp`.
+### Item 1 — A second corpus: 51 applications (2026-12-30)
 
-**This corpus is mostly libraries and build tools.** It has almost no application code with
-rows from a database or requests, where these loops would matter most. To be decided before
-Step 2: whether to add a second corpus.
+Study 04's repositories are libraries and build tools, with almost no code that handles
+rows or requests. So a second corpus was added, by a rule written before any loop in it was
+counted (`eval/criteria.md`, Amendments): products people install and use as they are, with a
+database client in JavaScript, out of every repository stories 03 to 07 have a commit for.
+
+Of 77 candidates judged to be applications, 51 are in. 24 have no JavaScript database client,
+one is under 100 files and one commit is gone from GitHub. `data/apps-considered.tsv` has the
+judgement, the ones left out as frameworks or templates included, and `data/apps-corpus.tsv`
+the checks and commits. Two gaps in the list of database clients (`slonik`, and optional
+dependencies) were found from the first run and closed. They let in Logto and The Lounge.
+
+**The applications are split in two, by repository:** 26 to tune the rules on and 25 held out.
+Story 07 tuned and scored on the same repositories, and could not say how its rules do on
+others.
+
+### Item 2 — Where to read (2026-12-30)
+
+`scripts/candidates.js` collects every place in product code where a loop could repeat work
+it need not, and marks what core-engine 1.8.0 reports there.
+
+| Kind | Study 04's 20 | 51 applications | core-engine reports, of the 51 |
+|---|---:|---:|---:|
+| `await` in a loop body | 301 | 17,084 | 16,773 |
+| `includes`, `indexOf` over an unrelated collection | 122 | 6,720 | 0 |
+| `find`, `filter`, `some`, ... over one | 75 | 5,965 | 1,055 |
+| The accumulator copied in a `reduce` | 18 | 1,895 | 0 |
+| A nested `for` over one | 166 | 1,064 | 984 |
+| `JSON.parse`, `new RegExp` of the same input | 5 | 65 | 64 |
+| **All** | **687** | **32,793** | **18,876** |
+
+These are places, not findings. Kibana has 5,539 of the 32,793 and n8n 5,452.
+
+The counts for Study 04's repositories differ a little from Step 1's: this script also reads
+Flow, which Study 04's detector and core-engine skip, and follows optional chaining.
+
+**core-engine reports 37,230 findings in the 51 applications, 23,869 of them `high`.** The
+median application gets 412. 18,307 (49%) are at none of the places above:
+
+| Rule | Findings | At a place above | The rest |
+|---|---:|---:|---:|
+| `sequential-await` | 22,085 | 16,793 | 5,292 |
+| `nested-loops` | 5,588 | 1,001 | 4,587 |
+| `nested-array-methods` | 4,915 | 1,060 | 3,855 |
+| `regex-in-loop` | 3,509 | 51 | 3,458 |
+| `json-parse-in-loop` | 1,133 | 18 | 1,115 |
+
+"The rest" is an `await` that does not wait in the loop, a loop over the item's own children or
+to a fixed number, a regex literal, or a different string each time. A small part is in the
+965 files with lines over 1,000 characters and the 20 that did not parse, which the script
+leaves out.
+
+It reports none of the 8,615 places with `includes`, `indexOf` or a copied accumulator, and
+`find()` and the like only when two loops deep, for the depth and not for the scan.
+
+**core-engine skips whole files** that use Flow or an `accessor` class field, about 380 product
+files in AFFiNE alone. That is its parser, not the loop rules.
+
+### Item 3 — The sample (drawn 2026-12-30)
+
+`scripts/sample.js`, seed 20261230: 365 places (`eval/sample.tsv`), 150 from each half of the
+applications and 65 from Study 04's repositories. No repository gives more than a tenth of a
+stratum. The sheet does not say what core-engine reported.
+
+| | await | loop | method | includes | copy | repeat | other |
+|---|---|---|---|---|---|---|---|
+| Tune | 30 of 4,868 | 25 of 350 | 30 of 2,680 | 25 of 2,867 | 15 of 403 | 10 of 18 | 15 of 7,155 |
+| Held-out | 30 of 12,216 | 25 of 714 | 30 of 3,285 | 25 of 3,853 | 15 of 1,492 | 10 of 47 | 15 of 10,842 |
+| Study 04 | 15 of 301 | 15 of 166 | 15 of 75 | 10 of 122 | 5 of 18 | 5 of 5 | — |
+
+`other` is what core-engine reports and the script does not collect. It is there to check the
+script: those should come out as not real.
+
+### Item 4 — Labels: next
 
 ## Reproduce
 
@@ -166,4 +235,10 @@ node scripts/check-detector.js
 node scripts/build-corpus.js   # needs Study 04's results/, which is not in git
 node scripts/pin-commits.js    # the same, about 10 minutes
 node scripts/census.js         # about 2 minutes
+
+export STUDY04_CLONES=$WORK
+export APPS=/another/folder/outside/git  # must exist, 16 GB
+WORK=$APPS node scripts/build-apps.js    # about 25 minutes
+node --max-old-space-size=10000 scripts/candidates.js   # about 8 minutes
+node scripts/sample.js
 ```

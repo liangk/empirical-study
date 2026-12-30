@@ -1,0 +1,78 @@
+repo	commit	committed_at	from_story	product_files	database	outcome	half
+nocodb/nocodb	f6c61323547f6f8b516d17b961e50b7bd6ffd57f	2026-05-04T12:50:34+05:30	03	1709	@clickhouse/client knex mysql mysql2 pg sqlite3	in	held-out
+directus/directus	d6e706e647fb0fee3df80f7517f145f786dc6ec4	2026-05-08T12:39:20-04:00	07	1869	knex mysql2 pg sqlite3	in	tune
+calcom/cal.com	46eb533dbd20b74686efa520684e662c0f21051c	2026-05-03T13:45:57+00:00	03	4435	@prisma/client kysely pg	in	held-out
+documenso/documenso	6a6ef8d2ad86fc98ffb9d59b757853f752a9ae59	2026-05-04T15:05:13+10:00	03	1694	@prisma/client kysely pg	in	tune
+infisical/infisical	baab7867228f2914d71093fd34d3c9e98a48a73a	2026-05-02T19:57:05+05:30	03	6485	@clickhouse/client @elastic/elasticsearch knex mongodb mysql2 pg	in	tune
+logto-io/logto	7fd42434f5abde936054781022960de1299f5197	2026-05-01T19:37:35+08:00	03	4505	@silverhand/slonik	in	held-out
+n8n-io/n8n	baf5bb8e91e3952a0c64aa7349bc375f1a0a651d	2026-05-04T08:54:25+00:00	03	8313	mongodb mysql2 pg pg-promise sqlite3	in	held-out
+novuhq/novu	3248d0eabc76b716d645721884db1821333f5c36	2026-02-15T15:24:56+02:00	06	5052	@clickhouse/client mongoose	in	tune
+posthog/posthog	be617bbc5dade9e7335f8a085bd2cc82892d0ffc	2026-05-04T11:36:24+02:00	03	6175	@clickhouse/client pg	in	tune
+reactioncommerce/reaction	b04166ddfb30d28bd96be31c10d612c4b3a84519	2023-06-15T13:56:02+08:00	06	1388	mongodb mongoose	in	held-out
+rowy/rowy						commit not on GitHub any more	
+supabase/supabase	e61853c59cc512d4fe155b245bf177b6bbbd65e8	2026-05-04T11:35:02+02:00	03	5007		no JavaScript database client	
+tooljet/tooljet	f2f18d186201bad4e24bdaa32e07e299319ebe1f	2026-05-01T10:00:47+05:30	03	4419	@clickhouse/client knex mariadb mongodb mysql2 pg typeorm	in	held-out
+triggerdotdev/trigger.dev	8c56d85f9039901d65e7ed053ae30cafb7f40620	2026-05-02T09:58:27+01:00	03	2065	@clickhouse/client @prisma/client pg	in	held-out
+umami-software/umami	62c214d7c5db4cfd81b5bde0fbeb5b858a10ace9	2026-05-01T15:34:07-07:00	03	797	@clickhouse/client @prisma/client pg	in	tune
+webstudio-is/webstudio	7046cdcee9c705e5243219f0f555636bf7c8b2d6	2026-05-02T12:21:24+02:00	03	1445		no JavaScript database client	
+appsmithorg/appsmith	81165f493cf82c1f81396379e2aa911e87685409	2026-02-13T16:50:01+06:00	06	5108	mongodb	in	tune
+louislam/uptime-kuma	f43087ac075387a29aa933881fdb2e7cb114d097	2026-05-04T00:11:20+08:00	03	294	knex mongodb mysql2 pg redbean-node	in	held-out
+growthbook/growthbook	d728dd5dacf4b0d4fd849a208960cacd9a319b6c	2026-05-03T21:55:24-05:00	03	2107	@clickhouse/client mongodb mongoose mysql2 pg	in	tune
+lightdash/lightdash	8c507d1f26a503d9746951eadf7c0d506febc16f	2026-05-04T09:54:01+00:00	03	3119	@clickhouse/client knex pg	in	held-out
+botpress/botpress	036d592e082622f82dd577027900e6e6f41a2ddd	2026-05-02T12:48:43-04:00	03	2412		no JavaScript database client	
+RocketChat/Rocket.Chat	f0e401b3bd7aa2b2c61dc876790efd0740327600	2026-03-20T18:49:21-03:00	05	7298	meteor mongo mongodb	in	tune
+NodeBB/NodeBB	59c6d8591f1b9d7ce983c3a5d7fa419d9650117a	2026-03-23T09:07:37+00:00	05	811	mongodb pg	in	tune
+TryGhost/Ghost	f7d3983954f69becc0fbe879f4ee88f1c5c106c0	2026-02-13T15:21:47+00:00	04	3109	bookshelf knex mysql2 sqlite3	in	tune
+Budibase/budibase	50765f43764b2473030b8281dc67d5d42192b612	2026-02-13T09:07:28+00:00	04	1779	@elastic/elasticsearch knex mongodb mysql2 pg	in	tune
+HabitRPG/habitica	8e042cabc494b87375c9e6c9683aa7acf97815b9	2026-02-10T17:37:48-06:00	04	269	mongoose	in	held-out
+IMA-WorldHealth/bhima	c4d808300645d08720d8e418b1076bd9fc6f649d	2026-02-12T06:44:10+01:00	04	1124	mysql2	in	tune
+Countly/countly-server	fa86b1fff3bf52e898d76f5a4a69a9a92556894f	2026-02-12T17:40:59+02:00	04	792	mongodb sqlite3	in	held-out
+Putaitu/hashbrown-cms	e04595e7eb19c658a59817f25048ee5fd99d012b	2022-06-27T09:36:13+02:00	04	270	mongodb	in	tune
+activepieces/activepieces	f63b3ebab57b55ec54e97a5fa42595b638036af3	2026-02-15T18:06:00+03:00	06	8583	mongodb pg sqlite3 typeorm	in	tune
+apitable/apitable	88b24ce9f359cc434778be75d03603182882dc76	2025-10-30T11:34:31+08:00	04	4806	mysql2 typeorm	in	tune
+baptisteArno/typebot.io	75eaf4b0166ab004a4609e46c75ffbc31e725939	2026-02-13T18:31:03+01:00	06	1881	@prisma/client	in	held-out
+bigbluebutton/bigbluebutton	7fe1c8bff374afec868441a9743060d720298afa	2026-02-10T16:17:39-03:00	06	1401		no JavaScript database client	
+formbricks/formbricks	08ac490512cdd61c8cd9b3572135c9b5193e9d24	2026-02-13T14:57:08+00:00	06	1664	@prisma/client	in	tune
+hedgedoc/hedgedoc	6d964c33d2147731c96d4149bda56c8c3e7a6a84	2026-02-06T09:00:48+01:00	06	1128	better-sqlite3 knex mysql2 pg	in	tune
+immich-app/immich	f6e10afe2b160ab6581658e33f3079b434193422	2026-02-15T21:34:02+01:00	06	706	kysely pg postgres	in	tune
+ether/etherpad-lite	3c28413df3c1762dd7298b147fb2ba4f5db82454	2026-02-12T13:03:56+01:00	04	230	ueberdb2	in	held-out
+lobehub/lobe-chat	502d94bd4c999380f113dfdae2d6b86a18a0ebe0	2026-02-15T21:28:16+08:00	06	4693	@neondatabase/serverless drizzle-orm pg	in	tune
+ever-co/ever-gauzy	d4e76606eb4ab6fd2fd91d7fe170c91ffe31535f	2026-02-15T15:09:12+01:00	06	7746	@mikro-orm/better-sqlite @mikro-orm/core @mikro-orm/knex @mikro-orm/mongodb @mikro-orm/mysql @mikro-orm/nestjs @mikro-orm/postgresql better-sqlite3 knex mysql2 pg typeorm	in	tune
+highlight/highlight	ded1c4456fdbe26e367f0530261cf59260c4d804	2026-01-08T10:20:20-06:00	06	2234	pg	in	held-out
+mojaloop/central-ledger	ddc7fe3af88e5c327a46ec59f3cf46a7cda47b18	2026-03-19T17:15:11+00:00	07	368	knex mysql	in	tune
+outline/outline	c54194f97a49076e91e1b6356a7220dc60b0f188	2026-02-15T15:14:53-05:00	06	1861	pg sequelize sequelize-typescript	in	held-out
+overleaf/overleaf	551d7b39086efc3ee3e4e791e718a5df6a43b2d2	2026-02-13T09:05:57+00:00	06	2591	knex mongodb mongoose pg	in	tune
+requarks/wiki	dc25db1139dd1cfb009f0f0a7793ecfa820dfb03	2026-01-25T05:44:33+00:00	06	188	drizzle-orm knex objection pg	in	held-out
+subnub/myDrive	bae5dbbd53dfda744bc81d681aa87d9fee8979d8	2025-03-08T20:25:56-05:00	04	251	mongodb mongoose	in	held-out
+timeoff-management/application	5b1c1be08038e606bdd6ac5337c937847af1aa11	2024-01-30T12:52:01+00:00	04	156	sequelize sqlite3	in	held-out
+toeverything/AFFiNE	42f2d2b337a657963e5a0ea5225a4eb7f04942bd	2026-02-15T21:05:52+08:00	06	5909	@prisma/client	in	held-out
+twentyhq/twenty	b1d3ec665afadd3d47777ad5a7b66248eece0fa2	2026-02-15T19:52:23+00:00	06	11595	@clickhouse/client drizzle-orm pg postgres typeorm	in	tune
+wekan/wekan	68fb0a81e3c9cea29ffc84200897a298441e2099	2026-02-13T08:29:44+02:00	04	397	meteor mongo	in	tune
+windmill-labs/windmill	ba80570357d1360571721556420f17cfd6af3992	2026-02-15T17:14:04+00:00	06	507		no JavaScript database client	
+laurent22/joplin	ef32d53f72fe2ed8f02fe4f671eb56957258f811	2026-02-15T09:39:24+00:00	06	2168	knex pg sqlite3	in	held-out
+mongo-express/mongo-express	65bb1dd260c953fa647ef6ea29d02ff44cb69062	2025-11-23T14:22:49+01:00	04	18	mongodb	under 100 product files	
+thelounge/thelounge	b2e3112806c4fb615b04c8981ac49a7308dedf58	2026-01-03T00:53:11-08:00	05	187	sqlite3	in	held-out
+hoppscotch/hoppscotch	e03ffc5d855c0fc571d1cc237f0c7b301f5d86db	2026-03-20T12:41:31+05:30	05	879	@prisma/client pg	in	held-out
+elastic/kibana	9e28b5cff3c1126d3fc672ec4e7b78d22493d49b	2026-05-15T16:56:29-06:00	07	61239	@elastic/elasticsearch	in	held-out
+grafana/grafana	1580f2da8429a391c553c04e61cddb3cf4c9b699	2026-05-15T16:49:55-06:00	07	6308		no JavaScript database client	
+metabase/metabase	2ad4b76e03093399edb562b1550a588d72d9622e	2026-05-16T00:45:43+02:00	07	8150		no JavaScript database client	
+airbytehq/airbyte	6b0979539c3307e4bd723e4966ec49f7d29185bb	2026-05-04T10:26:38+03:00	03	66		no JavaScript database client	
+apache/superset	8d2b655c22d8e678b25f8be1cea8602523bd6f90	2026-05-15T13:35:07-07:00	07	2487		no JavaScript database client	
+makeplane/plane	e92b835869678be5b99c6445ee87a41b3df19914	2026-02-13T19:04:57+05:30	06	3594		no JavaScript database client	
+langgenius/dify	ba12960975ab4ed750bb0b7e737d96a60829f835	2026-02-14T17:31:37+08:00	06	3491		no JavaScript database client	
+mattermost/mattermost	d4f147e2dae350ee8e52619b29e40e37482b40b1	2026-05-04T06:40:26+05:30	03	2908		no JavaScript database client	
+mattermost/focalboard	a84bbb65e32edf972856b329417096ac413518e9	2025-06-11T16:30:05+03:00	03	410		no JavaScript database client	
+chatwoot/chatwoot	ea8761099991507593dc8ec5e497379645c22900	2026-05-04T12:24:31+04:00	03	575		no JavaScript database client	
+jitsi/jitsi-meet	d688cfe56621f0c5b1cf54d303075c6d2017f92e	2026-05-01T11:23:08-05:00	03	1895		no JavaScript database client	
+node-red/node-red	73dd2e117f42fefcfdc9b6c5e7e37b9b7db6247e	2026-05-11T16:16:02+01:00	07	1		no JavaScript database client	
+getlago/lago	154e905ada23ac6e686366bbf9ff35b9c9e016aa	2026-02-13T09:51:45+01:00	06	0		no JavaScript database client	
+elk-zone/elk	a5e186d202c9a49ff8a97572597620b3f18adca1	2026-02-13T09:57:18+00:00	06	116		no JavaScript database client	
+codesandbox/codesandbox-client	3f091b459f93f757eda33f5625d28122e9d03c7d	2025-12-08T12:03:29+01:00	06	1722		no JavaScript database client	
+Automattic/wp-calypso	11a2bdefe1d6c8e8a142ba8e22e07cef08eabed0	2026-02-13T15:59:05-05:00	04	13418		no JavaScript database client	
+badges/shields	726a3e0bb1575d76faa40043ab2f4b225a43e23f	2026-02-09T19:21:18+00:00	04	1185	pg	in	tune
+Lissy93/dashy	721f519c9bc9114f10a6db0e21c5144d92464945	2026-02-15T19:31:43+00:00	06	53		no JavaScript database client	
+gethomepage/homepage	d62404f1642fd16d39109fa9713d2fef2192ac4d	2026-02-05T11:36:19-08:00	04	527		no JavaScript database client	
+ChatGPTNextWeb/ChatGPT-Next-Web	c3b8c1587c04fff05f7b42276a43016e87771527	2025-09-29T19:37:17+08:00	06	154		no JavaScript database client	
+PipedreamHQ/pipedream	458fa518e100446eb202a27ba10208fe22fb1610	2026-05-01T18:06:26-03:00	03	19602	mongodb mysql2 pg	in	held-out
+verdaccio/verdaccio	9d5360b88aa51526d2005da7e792315f6d7934d9	2026-03-22T19:42:51+01:00	05	587		no JavaScript database client	
+cnpm/cnpmjs.org	8b29cd8b04c9264d1a1db342df8f9987fec2668b	2023-03-25T21:41:57+08:00	05	116	mysql sequelize	in	held-out

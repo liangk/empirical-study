@@ -68,3 +68,21 @@ a random share of the rest, then adjudication. Strata and sizes are fixed before
 sampled finding is read.
 
 ## Amendments
+
+### Amendment 2026-12-30 (before Step 2): a second corpus of applications
+
+Study 04's 20 repositories are libraries and build tools. No finding had been read when this
+was written, and no loop had been counted in the new repositories.
+
+- **Pool:** every repository that stories 03 to 07 already have a commit for.
+- **An application** is a product people install and use as it is, with its own data. Not a
+  framework, library, SDK, CLI, component set, template, tutorial or desktop client, and not a
+  CMS or shop that is imported into your own project (Strapi, Medusa, Payload).
+- **Two mechanical checks:** a database client or ORM in the `dependencies` of a package that
+  is product code (or a Meteor app), and at least 100 JavaScript or TypeScript product files.
+- **Every one that passes is in.** Every candidate considered is listed with the outcome.
+- **Commit:** the newest one the earlier stories have.
+- **Two halves, by repository,** drawn with a fixed seed: rules are changed only by looking at
+  the `tune` half, and the figures that are published come from the `held-out` half too, shown
+  apart. Labels in `held-out` are made before the rules change and not looked at while they do.
+- **No repository gives more than 10% of a stratum's sample.**

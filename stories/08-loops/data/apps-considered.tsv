@@ -1,0 +1,100 @@
+repo	judged	why
+nocodb/nocodb	app	
+directus/directus	app	
+calcom/cal.com	app	
+documenso/documenso	app	
+infisical/infisical	app	
+logto-io/logto	app	
+n8n-io/n8n	app	
+novuhq/novu	app	
+posthog/posthog	app	
+reactioncommerce/reaction	app	
+rowy/rowy	app	
+supabase/supabase	app	
+tooljet/tooljet	app	
+triggerdotdev/trigger.dev	app	
+umami-software/umami	app	
+webstudio-is/webstudio	app	
+appsmithorg/appsmith	app	
+louislam/uptime-kuma	app	
+growthbook/growthbook	app	
+lightdash/lightdash	app	
+botpress/botpress	app	
+RocketChat/Rocket.Chat	app	
+NodeBB/NodeBB	app	
+TryGhost/Ghost	app	
+Budibase/budibase	app	
+HabitRPG/habitica	app	
+IMA-WorldHealth/bhima	app	
+Countly/countly-server	app	
+Putaitu/hashbrown-cms	app	
+activepieces/activepieces	app	
+apitable/apitable	app	
+baptisteArno/typebot.io	app	
+bigbluebutton/bigbluebutton	app	
+formbricks/formbricks	app	
+hedgedoc/hedgedoc	app	
+immich-app/immich	app	
+ether/etherpad-lite	app	
+lobehub/lobe-chat	app	
+ever-co/ever-gauzy	app	
+highlight/highlight	app	
+mojaloop/central-ledger	app	
+outline/outline	app	
+overleaf/overleaf	app	
+requarks/wiki	app	
+subnub/myDrive	app	
+timeoff-management/application	app	
+toeverything/AFFiNE	app	
+twentyhq/twenty	app	
+wekan/wekan	app	
+windmill-labs/windmill	app	
+laurent22/joplin	app	
+mongo-express/mongo-express	app	
+thelounge/thelounge	app	
+hoppscotch/hoppscotch	app	
+elastic/kibana	app	
+grafana/grafana	app	
+metabase/metabase	app	
+airbytehq/airbyte	app	
+apache/superset	app	
+makeplane/plane	app	
+langgenius/dify	app	
+mattermost/mattermost	app	
+mattermost/focalboard	app	
+chatwoot/chatwoot	app	
+jitsi/jitsi-meet	app	
+node-red/node-red	app	
+getlago/lago	app	
+elk-zone/elk	app	
+codesandbox/codesandbox-client	app	
+Automattic/wp-calypso	app	
+badges/shields	app	
+Lissy93/dashy	app	
+gethomepage/homepage	app	
+ChatGPTNextWeb/ChatGPT-Next-Web	app	
+PipedreamHQ/pipedream	app	
+verdaccio/verdaccio	app	
+cnpm/cnpmjs.org	app	
+strapi/strapi	not	imported into your own project
+medusajs/medusa	not	imported into your own project
+payloadcms/payload	not	imported into your own project
+keystonejs/keystone	not	imported into your own project
+vendure-ecommerce/vendure	not	imported into your own project
+webiny/webiny-js	not	imported into your own project
+apostrophecms/apostrophe	not	imported into your own project
+tinacms/tinacms	not	imported into your own project
+sanity-io/sanity	not	imported into your own project
+parse-community/parse-server	not	imported into your own project
+kuzzleio/kuzzle	not	imported into your own project
+notadd/notadd	not	framework
+backstage/backstage	not	framework
+linnovate/mean	not	template
+sahat/hackathon-starter	not	template
+DimitriMikadze/Mean-Blog	not	template
+santiq/bulletproof-nodejs	not	template
+hagopj13/node-express-boilerplate	not	template
+gothinkster/node-express-realworld-example-app	not	tutorial
+signalapp/Signal-Desktop	not	desktop client
+standardnotes/app	not	client only
+element-hq/element-web	not	client only
