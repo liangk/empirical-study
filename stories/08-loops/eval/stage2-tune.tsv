@@ -1,0 +1,35 @@
+id	repo	file	line	rule	label	note
+T01	infisical/infisical	backend/src/ee/services/group/group-service.ts	480	loop/array-scan-in-loop	tp	every group filters all members of all groups; group once
+T02	infisical/infisical	backend/src/ee/services/group/group-service.ts	483	loop/array-scan-in-loop	tp	the same for machine identities
+T03	infisical/infisical	backend/src/ee/services/oidc/oidc-config-service.ts	377	loop/array-scan-in-loop	fp-small	one user's groups
+T04	infisical/infisical	backend/src/ee/services/saml-config/saml-config-service.ts	168	loop/array-scan-in-loop	fp-small	one user's groups
+T05	novuhq/novu	apps/api/src/app/subscriptions/usecases/create-subscriptions/create-subscriptions.usecase.ts	130	loop/array-scan-in-loop	fp-small	at most 100 per request (ArrayMaxSize)
+T06	posthog/posthog	frontend/src/scenes/organization/membersLogic.tsx	62	loop/array-scan-in-loop	fp-small	members changed since the last load
+T07	posthog/posthog	products/tasks/frontend/logics/taskDetailSceneLogic.ts	430	loop/array-scan-in-loop	fp-small	events in one chunk of a stream
+T08	RocketChat/Rocket.Chat	apps/meteor/app/api/server/v1/e2e.ts	351	loop/accumulator-copy	fp-small	the only caller sends a sample of a few rooms (P015)
+T09	RocketChat/Rocket.Chat	apps/meteor/app/lib/server/functions/setUserActiveStatus.ts	40	loop/array-scan-in-loop	tp	all direct conversations of a user against all active users in them
+T10	RocketChat/Rocket.Chat	apps/meteor/app/lib/server/lib/notifyUsersOnMessage.ts	129	loop/array-scan-in-loop	fp-small	users mentioned in one message
+T11	NodeBB/NodeBB	src/activitypub/notes.js	583	loop/accumulator-copy	tp	a new Set of all recipients for every post of a topic
+T12	NodeBB/NodeBB	src/controllers/admin/categories.js	172	loop/array-scan-in-loop	fp-small	pending follow requests of one category
+T13	NodeBB/NodeBB	src/controllers/mods.js	236	loop/array-scan-in-loop	fp-small	categories a user moderates
+T14	NodeBB/NodeBB	src/topics/unread.js	125	loop/array-scan-in-loop	tp	all unread topics against all ignored topics of a user
+T15	NodeBB/NodeBB	src/user/search.js	106	loop/array-scan-in-loop	fp-small	one page of users
+T16	TryGhost/Ghost	ghost/core/core/server/services/members/members-api/repositories/event-repository.js	1002	loop/accumulator-copy	tp	one row per day and currency, the array copied for every row
+T17	TryGhost/Ghost	ghost/core/core/server/services/members/members-api/repositories/event-repository.js	1031	loop/accumulator-copy	tp	one row per day since the start, the array copied for every row
+T18	TryGhost/Ghost	ghost/core/core/server/services/users.js	128	loop/array-scan-in-loop	tp	all posts of a deleted author against all posts with the tag
+T19	Budibase/budibase	packages/server/src/api/controllers/row/internal.ts	239	loop/array-scan-in-loop	tp	all linked rows against all links of a field
+T20	IMA-WorldHealth/bhima	server/controllers/admin/dataCollectorManagement.js	54	loop/array-scan-in-loop	fp-small	data collection forms a person makes
+T21	IMA-WorldHealth/bhima	server/controllers/finance/budget/index.js	137	loop/array-scan-in-loop	tp	accounts against yearly totals per account
+T22	IMA-WorldHealth/bhima	server/controllers/finance/budget/index.js	151	loop/array-scan-in-loop	tp	accounts and months against all budget rows
+T23	IMA-WorldHealth/bhima	server/controllers/finance/budget/index.js	152	loop/array-scan-in-loop	tp	accounts and months against all period totals
+T24	IMA-WorldHealth/bhima	server/controllers/finance/reports/invoiced_received_stock/index.js	150	loop/array-scan-in-loop	fp-small	documents of one patient
+T25	IMA-WorldHealth/bhima	server/controllers/stock/reports/purchase_order_analysis/index.js	135	loop/array-scan-in-loop	fp-small	lines of one order
+T26	IMA-WorldHealth/bhima	server/controllers/stock/reports/purchase_order_analysis/index.js	165	loop/array-scan-in-loop	fp-small	lines of one order
+T27	IMA-WorldHealth/bhima	server/controllers/stock/reports/stock/monthly_consumption.js	92	loop/array-scan-in-loop	tp	every inventory item filters all monthly rows; group once
+T28	IMA-WorldHealth/bhima	server/controllers/stock/reports/stock/satisfaction.js	141	loop/array-scan-in-loop	fp-small	depots
+T29	IMA-WorldHealth/bhima	server/controllers/stock/reports/stock/satisfaction.js	145	loop/array-scan-in-loop	unsure	rows of a period grow; the pairs of depots depend on the installation
+T30	IMA-WorldHealth/bhima	server/controllers/stock/reports/stock/satisfaction.js	167	loop/array-scan-in-loop	fp-small	pairs of depots
+T31	activepieces/activepieces	packages/server/api/src/app/tables/record/record.service.ts	112	loop/array-scan-in-loop	tp	every record of a table filters all cells of all records
+T32	lobehub/lobe-chat	packages/database/src/repositories/dataImporter/index.ts	402	loop/array-scan-in-loop	tp	imported records against existing ones
+T33	lobehub/lobe-chat	packages/database/src/server/models/ragEval/datasetRecord.ts	58	loop/array-scan-in-loop	tp	files of all records of a dataset, found one by one
+T34	lobehub/lobe-chat	src/server/routers/lambda/agent.ts	272	loop/array-scan-in-loop	fp-small	files given to one agent

@@ -1,0 +1,927 @@
+{
+ "half": "tune",
+ "repositories": 46,
+ "rules": {
+  "loop-model.js": "b3708427709c9e077944146c0df4717b",
+  "loop-rules.js": "e3abb84a0149021ef4896d0048e93518"
+ },
+ "evidence": 34,
+ "shape": 12774,
+ "repositoriesWithEvidence": 10,
+ "perRepo": [
+  {
+   "repo": "lodash/lodash",
+   "corpus": "study04",
+   "files": 26,
+   "evidence": 0,
+   "shape": 0,
+   "byRule": {}
+  },
+  {
+   "repo": "ramda/ramda",
+   "corpus": "study04",
+   "files": 404,
+   "evidence": 0,
+   "shape": 1,
+   "byRule": {
+    "loop/nested-loops": 1
+   }
+  },
+  {
+   "repo": "ajv-validator/ajv",
+   "corpus": "study04",
+   "files": 131,
+   "evidence": 0,
+   "shape": 3,
+   "byRule": {
+    "loop/nested-loops": 2,
+    "loop/regex-in-loop": 1
+   }
+  },
+  {
+   "repo": "d3/d3",
+   "corpus": "study04",
+   "files": 13,
+   "evidence": 0,
+   "shape": 3,
+   "byRule": {
+    "loop/regex-in-loop": 3
+   }
+  },
+  {
+   "repo": "expressjs/express",
+   "corpus": "study04",
+   "files": 50,
+   "evidence": 0,
+   "shape": 0,
+   "byRule": {}
+  },
+  {
+   "repo": "fastify/fastify",
+   "corpus": "study04",
+   "files": 69,
+   "evidence": 0,
+   "shape": 4,
+   "byRule": {
+    "loop/nested-loops": 3,
+    "loop/nested-array-methods": 1
+   }
+  },
+  {
+   "repo": "sindresorhus/got",
+   "corpus": "study04",
+   "files": 32,
+   "evidence": 0,
+   "shape": 13,
+   "byRule": {
+    "loop/sequential-await": 9,
+    "loop/nested-loops": 3,
+    "loop/nested-array-methods": 1
+   }
+  },
+  {
+   "repo": "axios/axios",
+   "corpus": "study04",
+   "files": 92,
+   "evidence": 0,
+   "shape": 4,
+   "byRule": {
+    "loop/sequential-await": 2,
+    "loop/regex-in-loop": 2
+   }
+  },
+  {
+   "repo": "webpack/webpack",
+   "corpus": "study04",
+   "files": 1113,
+   "evidence": 0,
+   "shape": 374,
+   "byRule": {
+    "loop/sequential-await": 20,
+    "loop/nested-array-methods": 18,
+    "loop/nested-loops": 269,
+    "loop/regex-in-loop": 65,
+    "loop/json-parse-in-loop": 2
+   }
+  },
+  {
+   "repo": "parcel-bundler/parcel",
+   "corpus": "study04",
+   "files": 577,
+   "evidence": 0,
+   "shape": 329,
+   "byRule": {
+    "loop/nested-loops": 89,
+    "loop/nested-array-methods": 31,
+    "loop/sequential-await": 185,
+    "loop/regex-in-loop": 22,
+    "loop/json-parse-in-loop": 2
+   }
+  },
+  {
+   "repo": "rollup/rollup",
+   "corpus": "study04",
+   "files": 390,
+   "evidence": 0,
+   "shape": 70,
+   "byRule": {
+    "loop/regex-in-loop": 12,
+    "loop/nested-loops": 33,
+    "loop/sequential-await": 22,
+    "loop/nested-array-methods": 3
+   }
+  },
+  {
+   "repo": "vitejs/vite",
+   "corpus": "study04",
+   "files": 1060,
+   "evidence": 0,
+   "shape": 165,
+   "byRule": {
+    "loop/nested-array-methods": 31,
+    "loop/regex-in-loop": 14,
+    "loop/nested-loops": 30,
+    "loop/sequential-await": 86,
+    "loop/json-parse-in-loop": 4
+   }
+  },
+  {
+   "repo": "chartjs/Chart.js",
+   "corpus": "study04",
+   "files": 103,
+   "evidence": 0,
+   "shape": 13,
+   "byRule": {
+    "loop/nested-loops": 12,
+    "loop/nested-array-methods": 1
+   }
+  },
+  {
+   "repo": "processing/p5.js",
+   "corpus": "study04",
+   "files": 108,
+   "evidence": 0,
+   "shape": 96,
+   "byRule": {
+    "loop/nested-loops": 63,
+    "loop/regex-in-loop": 28,
+    "loop/nested-array-methods": 4,
+    "loop/sequential-await": 1
+   }
+  },
+  {
+   "repo": "mrdoob/three.js",
+   "corpus": "study04",
+   "files": 1287,
+   "evidence": 0,
+   "shape": 214,
+   "byRule": {
+    "loop/nested-loops": 154,
+    "loop/regex-in-loop": 46,
+    "loop/sequential-await": 10,
+    "loop/json-parse-in-loop": 1,
+    "loop/nested-array-methods": 3
+   }
+  },
+  {
+   "repo": "recharts/recharts",
+   "corpus": "study04",
+   "files": 725,
+   "evidence": 0,
+   "shape": 68,
+   "byRule": {
+    "loop/nested-array-methods": 32,
+    "loop/nested-loops": 18,
+    "loop/sequential-await": 7,
+    "loop/regex-in-loop": 11
+   }
+  },
+  {
+   "repo": "sindresorhus/execa",
+   "corpus": "study04",
+   "files": 252,
+   "evidence": 0,
+   "shape": 11,
+   "byRule": {
+    "loop/nested-array-methods": 6,
+    "loop/sequential-await": 5
+   }
+  },
+  {
+   "repo": "isaacs/node-glob",
+   "corpus": "study04",
+   "files": 10,
+   "evidence": 0,
+   "shape": 2,
+   "byRule": {
+    "loop/regex-in-loop": 1,
+    "loop/nested-loops": 1
+   }
+  },
+  {
+   "repo": "jestjs/jest",
+   "corpus": "study04",
+   "files": 442,
+   "evidence": 0,
+   "shape": 120,
+   "byRule": {
+    "loop/nested-array-methods": 13,
+    "loop/regex-in-loop": 19,
+    "loop/nested-loops": 26,
+    "loop/sequential-await": 60,
+    "loop/json-parse-in-loop": 2
+   }
+  },
+  {
+   "repo": "prettier/prettier",
+   "corpus": "study04",
+   "files": 646,
+   "evidence": 0,
+   "shape": 59,
+   "byRule": {
+    "loop/nested-array-methods": 7,
+    "loop/sequential-await": 13,
+    "loop/nested-loops": 12,
+    "loop/regex-in-loop": 27
+   }
+  },
+  {
+   "repo": "directus/directus",
+   "corpus": "apps",
+   "files": 1887,
+   "evidence": 0,
+   "shape": 409,
+   "byRule": {
+    "loop/sequential-await": 246,
+    "loop/nested-array-methods": 70,
+    "loop/nested-loops": 73,
+    "loop/regex-in-loop": 19,
+    "loop/json-parse-in-loop": 1
+   }
+  },
+  {
+   "repo": "documenso/documenso",
+   "corpus": "apps",
+   "files": 1731,
+   "evidence": 0,
+   "shape": 186,
+   "byRule": {
+    "loop/sequential-await": 147,
+    "loop/nested-array-methods": 25,
+    "loop/nested-loops": 7,
+    "loop/regex-in-loop": 5,
+    "loop/json-parse-in-loop": 2
+   }
+  },
+  {
+   "repo": "infisical/infisical",
+   "corpus": "apps",
+   "files": 6504,
+   "evidence": 4,
+   "shape": 1554,
+   "byRule": {
+    "loop/array-scan-in-loop": 4,
+    "loop/nested-loops": 96,
+    "loop/sequential-await": 1089,
+    "loop/regex-in-loop": 94,
+    "loop/nested-array-methods": 250,
+    "loop/json-parse-in-loop": 25
+   }
+  },
+  {
+   "repo": "novuhq/novu",
+   "corpus": "apps",
+   "files": 5114,
+   "evidence": 1,
+   "shape": 333,
+   "byRule": {
+    "loop/array-scan-in-loop": 1,
+    "loop/sequential-await": 219,
+    "loop/nested-array-methods": 28,
+    "loop/nested-loops": 28,
+    "loop/regex-in-loop": 54,
+    "loop/json-parse-in-loop": 4
+   }
+  },
+  {
+   "repo": "posthog/posthog",
+   "corpus": "apps",
+   "files": 6454,
+   "evidence": 2,
+   "shape": 713,
+   "byRule": {
+    "loop/array-scan-in-loop": 2,
+    "loop/sequential-await": 265,
+    "loop/regex-in-loop": 118,
+    "loop/nested-loops": 121,
+    "loop/json-parse-in-loop": 24,
+    "loop/nested-array-methods": 185
+   }
+  },
+  {
+   "repo": "umami-software/umami",
+   "corpus": "apps",
+   "files": 821,
+   "evidence": 0,
+   "shape": 39,
+   "byRule": {
+    "loop/regex-in-loop": 19,
+    "loop/nested-array-methods": 10,
+    "loop/sequential-await": 6,
+    "loop/nested-loops": 2,
+    "loop/json-parse-in-loop": 2
+   }
+  },
+  {
+   "repo": "appsmithorg/appsmith",
+   "corpus": "apps",
+   "files": 5034,
+   "evidence": 0,
+   "shape": 308,
+   "byRule": {
+    "loop/regex-in-loop": 106,
+    "loop/nested-loops": 79,
+    "loop/sequential-await": 16,
+    "loop/nested-array-methods": 94,
+    "loop/json-parse-in-loop": 13
+   }
+  },
+  {
+   "repo": "growthbook/growthbook",
+   "corpus": "apps",
+   "files": 2141,
+   "evidence": 0,
+   "shape": 796,
+   "byRule": {
+    "loop/sequential-await": 333,
+    "loop/regex-in-loop": 73,
+    "loop/nested-array-methods": 268,
+    "loop/nested-loops": 95,
+    "loop/json-parse-in-loop": 27
+   }
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "corpus": "apps",
+   "files": 7308,
+   "evidence": 3,
+   "shape": 914,
+   "byRule": {
+    "loop/accumulator-copy": 1,
+    "loop/array-scan-in-loop": 2,
+    "loop/regex-in-loop": 120,
+    "loop/sequential-await": 700,
+    "loop/nested-array-methods": 56,
+    "loop/nested-loops": 29,
+    "loop/json-parse-in-loop": 9
+   }
+  },
+  {
+   "repo": "NodeBB/NodeBB",
+   "corpus": "apps",
+   "files": 813,
+   "evidence": 5,
+   "shape": 452,
+   "byRule": {
+    "loop/accumulator-copy": 1,
+    "loop/array-scan-in-loop": 4,
+    "loop/nested-loops": 14,
+    "loop/nested-array-methods": 33,
+    "loop/regex-in-loop": 62,
+    "loop/sequential-await": 326,
+    "loop/json-parse-in-loop": 17
+   }
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "corpus": "apps",
+   "files": 3125,
+   "evidence": 3,
+   "shape": 385,
+   "byRule": {
+    "loop/accumulator-copy": 2,
+    "loop/array-scan-in-loop": 1,
+    "loop/nested-array-methods": 47,
+    "loop/sequential-await": 227,
+    "loop/regex-in-loop": 79,
+    "loop/json-parse-in-loop": 17,
+    "loop/nested-loops": 15
+   }
+  },
+  {
+   "repo": "Budibase/budibase",
+   "corpus": "apps",
+   "files": 1827,
+   "evidence": 1,
+   "shape": 603,
+   "byRule": {
+    "loop/array-scan-in-loop": 1,
+    "loop/json-parse-in-loop": 16,
+    "loop/sequential-await": 329,
+    "loop/nested-loops": 100,
+    "loop/nested-array-methods": 107,
+    "loop/regex-in-loop": 51
+   }
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "files": 1124,
+   "evidence": 11,
+   "shape": 91,
+   "byRule": {
+    "loop/array-scan-in-loop": 11,
+    "loop/nested-array-methods": 59,
+    "loop/json-parse-in-loop": 10,
+    "loop/sequential-await": 11,
+    "loop/nested-loops": 9,
+    "loop/regex-in-loop": 2
+   }
+  },
+  {
+   "repo": "Putaitu/hashbrown-cms",
+   "corpus": "apps",
+   "files": 270,
+   "evidence": 0,
+   "shape": 89,
+   "byRule": {
+    "loop/sequential-await": 69,
+    "loop/regex-in-loop": 9,
+    "loop/nested-loops": 10,
+    "loop/json-parse-in-loop": 1
+   }
+  },
+  {
+   "repo": "activepieces/activepieces",
+   "corpus": "apps",
+   "files": 8600,
+   "evidence": 1,
+   "shape": 1018,
+   "byRule": {
+    "loop/array-scan-in-loop": 1,
+    "loop/sequential-await": 717,
+    "loop/nested-array-methods": 66,
+    "loop/nested-loops": 143,
+    "loop/json-parse-in-loop": 33,
+    "loop/regex-in-loop": 59
+   }
+  },
+  {
+   "repo": "apitable/apitable",
+   "corpus": "apps",
+   "files": 4788,
+   "evidence": 0,
+   "shape": 326,
+   "byRule": {
+    "loop/regex-in-loop": 45,
+    "loop/nested-loops": 47,
+    "loop/nested-array-methods": 75,
+    "loop/sequential-await": 149,
+    "loop/json-parse-in-loop": 10
+   }
+  },
+  {
+   "repo": "formbricks/formbricks",
+   "corpus": "apps",
+   "files": 1673,
+   "evidence": 0,
+   "shape": 195,
+   "byRule": {
+    "loop/nested-array-methods": 58,
+    "loop/nested-loops": 13,
+    "loop/sequential-await": 70,
+    "loop/regex-in-loop": 54
+   }
+  },
+  {
+   "repo": "hedgedoc/hedgedoc",
+   "corpus": "apps",
+   "files": 1133,
+   "evidence": 0,
+   "shape": 35,
+   "byRule": {
+    "loop/sequential-await": 10,
+    "loop/nested-array-methods": 16,
+    "loop/regex-in-loop": 9
+   }
+  },
+  {
+   "repo": "immich-app/immich",
+   "corpus": "apps",
+   "files": 715,
+   "evidence": 0,
+   "shape": 143,
+   "byRule": {
+    "loop/sequential-await": 113,
+    "loop/nested-loops": 18,
+    "loop/regex-in-loop": 4,
+    "loop/nested-array-methods": 7,
+    "loop/json-parse-in-loop": 1
+   }
+  },
+  {
+   "repo": "lobehub/lobe-chat",
+   "corpus": "apps",
+   "files": 4775,
+   "evidence": 3,
+   "shape": 501,
+   "byRule": {
+    "loop/array-scan-in-loop": 3,
+    "loop/sequential-await": 298,
+    "loop/nested-loops": 39,
+    "loop/regex-in-loop": 35,
+    "loop/json-parse-in-loop": 23,
+    "loop/nested-array-methods": 106
+   }
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "corpus": "apps",
+   "files": 7751,
+   "evidence": 0,
+   "shape": 460,
+   "byRule": {
+    "loop/nested-loops": 37,
+    "loop/json-parse-in-loop": 21,
+    "loop/nested-array-methods": 80,
+    "loop/regex-in-loop": 18,
+    "loop/sequential-await": 304
+   }
+  },
+  {
+   "repo": "mojaloop/central-ledger",
+   "corpus": "apps",
+   "files": 369,
+   "evidence": 0,
+   "shape": 113,
+   "byRule": {
+    "loop/sequential-await": 103,
+    "loop/nested-array-methods": 3,
+    "loop/nested-loops": 7
+   }
+  },
+  {
+   "repo": "overleaf/overleaf",
+   "corpus": "apps",
+   "files": 2826,
+   "evidence": 0,
+   "shape": 462,
+   "byRule": {
+    "loop/regex-in-loop": 80,
+    "loop/nested-loops": 91,
+    "loop/sequential-await": 250,
+    "loop/nested-array-methods": 30,
+    "loop/json-parse-in-loop": 11
+   }
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "corpus": "apps",
+   "files": 11652,
+   "evidence": 0,
+   "shape": 904,
+   "byRule": {
+    "loop/regex-in-loop": 57,
+    "loop/sequential-await": 502,
+    "loop/nested-array-methods": 240,
+    "loop/nested-loops": 100,
+    "loop/json-parse-in-loop": 5
+   }
+  },
+  {
+   "repo": "wekan/wekan",
+   "corpus": "apps",
+   "files": 409,
+   "evidence": 0,
+   "shape": 140,
+   "byRule": {
+    "loop/nested-array-methods": 27,
+    "loop/sequential-await": 59,
+    "loop/regex-in-loop": 32,
+    "loop/nested-loops": 20,
+    "loop/json-parse-in-loop": 2
+   }
+  },
+  {
+   "repo": "badges/shields",
+   "corpus": "apps",
+   "files": 1197,
+   "evidence": 0,
+   "shape": 56,
+   "byRule": {
+    "loop/sequential-await": 13,
+    "loop/nested-array-methods": 12,
+    "loop/regex-in-loop": 29,
+    "loop/nested-loops": 2
+   }
+  }
+ ],
+ "findings": [
+  {
+   "repo": "infisical/infisical",
+   "corpus": "apps",
+   "file": "backend/src/ee/services/group/group-service.ts",
+   "line": 480,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "remainingUserMembers is searched from the start for every item"
+  },
+  {
+   "repo": "infisical/infisical",
+   "corpus": "apps",
+   "file": "backend/src/ee/services/group/group-service.ts",
+   "line": 483,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "remainingIdentityMembers is searched from the start for every item"
+  },
+  {
+   "repo": "infisical/infisical",
+   "corpus": "apps",
+   "file": "backend/src/ee/services/oidc/oidc-config-service.ts",
+   "line": 377,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "membershipsToRemove is searched from the start for every item"
+  },
+  {
+   "repo": "infisical/infisical",
+   "corpus": "apps",
+   "file": "backend/src/ee/services/saml-config/saml-config-service.ts",
+   "line": 168,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "orgGroups is searched from the start for every item"
+  },
+  {
+   "repo": "novuhq/novu",
+   "corpus": "apps",
+   "file": "apps/api/src/app/subscriptions/usecases/create-subscriptions/create-subscriptions.usecase.ts",
+   "line": 130,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "existingSubscriberIds is searched from the start for every item"
+  },
+  {
+   "repo": "posthog/posthog",
+   "corpus": "apps",
+   "file": "frontend/src/scenes/organization/membersLogic.tsx",
+   "line": 62,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "members is searched from the start for every item"
+  },
+  {
+   "repo": "posthog/posthog",
+   "corpus": "apps",
+   "file": "products/tasks/frontend/logics/taskDetailSceneLogic.ts",
+   "line": 430,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "newlySeenEventIds is searched from the start for every item"
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "corpus": "apps",
+   "file": "apps/meteor/app/api/server/v1/e2e.ts",
+   "line": 351,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "corpus": "apps",
+   "file": "apps/meteor/app/lib/server/functions/setUserActiveStatus.ts",
+   "line": 40,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "activeUserIds is searched from the start for every item"
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "corpus": "apps",
+   "file": "apps/meteor/app/lib/server/lib/notifyUsersOnMessage.ts",
+   "line": 129,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "userIds is searched from the start for every item"
+  },
+  {
+   "repo": "NodeBB/NodeBB",
+   "corpus": "apps",
+   "file": "src/activitypub/notes.js",
+   "line": 583,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "NodeBB/NodeBB",
+   "corpus": "apps",
+   "file": "src/controllers/admin/categories.js",
+   "line": 172,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "pending is searched from the start for every item"
+  },
+  {
+   "repo": "NodeBB/NodeBB",
+   "corpus": "apps",
+   "file": "src/controllers/mods.js",
+   "line": 236,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "moderatedCids is searched from the start for every item"
+  },
+  {
+   "repo": "NodeBB/NodeBB",
+   "corpus": "apps",
+   "file": "src/topics/unread.js",
+   "line": 125,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "ignoredTids is searched from the start for every item"
+  },
+  {
+   "repo": "NodeBB/NodeBB",
+   "corpus": "apps",
+   "file": "src/user/search.js",
+   "line": 106,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "blocks is searched from the start for every item"
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "corpus": "apps",
+   "file": "ghost/core/core/server/services/members/members-api/repositories/event-repository.js",
+   "line": 1002,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "corpus": "apps",
+   "file": "ghost/core/core/server/services/members/members-api/repositories/event-repository.js",
+   "line": 1031,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "corpus": "apps",
+   "file": "ghost/core/core/server/services/users.js",
+   "line": 128,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "taggedPostIds is searched from the start for every item"
+  },
+  {
+   "repo": "Budibase/budibase",
+   "corpus": "apps",
+   "file": "packages/server/src/api/controllers/row/internal.ts",
+   "line": 239,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "links is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/admin/dataCollectorManagement.js",
+   "line": 54,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "submission is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/finance/budget/index.js",
+   "line": 137,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "actuals is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/finance/budget/index.js",
+   "line": 151,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "budget is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/finance/budget/index.js",
+   "line": 152,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "periodActuals is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/finance/reports/invoiced_received_stock/index.js",
+   "line": 150,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "noInvoiceAttribution is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/stock/reports/purchase_order_analysis/index.js",
+   "line": 135,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "inventoriesInStock is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/stock/reports/purchase_order_analysis/index.js",
+   "line": 165,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "inventoriesInStockDetailled is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/stock/reports/stock/monthly_consumption.js",
+   "line": 92,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "rows is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/stock/reports/stock/satisfaction.js",
+   "line": 141,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "depotsListRequisition is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/stock/reports/stock/satisfaction.js",
+   "line": 145,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "dataRequisitionStockMovement is searched from the start for every item"
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "corpus": "apps",
+   "file": "server/controllers/stock/reports/stock/satisfaction.js",
+   "line": 167,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "dataRequisitionStockMovementAggregate is searched from the start for every item"
+  },
+  {
+   "repo": "activepieces/activepieces",
+   "corpus": "apps",
+   "file": "packages/server/api/src/app/tables/record/record.service.ts",
+   "line": 112,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "cells is searched from the start for every item"
+  },
+  {
+   "repo": "lobehub/lobe-chat",
+   "corpus": "apps",
+   "file": "packages/database/src/repositories/dataImporter/index.ts",
+   "line": 402,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "existingRecords is searched from the start for every item"
+  },
+  {
+   "repo": "lobehub/lobe-chat",
+   "corpus": "apps",
+   "file": "packages/database/src/server/models/ragEval/datasetRecord.ts",
+   "line": 58,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "fileItems is searched from the start for every item"
+  },
+  {
+   "repo": "lobehub/lobe-chat",
+   "corpus": "apps",
+   "file": "src/server/routers/lambda/agent.ts",
+   "line": 272,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "knowledge.files is searched from the start for every item"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "tune": {
+  "repositories": 46,
+  "repositoriesWithFindings": 10,
+  "shapeRules": 12774,
+  "findings": 34,
+  "labels": {
+   "tp": 16,
+   "fp-small": 17,
+   "unsure": 1
+  },
+  "real": 16,
+  "percent": 47.1,
+  "interval95": [
+   31.5,
+   63.3
+  ],
+  "byRule": {
+   "loop/array-scan-in-loop": {
+    "findings": 30,
+    "real": 13
+   },
+   "loop/accumulator-copy": {
+    "findings": 4,
+    "real": 3
+   }
+  },
+  "largestFile": {
+   "file": "IMA-WorldHealth/bhima server/controllers/finance/budget/index.js",
+   "findings": 3,
+   "real": 3,
+   "withoutIt": "13 of 31"
+  },
+  "step2Real": {
+   "scansCopiesAndRepeats": 7,
+   "reported": [
+    "P282"
+   ]
+  }
+ },
+ "held-out": {
+  "repositories": 25,
+  "repositoriesWithFindings": 12,
+  "shapeRules": 22772,
+  "findings": 51,
+  "labels": {
+   "tp": 24,
+   "fp-small": 23,
+   "fp-tooling": 4
+  },
+  "real": 24,
+  "percent": 47.1,
+  "interval95": [
+   34.1,
+   60.5
+  ],
+  "byRule": {
+   "loop/array-scan-in-loop": {
+    "findings": 39,
+    "real": 19
+   },
+   "loop/accumulator-copy": {
+    "findings": 12,
+    "real": 5
+   }
+  },
+  "largestFile": {
+   "file": "lightdash/lightdash packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "findings": 14,
+   "real": 10,
+   "withoutIt": "14 of 37"
+  },
+  "readers": {
+   "firstReal": 28,
+   "secondReal": 24,
+   "agree": 43,
+   "kappa": 0.69
+  },
+  "step2Real": {
+   "scansCopiesAndRepeats": 11,
+   "reported": [
+    "P103"
+   ]
+  }
+ }
+}

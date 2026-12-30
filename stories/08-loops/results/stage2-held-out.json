@@ -1,0 +1,829 @@
+{
+ "half": "held-out",
+ "repositories": 25,
+ "rules": {
+  "loop-model.js": "b3708427709c9e077944146c0df4717b",
+  "loop-rules.js": "e3abb84a0149021ef4896d0048e93518"
+ },
+ "evidence": 51,
+ "shape": 22772,
+ "repositoriesWithEvidence": 12,
+ "perRepo": [
+  {
+   "repo": "nocodb/nocodb",
+   "corpus": "apps",
+   "files": 1724,
+   "evidence": 1,
+   "shape": 2218,
+   "byRule": {
+    "loop/array-scan-in-loop": 1,
+    "loop/regex-in-loop": 151,
+    "loop/nested-array-methods": 205,
+    "loop/nested-loops": 244,
+    "loop/sequential-await": 1548,
+    "loop/json-parse-in-loop": 70
+   }
+  },
+  {
+   "repo": "calcom/cal.com",
+   "corpus": "apps",
+   "files": 4447,
+   "evidence": 4,
+   "shape": 421,
+   "byRule": {
+    "loop/array-scan-in-loop": 2,
+    "loop/accumulator-copy": 2,
+    "loop/sequential-await": 243,
+    "loop/nested-array-methods": 96,
+    "loop/json-parse-in-loop": 11,
+    "loop/regex-in-loop": 32,
+    "loop/nested-loops": 39
+   }
+  },
+  {
+   "repo": "logto-io/logto",
+   "corpus": "apps",
+   "files": 4569,
+   "evidence": 1,
+   "shape": 203,
+   "byRule": {
+    "loop/array-scan-in-loop": 1,
+    "loop/sequential-await": 129,
+    "loop/json-parse-in-loop": 7,
+    "loop/nested-array-methods": 57,
+    "loop/regex-in-loop": 4,
+    "loop/nested-loops": 6
+   }
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "corpus": "apps",
+   "files": 8477,
+   "evidence": 2,
+   "shape": 6493,
+   "byRule": {
+    "loop/array-scan-in-loop": 2,
+    "loop/regex-in-loop": 269,
+    "loop/nested-loops": 878,
+    "loop/nested-array-methods": 337,
+    "loop/sequential-await": 4918,
+    "loop/json-parse-in-loop": 91
+   }
+  },
+  {
+   "repo": "reactioncommerce/reaction",
+   "corpus": "apps",
+   "files": 1388,
+   "evidence": 1,
+   "shape": 233,
+   "byRule": {
+    "loop/array-scan-in-loop": 1,
+    "loop/sequential-await": 191,
+    "loop/regex-in-loop": 3,
+    "loop/nested-array-methods": 22,
+    "loop/nested-loops": 17
+   }
+  },
+  {
+   "repo": "tooljet/tooljet",
+   "corpus": "apps",
+   "files": 4350,
+   "evidence": 0,
+   "shape": 857,
+   "byRule": {
+    "loop/nested-loops": 103,
+    "loop/regex-in-loop": 102,
+    "loop/sequential-await": 522,
+    "loop/nested-array-methods": 102,
+    "loop/json-parse-in-loop": 28
+   }
+  },
+  {
+   "repo": "triggerdotdev/trigger.dev",
+   "corpus": "apps",
+   "files": 2091,
+   "evidence": 1,
+   "shape": 667,
+   "byRule": {
+    "loop/array-scan-in-loop": 1,
+    "loop/sequential-await": 499,
+    "loop/nested-array-methods": 35,
+    "loop/nested-loops": 49,
+    "loop/json-parse-in-loop": 23,
+    "loop/regex-in-loop": 61
+   }
+  },
+  {
+   "repo": "louislam/uptime-kuma",
+   "corpus": "apps",
+   "files": 294,
+   "evidence": 0,
+   "shape": 106,
+   "byRule": {
+    "loop/sequential-await": 79,
+    "loop/json-parse-in-loop": 10,
+    "loop/nested-loops": 8,
+    "loop/nested-array-methods": 1,
+    "loop/regex-in-loop": 8
+   }
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "files": 3143,
+   "evidence": 19,
+   "shape": 584,
+   "byRule": {
+    "loop/accumulator-copy": 5,
+    "loop/array-scan-in-loop": 14,
+    "loop/sequential-await": 244,
+    "loop/regex-in-loop": 71,
+    "loop/nested-loops": 57,
+    "loop/nested-array-methods": 198,
+    "loop/json-parse-in-loop": 14
+   }
+  },
+  {
+   "repo": "HabitRPG/habitica",
+   "corpus": "apps",
+   "files": 754,
+   "evidence": 0,
+   "shape": 0,
+   "byRule": {}
+  },
+  {
+   "repo": "Countly/countly-server",
+   "corpus": "apps",
+   "files": 897,
+   "evidence": 3,
+   "shape": 650,
+   "byRule": {
+    "loop/array-scan-in-loop": 3,
+    "loop/json-parse-in-loop": 35,
+    "loop/sequential-await": 81,
+    "loop/nested-loops": 252,
+    "loop/regex-in-loop": 227,
+    "loop/nested-array-methods": 55
+   }
+  },
+  {
+   "repo": "baptisteArno/typebot.io",
+   "corpus": "apps",
+   "files": 1949,
+   "evidence": 0,
+   "shape": 159,
+   "byRule": {
+    "loop/nested-array-methods": 63,
+    "loop/regex-in-loop": 15,
+    "loop/sequential-await": 66,
+    "loop/nested-loops": 11,
+    "loop/json-parse-in-loop": 4
+   }
+  },
+  {
+   "repo": "ether/etherpad-lite",
+   "corpus": "apps",
+   "files": 231,
+   "evidence": 0,
+   "shape": 128,
+   "byRule": {
+    "loop/nested-array-methods": 5,
+    "loop/regex-in-loop": 20,
+    "loop/sequential-await": 71,
+    "loop/nested-loops": 30,
+    "loop/json-parse-in-loop": 2
+   }
+  },
+  {
+   "repo": "highlight/highlight",
+   "corpus": "apps",
+   "files": 2252,
+   "evidence": 0,
+   "shape": 103,
+   "byRule": {
+    "loop/nested-array-methods": 22,
+    "loop/nested-loops": 12,
+    "loop/regex-in-loop": 38,
+    "loop/json-parse-in-loop": 11,
+    "loop/sequential-await": 20
+   }
+  },
+  {
+   "repo": "outline/outline",
+   "corpus": "apps",
+   "files": 1877,
+   "evidence": 0,
+   "shape": 311,
+   "byRule": {
+    "loop/sequential-await": 208,
+    "loop/nested-array-methods": 31,
+    "loop/regex-in-loop": 35,
+    "loop/nested-loops": 35,
+    "loop/json-parse-in-loop": 2
+   }
+  },
+  {
+   "repo": "requarks/wiki",
+   "corpus": "apps",
+   "files": 188,
+   "evidence": 0,
+   "shape": 102,
+   "byRule": {
+    "loop/sequential-await": 87,
+    "loop/regex-in-loop": 3,
+    "loop/nested-array-methods": 2,
+    "loop/json-parse-in-loop": 5,
+    "loop/nested-loops": 5
+   }
+  },
+  {
+   "repo": "subnub/myDrive",
+   "corpus": "apps",
+   "files": 251,
+   "evidence": 0,
+   "shape": 68,
+   "byRule": {
+    "loop/nested-loops": 4,
+    "loop/sequential-await": 63,
+    "loop/regex-in-loop": 1
+   }
+  },
+  {
+   "repo": "timeoff-management/application",
+   "corpus": "apps",
+   "files": 158,
+   "evidence": 0,
+   "shape": 26,
+   "byRule": {
+    "loop/nested-array-methods": 14,
+    "loop/regex-in-loop": 8,
+    "loop/nested-loops": 1,
+    "loop/sequential-await": 3
+   }
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "corpus": "apps",
+   "files": 6052,
+   "evidence": 3,
+   "shape": 664,
+   "byRule": {
+    "loop/array-scan-in-loop": 3,
+    "loop/json-parse-in-loop": 22,
+    "loop/regex-in-loop": 50,
+    "loop/nested-array-methods": 130,
+    "loop/sequential-await": 355,
+    "loop/nested-loops": 107
+   }
+  },
+  {
+   "repo": "laurent22/joplin",
+   "corpus": "apps",
+   "files": 2214,
+   "evidence": 4,
+   "shape": 1256,
+   "byRule": {
+    "loop/accumulator-copy": 1,
+    "loop/array-scan-in-loop": 3,
+    "loop/regex-in-loop": 107,
+    "loop/nested-loops": 143,
+    "loop/sequential-await": 967,
+    "loop/json-parse-in-loop": 14,
+    "loop/nested-array-methods": 25
+   }
+  },
+  {
+   "repo": "thelounge/thelounge",
+   "corpus": "apps",
+   "files": 191,
+   "evidence": 0,
+   "shape": 22,
+   "byRule": {
+    "loop/nested-array-methods": 3,
+    "loop/sequential-await": 9,
+    "loop/regex-in-loop": 5,
+    "loop/json-parse-in-loop": 4,
+    "loop/nested-loops": 1
+   }
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "corpus": "apps",
+   "files": 883,
+   "evidence": 0,
+   "shape": 109,
+   "byRule": {
+    "loop/nested-loops": 9,
+    "loop/sequential-await": 40,
+    "loop/regex-in-loop": 25,
+    "loop/json-parse-in-loop": 21,
+    "loop/nested-array-methods": 14
+   }
+  },
+  {
+   "repo": "elastic/kibana",
+   "corpus": "apps",
+   "files": 62833,
+   "evidence": 7,
+   "shape": 4934,
+   "byRule": {
+    "loop/array-scan-in-loop": 5,
+    "loop/accumulator-copy": 2,
+    "loop/regex-in-loop": 611,
+    "loop/nested-loops": 715,
+    "loop/sequential-await": 2270,
+    "loop/nested-array-methods": 1209,
+    "loop/json-parse-in-loop": 129
+   }
+  },
+  {
+   "repo": "PipedreamHQ/pipedream",
+   "corpus": "apps",
+   "files": 19613,
+   "evidence": 5,
+   "shape": 2449,
+   "byRule": {
+    "loop/accumulator-copy": 2,
+    "loop/array-scan-in-loop": 3,
+    "loop/sequential-await": 1387,
+    "loop/nested-array-methods": 75,
+    "loop/regex-in-loop": 71,
+    "loop/json-parse-in-loop": 293,
+    "loop/nested-loops": 623
+   }
+  },
+  {
+   "repo": "cnpm/cnpmjs.org",
+   "corpus": "apps",
+   "files": 117,
+   "evidence": 0,
+   "shape": 9,
+   "byRule": {
+    "loop/nested-loops": 4,
+    "loop/regex-in-loop": 3,
+    "loop/json-parse-in-loop": 2
+   }
+  }
+ ],
+ "findings": [
+  {
+   "repo": "nocodb/nocodb",
+   "corpus": "apps",
+   "file": "packages/nocodb/src/services/datas.service.ts",
+   "line": 543,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "countArr is searched from the start for every item"
+  },
+  {
+   "repo": "calcom/cal.com",
+   "corpus": "apps",
+   "file": "apps/web/app/api/cron/bookingReminder/route.ts",
+   "line": 95,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "reminders is searched from the start for every item"
+  },
+  {
+   "repo": "calcom/cal.com",
+   "corpus": "apps",
+   "file": "packages/features/bookings/lib/handleNewBooking/loadAndValidateUsers.ts",
+   "line": 220,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "qualifiedRRUsers is searched from the start for every item"
+  },
+  {
+   "repo": "calcom/cal.com",
+   "corpus": "apps",
+   "file": "packages/features/calendars/lib/CalendarManager.ts",
+   "line": 357,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "calcom/cal.com",
+   "corpus": "apps",
+   "file": "packages/trpc/server/routers/viewer/eventTypes/getActiveOnOptions.handler.ts",
+   "line": 261,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "logto-io/logto",
+   "corpus": "apps",
+   "file": ".scripts/check-alterations-sequence.js",
+   "line": 31,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "allAlterations is searched from the start for every item"
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "corpus": "apps",
+   "file": "packages/cli/src/credentials/credentials.service.ts",
+   "line": 507,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "allCredentialsForWorkflow is searched from the start for every item"
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "corpus": "apps",
+   "file": "packages/cli/src/modules/chat-hub/chat-hub.models.service.ts",
+   "line": 760,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "activeWorkflows is searched from the start for every item"
+  },
+  {
+   "repo": "reactioncommerce/reaction",
+   "corpus": "apps",
+   "file": "packages/api-plugin-job-queue/src/job-queue/createJobCollectionClass.js",
+   "line": 264,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "antsArray is searched from the start for every item"
+  },
+  {
+   "repo": "triggerdotdev/trigger.dev",
+   "corpus": "apps",
+   "file": "apps/webapp/app/v3/environmentVariables/environmentVariablesRepository.server.ts",
+   "line": 548,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "results is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/dbt/dbtCliClient.ts",
+   "line": 141,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2197,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "savedSQLMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2368,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "chartMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2419,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "chartVersionMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2549,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "dashboardMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2660,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "dashboardMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2689,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "dashboardVersionsMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2693,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "dashboardTabsMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2722,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "chartMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2729,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "savedSQLMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2734,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "dashboardVersionsMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2737,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "dashboardTilesMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2824,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "aiAgentMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2866,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "aiAgentMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/ProjectModel/ProjectModel.ts",
+   "line": 2899,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "aiAgentMapping is searched from the start for every item"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/UserAttributesModel.ts",
+   "line": 92,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/UserAttributesModel.ts",
+   "line": 142,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/backend/src/models/UserAttributesModel.ts",
+   "line": 165,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "corpus": "apps",
+   "file": "packages/cli/src/handlers/download.ts",
+   "line": 1445,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "Countly/countly-server",
+   "corpus": "apps",
+   "file": "plugins/crashes/api/parts/stacktrace.js",
+   "line": 278,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "lines is searched from the start for every item"
+  },
+  {
+   "repo": "Countly/countly-server",
+   "corpus": "apps",
+   "file": "plugins/push/api/send/platforms/i.js",
+   "line": 174,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "topics is searched from the start for every item"
+  },
+  {
+   "repo": "Countly/countly-server",
+   "corpus": "apps",
+   "file": "plugins/push/api/send/platforms/i.js",
+   "line": 177,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "topics is searched from the start for every item"
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "corpus": "apps",
+   "file": "blocksuite/framework/sync/src/blob/engine.ts",
+   "line": 163,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "shadowList is searched from the start for every item"
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "corpus": "apps",
+   "file": "blocksuite/framework/sync/src/blob/engine.ts",
+   "line": 183,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "mainList is searched from the start for every item"
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "corpus": "apps",
+   "file": "packages/frontend/core/src/modules/blob-management/entity/unused-blobs.ts",
+   "line": 94,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "usedBlobs is searched from the start for every item"
+  },
+  {
+   "repo": "laurent22/joplin",
+   "corpus": "apps",
+   "file": "packages/app-mobile/tools/encodeAssets.js",
+   "line": 18,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (assignment)"
+  },
+  {
+   "repo": "laurent22/joplin",
+   "corpus": "apps",
+   "file": "packages/generator-joplin/generators/app/utils.js",
+   "line": 48,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "output is searched from the start for every item"
+  },
+  {
+   "repo": "laurent22/joplin",
+   "corpus": "apps",
+   "file": "packages/lib/services/search/SearchEngine.ts",
+   "line": 867,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "deletedNoteIds is searched from the start for every item"
+  },
+  {
+   "repo": "laurent22/joplin",
+   "corpus": "apps",
+   "file": "packages/tools/release-clipper.ts",
+   "line": 90,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "files1 is searched from the start for every item"
+  },
+  {
+   "repo": "elastic/kibana",
+   "corpus": "apps",
+   "file": "src/platform/plugins/shared/console/server/services/spec_definitions_service.ts",
+   "line": 133,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "overrideFiles is searched from the start for every item"
+  },
+  {
+   "repo": "elastic/kibana",
+   "corpus": "apps",
+   "file": "x-pack/platform/plugins/private/upgrade_assistant/public/application/components/kibana_deprecations/kibana_deprecations.tsx",
+   "line": 156,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "deprecationErrors is searched from the start for every item"
+  },
+  {
+   "repo": "elastic/kibana",
+   "corpus": "apps",
+   "file": "x-pack/platform/plugins/shared/fleet/server/services/output.ts",
+   "line": 172,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "elastic/kibana",
+   "corpus": "apps",
+   "file": "x-pack/platform/plugins/shared/fleet/server/services/output.ts",
+   "line": 174,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "directAgentPolicyIds is searched from the start for every item"
+  },
+  {
+   "repo": "elastic/kibana",
+   "corpus": "apps",
+   "file": "x-pack/platform/plugins/shared/ml/public/application/settings/filter_lists/components/add_item_popover/add_item_popover.js",
+   "line": 68,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "addItems is searched from the start for every item"
+  },
+  {
+   "repo": "elastic/kibana",
+   "corpus": "apps",
+   "file": "x-pack/platform/plugins/shared/saved_objects_tagging/public/components/assign_flyout/assign_flyout.tsx",
+   "line": 72,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "elastic/kibana",
+   "corpus": "apps",
+   "file": "x-pack/solutions/observability/plugins/observability/server/services/related_dashboards_client.ts",
+   "line": 66,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "linkedDashboards is searched from the start for every item"
+  },
+  {
+   "repo": "PipedreamHQ/pipedream",
+   "corpus": "apps",
+   "file": "components/aws/actions/s3-upload-files/s3-upload-files.mjs",
+   "line": 69,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (assignment)"
+  },
+  {
+   "repo": "PipedreamHQ/pipedream",
+   "corpus": "apps",
+   "file": "components/hubstaff/hubstaff.app.mjs",
+   "line": 129,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "users is searched from the start for every item"
+  },
+  {
+   "repo": "PipedreamHQ/pipedream",
+   "corpus": "apps",
+   "file": "components/maestra/maestra.app.mjs",
+   "line": 34,
+   "rule": "loop/accumulator-copy",
+   "severity": "medium",
+   "title": "Everything built so far is copied for every item (reduce)"
+  },
+  {
+   "repo": "PipedreamHQ/pipedream",
+   "corpus": "apps",
+   "file": "components/meetingpulse/sources/new-contribution-to-topic/new-contribution-to-topic.mjs",
+   "line": 22,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "savedIdeas is searched from the start for every item"
+  },
+  {
+   "repo": "PipedreamHQ/pipedream",
+   "corpus": "apps",
+   "file": "components/reflect/sources/common/common.mjs",
+   "line": 54,
+   "rule": "loop/array-scan-in-loop",
+   "severity": "medium",
+   "title": "previousIds is searched from the start for every item"
+  }
+ ]
+}

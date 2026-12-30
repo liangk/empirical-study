@@ -115,3 +115,19 @@ was written, and no loop had been counted in the new repositories.
 - **An `async` function that waits for nothing** is `fp-cheap`.
 - **The accumulator stays small** if its keys do (step names, settings), however many passes
   there are: `fp-small`.
+
+### Amendment 2026-12-31 (Stage 2, before the held-out half is scored)
+
+The new rules were written looking only at the tuning half. Before running them on the
+held-out applications, this is fixed:
+
+- **What is scored:** every finding of `loop/array-scan-in-loop` and `loop/accumulator-copy`
+  in the 25 held-out applications, read in full, not a sample. The rules' files are identified
+  by their hash in `results/stage2-held-out.json`.
+- **Labels** as above. A list that belongs to one order, one patient, one page or one
+  user's groups is `fp-small`, also when it is read from a database.
+- **Second reading:** a blind reader labels every finding, with the criteria and the code only.
+- **Decision:** the two rules run in a default scan if at least half of the held-out findings
+  are `tp`. Below that they become experimental, like the other five.
+- **Once.** If a rule is changed after this, the held-out figure is not measured again and
+  the README says so.

@@ -10,7 +10,7 @@ without changing what they do?
 | Stage | Goal | Status |
 |---|---|---|
 | 1 | Reproduce Study 04 on its own corpus and commits, reconcile its numbers, and label what is real | Steps 0 and 1 done 2026-12-30: 20 of 20 repositories and all 2,238 findings reproduce. Step 2 done the same day: 51 applications added, 365 places labelled, 23 of them real. About 4% of core-engine 1.8.0's findings there are |
-| 2 | Recalibrate core-engine's `loop/*` rules and add a solution generator | |
+| 2 | Recalibrate core-engine's `loop/*` rules | Done 2026-12-31. 24 of the 51 findings in the held-out applications are real (47%), under the half set beforehand, so all loop rules are off by default. No solution generator |
 | 3 | Publish the research report on stackinsight.dev, and correct the Study 04 article | |
 
 JavaScript and TypeScript only. Study 04's 20 Python repositories are left out.
@@ -288,6 +288,80 @@ Every one passes the bar set in the criteria, twice as fast at 1,000.
 - **The tuning half has 6 real places** (10 with Study 04's), and none of them is a copied
   accumulator. More will have to be read there before a rule can be tuned.
 
+# Stage 2 — Recalibrate the rules (2026-12-31)
+
+## What changed in core-engine
+
+| Rule | 1.8.0 | Now |
+|---|---|---|
+| `array-scan-in-loop` | | New. A list searched once per item of another. Runs with `--category loop` |
+| `accumulator-copy` | | New. Everything built so far copied for every item. The same |
+| `sequential-await` | high | low, only with `--experimental` or by id |
+| `nested-loops`, `nested-array-methods`, `regex-in-loop`, `json-parse-in-loop` | low to high | The same |
+| `chained-array-methods` | Never fired | Removed |
+
+Tests, scripts, examples, migrations, seeds and minified files are left out.
+
+**The two new rules want to see where the size comes from.** On the tuning half, 5,088 places
+have the shape of a keyed search inside a loop, and nothing in the shape tells ten options from
+ten thousand rows. So both sides have to come from something that grows, in the same file: rows
+of a query, the lines of a text, files on disk, or an array filled from one of these. A query for
+one page does not count, nor does a name that stands for a short list (`roles`, `options`), nor a
+loop that waits for a request on every pass.
+
+Two weaker conditions were tried on the tuning half and dropped. Both were judged from the call
+alone, without labels:
+
+- **Only the searched side is known to grow:** 36 more places, about a third of them real. The
+  other side is often the few ids in one request.
+- **A list that searches itself, of unknown size:** 93 more places, about one in five real. Most
+  remove duplicates from a short list.
+
+## Scored
+
+Every finding was read, not a sample (`eval/stage2-tune.tsv`, `eval/stage2-held-out.tsv`,
+`results/summary-stage2.json`). The held-out half had a second, blind reader for all 51.
+
+| | Tuning half, with Study 04's 20 | Held-out applications |
+|---|---:|---:|
+| Repositories | 46 | 25 |
+| Findings | 34, in 10 repositories | 51, in 12 |
+| **Real** | **16 (47%)** | **24 (47%)** |
+| 95% interval | 32–63% | 34–61% |
+| `array-scan-in-loop` | 13 of 30 | 19 of 39 |
+| `accumulator-copy` | 3 of 4 | 5 of 12 |
+
+In 1.8.0 the loop rules made 24,202 findings in the same 25 applications, and about 4% of its
+findings in all 51 are real.
+
+**So they stay off.** The condition for a default scan was written down before the held-out half
+was run (`eval/criteria.md`): at least half real. The first reading had 28 of 51, the blind one
+24, and they agreed on 43 (kappa 0.69). Adjudication gave 24. The blind reader found things the
+first had missed, such as a second blob store that AFFiNE never passes. Three of the 51 are close
+to the line, and the result is under half whichever way they go (22 to 25).
+
+What the others are: 23 lists that stay small and 4 tools.
+
+## What the figure rests on
+
+- **One file has 14 of the 51 findings.** Lightdash copies a project with a `find` per chart, tile
+  and tab in `ProjectModel.ts`, and 10 of the 14 are real. Without that file it is 14 of 37 (38%).
+- **They miss most real problems.** Of the 18 real scans, copies and repeats that Step 2 found in
+  a random sample, they report 2. In most of the others the list comes in as a parameter, a prop
+  or a field, and nothing in the file says how large it is.
+- **One change after scoring.** `order` was in the list of short things, for sort orders, so
+  customers' orders were passed over. Without it both halves give the same findings, so the figure
+  holds for the final rules.
+- **All readers were AI assistants**, as in Stage 1.
+
+## Also changed
+
+- **core-engine reads files with `accessor` fields or Flow types.** It skipped them without a word:
+  762 files in the 71 repositories. In them the other categories find 152 things, 117 of them
+  synchronous file calls.
+- **No solution generator.** Each finding says which `Map` or `Set` to make. Rewriting code when
+  half of the findings need no change would do more harm than good.
+
 ## Reproduce
 
 ```bash
@@ -313,4 +387,10 @@ node scripts/sample.js
 node scripts/context.js all     # the code around each place, for a labeller
 node scripts/estimate.js
 node runtime/measure.js        # about 1 minute
+
+# Stage 2: a core-engine build with the new rules, not 1.8.0
+export CORE_ENGINE=<code-evolution-lab>/packages/core-engine/dist/index.js
+node --max-old-space-size=8000 scripts/stage2.js tune
+node --max-old-space-size=8000 scripts/stage2.js held-out   # about 2 minutes together
+node scripts/stage2-summary.js
 ```
