@@ -1,0 +1,70 @@
+# Criteria — Loops
+
+Written 2026-12-30, in Step 0, before any finding was read. What had been read by then:
+Study 04's detector and benchmarks, core-engine 1.8.0's `loop-rules.ts`, and aggregate
+counts of the published scan. Later changes go under Amendments, dated, with the labels
+they affect.
+
+A label is decided from the code at the scanned commit, not from what a detector says.
+
+## The question
+
+"This loop has the shape of an anti-pattern" and "this loop is slow, and a change would
+fix it" are different claims. A finding is real only if **all three** hold:
+
+1. **The work repeats and need not.** One of:
+   - *Scan:* a collection that does not depend on the outer item is searched once per
+     item (nested loop, `find`, `includes`, `indexOf`, `filter`, `some`, ...).
+   - *Copy:* the whole accumulator is copied per item (`{ ...acc }`, `acc.concat()`).
+   - *Repeat:* the same input is parsed or compiled on every pass.
+   - *Wait:* an `await` in a loop whose passes do not depend on each other.
+2. **The size can grow.** Nothing in the repository fixes it at a small number. For a
+   scan, both the outer and the inner collection count.
+3. **The fix keeps the behaviour.** A `Map`, a hoist or running in parallel gives the
+   same result, in the same order where order matters, with the same handling of errors.
+
+## Labels
+
+The first that fits wins.
+
+| Label | Meaning |
+|---|---|
+| `fp-not-loop` | Does not run once per pass: the loop's own header, a function only defined there, a method that is not an array's. |
+| `fp-tooling` | Tests, examples, docs, scripts, benchmarks, vendored or generated code. |
+| `fp-parallel` | The `await` already runs in parallel: the callback of a `map` whose promises are collected. |
+| `fp-needed` | Condition 1 fails: walks the item's own children, visits every pair because the output is every pair, parses a different string each time, or needs the previous pass (a cursor, a retry, a queue, a stream). |
+| `fp-cheap` | The work repeats and costs next to nothing: a regex literal, or two array methods in a row. |
+| `fp-small` | Condition 2 fails: a fixed list, an enum, a handful of options. The note says what fixes the size. |
+| `fp-ordered` | Condition 3 fails: writes that must happen in order, a deliberate limit on concurrency, stopping at the first failure or match. |
+| `tp` | All three hold. The note names the collection or call, what makes it grow, and the fix. |
+| `unsure` | Cannot be decided from the repository. Reported separately, never counted as `tp`. |
+
+## Where the line falls
+
+- **Small** means under about 100 items on the inner side. In Study 04's own benchmark a
+  `Map` is slower than the nested loop at 10 items, level at 100, and 7 times faster at
+  1,000, where the loop takes 1 ms.
+- **Size is read, not guessed.** Rows, files, modules, request bodies and a library's
+  public arguments can grow. CLI flags, plugins and config keys are `fp-small` unless the
+  repository shows a large one.
+- **A break does not help.** Stopping at the first match halves the work and keeps the
+  growth.
+- **Two `await`s to the same transaction or connection** are `fp-ordered`: the driver runs
+  them one at a time anyway.
+- **An unbounded `Promise.all`** over a collection that can be large is not a fix. If only
+  that is possible, the label is still `tp` and the note says `needs-limit`.
+- **How often it runs** goes in the note, not in the label.
+
+## Measured, where it can be
+
+A `tp` scan is a claim about time. For the ones that carry the article, the code is run at
+100, 1,000 and 10,000 items, before and after the fix, with the same output. If the fix is
+not at least twice as fast at 1,000, the label becomes `fp-cheap`.
+
+## Process
+
+One pass over a seeded sample, then a blind second labeller on every `tp` and `unsure` and
+a random share of the rest, then adjudication. Strata and sizes are fixed before any
+sampled finding is read.
+
+## Amendments

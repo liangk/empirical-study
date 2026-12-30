@@ -1,0 +1,152 @@
+{
+ "files": 38495,
+ "unparsed": 932,
+ "unparsed_product": 232,
+ "unparsed_by_repo": {
+  "webpack/webpack": 104,
+  "parcel-bundler/parcel": 248,
+  "rollup/rollup": 18,
+  "vitejs/vite": 1,
+  "chartjs/Chart.js": 1,
+  "jestjs/jest": 1,
+  "prettier/prettier": 559
+ },
+ "traverse_failed": 0,
+ "study04": {
+  "all": {
+   "regex-in-loop": {
+    "literal, compiled once": 529,
+    "new RegExp, built from the item": 39,
+    "not per pass: loop header or plain argument": 39,
+    "new RegExp, same input": 9,
+    "not per pass: in a function defined there": 72,
+    "not per pass: before the array method in a chain": 35
+   },
+   "nested-loops": {
+    "3+ levels, data from the pass": 179,
+    "not per pass: in a function defined there": 16,
+    "3+ levels, unrelated collection": 93,
+    "2 levels, data from the pass": 5,
+    "2 levels, unrelated collection": 6,
+    "3+ levels, fixed count": 44
+   },
+   "nested-array-methods": {
+    "over an unrelated collection": 55,
+    "over data from the pass": 110,
+    "not per pass: before the array method in a chain": 52,
+    "not per pass: in a function defined there": 21,
+    "not per pass: loop header or plain argument": 3
+   },
+   "json-parse-in-loop": {
+    "input depends on the pass": 28,
+    "not per pass: in a function defined there": 4,
+    "same input by name": 1,
+    "not per pass: before the array method in a chain": 3
+   },
+   "sequential-await-in-loop": {
+    "body of while": 62,
+    "body of for": 365,
+    "not per pass: in a function defined there": 343,
+    "body of for await": 9,
+    "not per pass: loop header or plain argument": 5,
+    "array callback, never sequential": 79,
+    "not per pass: before the array method in a chain": 32
+   }
+  },
+  "product": {
+   "regex-in-loop": {
+    "new RegExp, same input": 7,
+    "not per pass: before the array method in a chain": 11,
+    "literal, compiled once": 255,
+    "not per pass: in a function defined there": 13,
+    "new RegExp, built from the item": 21,
+    "not per pass: loop header or plain argument": 4
+   },
+   "nested-array-methods": {
+    "over data from the pass": 65,
+    "over an unrelated collection": 34,
+    "not per pass: before the array method in a chain": 18,
+    "not per pass: in a function defined there": 5
+   },
+   "sequential-await-in-loop": {
+    "body of for": 156,
+    "body of for await": 5,
+    "body of while": 32,
+    "not per pass: before the array method in a chain": 12,
+    "array callback, never sequential": 48,
+    "not per pass: in a function defined there": 12,
+    "not per pass: loop header or plain argument": 2
+   },
+   "nested-loops": {
+    "3+ levels, data from the pass": 105,
+    "not per pass: in a function defined there": 2,
+    "3+ levels, unrelated collection": 18,
+    "2 levels, data from the pass": 1,
+    "2 levels, unrelated collection": 1,
+    "3+ levels, fixed count": 7
+   },
+   "json-parse-in-loop": {
+    "input depends on the pass": 7,
+    "same input by name": 1,
+    "not per pass: in a function defined there": 1
+   }
+  }
+ },
+ "not_looked_at": {
+  "all": {
+   "includes() on an unrelated collection": 143,
+   "every() on an unrelated collection": 16,
+   "some() on an unrelated collection": 41,
+   "for or for-of inside a loop, data from the pass": 942,
+   "indexOf() on an unrelated collection": 186,
+   "for or for-of inside a loop, unrelated collection": 536,
+   "filter() on an unrelated collection": 15,
+   "for or for-of inside a loop, fixed count": 241,
+   "forEach() on an unrelated collection": 36,
+   "find() on an unrelated collection": 36,
+   "findIndex() on an unrelated collection": 5
+  },
+  "product": {
+   "for or for-of inside a loop, data from the pass": 617,
+   "includes() on an unrelated collection": 63,
+   "indexOf() on an unrelated collection": 72,
+   "filter() on an unrelated collection": 11,
+   "for or for-of inside a loop, unrelated collection": 188,
+   "some() on an unrelated collection": 25,
+   "find() on an unrelated collection": 22,
+   "for or for-of inside a loop, fixed count": 69,
+   "forEach() on an unrelated collection": 6,
+   "every() on an unrelated collection": 5,
+   "findIndex() on an unrelated collection": 1
+  }
+ },
+ "core_engine": {
+  "loop/nested-loops": {
+   "high": 252,
+   "not_product": 786,
+   "medium": 1210,
+   "product": 676
+  },
+  "loop/regex-in-loop": {
+   "medium": 36,
+   "not_product": 172,
+   "low": 447,
+   "product": 311
+  },
+  "loop/nested-array-methods": {
+   "medium": 172,
+   "not_product": 50,
+   "product": 122
+  },
+  "loop/json-parse-in-loop": {
+   "high": 21,
+   "not_product": 12,
+   "product": 9
+  },
+  "loop/sequential-await": {
+   "high": 367,
+   "not_product": 100,
+   "product": 267
+  }
+ }
+}

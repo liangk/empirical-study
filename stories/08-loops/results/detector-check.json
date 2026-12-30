@@ -1,0 +1,203 @@
+[
+ {
+  "name": "two-level for, unrelated arrays (the article BM-04)",
+  "truth": "slow",
+  "code": "for (const user of users) { for (const order of orders) { if (order.userId === user.id) { hit(order); break; } } }",
+  "study04": [],
+  "core_engine": [
+   "loop/nested-loops:medium"
+  ]
+ },
+ {
+  "name": "two-level counted for, every pair is the output (GT-21)",
+  "truth": "fine",
+  "code": "for (let i=0;i<a.length;i++) { for (let j=0;j<b.length;j++) { f(a[i], b[j]); } }",
+  "study04": [],
+  "core_engine": [
+   "loop/nested-loops:medium"
+  ]
+ },
+ {
+  "name": "three-level for, own children",
+  "truth": "fine",
+  "code": "for (const g of groups) { for (const m of g.members) { for (const t of m.tags) { f(t); } } }",
+  "study04": [
+   "nested-loops"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "find() in for-of",
+  "truth": "slow",
+  "code": "for (const u of users) { out.push(orders.find(o => o.userId === u.id)); }",
+  "study04": [],
+  "core_engine": []
+ },
+ {
+  "name": "includes() in for-of",
+  "truth": "slow",
+  "code": "for (const u of users) { if (banned.includes(u.id)) out.push(u); }",
+  "study04": [],
+  "core_engine": []
+ },
+ {
+  "name": "filter(x => list.includes(x))",
+  "truth": "slow",
+  "code": "const r = a.filter(x => b.includes(x));",
+  "study04": [],
+  "core_engine": []
+ },
+ {
+  "name": "nested forEach, unrelated",
+  "truth": "slow",
+  "code": "users.forEach(u => { orders.forEach(o => { if (o.userId === u.id) f(u,o); }); });",
+  "study04": [],
+  "core_engine": []
+ },
+ {
+  "name": "nested forEach, own children",
+  "truth": "fine",
+  "code": "groups.forEach(g => { g.members.forEach(m => { m.tags.forEach(t => f(t)); }); });",
+  "study04": [
+   "nested-array-methods"
+  ],
+  "core_engine": [
+   "loop/nested-array-methods:medium"
+  ]
+ },
+ {
+  "name": "filter().map() chain (BM-06)",
+  "truth": "fine",
+  "code": "const r = items.filter(x => x.a).map(x => x.b);",
+  "study04": [],
+  "core_engine": []
+ },
+ {
+  "name": "JSON.parse, same string each time (BM-02)",
+  "truth": "slow",
+  "code": "for (const k of keys) { const c = JSON.parse(text); out.push(c[k]); }",
+  "study04": [
+   "json-parse-in-loop"
+  ],
+  "core_engine": [
+   "loop/json-parse-in-loop:high"
+  ]
+ },
+ {
+  "name": "JSON.parse, another string each time",
+  "truth": "fine",
+  "code": "for (const line of lines) { out.push(JSON.parse(line)); }",
+  "study04": [
+   "json-parse-in-loop"
+  ],
+  "core_engine": [
+   "loop/json-parse-in-loop:high"
+  ]
+ },
+ {
+  "name": "await in for-of, independent (BM-03)",
+  "truth": "slow",
+  "code": "async function f(){ for (const id of ids) { out.push(await get(id)); } }",
+  "study04": [
+   "sequential-await-in-loop"
+  ],
+  "core_engine": [
+   "loop/sequential-await:high"
+  ]
+ },
+ {
+  "name": "Promise.all(ids.map(async ...await)), the fix",
+  "truth": "fine",
+  "code": "async function f(){ return Promise.all(ids.map(async id => { const r = await get(id); return r.x; })); }",
+  "study04": [
+   "sequential-await-in-loop"
+  ],
+  "core_engine": [
+   "loop/sequential-await:high"
+  ]
+ },
+ {
+  "name": "await a cursor page (depends on the last)",
+  "truth": "fine",
+  "code": "async function f(){ let c = null; do { const p = await page(c); c = p.next; } while (c); }",
+  "study04": [
+   "sequential-await-in-loop"
+  ],
+  "core_engine": [
+   "loop/sequential-await:high"
+  ]
+ },
+ {
+  "name": "retry loop",
+  "truth": "fine",
+  "code": "async function f(){ for (let i=0;i<3;i++) { try { return await get(); } catch (e) {} } }",
+  "study04": [
+   "sequential-await-in-loop"
+  ],
+  "core_engine": [
+   "loop/sequential-await:high"
+  ]
+ },
+ {
+  "name": "await in the loop header only",
+  "truth": "fine",
+  "code": "async function f(){ for (const x of await list()) { g(x); } }",
+  "study04": [
+   "sequential-await-in-loop"
+  ],
+  "core_engine": [
+   "loop/sequential-await:high"
+  ]
+ },
+ {
+  "name": "await in a function defined in a loop",
+  "truth": "fine",
+  "code": "for (const h of hooks) { on(h, async () => { await run(h); }); }",
+  "study04": [
+   "sequential-await-in-loop"
+  ],
+  "core_engine": [
+   "loop/sequential-await:high"
+  ]
+ },
+ {
+  "name": "regex literal in loop (BM-01)",
+  "truth": "fine",
+  "code": "for (const s of xs) { if (/^a$/.test(s)) n++; }",
+  "study04": [
+   "regex-in-loop"
+  ],
+  "core_engine": [
+   "loop/regex-in-loop:low"
+  ]
+ },
+ {
+  "name": "new RegExp(from the item) in loop",
+  "truth": "fine",
+  "code": "for (const w of words) { if (new RegExp(w).test(t)) n++; }",
+  "study04": [
+   "regex-in-loop"
+  ],
+  "core_engine": [
+   "loop/regex-in-loop:medium"
+  ]
+ },
+ {
+  "name": "new RegExp(same variable) in loop",
+  "truth": "slow",
+  "code": "for (const s of xs) { if (new RegExp(pat).test(s)) n++; }",
+  "study04": [
+   "regex-in-loop"
+  ],
+  "core_engine": [
+   "loop/regex-in-loop:medium"
+  ]
+ },
+ {
+  "name": "spread accumulator in reduce",
+  "truth": "slow",
+  "code": "const m = xs.reduce((a, x) => ({ ...a, [x.id]: x }), {});",
+  "study04": [],
+  "core_engine": []
+ }
+]
