@@ -4,13 +4,13 @@ Follows the method of `stories/06-memory-leaks/`: reproduce the published study 
 the commits it scanned, find out how much of what it reports is real, recalibrate
 core-engine's rules on that, then write it up.
 
-**Question:** which regexes in real projects can be made to hang, and can an
-attacker reach them?
+**Question:** which regexes in real projects can be made to hang? Whether an attacker
+can reach them was part of the question and was dropped (see Step 2).
 
 | Stage | Goal | Status |
 |---|---|---|
-| 1 | Reproduce Study 10 on its own corpus and commits, reconcile its numbers, and measure which regexes in the corpus really backtrack | Steps 0 and 1 done 2026-12-30: 313 of 313 repositories reproduce; 1,930 of 37,819 product regexes hang. Next: Step 2, which of them an attacker can reach |
-| 2 | Recalibrate core-engine's `redos/*` rules and add a solution generator | Not started |
+| 1 | Reproduce Study 10 on its own corpus and commits, reconcile its numbers, and measure which regexes in the corpus really backtrack | Steps 0 and 1 done 2026-12-30: 313 of 313 repositories reproduce; 1,930 of 37,819 product regexes hang. Step 2 (which of them an attacker can reach) dropped |
+| 2 | Recalibrate core-engine's `redos/*` rules and add a solution generator | Rules done 2026-12-30: 131 of 133 findings hang. Next: the generator |
 | 3 | Publish the research report on stackinsight.dev, and correct the Study 10 article | Not started |
 
 **Disclosure.** A regex that an attacker can hang is a vulnerability. Findings that
@@ -152,13 +152,71 @@ lookbehind or inline flags, and skipped them with a line in the console.
 
 **Hanging is not yet a vulnerability.** The 24 exponential ones were read first. Most
 run on the developer's own code (bundler configuration, test reporters, CLI options) or
-in the user's own browser. Step 2 labels a sample against conditions 2 and 3 of
-`eval/criteria.md`. The list stays out of git (see Disclosure).
+in the user's own browser. The list stays out of git (see Disclosure).
 
 **Limits.** Times are from Node 22 on a shared two-core machine: 64 distinct regexes
 hang by less than 0.15 seconds, and 100 miss by less than 0.2. A regex kept in a
 variable was run with `test`. `recheck` gives one attack string per regex, so a regex it
 calls vulnerable that V8 ran quickly might still hang on another.
+
+## Step 2 — Which of them an attacker can reach: dropped (2026-12-30)
+
+The plan was to read about 150 of them and label each against conditions 2 and 3 of
+`eval/criteria.md`. It was dropped before any label was recorded. The reading is done
+with an AI assistant, and its safety rules stop it from tracing how to attack named
+projects.
+
+So this story measures one thing: whether a regex hangs. **It does not say how many of
+the 1,930 are vulnerabilities**, and no number here should be read that way.
+
+# Stage 2 — core-engine
+
+## The rules (2026-12-30)
+
+Both rules now ask the same question as Step 1: does this regex hang?
+`regex-backtracking.ts` parses the pattern, looks for two ways to read the same text,
+builds a text that uses them, and counts the steps a small matcher takes on it at two or
+three lengths. It never runs the regex, so a scan cannot hang on what it scans.
+
+| Finding | Reported when | Severity |
+|---|---|---|
+| `dangerous-pattern` | Exponential | high |
+| | Polynomial, over a second at 2,000 characters or fewer | medium |
+| `regex-user-input`, only on request data (`req.body`, `ctx.query`, ...) | Exponential | critical |
+| | Polynomial, 2,000 or fewer | high |
+| | Polynomial, 100,000 or fewer | medium |
+
+Patterns like `/\s+$/` are 86% of what hangs in product code, and need over 16,384
+characters. Reporting each would bring back the noise, so they are reported only on
+request data.
+
+`scripts/eval-round.js` ran both versions over the 18,081 files with a regex
+(`results/rounds/`):
+
+| | 1.7.0 | Now |
+|---|---:|---:|
+| `dangerous-pattern` findings | 1,126 | 127 |
+| of those, hang | 395 (35%) | 125 (98%) |
+| `regex-user-input` findings | 1,255 | 6 |
+| of those, hang | at least 184 | 6 |
+| Found in product code: exponential | 9 of 24 | 23 of 24 |
+| hangs on 1,000 characters or fewer | 18 of 70 | 62 of 70 |
+| any that hangs | 257 of 1,930 | 129 of 1,930 |
+
+For 460 of 1.7.0's 1,255 the regex could not be told from the finding, so that count is a
+minimum. The new rules skip tests, examples, scripts, configuration and minified files;
+1.7.0 did not, so its totals include them.
+
+**Limits.**
+
+- The rules were tuned and measured on the same corpus. 98% is not a promise for others.
+- `critical` never fired on the corpus. Only the tests cover it.
+- The last row went down on purpose: 1,659 of the 1,930 are the slow kind.
+- A polynomial whose loops repeat more than one character is missed, and so is a pattern
+  that needs too many steps to check (the budget is about half a second).
+- Request data is followed through one variable in the same file, no further.
+- The two false ones are one regex found twice: digits inside braces, with lookbehinds
+  that V8 rejects faster than the step count expects.
 
 ## Reproduce
 
@@ -174,4 +232,5 @@ node scripts/collect-regexes.js           # about 25 minutes, 4 GB
 node scripts/test-regexes.js recheck      # about 20 minutes
 node scripts/test-regexes.js v8           # about 40 minutes
 CORE_ENGINE=<core-engine>/dist/index.js node scripts/summarize-step1.js
+CORE_ENGINE=<core-engine>/dist/index.js node scripts/eval-round.js r1   # about 3 minutes
 ```

@@ -1,0 +1,26 @@
+{
+ "files": 18081,
+ "rule_ms": 79609,
+ "findings": {
+  "redos/dangerous-pattern medium": {
+   "findings": 102,
+   "hangs": 100,
+   "unmatched": 0
+  },
+  "redos/dangerous-pattern high": {
+   "findings": 25,
+   "hangs": 25,
+   "unmatched": 0
+  },
+  "redos/regex-user-input medium": {
+   "findings": 6,
+   "hangs": 6,
+   "unmatched": 0
+  }
+ },
+ "found_in_product": {
+  "exponential": "23 of 24",
+  "short": "62 of 70",
+  "any": "129 of 1930"
+ }
+}

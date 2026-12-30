@@ -73,3 +73,14 @@ before that.
 - **The worker is killed at 1.2 seconds.** Longer says nothing more.
 - **Constant patterns** also include templates without expressions, `String.raw` and
   constants joined with `+`. A pattern built from a variable is counted, not tested.
+
+**2026-12-30, after Step 1, before any label was recorded.**
+
+- **Conditions 2 and 3 are not evaluated.** The reading is done with an AI assistant, and
+  its safety rules stop it from tracing how to attack named projects. The labels above
+  are kept to show what was planned.
+- **From here on a finding is right if condition 1 holds:** V8 takes over 1 second at
+  100,000 characters or fewer, on `recheck`'s text or on the text core-engine counted
+  steps on.
+- **The disclosure rule covers every regex that hangs**, not only a `tp`, because nobody
+  checked which ones are harmless. Only counts are published.
