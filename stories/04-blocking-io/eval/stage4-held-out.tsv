@@ -1,0 +1,71 @@
+repo	file	line	call	first	second	label	note
+midday-ai/midday	packages/workbench/src/adapters/hono.ts	68	readFileSync	fp-tooling	tp	tp	GET /assets/:file handler in workbench Hono app, mounted by the production worker apps/worker/src/index.ts:142
+evershopcommerce/evershop	packages/evershop/src/modules/graphql/pages/global/[bodyParser,notFound]buildQuery[graphql].js	56	readFileSync	fp-tooling	fp-not-blocking	fp-not-blocking	Reads webpack-dev-middleware's default in-memory outputFileSystem (memfs); isDevelopmentMode branch only
+midday-ai/midday	packages/workbench/src/adapters/hono.ts	107	existsSync	fp-tooling	tp	tp	GET * page handler in workbench Hono app, mounted by apps/worker/src/index.ts:142
+FlowiseAI/Flowise	packages/server/src/services/marketplaces/index.ts	55	readdirSync	tp	tp	tp	getAllTemplates -> marketplaces controller, GET /templates; no cache
+thelounge/thelounge	server/plugins/uploader.ts	224	mkdirSync	tp	tp	tp	Uploader.routeUploadFile, express POST /uploads/new/:token
+CapSoftware/Cap	apps/web/utils/changelog.ts	61	existsSync	tp	tp	tp	readPlatformDir -> getChangelogPosts -> GET /api/changelog and /status; both read request, so dynamic
+FlowiseAI/Flowise	packages/server/src/services/versions/index.ts	18	existsSync	tp	tp	tp	getPackageJsonPath -> service getVersion -> versions controller GET /; no cache
+evershopcommerce/evershop	packages/evershop/src/modules/cms/services/browFiles.ts	207	existsSync	tp	tp	tp	localFileBrowser.list -> browFiles -> cms/api/fileBrowser/browFiles.js route handler
+Dokploy/dokploy	apps/dokploy/server/server.ts	307	existsSync	tp	tp	tp	createUiHandler production branch: returned handler -> server.on('request') in server.ts:322
+highlight/highlight	packages/ai/src/s3.ts	26	brotliDecompressSync	tp	fp-tooling	fp-tooling	Lambda handler (one event per instance) via getEvents; express server.ts reaching it is only the nodemon dev script
+CapSoftware/Cap	apps/media-server/src/lib/container-memory.ts	74	readFileSync	tp	tp	tp	getContainerMemoryMetrics -> getSystemResources -> health and video status route handlers in media-server
+Mintplex-Labs/anything-llm	server/endpoints/system.js	885	unlinkSync	tp	tp	tp	Inline handler of POST /system/upload-pfp
+TriliumNext/Trilium	apps/desktop/src/services/backup_passphrase.ts	39	writeFileSync	tp	tp	tp	storeBackupPassphrase -> handleSet, ipcMain.handle backup-passphrase-set in Electron main
+TriliumNext/Trilium	apps/desktop/src/services/startup_metrics.ts	62	mkdirSync	fp-startup	fp-startup	fp-startup	markStartupMetric -> main() at launch; each metric once, opt-in by env; renderer IPC marks are also once each
+logto-io/logto	packages/tunnel/src/commands/tunnel/utils.ts	99	existsSync	fp-tooling	fp-tooling	fp-tooling	createStaticFileProxy request handler inside the logto tunnel CLI command, a local development proxy
+hcengineering/platform	services/backup/backup-api-pod/src/server.ts	89	gunzipSync	tp	tp	tp	traverseBackup -> handleBackup -> GET /api/backup/:workspace/:file; not cached
+simstudioai/sim	apps/sim/connectors/website/website.integration.ts	279	gzipSync	fp-tooling	fp-tooling	fp-tooling	entry: path, *.integration.ts vitest suite; fixture HTTP server
+growthbook/growthbook	packages/front-end/pages/api/init.ts	108	readFileSync	tp	tp	tp	Next API route handler pages/api/init.ts; reads package.json per request
+hcengineering/platform	services/backup/backup-api-pod/src/server.ts	72	gunzipSync	tp	tp	tp	traverseBackup -> handleBackup -> GET /api/backup/:workspace/:file; not cached
+civitai/civitai	.claude/skills/browser-automation/server.mjs	85	readdirSync	fp-tooling	fp-tooling	fp-tooling	entry: path, .claude/skills browser automation server run locally by a developer
+Fallenbagel/jellyseerr	server/routes/settings/index.ts	655	readFileSync	tp	tp	tp	Inline handler of settingsRoutes GET /logs; reads whole log file per request
+pawelmalak/flame	controllers/config/updateCSS.js	14	copyFileSync	tp	tp	tp	updateCSS controller, PUT /api/config/0/css
+civitai/civitai	.claude/skills/browser-automation/server.mjs	142	readFileSync	fp-tooling	fp-tooling	fp-tooling	entry: path, .claude/skills browser automation server; runFlow in a local developer tool
+pawelmalak/flame	utils/File.js	11	readFileSync	tp	tp	tp	File.read -> getThemes, getQueries, getCSS and other controllers, GET routes; new File per request
+docmost/docmost	apps/server/src/core/public-space/public-space-seo.controller.ts	43	existsSync	tp	tp	tp	Nest @Get() getDirectoryHub handler in PublicSpaceSeoController
+seerr-team/seerr	server/routes/settings/index.ts	655	readFileSync	tp	tp	tp	Inline handler of settingsRoutes GET /logs; reads whole log file per request
+automatisch/automatisch	packages/backend/src/helpers/assets-handler.js	22	existsSync	tp	tp	tp	app.use middleware for /apps/:appKey/assets/favicon.svg, registered from app.js:33
+growthbook/growthbook	packages/back-end/src/util/build.ts	35	existsSync	fp-once	fp-once	fp-once	getBuild guarded by module variable build; first called from instrumentation, later from app.ts GET / and api.router
+thelounge/thelounge	server/plugins/uploader.ts	218	existsSync	tp	tp	tp	Uploader.routeUploadFile, express POST /uploads/new/:token
+Budibase/server	packages/server/src/api/controllers/static/index.ts	544	existsSync	tp	tp	tp	serveApp controller, GET /app/:appUrl
+thelounge/thelounge	server/plugins/uploader.ts	164	unlinkSync	tp	tp	tp	abortWithError inside routeUploadFile, POST /uploads/new/:token; busboy error and limit listeners
+FlowiseAI/Flowise	packages/server/src/services/agentflowv2-generator/index.ts	105	readdirSync	tp	tp	tp	getAllAgentflowv2Marketplaces -> generateAgentflowv2 service -> controller POST /agentflowv2-generator/generate; no cache
+thelounge/thelounge	server/plugins/uploader.ts	163	existsSync	tp	tp	tp	abortWithError inside routeUploadFile, POST /uploads/new/:token; busboy error and limit listeners
+TriliumNext/Trilium	apps/desktop/src/services/shell.ts	553	statSync	tp	tp	tp	shouldOpenViaProtocolHandler -> openFileUrlPath -> file-URL ipcMain handler at shell.ts:398; Electron main
+danny-avila/LibreChat	packages/api/src/openapi/router.ts	63	readFileSync	fp-once	fp-once	fp-once	readSpec guarded by cachedSpec === undefined; called from GET openapi.json handler
+Budibase/server	packages/server/src/sdk/plugins/update.ts	77	existsSync	tp	tp	tp	safeRemoveDirectory -> applyPluginUpdates -> applyUpdates controller, POST /api/plugin/updates
+danny-avila/LibreChat	client/dev/sharepoint/files.ts	293	deflateSync	fp-tooling	fp-tooling	fp-tooling	client/dev/sharepoint mock, served only by the Vite dev server plugin sharePointMock
+Dokploy/dokploy	apps/dokploy/server/static.ts	42	existsSync	tp	tp	tp	createStaticHandler handler -> createUiHandler production handler -> server.on('request')
+growthbook/growthbook	packages/back-end/src/app.ts	220	existsSync	fp-once	fp-once	fp-once	GET /robots.txt guarded by if (!robotsTxt); repeats only when the file is missing
+Mintplex-Labs/anything-llm	server/utils/files/index.js	54	readdirSync	tp	tp	tp	listFolders -> GET /system/local-files handler
+pawelmalak/flame	utils/File.js	21	writeFileSync	tp	tp	tp	File.write -> updateCSS, addTheme, updateQuery controllers; PUT and POST routes
+Budibase/server	packages/server/src/api/controllers/static/index.ts	713	existsSync	tp	tp	tp	serveBuilderPreview controller route in api/routes/static.ts:35
+lightdash/lightdash	packages/backend/src/routers/projectRouter.ts	109	existsSync	tp	tp	tp	Inline handler of projectRouter GET /csv/:nanoId
+nocobase/nocobase	packages/app/app-server/src/router/openapi/docs-routes.ts	34	existsSync	tp	fp-once	fp-once	swaggerUiDirectory -> readAsset, cached per file name in assetCache -> GET /swagger/docs/:file
+linkwarden/linkwarden	apps/web/pages/api/v1/archives/index.ts	69	readFileSync	tp	tp	tp	validateFile -> handlePost -> Next API route Index, POST /api/v1/archives
+elastic/kibana	packages/kbn-mock-idp-plugin/server/plugin.ts	49	existsSync	fp-tooling	fp-tooling	fp-tooling	Kibana mock IdP plugin marked devOnly; GET /mock_idp/supported_roles, result also cached in roles
+hcengineering/platform	services/backup/backup-api-pod/src/server.ts	79	gunzipSync	tp	tp	tp	traverseBackup -> handleBackup -> GET /api/backup/:workspace/:file; not cached
+docmost/docmost	apps/server/src/core/share/share-seo.controller.ts	102	readFileSync	tp	tp	tp	Nest GET handler in ShareSeoController; reads index.html per request
+Budibase/server	packages/worker/src/api/controllers/global/templates.ts	132	writeFileSync	tp	tp	tp	exportTemplates controller, POST /api/global/template/:type/export
+evershopcommerce/evershop	packages/evershop/src/modules/cms/services/deleteFile.ts	47	unlinkSync	tp	tp	tp	localFileDeleter.delete -> deleteFile -> cms/api/fileDelete/deleteFile.js route handler
+docmost/docmost	apps/server/src/core/public-space/public-space-seo.controller.ts	64	readFileSync	tp	tp	tp	Nest @Get() getDirectoryHub handler; reads index.html per request
+Mintplex-Labs/anything-llm	server/utils/files/index.js	944	mkdirSync	tp	tp	tp	saveGeneratedImage -> generate/editImageForWorkspace -> image endpoint in endpoints/api/openai; mkdir only if missing
+FlowiseAI/Flowise	packages/server/src/services/agentflowv2-generator/index.ts	109	readFileSync	tp	tp	tp	getAllAgentflowv2Marketplaces -> generateAgentflowv2 service -> controller POST /agentflowv2-generator/generate; no cache
+CapSoftware/Cap	apps/web/utils/changelog.ts	62	readdirSync	tp	tp	tp	readPlatformDir -> getChangelogPosts -> GET /api/changelog and /status; both read request, so dynamic
+Mintplex-Labs/anything-llm	server/utils/agents/imported.js	130	writeFileSync	tp	tp	tp	updateImportedPlugin -> POST /experimental/agent-plugins/:hubId/toggle and /config
+CapSoftware/Cap	apps/web/utils/changelog.ts	67	readFileSync	tp	tp	tp	readPlatformDir -> getChangelogPosts -> GET /api/changelog and /status; both read request, so dynamic
+midday-ai/midday	packages/workbench/src/adapters/hono.ts	64	existsSync	fp-tooling	tp	tp	GET /assets/:file handler in workbench Hono app, mounted by the production worker
+linkwarden/linkwarden	apps/web/pages/api/v1/archives/[linkId].ts	308	unlinkSync	tp	tp	tp	form.parse callback in handlePost -> Next API route Index, POST /api/v1/archives/[linkId]
+Dokploy/dokploy	apps/dokploy/server/server.ts	308	statSync	tp	tp	tp	createUiHandler production branch: returned handler -> server.on('request') in server.ts:322
+linkwarden/linkwarden	apps/web/pages/api/v1/archives/[linkId].ts	74	readFileSync	tp	tp	tp	validateFile -> handlePost (form.parse callback) -> Next API route Index, POST /api/v1/archives/[linkId]
+sct/overseerr	server/routes/settings/index.ts	402	readFileSync	tp	tp	tp	Inline handler of settingsRoutes GET /logs; reads whole log file per request
+TriliumNext/Trilium	apps/desktop/src/services/shell.ts	448	openSync	tp	tp	tp	openWithPortalChooser -> ipcMain.handle open-custom in Electron main (Linux)
+midday-ai/midday	packages/workbench/src/adapters/hono.ts	108	readFileSync	fp-tooling	tp	tp	GET * page handler in workbench Hono app; reads index.html per request, production worker
+Dokploy/dokploy	apps/dokploy/server/static.ts	42	statSync	tp	tp	tp	createStaticHandler handler -> createUiHandler production handler -> server.on('request')
+growthbook/growthbook	packages/front-end/pages/api/init.ts	82	existsSync	tp	tp	tp	Next API route handler pages/api/init.ts; checks config.yml per request
+evershopcommerce/evershop	packages/evershop/src/modules/cms/services/renameFile.ts	140	existsSync	tp	tp	tp	localFileRenamer.rename -> renameFile -> cms/api/fileRename/renameFile.js route handler
+civitai/civitai	.claude/skills/browser-automation/server.mjs	138	existsSync	fp-tooling	fp-tooling	fp-tooling	entry: path, .claude/skills browser automation server; runFlow in a local developer tool
+civitai/civitai	.claude/skills/browser-automation/server.mjs	51	existsSync	fp-tooling	fp-tooling	fp-tooling	entry: path, .claude/skills browser automation server; module or metadata load in a local developer tool
+docmost/docmost	apps/server/src/core/public-space/public-space-seo.controller.ts	94	existsSync	tp	tp	tp	Nest GET :spaceSlug handler getPublicSpacePage in PublicSpaceSeoController
+simstudioai/sim	apps/sim/connectors/website/website.integration.ts	59	gzipSync	fp-tooling	fp-tooling	fp-tooling	entry: path, *.integration.ts vitest suite; gzipBomb fixture

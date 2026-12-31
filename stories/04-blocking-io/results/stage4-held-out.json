@@ -1,0 +1,1640 @@
+[
+{
+"repo": "elastic__kibana",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/kbn-mock-idp-plugin/server/plugin.ts",
+"line": 49
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/back-end/src/api/api.router.ts",
+"line": 68
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/back-end/src/api/api.router.ts",
+"line": 69
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/back-end/src/app.ts",
+"line": 220
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/back-end/src/app.ts",
+"line": 221
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/back-end/src/util/build.ts",
+"line": 15
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/back-end/src/util/build.ts",
+"line": 16
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/back-end/src/util/build.ts",
+"line": 18
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/back-end/src/util/build.ts",
+"line": 19
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/back-end/src/util/build.ts",
+"line": 35
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/back-end/src/util/build.ts",
+"line": 36
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/front-end/pages/api/init.ts",
+"line": 82
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/front-end/pages/api/init.ts",
+"line": 91
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/front-end/pages/api/init.ts",
+"line": 92
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/front-end/pages/api/init.ts",
+"line": 97
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/front-end/pages/api/init.ts",
+"line": 98
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/front-end/pages/api/init.ts",
+"line": 107
+},
+{
+"repo": "growthbook__growthbook",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/front-end/pages/api/init.ts",
+"line": 108
+},
+{
+"repo": "highlight__highlight",
+"rule": "blocking-io/sync-zlib-operation",
+"severity": "high",
+"file": "packages/ai/src/s3.ts",
+"line": 26
+},
+{
+"repo": "lightdash__lightdash",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/backend/src/routers/projectRouter.ts",
+"line": 109
+},
+{
+"repo": "logto-io__logto",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/tunnel/src/commands/tunnel/utils.ts",
+"line": 99
+},
+{
+"repo": "thelounge__thelounge",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/plugins/uploader.ts",
+"line": 218
+},
+{
+"repo": "thelounge__thelounge",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/plugins/uploader.ts",
+"line": 163
+},
+{
+"repo": "thelounge__thelounge",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/plugins/uploader.ts",
+"line": 164
+},
+{
+"repo": "thelounge__thelounge",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/plugins/uploader.ts",
+"line": 224
+},
+{
+"repo": "Budibase__server",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/server/src/api/controllers/static/index.ts",
+"line": 544
+},
+{
+"repo": "Budibase__server",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/server/src/api/controllers/static/index.ts",
+"line": 713
+},
+{
+"repo": "Budibase__server",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/server/src/sdk/plugins/update.ts",
+"line": 77
+},
+{
+"repo": "Budibase__server",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/worker/src/api/controllers/global/templates.ts",
+"line": 132
+},
+{
+"repo": "CapSoftware__Cap",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "apps/media-server/src/lib/container-memory.ts",
+"line": 74
+},
+{
+"repo": "CapSoftware__Cap",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "apps/web/utils/changelog.ts",
+"line": 62
+},
+{
+"repo": "CapSoftware__Cap",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "apps/web/utils/changelog.ts",
+"line": 67
+},
+{
+"repo": "CapSoftware__Cap",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/web/utils/changelog.ts",
+"line": 61
+},
+{
+"repo": "Dokploy__dokploy",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/dokploy/server/server.ts",
+"line": 307
+},
+{
+"repo": "Dokploy__dokploy",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/dokploy/server/server.ts",
+"line": 308
+},
+{
+"repo": "Dokploy__dokploy",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/dokploy/server/static.ts",
+"line": 42
+},
+{
+"repo": "Dokploy__dokploy",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/dokploy/server/static.ts",
+"line": 42
+},
+{
+"repo": "Fallenbagel__jellyseerr",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/routes/settings/index.ts",
+"line": 655
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "packages/server/src/services/agentflowv2-generator/index.ts",
+"line": 109
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "packages/server/src/services/log/index.ts",
+"line": 76
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "packages/server/src/services/marketplaces/index.ts",
+"line": 37
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "packages/server/src/services/marketplaces/index.ts",
+"line": 58
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "packages/server/src/services/marketplaces/index.ts",
+"line": 99
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "packages/server/src/services/versions/index.ts",
+"line": 18
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/server/src/enterprise/utils/sendEmail.ts",
+"line": 100
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/server/src/services/agentflowv2-generator/index.ts",
+"line": 105
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/server/src/services/marketplaces/index.ts",
+"line": 33
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/server/src/services/marketplaces/index.ts",
+"line": 55
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/server/src/services/marketplaces/index.ts",
+"line": 96
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-crypto-operation",
+"severity": "high",
+"file": "packages/server/src/utils/apiKey.ts",
+"line": 19
+},
+{
+"repo": "FlowiseAI__Flowise",
+"rule": "blocking-io/sync-crypto-operation",
+"severity": "high",
+"file": "packages/server/src/utils/apiKey.ts",
+"line": 31
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/agents/imported.js",
+"line": 102
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 49
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 52
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 54
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 89
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 92
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 100
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 336
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 337
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 346
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 351
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 540
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 781
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 795
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/index.js",
+"line": 795
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/purgeDocument.js",
+"line": 71
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/purgeDocument.js",
+"line": 78
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/utils/files/purgeDocument.js",
+"line": 90
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/processSingleFile/index.js",
+"line": 49
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/extensions/Confluence/index.js",
+"line": 92
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/extensions/Confluence/index.js",
+"line": 93
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/extensions/ObsidianVault/index.js",
+"line": 38
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/extensions/ObsidianVault/index.js",
+"line": 39
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/extensions/PaperlessNgx/index.js",
+"line": 62
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/extensions/PaperlessNgx/index.js",
+"line": 63
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/extensions/WebsiteDepth/index.js",
+"line": 283
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/extensions/WebsiteDepth/index.js",
+"line": 284
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/extensions/YoutubeTranscript/index.js",
+"line": 158
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/extensions/YoutubeTranscript/index.js",
+"line": 159
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/files/index.js",
+"line": 32
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/files/index.js",
+"line": 87
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/files/index.js",
+"line": 90
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/files/index.js",
+"line": 133
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/files/index.js",
+"line": 134
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/files/index.js",
+"line": 140
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/WhisperProviders/ffmpeg/index.js",
+"line": 82
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/WhisperProviders/ffmpeg/index.js",
+"line": 85
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "collector/utils/WhisperProviders/ffmpeg/index.js",
+"line": 85
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/endpoints/api/document/index.js",
+"line": 1041
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/endpoints/api/document/index.js",
+"line": 1049
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/endpoints/api/document/index.js",
+"line": 1301
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/endpoints/document.js",
+"line": 38
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/endpoints/document.js",
+"line": 46
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/endpoints/system.js",
+"line": 885
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/endpoints/system.js",
+"line": 885
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/endpoints/system.js",
+"line": 975
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/endpoints/system.js",
+"line": 975
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-child-process",
+"severity": "high",
+"file": "server/endpoints/utils.js",
+"line": 104
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/swagger/utils.js",
+"line": 36
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/swagger/utils.js",
+"line": 49
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/agents/imported.js",
+"line": 49
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/agents/imported.js",
+"line": 58
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/agents/imported.js",
+"line": 58
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/agents/imported.js",
+"line": 92
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/agents/imported.js",
+"line": 94
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/agents/imported.js",
+"line": 123
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/agents/imported.js",
+"line": 130
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/AiProviders/embeddedLemonade/recommendations.js",
+"line": 68
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 46
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 46
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 81
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 81
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 205
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 206
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 218
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 276
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 284
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 309
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 311
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 326
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 326
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 668
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 764
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 765
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 835
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 839
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 943
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 944
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/index.js",
+"line": 947
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/logo.js",
+"line": 47
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/logo.js",
+"line": 54
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/logo.js",
+"line": 64
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/logo.js",
+"line": 91
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/logo.js",
+"line": 104
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/logo.js",
+"line": 104
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/pfp.js",
+"line": 8
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/pfp.js",
+"line": 18
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/pfp.js",
+"line": 39
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/files/purgeDocument.js",
+"line": 85
+},
+{
+"repo": "Mintplex-Labs__anything-llm",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "server/utils/helpers/updateENV.js",
+"line": 1793
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "apps/server/src/routes/api/share_target.ts",
+"line": 75
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/auto_launch.ts",
+"line": 93
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/auto_launch.ts",
+"line": 94
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/backup_passphrase.ts",
+"line": 20
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/backup_passphrase.ts",
+"line": 39
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/backup_passphrase.ts",
+"line": 40
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/note_shortcuts/shortcuts.ts",
+"line": 280
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/security_settings.ts",
+"line": 12
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/security_settings.ts",
+"line": 13
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/security_settings.ts",
+"line": 22
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/shell.ts",
+"line": 59
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/shell.ts",
+"line": 100
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/shell.ts",
+"line": 235
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/shell.ts",
+"line": 448
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/shell.ts",
+"line": 458
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/shell.ts",
+"line": 553
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/startup_metrics.ts",
+"line": 62
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/startup_metrics.ts",
+"line": 63
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/desktop/src/services/transcription/index.ts",
+"line": 218
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/server/src/etapi/spec.ts",
+"line": 19
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/server/src/routes/api/database.ts",
+"line": 115
+},
+{
+"repo": "TriliumNext__Trilium",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/server/src/routes/api/database.ts",
+"line": 120
+},
+{
+"repo": "automatisch__automatisch",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/backend/src/helpers/assets-handler.js",
+"line": 22
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 91
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 97
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 119
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 120
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 51
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 55
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 62
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 85
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 115
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 138
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 142
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 159
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 224
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 224
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 225
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 225
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/browser-automation/server.mjs",
+"line": 402
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/clickup/listen.mjs",
+"line": 171
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/clickup/listen.mjs",
+"line": 297
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": ".claude/skills/clickup/listen.mjs",
+"line": 306
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "containers/image-stub/index.mjs",
+"line": 26
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "containers/image-stub/index.mjs",
+"line": 71
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "containers/image-stub/index.mjs",
+"line": 84
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "src/pages/api/internal/bundle-budget.ts",
+"line": 16
+},
+{
+"repo": "civitai__civitai",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "src/pages/api/internal/bundle-budget.ts",
+"line": 21
+},
+{
+"repo": "danny-avila__LibreChat",
+"rule": "blocking-io/sync-zlib-operation",
+"severity": "high",
+"file": "client/dev/sharepoint/files.ts",
+"line": 293
+},
+{
+"repo": "danny-avila__LibreChat",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/api/src/openapi/router.ts",
+"line": 63
+},
+{
+"repo": "docmost__docmost",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/server/src/core/public-space/public-space-seo.controller.ts",
+"line": 43
+},
+{
+"repo": "docmost__docmost",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/server/src/core/public-space/public-space-seo.controller.ts",
+"line": 64
+},
+{
+"repo": "docmost__docmost",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/server/src/core/public-space/public-space-seo.controller.ts",
+"line": 94
+},
+{
+"repo": "docmost__docmost",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/server/src/core/public-space/public-space-seo.controller.ts",
+"line": 146
+},
+{
+"repo": "docmost__docmost",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/server/src/core/share/share-seo.controller.ts",
+"line": 56
+},
+{
+"repo": "docmost__docmost",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/server/src/core/share/share-seo.controller.ts",
+"line": 102
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "packages/evershop/src/lib/response/render.ts",
+"line": 156
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "packages/evershop/src/lib/response/render.ts",
+"line": 157
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/lib/middleware/Handler.js",
+"line": 56
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/lib/response/render.ts",
+"line": 148
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/lib/util/getEnabledTheme.ts",
+"line": 20
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/lib/util/getEnabledTheme.ts",
+"line": 28
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/lib/util/getEnabledTheme.ts",
+"line": 40
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/cms/services/browFiles.ts",
+"line": 207
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/cms/services/browFiles.ts",
+"line": 220
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/cms/services/createFolder.ts",
+"line": 39
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/cms/services/deleteFile.ts",
+"line": 38
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/cms/services/deleteFile.ts",
+"line": 44
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/cms/services/deleteFile.ts",
+"line": 47
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/cms/services/renameFile.ts",
+"line": 140
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/cms/services/renameFile.ts",
+"line": 143
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/cms/services/renameFile.ts",
+"line": 148
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/cms/services/renameFile.ts",
+"line": 154
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/graphql/pages/global/[bodyParser,notFound]buildQuery[graphql].js",
+"line": 56
+},
+{
+"repo": "evershopcommerce__evershop",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/evershop/src/modules/graphql/pages/global/[bodyParser,notFound]buildQuery[graphql].js",
+"line": 74
+},
+{
+"repo": "hcengineering__platform",
+"rule": "blocking-io/sync-zlib-operation",
+"severity": "high",
+"file": "services/backup/backup-api-pod/src/server.ts",
+"line": 72
+},
+{
+"repo": "hcengineering__platform",
+"rule": "blocking-io/sync-zlib-operation",
+"severity": "high",
+"file": "services/backup/backup-api-pod/src/server.ts",
+"line": 79
+},
+{
+"repo": "hcengineering__platform",
+"rule": "blocking-io/sync-zlib-operation",
+"severity": "high",
+"file": "services/backup/backup-api-pod/src/server.ts",
+"line": 89
+},
+{
+"repo": "linkwarden__linkwarden",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/web/pages/api/v1/archives/[linkId].ts",
+"line": 74
+},
+{
+"repo": "linkwarden__linkwarden",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/web/pages/api/v1/archives/[linkId].ts",
+"line": 308
+},
+{
+"repo": "linkwarden__linkwarden",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "apps/web/pages/api/v1/archives/index.ts",
+"line": 69
+},
+{
+"repo": "midday-ai__midday",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/workbench/src/adapters/hono.ts",
+"line": 64
+},
+{
+"repo": "midday-ai__midday",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/workbench/src/adapters/hono.ts",
+"line": 68
+},
+{
+"repo": "midday-ai__midday",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/workbench/src/adapters/hono.ts",
+"line": 107
+},
+{
+"repo": "midday-ai__midday",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/workbench/src/adapters/hono.ts",
+"line": 108
+},
+{
+"repo": "nocobase__nocobase",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "packages/app/app-server/src/router/openapi/docs-routes.ts",
+"line": 34
+},
+{
+"repo": "pawelmalak__flame",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "controllers/config/updateCSS.js",
+"line": 14
+},
+{
+"repo": "pawelmalak__flame",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "utils/File.js",
+"line": 11
+},
+{
+"repo": "pawelmalak__flame",
+"rule": "blocking-io/sync-file-operation",
+"severity": "high",
+"file": "utils/File.js",
+"line": 21
+},
+{
+"repo": "sct__overseerr",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/routes/settings/index.ts",
+"line": 402
+},
+{
+"repo": "seerr-team__seerr",
+"rule": "blocking-io/sync-file-operation",
+"severity": "critical",
+"file": "server/routes/settings/index.ts",
+"line": 655
+},
+{
+"repo": "simstudioai__sim",
+"rule": "blocking-io/sync-zlib-operation",
+"severity": "high",
+"file": "apps/sim/connectors/website/website.integration.ts",
+"line": 59
+},
+{
+"repo": "simstudioai__sim",
+"rule": "blocking-io/sync-zlib-operation",
+"severity": "high",
+"file": "apps/sim/connectors/website/website.integration.ts",
+"line": 279
+}
+]

@@ -13,6 +13,7 @@ check every fix against the labels.
 | 1 | Reproduce Study 02 on its own corpus and commits, reconcile its numbers, and calibrate the four `blocking-io/*` rules core-engine already has | Done 2026-10-19 (Steps 0–5; rounds 1–2) |
 | 2 | Bring core-engine's blocking I/O detection to full coverage (every pattern Study 02's scanner or the backend detector claims) and add a Blocking I/O solution generator | Done 2026-10-19 (items 1–4) |
 | 3 | Publish the research report on stackinsight.dev | Draft 2026-10-20: `content/blocking-io-detection-story.md`; benchmark in `benchmark/`; correction added to the Study 02 article |
+| 4 | Decide what a default scan reports, and score it on applications the rules were not built on | Done 2026-12-31. Only calls that a request handler leads to. **54 of 70 sampled are real (77%)** |
 
 ## What is known going in
 
@@ -944,6 +945,41 @@ in code that serves nothing. What Stage 2 changes is the top of the list.
 Above low, there are 261 findings and they hold three quarters of the
 labelled real problems. In the sample, two thirds of the findings above low
 are `tp`.
+
+# Stage 4: what a default scan reports (2026-12-31)
+
+Stage 2 ended with 6,001 findings, of which about 7% are real, and with a severity that separates them: 16 of
+24 sampled above low, 2 `tp` in the rest. A default scan still reported all of them. In 51 applications that was
+3,192 of 8,818 findings.
+
+**The change.** A default scan now has only the calls that a request handler makes or was found to lead to, within two
+levels. The others are still found, and are reported with `--category blocking-io` or `--experimental`.
+`randomBytes` counts among the others even in a handler: 32 bytes take 1.6 µs.
+
+**The score.** The bar is that of the later stories: at least half real on code the rules were not built on.
+From the 51 applications of the loops story and the 52 of the caching story, 74 are not among this story's 250
+repositories. They have 234 findings, in 26 of the 74. One application has 90 of them, so at most four were drawn from each
+(`eval/stage4-held-out.tsv`):
+
+| Label | |
+|---|---:|
+| **`tp`** | **54 of 70 (77%)** |
+| `fp-tooling` | 10 |
+| `fp-once` | 4 |
+| `fp-startup` | 1 |
+| `fp-not-blocking` | 1 |
+
+Two readers, the second without seeing the first labels, agree on real or not for 64 (kappa 0.77). The six were settled
+the second one's way, which had followed the callers further. Three of the applications are forks of one another
+(overseerr, jellyseerr, seerr) and give the same finding.
+
+A default scan of the 51 applications now has 118 blocking I/O findings; it was 3,192.
+
+**What this costs.** At least 10 of the 40 `tp` of the first two stages are at low, so a default scan does not have them: menu
+actions in Electron, jobs, routes registered in ways the rules do not know.
+
+**Real is not the same as slow.** Most of the 54 are an `existsSync` or a small file, which takes microseconds on a
+local disk. It is worth changing where the file is large, the disk is remote, or it is `scryptSync`.
 
 ## Reproduce
 

@@ -313,6 +313,50 @@ out of the schema file.
 
 ---
 
+## Stage 4: the query rules (2026-12-31)
+
+core-engine has three more rules in this category. They read the queries in the code: a `where`, an
+`orderBy`, or several fields together with no index. They were never checked against real code, and made
+1,915 of the 8,818 findings of a default scan of 51 applications. The criteria (`eval/query-rules-criteria.md`)
+were written before any of those findings was read.
+
+**What was wrong.** The rules asked for an index on every column in a `where`. In
+`where: { id, deletedAt: null }` the primary key finds the row, and `deletedAt` was still reported. Relations
+such as `members` were reported as columns. And each query gave its own finding, so one missing index was
+counted many times.
+
+**What replaces them.** A query is reported when none of its conditions is on the first column of an index, all of
+them can be read in the code, and one is on a column that an index would help with: not a flag, an
+enum, `null`, `contains` or one fixed text. There is one finding per missing index, with the other queries that need it.
+`index/missing-composite` is gone: whether a second column is worth it depends on how many rows are left.
+
+| | Findings | Real |
+|---|---:|---:|
+| 1.8.0, 51 applications | 1,915 | not counted; 44 were looked at to find the causes |
+| New, the same 51 | 30 | 27 |
+| **`missing-filter-index`, 52 applications kept apart** | 67 | **52 (78%)** |
+| **`missing-sort-index`, the same 52** | 2 | **0** |
+
+The bar was half, so the filter rule stays in the default scan and the sort rule becomes experimental. Only 17 of the
+52 applications have a Prisma schema.
+
+Two readers labelled all 99, the second one without seeing the first labels. They agree on real or not for 94
+(kappa 0.84). The final label is the second one's, which rested on better evidence in the cases that differ: it
+found an index that exists only in a SQL migration, which the checkouts did not contain
+(`eval/query-rules-labels.tsv`).
+
+**What it still gets wrong.** 5 of the 15 are one-off migration scripts in a folder with a name it does not know, 5 are
+tables that stay small, such as subscription plans, 3 ask for an index the database would not use, and 2 have
+one already.
+
+Also fixed for `missing-fk-index`: a schema that is split over several `*.prisma` files is read, and on MySQL
+nothing is reported unless `relationMode = "prisma"` is set, because InnoDB adds the index. The figures above are not affected.
+
+A default scan of the 51 applications of the loops story now makes 3,858 findings; before this stage it was 8,818
+(`results/default-scan.json`).
+
+Not measured: whether any of these queries is slow. That needs the size of the table.
+
 ## Reproducing
 
 Scripts run in this order; each reads what the one before wrote.
@@ -326,6 +370,9 @@ node scripts/stratify.mjs                            # → data/by-size.tsv (all
 node scripts/fetch-providers.mjs                     # → data/providers.tsv
 node scripts/by-provider.mjs                         # → data/by-provider.tsv, the headline and tables above
 node scripts/sample-verify.mjs                       # → data/verification.md, for manual review
+
+# stage 4: ROOT and LIST are the checkouts and a list of their folder names
+CORE_ENGINE=.../packages/core-engine/dist/index.js node scripts/query-rules.js <ROOT> <LIST> <out.json>
 ```
 
 `GITHUB_TOKEN` needs public repository read access only. Collection takes

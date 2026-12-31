@@ -127,3 +127,16 @@ Written before the Stage 2 coverage findings were read.
 The Stage 2 findings are labelled in full rather than sampled, because there
 are few of them. The labels are in `eval/s2-coverage-labels.tsv`, with ids
 N01–N45 for coverage and I01–I25 for isolated-vm.
+
+### Amendment 2026-12-31 (Stage 4): what a default scan reports
+
+Written after the Stage 4 sample was labelled. It records the change and does not alter a label.
+
+- A default scan reports only calls that a request handler makes or was found to
+  lead to. The rest needs `--category blocking-io` or `--experimental`.
+- `randomBytes` and `randomFillSync` are always `low`, in a handler too.
+- The bar is that of the later stories: at least half of a sample must be `tp`,
+  on applications that are not among this story's 250 repositories. At most four
+  findings are drawn from each application.
+- The labels and the entry point rule are the ones above. They are in
+  `eval/stage4-held-out.tsv`.
