@@ -1,0 +1,302 @@
+{
+ "half": "second",
+ "repositories": 970,
+ "files": 407669,
+ "rules": {
+  "bundle-model.js": "087651cbd44321c02f31ce67c0eda9cb",
+  "bundle-rules.js": "cccefc93c4396843f1fe59a2f2ddf017"
+ },
+ "findings": 31,
+ "repositoriesWithFindings": 29,
+ "byRule": {
+  "bundle/whole-library": 28,
+  "bundle/icon-set-by-name": 3
+ },
+ "byTitle": {
+  "All of lodash is sent to the browser": 23,
+  "All of crypto-js is sent to the browser": 3,
+  "All of @uiw/codemirror-extensions-langs is sent to the browser": 2,
+  "Every icon of lucide-react is sent to the browser": 3
+ },
+ "list": [
+  {
+   "repo": "angular-university/angular-security-course",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "src/app/common/rbac-allow.directive.ts",
+   "line": 8,
+   "title": "All of lodash is sent to the browser",
+   "description": "2 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: intersection."
+  },
+  {
+   "repo": "backstage/backstage",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/catalog-model/src/entity/policies/DefaultNamespaceEntityPolicy.ts",
+   "line": 17,
+   "title": "All of lodash is sent to the browser",
+   "description": "38 files import 'lodash' in packages/app by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: capitalize, compact, debounce, groupBy, intersection, isArray and 16 more."
+  },
+  {
+   "repo": "BoostIO/BoostNote-App",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "src/cloud/components/Application.tsx",
+   "line": 75,
+   "title": "All of lodash is sent to the browser",
+   "description": "24 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: capitalize, difference, isArray, isEmpty, isEqual, isNumber and 4 more."
+  },
+  {
+   "repo": "casdoor/casdoor",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "web/src/auth/Obfuscator.js",
+   "line": 15,
+   "title": "All of crypto-js is sent to the browser",
+   "description": "2 files import 'crypto-js' in web by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: AES, DES, SHA256, enc, lib, mode and 1 more."
+  },
+  {
+   "repo": "casdoor/casdoor",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "web/src/common/Editor.js",
+   "line": 18,
+   "title": "All of @uiw/codemirror-extensions-langs is sent to the browser",
+   "description": "One file imports '@uiw/codemirror-extensions-langs' in web by an entry that a bundler cannot cut down, so all of it is included: about 525 KB gzipped. Used: css, html, javascript, json, xml."
+  },
+  {
+   "repo": "chaos-mesh/chaos-mesh",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "ui/app/src/components/AutoForm/data.ts",
+   "line": 17,
+   "title": "All of lodash is sent to the browser",
+   "description": "21 files import 'lodash' in ui/app by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: constant, debounce, defaults, differenceBy, every, flattenDeep and 19 more."
+  },
+  {
+   "repo": "commercelayer/commercelayer-react-components",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/react-components/src/utils/getPrices.tsx",
+   "line": 1,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' in packages/react-components by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: first, has, isArray, isEmpty."
+  },
+  {
+   "repo": "CorentinTh/it-tools",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "src/tools/otp-code-generator-and-validator/otp.service.ts",
+   "line": 1,
+   "title": "All of crypto-js is sent to the browser",
+   "description": "One file imports 'crypto-js' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: HmacSHA1, enc. Component files (.vue, .svelte) are not read, so there may be more."
+  },
+  {
+   "repo": "discordjs/discord.js",
+   "rule": "bundle/icon-set-by-name",
+   "severity": "medium",
+   "file": "apps/guide/src/lib/source.ts",
+   "line": 2,
+   "title": "Every icon of lucide-react is sent to the browser",
+   "description": "Icons of 'lucide-react' are looked up by name in apps/guide, so the bundler has to keep the whole set: about 168 KB gzipped."
+  },
+  {
+   "repo": "elastic/eui",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/eui-theme-common/src/services/vis_color_store.ts",
+   "line": 12,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' in packages/docusaurus-preset by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: uniqueId."
+  },
+  {
+   "repo": "gatsbyjs/gatsby",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "deprecated-packages/gatsby-admin/src/components/recipes-gui/index.js",
+   "line": 12,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' in deprecated-packages/gatsby-admin by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: groupBy."
+  },
+  {
+   "repo": "gatsbyjs/gatsby",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "deprecated-packages/gatsby-recipes/src/renderer/render.js",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' in deprecated-packages/gatsby-recipes by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: throttle."
+  },
+  {
+   "repo": "hasura/graphql-engine",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "frontend/libs/console/legacy-ce/src/lib/features/ConnectDBRedesign/hooks/useConnectDatabaseDrivers.tsx",
+   "line": 1,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' in frontend by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: sortBy, uniqBy."
+  },
+  {
+   "repo": "jeecgboot/jeecg-boot",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "jeecgboot-vue3/src/utils/cipher.ts",
+   "line": 8,
+   "title": "All of crypto-js is sent to the browser",
+   "description": "One file imports 'crypto-js' in jeecgboot-vue3 by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: mode. Component files (.vue, .svelte) are not read, so there may be more."
+  },
+  {
+   "repo": "lusaxweb/vuesax-next",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/vuesax/src/components/vsTable/Base/vsTable.ts",
+   "line": 1,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' in packages/vuesax by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: isArray. Component files (.vue, .svelte) are not read, so there may be more."
+  },
+  {
+   "repo": "mattermost/focalboard",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "webapp/src/components/markdownEditorInput/markdownEditorInput.tsx",
+   "line": 15,
+   "title": "All of lodash is sent to the browser",
+   "description": "4 files import 'lodash' in webapp by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: debounce."
+  },
+  {
+   "repo": "Molunerfinn/PicGo",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "src/renderer/hooks/useConfigForm.ts",
+   "line": 1,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: cloneDeep, union. Component files (.vue, .svelte) are not read, so there may be more."
+  },
+  {
+   "repo": "novu-co/novu",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "apps/dashboard/src/components/contexts/context-overview.tsx",
+   "line": 4,
+   "title": "All of @uiw/codemirror-extensions-langs is sent to the browser",
+   "description": "10 files import '@uiw/codemirror-extensions-langs' in apps/dashboard by an entry that a bundler cannot cut down, so all of it is included: about 525 KB gzipped. Used: go, javascript, json, php, python, shell and 2 more."
+  },
+  {
+   "repo": "papercups-io/papercups",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "assets/src/components/auth/SocketProvider.tsx",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "14 files import 'lodash' in assets by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: capitalize, debounce, isObject, range, throttle."
+  },
+  {
+   "repo": "pingcap/tidb-dashboard",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "ui/packages/tidb-dashboard-lib/src/apps/ContinuousProfiling/pages/Detail.tsx",
+   "line": 7,
+   "title": "All of lodash is sent to the browser",
+   "description": "24 files import 'lodash' in ui/packages/tidb-dashboard-for-op by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: assign, capitalize, clone, debounce, groupBy, isEqual and 12 more."
+  },
+  {
+   "repo": "portainer/portainer",
+   "rule": "bundle/icon-set-by-name",
+   "severity": "medium",
+   "file": "app/react/components/Icon.tsx",
+   "line": 3,
+   "title": "Every icon of lucide-react is sent to the browser",
+   "description": "Icons of 'lucide-react' are looked up by name, so the bundler has to keep the whole set: about 168 KB gzipped."
+  },
+  {
+   "repo": "prestashop/prestashop",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "admin-dev/themes/new-theme/js/app/pages/stock/store/actions.ts",
+   "line": 29,
+   "title": "All of lodash is sent to the browser",
+   "description": "6 files import 'lodash' in admin-dev/themes/new-theme by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: find, findIndex, forEach, isArray, isNil, omitBy and 2 more. Component files (.vue, .svelte) are not read, so there may be more."
+  },
+  {
+   "repo": "qdrant/qdrant-web-ui",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "src/components/CodeEditorWindow/Menu/CommandsDrawer/CommandSearch.jsx",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "5 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: debounce, escapeRegExp, isObject."
+  },
+  {
+   "repo": "ReactiveX/rxjs",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "apps/rxjs.dev/tools/transforms/angular-api-package/processors/extractDecoratedClasses.js",
+   "line": 1,
+   "title": "All of lodash is sent to the browser",
+   "description": "3 files import 'lodash' in apps/rxjs.dev by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: forEach."
+  },
+  {
+   "repo": "standardnotes/app",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/models/src/Domain/Runtime/Collection/Collection.ts",
+   "line": 2,
+   "title": "All of lodash is sent to the browser",
+   "description": "3 files import 'lodash' in packages/web by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: escape, find, isArray, mergeWith, remove, uniq and 1 more."
+  },
+  {
+   "repo": "stream-labs/streamlabs-obs",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "app/components-react/root/Chat.tsx",
+   "line": 7,
+   "title": "All of lodash is sent to the browser",
+   "description": "6 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: capitalize, debounce, pick, sample, sortBy. Component files (.vue, .svelte) are not read, so there may be more."
+  },
+  {
+   "repo": "traefik/traefik",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "webui/src/components/resources/UsedByRoutersSection.tsx",
+   "line": 2,
+   "title": "All of lodash is sent to the browser",
+   "description": "2 files import 'lodash' in webui by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: isUndefined, omitBy, orderBy."
+  },
+  {
+   "repo": "usebruno/bruno",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/bruno-app/src/components/CodeEditor/index.js",
+   "line": 9,
+   "title": "All of lodash is sent to the browser",
+   "description": "44 files import 'lodash' in packages/bruno-app by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: cloneDeep, debounce, each, escapeRegExp, filter, find and 10 more."
+  },
+  {
+   "repo": "vendure-ecommerce/vendure",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/admin-ui/src/lib/core/src/providers/breadcrumb/breadcrumb.service.ts",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' in packages/ui-devkit by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: flatten."
+  },
+  {
+   "repo": "vercel/next.js",
+   "rule": "bundle/icon-set-by-name",
+   "severity": "medium",
+   "file": "turbopack/benchmark-apps/lucide-react-all/App.tsx",
+   "line": 2,
+   "title": "Every icon of lucide-react is sent to the browser",
+   "description": "Icons of 'lucide-react' are looked up by name in turbopack/benchmark-apps, so the bundler has to keep the whole set: about 168 KB gzipped."
+  },
+  {
+   "repo": "zulip/zulip",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "web/src/activity_ui.ts",
+   "line": 2,
+   "title": "All of lodash is sent to the browser",
+   "description": "63 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: debounce, difference, escape, escapeRegExp, isEqual, max and 9 more."
+  }
+ ]
+}

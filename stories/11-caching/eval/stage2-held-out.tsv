@@ -1,0 +1,20 @@
+set	repo	file	first_line	line	first	second	label	note
+held-out-1	cypress-io/cypress	packages/frontend-shared/src/components/Checkbox.cy.tsx	11	15	fp-tooling	fp-tooling	fp-tooling	Cypress component test (.cy.tsx)
+held-out-1	knex/knex	test-tsd/select.test-d.ts	20	22	fp-tooling	fp-tooling	fp-tooling	Type test (tsd) in test-tsd; checks types only
+held-out-1	loopbackio/loopback-next	packages/repository-tests/src/crud/relations/acceptance/has-one.relation.polymorphic.acceptance.ts	196	201	fp-tooling	fp-tooling	fp-tooling	Shared acceptance test suite in the repository-tests package
+held-out-1	meteor/meteor	packages/accounts-password/password_argon_tests.js	69	74	fp-tooling	fp-tooling	fp-tooling	Test file password_argon_tests.js
+held-out-1	meteor/meteor	packages/accounts-password/password_tests.js	1241	1246	fp-tooling	fp-tooling	fp-tooling	Test file password_tests.js
+held-out-1	signalapp/Signal-Desktop	ts/test-electron/services/MessageCache_test.preload.ts	70	80	fp-tooling	fp-tooling	fp-tooling	Test file under ts/test-electron
+held-out-2	civitai/civitai	src/server/games/daily-challenge/challenge-engine-rolling-swiss.ts	207	218	tp	tp	tp	The state is read to see if it is empty, then the loop ends and it is read again. Once per close of a challenge
+held-out-2	danny-avila/LibreChat	packages/data-schemas/src/app/conformance.ts	456	461	fp-tooling	fp-tooling	fp-tooling	conformance.ts is a shared contract test suite; second list checks that the order is stable
+held-out-2	evershopcommerce/evershop	packages/evershop/src/modules/pageBuilder/api/updateRolloutPlan/updateRolloutPlan.ts	73	122	fp-changed	fp-changed	fp-changed	An UPDATE of the same row through pool.query stands between the two
+held-out-2	langfuse/langfuse	web/src/features/annotation-queues/components/AnnotationQueueItemNav.clienttest.tsx	69	88	fp-tooling	fp-tooling	fp-tooling	Client test; component rerendered between the two
+held-out-2	langfuse/langfuse	web/src/features/annotation-queues/components/AnnotationQueuesItem.clienttest.tsx	370	379	fp-tooling	fp-tooling	fp-tooling	Client test; second findByText waits for the screen after navigating back
+held-out-2	langfuse/langfuse	web/src/features/annotation-queues/components/AnnotationQueuesItem.clienttest.tsx	376	382	fp-tooling	fp-tooling	fp-tooling	Client test; second findByText waits for the screen after a click
+held-out-2	langfuse/langfuse	web/src/features/scores/components/DualAnnotationContent.clienttest.tsx	1815	1833	fp-tooling	fp-tooling	fp-tooling	Client test; tooltip looked up after a second focus event
+held-out-2	langfuse/langfuse	web/src/features/scores/components/DualAnnotationContent.clienttest.tsx	1901	1909	fp-tooling	fp-tooling	fp-tooling	Client test; form unmounted and rendered again between the two
+held-out-2	misskey-dev/misskey	packages/backend/src/core/NoteCreateService.ts	454	463	fp-other-run	fp-other-run	fp-other-run	The second only runs if the first did not run or found nothing
+held-out-2	misskey-dev/misskey	packages/backend/src/core/NoteCreateService.ts	614	627	tp	tp	tp	The author of the note that is replied to is loaded for the mentions, and again for the recipients
+held-out-2	simstudioai/sim	apps/sim/lib/auth/sso/application/provider-settings.integration.ts	745	758	fp-tooling	fp-tooling	fp-tooling	Integration test; a save completes between the two selects
+held-out-2	simstudioai/sim	apps/sim/lib/billing/application/organization-billing/get-organization-plan-seats.integration.ts	108	118	fp-tooling	fp-tooling	fp-tooling	Integration test (.integration.ts); session mocked to null between the two fetches
+held-out-2	simstudioai/sim	apps/sim/lib/knowledge/__integration__/provider-processing-recovery.integration.ts	353	365	fp-tooling	fp-tooling	fp-tooling	Integration test under __integration__

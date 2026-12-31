@@ -1,0 +1,117 @@
+[
+ {
+  "name": "the same query twice, in one function",
+  "truth": "twice",
+  "code": "export async function show(id) {\n  const user = await prisma.user.findUnique({ where: { id } });\n  if (!user) return null;\n  const owner = await prisma.user.findUnique({ where: { id } });\n  return { user, owner };\n}",
+  "study11": [
+   "repeated_db_query"
+  ],
+  "core_engine": [
+   "caching/repeated-query"
+  ]
+ },
+ {
+  "name": "the same query twice, the second in a branch",
+  "truth": "twice",
+  "code": "export async function show(id, full) {\n  const user = await prisma.user.findUnique({ where: { id } });\n  if (full) {\n    const again = await prisma.user.findUnique({ where: { id } });\n    return { user, again };\n  }\n  return user;\n}",
+  "study11": [
+   "repeated_db_query"
+  ],
+  "core_engine": [
+   "caching/repeated-query"
+  ]
+ },
+ {
+  "name": "the same request twice",
+  "truth": "twice",
+  "code": "export async function load(id) {\n  const a = await axios.get(`/api/users/${id}`);\n  const b = await axios.get(`/api/users/${id}`);\n  return [a, b];\n}",
+  "study11": [
+   "repeated_http_fetch"
+  ],
+  "core_engine": [
+   "caching/repeated-query"
+  ]
+ },
+ {
+  "name": "a repository method twice",
+  "truth": "twice",
+  "code": "export async function show(id) {\n  const user = await userRepository.findById(id);\n  const owner = await userRepository.findById(id);\n  return { user, owner };\n}",
+  "study11": [],
+  "core_engine": [
+   "caching/repeated-query"
+  ]
+ },
+ {
+  "name": "the same query in two functions",
+  "truth": "fine",
+  "code": "export async function show(id) {\n  return await prisma.user.findUnique({ where: { id } });\n}\nexport async function edit(id) {\n  return await prisma.user.findUnique({ where: { id } });\n}",
+  "study11": [
+   "repeated_db_query"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "the same query in two branches",
+  "truth": "fine",
+  "code": "export async function show(id, full) {\n  if (full) {\n    return { user: await prisma.user.findUnique({ where: { id } }) };\n  }\n  return await prisma.user.findUnique({ where: { id } });\n}",
+  "study11": [
+   "repeated_db_query"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "read, write, read again",
+  "truth": "fine",
+  "code": "export async function rename(id, name) {\n  const before = await prisma.user.findUnique({ where: { id } });\n  await prisma.user.update({ where: { id }, data: { name } });\n  const after = await prisma.user.findUnique({ where: { id } });\n  return { before, after };\n}",
+  "study11": [
+   "repeated_db_query"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "the same query, once each on two rows",
+  "truth": "fine",
+  "code": "export async function pair(a, b) {\n  const x = await prisma.user.findUnique({ where: { id: a } });\n  const y = await prisma.user.findUnique({ where: { id: b } });\n  return [x, y];\n}",
+  "study11": [
+   "repeated_db_query"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "parseInt(id) twice",
+  "truth": "fine",
+  "code": "export function pair(id) {\n  const a = parseInt(id, 10);\n  const b = parseInt(id, 10);\n  return a + b;\n}",
+  "study11": [
+   "repeated_pure_compute"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "JSON.parse of a short text twice",
+  "truth": "fine",
+  "code": "export function pair(text) {\n  const a = JSON.parse(text);\n  const b = JSON.parse(text);\n  return [a, b];\n}",
+  "study11": [],
+  "core_engine": []
+ },
+ {
+  "name": "Array.find twice, for two things",
+  "truth": "fine",
+  "code": "export function pair(items, a, b) {\n  const x = items.find((i) => i.id === a);\n  const y = items.find((i) => i.id === b);\n  return [x, y];\n}",
+  "study11": [],
+  "core_engine": []
+ },
+ {
+  "name": "Map.get twice",
+  "truth": "fine",
+  "code": "export function pair(map, id) {\n  if (map.get(id)) return map.get(id).name;\n  return map.get(id);\n}",
+  "study11": [],
+  "core_engine": []
+ },
+ {
+  "name": "a handler with one request",
+  "truth": "fine",
+  "code": "export async function handleSubmit(form) {\n  const res = await fetch('/api/orders', { method: 'POST', body: form });\n  return res.json();\n}",
+  "study11": [],
+  "core_engine": []
+ }
+]

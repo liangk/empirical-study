@@ -1,0 +1,28 @@
+{
+ "set": "new-apps",
+ "repositories": 52,
+ "findings": 3,
+ "list": [
+  {
+   "repo": "civitai/civitai",
+   "file": "src/server/games/daily-challenge/challenge-engine-rolling-swiss.ts",
+   "first": 207,
+   "line": 218,
+   "title": "The same query is sent twice: store.getSwissState(ctx.challengeId)"
+  },
+  {
+   "repo": "misskey-dev/misskey",
+   "file": "packages/backend/src/core/NoteCreateService.ts",
+   "first": 614,
+   "line": 627,
+   "title": "The same query is sent twice: this.usersRepository.findOneByOrFail({ id: data.reply!.us..."
+  },
+  {
+   "repo": "refly-ai/refly",
+   "file": "apps/api/src/modules/tool/tool.service.ts",
+   "first": 1627,
+   "line": 1699,
+   "title": "The same query is sent twice: this.prisma.toolset.findFirst({ where: { uid: user.uid, k..."
+  }
+ ]
+}

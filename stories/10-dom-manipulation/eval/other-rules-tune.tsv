@@ -1,0 +1,31 @@
+n	repo	file	line	rule	label	note
+1	BabylonJS/Babylon.js	packages/dev/sharedUiComponents/src/nodeGraphSystem/graphFrame.ts	458	innerhtml-user-input	tp	the name of a frame in a node graph, also from a graph that somebody else shared
+2	facebook/react	packages/react-devtools-shell/src/app/Iframe/index.js	44	document-write	fp-needed	writes the page of a new iframe
+3	jonobr1/two.js	src/two.js	1198	innerhtml-user-input	fp-trusted	an SVG file that the caller asks to load
+4	mrdoob/three.js	editor/js/libs/ui.js	153	innerhtml-user-input	fp-trusted	a helper of the editor, called with its own texts
+5	olifolkerd/tabulator	src/js/core/cell/Cell.js	104	innerhtml-user-input	unsure	only runs without the format module; the default formatter escapes
+6	olifolkerd/tabulator	src/js/modules/Export/Export.js	406	innerhtml-user-input	fp-trusted	the title of a column
+7	olifolkerd/tabulator	src/js/modules/Export/Export.js	463	innerhtml-user-input	tp	the header of a group is the value of a cell, and the default one does not escape it
+8	olifolkerd/tabulator	src/js/modules/Export/Export.js	558	innerhtml-user-input	unsure	the raw value of a cell, but only with formatCells: false
+9	olifolkerd/tabulator	src/js/modules/Page/defaults/pageCounters/pages.js	11	innerhtml-user-input	fp-trusted	a word or a number of the table itself
+10	olifolkerd/tabulator	src/js/modules/Page/defaults/pageCounters/pages.js	17	innerhtml-user-input	fp-trusted	a word or a number of the table itself
+11	olifolkerd/tabulator	src/js/modules/Page/defaults/pageCounters/pages.js	23	innerhtml-user-input	fp-trusted	a word or a number of the table itself
+12	olifolkerd/tabulator	src/js/modules/Page/defaults/pageCounters/rows.js	10	innerhtml-user-input	fp-trusted	a word or a number of the table itself
+13	olifolkerd/tabulator	src/js/modules/Page/defaults/pageCounters/rows.js	14	innerhtml-user-input	fp-trusted	a word or a number of the table itself
+14	olifolkerd/tabulator	src/js/modules/Page/defaults/pageCounters/rows.js	18	innerhtml-user-input	fp-trusted	a word or a number of the table itself
+15	olifolkerd/tabulator	src/js/modules/Page/Page.js	306	innerhtml-user-input	fp-trusted	the text of a button, from the language file
+16	olifolkerd/tabulator	src/js/modules/Page/Page.js	352	innerhtml-user-input	fp-trusted	the text of a button, from the language file
+17	olifolkerd/tabulator	src/js/modules/Page/Page.js	361	innerhtml-user-input	fp-trusted	the text of a button, from the language file
+18	olifolkerd/tabulator	src/js/modules/Page/Page.js	370	innerhtml-user-input	fp-trusted	the text of a button, from the language file
+19	olifolkerd/tabulator	src/js/modules/Page/Page.js	379	innerhtml-user-input	fp-trusted	the text of a button, from the language file
+20	olifolkerd/tabulator	src/js/modules/Page/Page.js	414	innerhtml-user-input	fp-trusted	the text of a button, from the language file
+21	olifolkerd/tabulator	src/js/modules/ResponsiveLayout/ResponsiveLayout.js	344	innerhtml-user-input	fp-cleaned	goes through the formatter of the column, and the default one escapes
+22	Countly/countly-server	frontend/express/public/javascripts/utils/highlight/highlight.pack.js	2	innerhtml-user-input	fp-tooling	a minified copy of highlight.js
+23	Countly/countly-server	frontend/express/public/javascripts/utils/highlight/highlight.pack.js	2	innerhtml-user-input	fp-tooling	a minified copy of highlight.js
+24	RocketChat/Rocket.Chat	packages/livechat/src/components/Composer/index.tsx	204	innerhtml-user-input	fp-trusted	the text the same person is typing
+25	TryGhost/Ghost	ghost/admin/app/components/member-attribution/source-attribution-chart.js	81	innerhtml-user-input	fp-trusted	the colours of the chart
+26	appsmithorg/appsmith	app/client/src/utils/autocomplete/CodemirrorTernService.ts	614	innerhtml-user-input	fp-trusted	keywords of JavaScript
+27	highlight/highlight	frontend/src/pages/Player/PlayerHook/utils/index.tsx	724	innerhtml-user-input	fp-trusted	style sheets in the code
+28	n8n-io/n8n	packages/frontend/editor-ui/src/app/stores/settings.store.ts	237	document-write	fp-needed	replaces the page with a warning on purpose
+29	posthog/posthog	frontend/src/toolbar/experiments/WebExperimentTransformField.tsx	86	innerhtml-user-input	fp-trusted	HTML that the person writes for their own page
+30	thelounge/thelounge	client/js/settings.ts	140	innerhtml-user-input	fp-trusted	the person's own CSS, in a style element

@@ -1,0 +1,28 @@
+repo	application	library	imports	label	saving_bytes	note
+RocketChat/Rocket.Chat	apps/meteor	lodash	5	tp	25728	One import in the client, for debounce. Client files only
+RocketChat/Rocket.Chat	apps/meteor	underscore	49	fp-cheap	5756	All of underscore is 7.6 KB
+RocketChat/Rocket.Chat	apps/uikit-playground	lodash	1	fp-not-shipped		A playground
+TryGhost/Ghost	apps/admin-x-settings	validator	17	tp	38284	4 functions
+TryGhost/Ghost	ghost/admin	validator	23	tp	38001	5 functions
+apitable/apitable	packages/datasheet	lodash	219	fp-still-there	-3393	@apitable/i18n imports the whole library. 64 functions are used
+appsmithorg/appsmith	app/client	lodash	536	fp-shaken		babel-plugin-lodash. The whole library stays by intention: people's own code may use it
+baptisteArno/typebot.io	apps/landing-page	validator	1	tp	42107	isURL, in the builder and the viewer
+calcom/cal.com	apps/web	lodash	18	fp-shaken		modularizeImports in next.config.ts
+calcom/cal.com	example-apps/credential-sync	lodash	1	fp-not-shipped		An example
+elastic/kibana	.	lodash	1555	fp-needed		146 functions, and chains
+ever-co/ever-gauzy	.	underscore	1	fp-not-shipped		A script that makes icons
+ever-co/ever-gauzy	apps/gauzy	underscore	40	fp-cheap	4402	All of underscore is 7.6 KB
+formbricks/formbricks	apps/web	lodash	7	fp-shaken		Next.js rewrites named imports of lodash
+growthbook/growthbook	packages/front-end	lodash	38	tp	23350	One default import. Next.js rewrites the named ones
+highlight/highlight	frontend	lodash	34	fp-needed		_.chain
+highlight/highlight	frontend	validator	1	tp	38459	isURL
+highlight/highlight	packages/ui	lodash	1	fp-needed		Part of frontend, which uses _.chain
+hoppscotch/hoppscotch	packages/hoppscotch-selfhost-web	lodash	3	fp-still-there	66	apiconnect-wsdl, through insomnia-importers, requires the whole library
+lightdash/lightdash	packages/frontend	lodash	1	tp	25029	One import
+nocodb/nocodb	packages/nocodb	crypto-js	3	fp-not-shipped		The server
+nocodb/nocodb	packages/nocodb	validator	6	fp-not-shipped		The server
+outline/outline	.	lodash	5	tp	25566	5 functions
+outline/outline	.	validator	9	tp	41410	isUUID
+overleaf/overleaf	services/web	lodash	98	fp-needed		35 functions, and the object itself as an argument
+subnub/myDrive	.	validator	1	fp-not-shipped		The server
+tooljet/tooljet	frontend	lodash	321	fp-shaken		babel-plugin-import. The whole library stays by intention, as in Appsmith

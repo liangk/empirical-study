@@ -1,0 +1,1876 @@
+{
+ "note": "Packages that client applications import, bundled with esbuild: gzipped bytes of the names that one application uses, and of the whole package. Only those of 30 KB or more.",
+ "packages": 897,
+ "at30KB": 176,
+ "notCutDown": 153,
+ "list": [
+  {
+   "entry": "monaco-editor",
+   "apps": 3,
+   "names": [
+    "*"
+   ],
+   "version": "0.55.1",
+   "used": 1111991,
+   "whole": 1111995
+  },
+  {
+   "entry": "typescript",
+   "apps": 5,
+   "names": [
+    "default"
+   ],
+   "version": "6.0.2",
+   "used": 1025835,
+   "whole": 1025820
+  },
+  {
+   "entry": "@tabler/icons-react",
+   "apps": 4,
+   "names": [
+    "*",
+    "IconLayoutSidebarLeftCollapse",
+    "IconLayoutSidebarRightCollapse",
+    "IconMicrophoneOff",
+    "IconPlayerPause",
+    "IconPlayerPlay",
+    "IconCheck",
+    "IconX",
+    "IconTrash",
+    "IconVideo",
+    "IconChevronDown",
+    "IconMicrophone",
+    "IconPlayerRecordFilled",
+    "IconArrowsMaximize",
+    "IconCamera",
+    "IconArrowsMinimize",
+    "IconSearch",
+    "IconPencil",
+    "IconSortDescending",
+    "IconSortAscending",
+    "IconEyeClosed",
+    "IconEye",
+    "IconEyeOff"
+   ],
+   "version": "3.41.1",
+   "used": 537869,
+   "whole": 537844
+  },
+  {
+   "entry": "@uiw/codemirror-extensions-langs",
+   "apps": 2,
+   "names": [
+    "loadLanguage"
+   ],
+   "version": "4.25.9",
+   "used": 525321,
+   "whole": 525428
+  },
+  {
+   "entry": "aws-sdk",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "2.1693.0",
+   "used": 465591,
+   "whole": 465595
+  },
+  {
+   "entry": "echarts-for-react",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "3.0.6",
+   "used": 380110,
+   "whole": 380118
+  },
+  {
+   "entry": "@inkeep/cxkit-react",
+   "apps": 2,
+   "names": [
+    "InkeepModalChat"
+   ],
+   "version": "0.5.116",
+   "used": 360597,
+   "whole": 396423
+  },
+  {
+   "entry": "highlight.js",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "11.11.1",
+   "used": 312586,
+   "whole": 312639
+  },
+  {
+   "entry": "react-syntax-highlighter",
+   "apps": 4,
+   "names": [
+    "default"
+   ],
+   "version": "16.1.1",
+   "used": 296622,
+   "whole": 536638
+  },
+  {
+   "entry": "maplibre-gl",
+   "apps": 2,
+   "names": [
+    "Marker",
+    "Map",
+    "default"
+   ],
+   "version": "5.22.0",
+   "used": 281190,
+   "whole": 281181
+  },
+  {
+   "entry": "exceljs",
+   "apps": 2,
+   "names": [
+    "Workbook"
+   ],
+   "version": "4.4.0",
+   "used": 270657,
+   "whole": 270653
+  },
+  {
+   "entry": "jspdf",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "4.2.1",
+   "used": 247281,
+   "whole": 247494
+  },
+  {
+   "entry": "@angular/router",
+   "apps": 2,
+   "names": [
+    "RouterOutlet"
+   ],
+   "version": "21.2.7",
+   "used": 176262,
+   "whole": 200890
+  },
+  {
+   "entry": "@angular/platform-browser",
+   "apps": 2,
+   "names": [
+    "bootstrapApplication"
+   ],
+   "version": "21.2.7",
+   "used": 169486,
+   "whole": 185121
+  },
+  {
+   "entry": "@codemirror/lang-markdown",
+   "apps": 2,
+   "names": [
+    "markdown"
+   ],
+   "version": "6.5.0",
+   "used": 162567,
+   "whole": 162792
+  },
+  {
+   "entry": "@faker-js/faker",
+   "apps": 4,
+   "names": [
+    "faker"
+   ],
+   "version": "10.4.0",
+   "used": 155176,
+   "whole": 946931
+  },
+  {
+   "entry": "@sentry/react",
+   "apps": 6,
+   "names": [
+    "*"
+   ],
+   "version": "10.47.0",
+   "used": 148231,
+   "whole": 148234
+  },
+  {
+   "entry": "xlsx",
+   "apps": 5,
+   "names": [
+    "*"
+   ],
+   "version": "0.18.5",
+   "used": 143299,
+   "whole": 143302
+  },
+  {
+   "entry": "pdfjs-dist/legacy/build/pdf.mjs",
+   "apps": 2,
+   "names": [
+    "*"
+   ],
+   "version": "5.6.205",
+   "used": 142432,
+   "whole": 142436
+  },
+  {
+   "entry": "@electric-sql/pglite",
+   "apps": 2,
+   "names": [
+    "types"
+   ],
+   "version": "0.4.3",
+   "used": 137838,
+   "whole": 138107
+  },
+  {
+   "entry": "@react-email/render",
+   "apps": 5,
+   "names": [
+    "render"
+   ],
+   "version": "2.0.5",
+   "used": 133574,
+   "whole": 133612
+  },
+  {
+   "entry": "mammoth",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "1.12.0",
+   "used": 130431,
+   "whole": 130439
+  },
+  {
+   "entry": "@uiw/react-codemirror",
+   "apps": 8,
+   "names": [
+    "default"
+   ],
+   "version": "4.25.9",
+   "used": 126982,
+   "whole": 128453
+  },
+  {
+   "entry": "cheerio",
+   "apps": 2,
+   "names": [
+    "load"
+   ],
+   "version": "1.2.0",
+   "used": 126357,
+   "whole": 126366
+  },
+  {
+   "entry": "@codemirror/lang-javascript",
+   "apps": 5,
+   "names": [
+    "javascript"
+   ],
+   "version": "6.2.5",
+   "used": 122795,
+   "whole": 123880
+  },
+  {
+   "entry": "pdfjs-dist",
+   "apps": 3,
+   "names": [
+    "*"
+   ],
+   "version": "5.6.205",
+   "used": 121539,
+   "whole": 121542
+  },
+  {
+   "entry": "react-pdf",
+   "apps": 3,
+   "names": [
+    "Document",
+    "pdfjs"
+   ],
+   "version": "10.4.1",
+   "used": 120916,
+   "whole": 126403
+  },
+  {
+   "entry": "ai",
+   "apps": 4,
+   "names": [
+    "generateObject"
+   ],
+   "version": "6.0.146",
+   "used": 109062,
+   "whole": 144264
+  },
+  {
+   "entry": "@codemirror/lang-python",
+   "apps": 2,
+   "names": [
+    "python"
+   ],
+   "version": "6.2.1",
+   "used": 108576,
+   "whole": 108678
+  },
+  {
+   "entry": "@ai-sdk/openai",
+   "apps": 2,
+   "names": [
+    "createOpenAI"
+   ],
+   "version": "3.0.50",
+   "used": 108459,
+   "whole": 108505
+  },
+  {
+   "entry": "@angular/core",
+   "apps": 3,
+   "names": [
+    "NgModule"
+   ],
+   "version": "21.2.7",
+   "used": 108085,
+   "whole": 136554
+  },
+  {
+   "entry": "@tiptap/starter-kit",
+   "apps": 5,
+   "names": [
+    "default"
+   ],
+   "version": "3.22.2",
+   "used": 106535,
+   "whole": 106615
+  },
+  {
+   "entry": "@ai-sdk/anthropic",
+   "apps": 2,
+   "names": [
+    "createAnthropic"
+   ],
+   "version": "3.0.66",
+   "used": 100657,
+   "whole": 100804
+  },
+  {
+   "entry": "@modelcontextprotocol/sdk/server/mcp.js",
+   "apps": 3,
+   "names": [
+    "McpServer"
+   ],
+   "version": "1.29.0",
+   "used": 99967,
+   "whole": 101287
+  },
+  {
+   "entry": "@trigger.dev/sdk",
+   "apps": 2,
+   "names": [
+    "streams",
+    "task"
+   ],
+   "version": "4.4.3",
+   "used": 99137,
+   "whole": 109546
+  },
+  {
+   "entry": "autoprefixer",
+   "apps": 6,
+   "names": [
+    "require"
+   ],
+   "version": "10.4.27",
+   "used": 98085,
+   "whole": 98086
+  },
+  {
+   "entry": "@codemirror/lang-sql",
+   "apps": 4,
+   "names": [
+    "sql"
+   ],
+   "version": "6.10.0",
+   "used": 97545,
+   "whole": 97731
+  },
+  {
+   "entry": "@aws-sdk/client-s3",
+   "apps": 11,
+   "names": [
+    "require"
+   ],
+   "version": "3.1024.0",
+   "used": 95217,
+   "whole": 95220
+  },
+  {
+   "entry": "@tiptap/extension-table",
+   "apps": 3,
+   "names": [
+    "TableKit"
+   ],
+   "version": "3.22.2",
+   "used": 92025,
+   "whole": 92205
+  },
+  {
+   "entry": "@tiptap/react",
+   "apps": 4,
+   "names": [
+    "ReactRenderer",
+    "useEditor",
+    "EditorContent"
+   ],
+   "version": "3.22.2",
+   "used": 90420,
+   "whole": 99113
+  },
+  {
+   "entry": "sanitize-html",
+   "apps": 7,
+   "names": [
+    "default"
+   ],
+   "version": "2.17.2",
+   "used": 90007,
+   "whole": 90012
+  },
+  {
+   "entry": "@modelcontextprotocol/sdk/client/index.js",
+   "apps": 2,
+   "names": [
+    "Client"
+   ],
+   "version": "1.29.0",
+   "used": 89660,
+   "whole": 89690
+  },
+  {
+   "entry": "@codemirror/autocomplete",
+   "apps": 9,
+   "names": [
+    "autocompletion"
+   ],
+   "version": "6.20.1",
+   "used": 88987,
+   "whole": 92804
+  },
+  {
+   "entry": "@tiptap/extension-code-block-lowlight",
+   "apps": 3,
+   "names": [
+    "default"
+   ],
+   "version": "3.22.2",
+   "used": 88906,
+   "whole": 88946
+  },
+  {
+   "entry": "@xterm/xterm",
+   "apps": 2,
+   "names": [
+    "Terminal"
+   ],
+   "version": "6.0.0",
+   "used": 87653,
+   "whole": 87693
+  },
+  {
+   "entry": "vitest",
+   "apps": 6,
+   "names": [
+    "vi"
+   ],
+   "version": "4.1.2",
+   "used": 86177,
+   "whole": 94773
+  },
+  {
+   "entry": "@codemirror/lang-json",
+   "apps": 5,
+   "names": [
+    "json"
+   ],
+   "version": "6.0.2",
+   "used": 85747,
+   "whole": 86013
+  },
+  {
+   "entry": "@lexical/react/LexicalMarkdownShortcutPlugin",
+   "apps": 2,
+   "names": [
+    "MarkdownShortcutPlugin"
+   ],
+   "version": "0.42.0",
+   "used": 85644,
+   "whole": 85688
+  },
+  {
+   "entry": "@lexical/markdown",
+   "apps": 2,
+   "names": [
+    "TRANSFORMERS"
+   ],
+   "version": "0.42.0",
+   "used": 85219,
+   "whole": 85459
+  },
+  {
+   "entry": "@tiptap/extensions",
+   "apps": 2,
+   "names": [
+    "Placeholder"
+   ],
+   "version": "3.22.2",
+   "used": 84960,
+   "whole": 85134
+  },
+  {
+   "entry": "@tiptap/extension-placeholder",
+   "apps": 5,
+   "names": [
+    "Placeholder"
+   ],
+   "version": "3.22.2",
+   "used": 84957,
+   "whole": 85042
+  },
+  {
+   "entry": "node-html-parser",
+   "apps": 2,
+   "names": [
+    "parse"
+   ],
+   "version": "7.1.0",
+   "used": 84787,
+   "whole": 84788
+  },
+  {
+   "entry": "@tiptap/core",
+   "apps": 3,
+   "names": [
+    "Editor"
+   ],
+   "version": "3.22.2",
+   "used": 84049,
+   "whole": 90989
+  },
+  {
+   "entry": "prettier/plugins/babel",
+   "apps": 2,
+   "names": [
+    "*"
+   ],
+   "version": "3.8.1",
+   "used": 83001,
+   "whole": 83003
+  },
+  {
+   "entry": "lottie-react",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "2.4.1",
+   "used": 82509,
+   "whole": 82510
+  },
+  {
+   "entry": "@codemirror/commands",
+   "apps": 8,
+   "names": [
+    "indentWithTab",
+    "standardKeymap"
+   ],
+   "version": "6.10.3",
+   "used": 81420,
+   "whole": 86927
+  },
+  {
+   "entry": "@lexical/table",
+   "apps": 2,
+   "names": [
+    "TableCellNode",
+    "TableNode",
+    "TableRowNode"
+   ],
+   "version": "0.42.0",
+   "used": 81203,
+   "whole": 81637
+  },
+  {
+   "entry": "@tiptap/extension-mention",
+   "apps": 3,
+   "names": [
+    "default"
+   ],
+   "version": "3.22.2",
+   "used": 81164,
+   "whole": 81238
+  },
+  {
+   "entry": "@emoji-mart/data",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "1.2.1",
+   "used": 80690,
+   "whole": 80838
+  },
+  {
+   "entry": "react-timezone-select",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "3.3.3",
+   "used": 80561,
+   "whole": 80615
+  },
+  {
+   "entry": "@replit/codemirror-indentation-markers",
+   "apps": 2,
+   "names": [
+    "indentationMarkers"
+   ],
+   "version": "6.5.3",
+   "used": 77633,
+   "whole": 77717
+  },
+  {
+   "entry": "recharts",
+   "apps": 10,
+   "names": [
+    "LineChart",
+    "XAxis"
+   ],
+   "version": "3.8.1",
+   "used": 77446,
+   "whole": 151280
+  },
+  {
+   "entry": "node-forge",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "1.4.0",
+   "used": 76212,
+   "whole": 76216
+  },
+  {
+   "entry": "katex",
+   "apps": 4,
+   "names": [
+    "default"
+   ],
+   "version": "0.16.45",
+   "used": 76197,
+   "whole": 76429
+  },
+  {
+   "entry": "@codemirror/language",
+   "apps": 8,
+   "names": [
+    "indentUnit"
+   ],
+   "version": "6.12.3",
+   "used": 76048,
+   "whole": 88169
+  },
+  {
+   "entry": "effect",
+   "apps": 2,
+   "names": [
+    "Effect",
+    "Schedule",
+    "Duration",
+    "Fiber"
+   ],
+   "version": "3.21.0",
+   "used": 75945,
+   "whole": 306849
+  },
+  {
+   "entry": "@codemirror/lint",
+   "apps": 7,
+   "names": [
+    "lintGutter",
+    "linter"
+   ],
+   "version": "6.9.5",
+   "used": 75930,
+   "whole": 76533
+  },
+  {
+   "entry": "react-media-recorder",
+   "apps": 2,
+   "names": [
+    "useReactMediaRecorder"
+   ],
+   "version": "1.7.2",
+   "used": 75916,
+   "whole": 75916
+  },
+  {
+   "entry": "sql-formatter",
+   "apps": 4,
+   "names": [
+    "format"
+   ],
+   "version": "15.7.3",
+   "used": 75751,
+   "whole": 75819
+  },
+  {
+   "entry": "@simplewebauthn/server",
+   "apps": 2,
+   "names": [
+    "verifyAuthenticationResponse",
+    "generateAuthenticationOptions",
+    "generateRegistrationOptions",
+    "verifyRegistrationResponse"
+   ],
+   "version": "13.3.0",
+   "used": 75489,
+   "whole": 75603
+  },
+  {
+   "entry": "@lexical/code",
+   "apps": 2,
+   "names": [
+    "CodeHighlightNode",
+    "CodeNode"
+   ],
+   "version": "0.42.0",
+   "used": 72428,
+   "whole": 72663
+  },
+  {
+   "entry": "vue-i18n",
+   "apps": 3,
+   "names": [
+    "I18nT",
+    "createI18n"
+   ],
+   "version": "11.3.0",
+   "used": 70425,
+   "whole": 70521
+  },
+  {
+   "entry": "@lexical/react/LexicalRichTextPlugin",
+   "apps": 2,
+   "names": [
+    "RichTextPlugin"
+   ],
+   "version": "0.42.0",
+   "used": 67637,
+   "whole": 67680
+  },
+  {
+   "entry": "@lexical/react/LexicalListPlugin",
+   "apps": 2,
+   "names": [
+    "ListPlugin"
+   ],
+   "version": "0.42.0",
+   "used": 66284,
+   "whole": 66309
+  },
+  {
+   "entry": "@codemirror/search",
+   "apps": 6,
+   "names": [
+    "highlightSelectionMatches"
+   ],
+   "version": "6.6.0",
+   "used": 66041,
+   "whole": 73513
+  },
+  {
+   "entry": "@lexical/list",
+   "apps": 2,
+   "names": [
+    "ListItemNode",
+    "ListNode",
+    "$isListNode",
+    "INSERT_ORDERED_LIST_COMMAND",
+    "INSERT_UNORDERED_LIST_COMMAND",
+    "REMOVE_LIST_COMMAND"
+   ],
+   "version": "0.42.0",
+   "used": 65897,
+   "whole": 66084
+  },
+  {
+   "entry": "@lexical/rich-text",
+   "apps": 2,
+   "names": [
+    "HeadingNode",
+    "QuoteNode",
+    "$createHeadingNode",
+    "$isHeadingNode"
+   ],
+   "version": "0.42.0",
+   "used": 65588,
+   "whole": 65658
+  },
+  {
+   "entry": "@lexical/react/LexicalAutoLinkPlugin",
+   "apps": 2,
+   "names": [
+    "AutoLinkPlugin"
+   ],
+   "version": "0.42.0",
+   "used": 65294,
+   "whole": 65335
+  },
+  {
+   "entry": "@codemirror/view",
+   "apps": 9,
+   "names": [
+    "EditorView",
+    "keymap"
+   ],
+   "version": "6.41.0",
+   "used": 65280,
+   "whole": 80193
+  },
+  {
+   "entry": "@lexical/react/LexicalLinkPlugin",
+   "apps": 2,
+   "names": [
+    "LinkPlugin"
+   ],
+   "version": "0.42.0",
+   "used": 65247,
+   "whole": 65273
+  },
+  {
+   "entry": "@lexical/link",
+   "apps": 2,
+   "names": [
+    "AutoLinkNode",
+    "LinkNode",
+    "$isLinkNode",
+    "TOGGLE_LINK_COMMAND"
+   ],
+   "version": "0.42.0",
+   "used": 64925,
+   "whole": 65028
+  },
+  {
+   "entry": "@tiptap/markdown",
+   "apps": 2,
+   "names": [
+    "Markdown"
+   ],
+   "version": "3.22.2",
+   "used": 64906,
+   "whole": 65070
+  },
+  {
+   "entry": "codemirror",
+   "apps": 4,
+   "names": [
+    "EditorView"
+   ],
+   "version": "6.0.2",
+   "used": 63950,
+   "whole": 123524
+  },
+  {
+   "entry": "react-router",
+   "apps": 6,
+   "names": [
+    "require"
+   ],
+   "version": "7.14.0",
+   "used": 63634,
+   "whole": 63636
+  },
+  {
+   "entry": "zod",
+   "apps": 24,
+   "names": [
+    "*"
+   ],
+   "version": "4.3.6",
+   "used": 61705,
+   "whole": 61709
+  },
+  {
+   "entry": "zod/v4",
+   "apps": 3,
+   "names": [
+    "z"
+   ],
+   "version": "4.3.6",
+   "used": 61629,
+   "whole": 61704
+  },
+  {
+   "entry": "rehype-raw",
+   "apps": 4,
+   "names": [
+    "default"
+   ],
+   "version": "7.0.0",
+   "used": 61316,
+   "whole": 61335
+  },
+  {
+   "entry": "tern",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "0.24.3",
+   "used": 60924,
+   "whole": 60925
+  },
+  {
+   "entry": "posthog-js/react",
+   "apps": 3,
+   "names": [
+    "PostHogProvider",
+    "usePostHog"
+   ],
+   "version": "1.364.7",
+   "used": 60670,
+   "whole": 62378
+  },
+  {
+   "entry": "fp-ts",
+   "apps": 2,
+   "names": [
+    "require"
+   ],
+   "version": "2.16.11",
+   "used": 60201,
+   "whole": 60205
+  },
+  {
+   "entry": "@tiptap/extension-link",
+   "apps": 2,
+   "names": [
+    "Link"
+   ],
+   "version": "3.22.2",
+   "used": 59999,
+   "whole": 60156
+  },
+  {
+   "entry": "posthog-js",
+   "apps": 11,
+   "names": [
+    "default"
+   ],
+   "version": "1.364.7",
+   "used": 59288,
+   "whole": 60014
+  },
+  {
+   "entry": "prettier/plugins/estree",
+   "apps": 2,
+   "names": [
+    "*"
+   ],
+   "version": "3.8.1",
+   "used": 58675,
+   "whole": 58677
+  },
+  {
+   "entry": "@xyflow/react",
+   "apps": 7,
+   "names": [
+    "ReactFlow",
+    "useNodesState",
+    "useEdgesState",
+    "addEdge"
+   ],
+   "version": "12.10.2",
+   "used": 58514,
+   "whole": 61347
+  },
+  {
+   "entry": "@aws-sdk/lib-storage",
+   "apps": 4,
+   "names": [
+    "Upload"
+   ],
+   "version": "3.1024.0",
+   "used": 58101,
+   "whole": 58129
+  },
+  {
+   "entry": "@aws-sdk/client-sesv2",
+   "apps": 4,
+   "names": [
+    "SendEmailCommand",
+    "SESv2Client"
+   ],
+   "version": "3.1024.0",
+   "used": 57552,
+   "whole": 67558
+  },
+  {
+   "entry": "moment-timezone",
+   "apps": 8,
+   "names": [
+    "default"
+   ],
+   "version": "0.6.1",
+   "used": 56938,
+   "whole": 56942
+  },
+  {
+   "entry": "@simplewebauthn/server/helpers",
+   "apps": 2,
+   "names": [
+    "isoBase64URL"
+   ],
+   "version": "13.3.0",
+   "used": 56441,
+   "whole": 64820
+  },
+  {
+   "entry": "joi",
+   "apps": 3,
+   "names": [
+    "default"
+   ],
+   "version": "18.1.2",
+   "used": 56309,
+   "whole": 56310
+  },
+  {
+   "entry": "@ariakit/react",
+   "apps": 2,
+   "names": [
+    "*"
+   ],
+   "version": "0.4.24",
+   "used": 56109,
+   "whole": 56112
+  },
+  {
+   "entry": "konva",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "10.2.3",
+   "used": 55441,
+   "whole": 55504
+  },
+  {
+   "entry": "@base-ui/react/menu",
+   "apps": 2,
+   "names": [
+    "Menu"
+   ],
+   "version": "1.3.0",
+   "used": 55005,
+   "whole": 55009
+  },
+  {
+   "entry": "@lexical/react/LexicalContentEditable",
+   "apps": 3,
+   "names": [
+    "ContentEditable"
+   ],
+   "version": "0.42.0",
+   "used": 55000,
+   "whole": 55029
+  },
+  {
+   "entry": "@aws-sdk/client-bedrock-runtime",
+   "apps": 2,
+   "names": [
+    "BedrockRuntimeClient"
+   ],
+   "version": "3.1024.0",
+   "used": 54568,
+   "whole": 62711
+  },
+  {
+   "entry": "vue-chartjs",
+   "apps": 2,
+   "names": [
+    "Line"
+   ],
+   "version": "5.3.3",
+   "used": 54486,
+   "whole": 60891
+  },
+  {
+   "entry": "resend",
+   "apps": 2,
+   "names": [
+    "Resend"
+   ],
+   "version": "6.10.0",
+   "used": 54367,
+   "whole": 54412
+  },
+  {
+   "entry": "@lexical/html",
+   "apps": 2,
+   "names": [
+    "$generateHtmlFromNodes",
+    "$generateNodesFromDOM"
+   ],
+   "version": "0.42.0",
+   "used": 54130,
+   "whole": 54144
+  },
+  {
+   "entry": "transliteration",
+   "apps": 2,
+   "names": [
+    "transliterate"
+   ],
+   "version": "2.6.1",
+   "used": 53075,
+   "whole": 53217
+  },
+  {
+   "entry": "@lexical/utils",
+   "apps": 2,
+   "names": [
+    "$getNearestNodeOfType",
+    "mergeRegister"
+   ],
+   "version": "0.42.0",
+   "used": 53037,
+   "whole": 53512
+  },
+  {
+   "entry": "lowlight",
+   "apps": 3,
+   "names": [
+    "common",
+    "createLowlight"
+   ],
+   "version": "3.3.0",
+   "used": 52611,
+   "whole": 304867
+  },
+  {
+   "entry": "markdown-it",
+   "apps": 10,
+   "names": [
+    "default"
+   ],
+   "version": "14.1.1",
+   "used": 52308,
+   "whole": 52332
+  },
+  {
+   "entry": "@base-ui/react/combobox",
+   "apps": 2,
+   "names": [
+    "Combobox"
+   ],
+   "version": "1.3.0",
+   "used": 52233,
+   "whole": 52240
+  },
+  {
+   "entry": "@tiptap/extension-list",
+   "apps": 2,
+   "names": [
+    "TaskItem",
+    "TaskList"
+   ],
+   "version": "3.22.2",
+   "used": 51949,
+   "whole": 52095
+  },
+  {
+   "entry": "tough-cookie",
+   "apps": 3,
+   "names": [
+    "require"
+   ],
+   "version": "6.0.1",
+   "used": 51425,
+   "whole": 51427
+  },
+  {
+   "entry": "react-phone-number-input/flags",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "3.4.16",
+   "used": 51265,
+   "whole": 51376
+  },
+  {
+   "entry": "@base-ui/react/autocomplete",
+   "apps": 2,
+   "names": [
+    "Autocomplete"
+   ],
+   "version": "1.3.0",
+   "used": 50799,
+   "whole": 50818
+  },
+  {
+   "entry": "@tiptap/extension-image",
+   "apps": 4,
+   "names": [
+    "Image"
+   ],
+   "version": "3.22.2",
+   "used": 50631,
+   "whole": 50717
+  },
+  {
+   "entry": "prettier/plugins/html",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "3.8.1",
+   "used": 50541,
+   "whole": 50573
+  },
+  {
+   "entry": "re2js",
+   "apps": 2,
+   "names": [
+    "RE2JS"
+   ],
+   "version": "1.3.2",
+   "used": 50115,
+   "whole": 50354
+  },
+  {
+   "entry": "react-phone-number-input",
+   "apps": 2,
+   "names": [
+    "getCountryCallingCode"
+   ],
+   "version": "3.4.16",
+   "used": 49877,
+   "whole": 50349
+  },
+  {
+   "entry": "react-simple-maps",
+   "apps": 2,
+   "names": [
+    "ComposableMap",
+    "Geographies",
+    "Geography"
+   ],
+   "version": "3.0.0",
+   "used": 49413,
+   "whole": 49388
+  },
+  {
+   "entry": "@lexical/selection",
+   "apps": 2,
+   "names": [
+    "$isAtNodeEnd",
+    "$wrapNodes"
+   ],
+   "version": "0.42.0",
+   "used": 49133,
+   "whole": 49383
+  },
+  {
+   "entry": "@tiptap/extension-color",
+   "apps": 3,
+   "names": [
+    "Color"
+   ],
+   "version": "3.22.2",
+   "used": 48611,
+   "whole": 48693
+  },
+  {
+   "entry": "@tiptap/extension-heading",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "3.22.2",
+   "used": 48204,
+   "whole": 48277
+  },
+  {
+   "entry": "@tiptap/extension-paragraph",
+   "apps": 2,
+   "names": [
+    "Paragraph"
+   ],
+   "version": "3.22.2",
+   "used": 48008,
+   "whole": 48090
+  },
+  {
+   "entry": "@tiptap/extension-text-align",
+   "apps": 3,
+   "names": [
+    "default"
+   ],
+   "version": "3.22.2",
+   "used": 47960,
+   "whole": 48042
+  },
+  {
+   "entry": "@tiptap/extension-underline",
+   "apps": 3,
+   "names": [
+    "Underline"
+   ],
+   "version": "3.22.2",
+   "used": 47952,
+   "whole": 48043
+  },
+  {
+   "entry": "@tiptap/extension-document",
+   "apps": 3,
+   "names": [
+    "default"
+   ],
+   "version": "3.22.2",
+   "used": 47725,
+   "whole": 47812
+  },
+  {
+   "entry": "@tiptap/pm/view",
+   "apps": 3,
+   "names": [
+    "Decoration",
+    "DecorationSet"
+   ],
+   "version": "3.22.2",
+   "used": 46962,
+   "whole": 47106
+  },
+  {
+   "entry": "react-datepicker",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "9.1.0",
+   "used": 46422,
+   "whole": 46593
+  },
+  {
+   "entry": "@lexical/react/LexicalComposer",
+   "apps": 3,
+   "names": [
+    "LexicalComposer"
+   ],
+   "version": "0.42.0",
+   "used": 46131,
+   "whole": 46140
+  },
+  {
+   "entry": "react-color",
+   "apps": 3,
+   "names": [
+    "SketchPicker"
+   ],
+   "version": "2.19.3",
+   "used": 45426,
+   "whole": 45587
+  },
+  {
+   "entry": "validator",
+   "apps": 6,
+   "names": [
+    "default"
+   ],
+   "version": "13.15.35",
+   "used": 44500,
+   "whole": 44499
+  },
+  {
+   "entry": "leaflet",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "1.9.4",
+   "used": 43501,
+   "whole": 43503
+  },
+  {
+   "entry": "react-data-grid",
+   "apps": 2,
+   "names": [
+    "DataGridProps",
+    "RenderHeaderCellProps",
+    "SortColumn",
+    "default"
+   ],
+   "version": "6.1.0",
+   "used": 42932,
+   "whole": 42903
+  },
+  {
+   "entry": "@segment/analytics-next",
+   "apps": 3,
+   "names": [
+    "AnalyticsBrowser"
+   ],
+   "version": "1.82.0",
+   "used": 41858,
+   "whole": 42067
+  },
+  {
+   "entry": "tldts",
+   "apps": 2,
+   "names": [
+    "parse"
+   ],
+   "version": "7.0.28",
+   "used": 41798,
+   "whole": 42042
+  },
+  {
+   "entry": "octokit",
+   "apps": 2,
+   "names": [
+    "Octokit"
+   ],
+   "version": "5.0.5",
+   "used": 41637,
+   "whole": 43945
+  },
+  {
+   "entry": "framer-motion",
+   "apps": 8,
+   "names": [
+    "motion"
+   ],
+   "version": "12.38.0",
+   "used": 40772,
+   "whole": 61537
+  },
+  {
+   "entry": "motion/react",
+   "apps": 4,
+   "names": [
+    "motion"
+   ],
+   "version": "12.38.0",
+   "used": 40771,
+   "whole": 61552
+  },
+  {
+   "entry": "browserslist-to-esbuild",
+   "apps": 3,
+   "names": [
+    "default"
+   ],
+   "version": "2.1.1",
+   "used": 40271,
+   "whole": 40321
+  },
+  {
+   "entry": "rudder-sdk-js",
+   "apps": 2,
+   "names": [
+    "*"
+   ],
+   "version": "2.52.11",
+   "used": 39798,
+   "whole": 39801
+  },
+  {
+   "entry": "@testing-library/react",
+   "apps": 5,
+   "names": [
+    "render",
+    "renderHook"
+   ],
+   "version": "16.3.2",
+   "used": 39509,
+   "whole": 40445
+  },
+  {
+   "entry": "@modelcontextprotocol/sdk/client/streamableHttp.js",
+   "apps": 3,
+   "names": [
+    "StreamableHTTPClientTransport"
+   ],
+   "version": "1.29.0",
+   "used": 39136,
+   "whole": 39182
+  },
+  {
+   "entry": "ajv-formats",
+   "apps": 4,
+   "names": [
+    "default"
+   ],
+   "version": "3.0.1",
+   "used": 38419,
+   "whole": 38408
+  },
+  {
+   "entry": "ajv-errors",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "3.0.0",
+   "used": 37557,
+   "whole": 37571
+  },
+  {
+   "entry": "react-markdown",
+   "apps": 11,
+   "names": [
+    "default"
+   ],
+   "version": "10.1.0",
+   "used": 36131,
+   "whole": 36298
+  },
+  {
+   "entry": "lodash-es",
+   "apps": 6,
+   "names": [
+    "*"
+   ],
+   "version": "4.18.1",
+   "used": 35990,
+   "whole": 35993
+  },
+  {
+   "entry": "@dnd-kit/react/sortable",
+   "apps": 2,
+   "names": [
+    "useSortable"
+   ],
+   "version": "0.3.2",
+   "used": 35729,
+   "whole": 35825
+  },
+  {
+   "entry": "highlight.js/lib/languages/mathematica",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "11.11.1",
+   "used": 35644,
+   "whole": 35780
+  },
+  {
+   "entry": "ajv",
+   "apps": 8,
+   "names": [
+    "default"
+   ],
+   "version": "8.18.0",
+   "used": 35613,
+   "whole": 35612
+  },
+  {
+   "entry": "react-bootstrap",
+   "apps": 3,
+   "names": [
+    "OverlayTrigger",
+    "Popover",
+    "Overlay",
+    "Tooltip",
+    "Modal",
+    "Button",
+    "Col",
+    "Container",
+    "Row",
+    "ButtonGroup",
+    "Form",
+    "Tab",
+    "ListGroup",
+    "Card",
+    "Badge",
+    "Spinner",
+    "Navbar",
+    "Offcanvas",
+    "FormCheck",
+    "Dropdown",
+    "ModalBody"
+   ],
+   "version": "2.10.10",
+   "used": 35541,
+   "whole": 44739
+  },
+  {
+   "entry": "@opentelemetry/exporter-metrics-otlp-proto",
+   "apps": 2,
+   "names": [
+    "OTLPMetricExporter"
+   ],
+   "version": "0.214.0",
+   "used": 35113,
+   "whole": 35162
+  },
+  {
+   "entry": "@welldone-software/why-did-you-render",
+   "apps": 2,
+   "names": [
+    "require"
+   ],
+   "version": "10.0.1",
+   "used": 34941,
+   "whole": 34944
+  },
+  {
+   "entry": "@aws-sdk/s3-presigned-post",
+   "apps": 3,
+   "names": [
+    "createPresignedPost"
+   ],
+   "version": "3.1024.0",
+   "used": 34869,
+   "whole": 34940
+  },
+  {
+   "entry": "react-json-view",
+   "apps": 4,
+   "names": [
+    "default"
+   ],
+   "version": "1.21.3",
+   "used": 34848,
+   "whole": 34850
+  },
+  {
+   "entry": "pinia",
+   "apps": 2,
+   "names": [
+    "defineStore",
+    "createPinia"
+   ],
+   "version": "3.0.4",
+   "used": 34617,
+   "whole": 35175
+  },
+  {
+   "entry": "@remix-run/react",
+   "apps": 3,
+   "names": [
+    "useLoaderData",
+    "isRouteErrorResponse",
+    "useRouteError"
+   ],
+   "version": "2.17.4",
+   "used": 34510,
+   "whole": 49100
+  },
+  {
+   "entry": "react-beautiful-dnd",
+   "apps": 3,
+   "names": [
+    "Draggable",
+    "DragDropContext",
+    "Droppable"
+   ],
+   "version": "13.1.1",
+   "used": 34394,
+   "whole": 34516
+  },
+  {
+   "entry": "@base-ui/react/tooltip",
+   "apps": 2,
+   "names": [
+    "Tooltip"
+   ],
+   "version": "1.3.0",
+   "used": 34299,
+   "whole": 34332
+  },
+  {
+   "entry": "acorn",
+   "apps": 3,
+   "names": [
+    "require"
+   ],
+   "version": "8.16.0",
+   "used": 34169,
+   "whole": 34171
+  },
+  {
+   "entry": "zipcelx",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "1.6.2",
+   "used": 33192,
+   "whole": 33254
+  },
+  {
+   "entry": "libphonenumber-js",
+   "apps": 4,
+   "names": [
+    "parseIncompletePhoneNumber",
+    "AsYouType"
+   ],
+   "version": "1.12.41",
+   "used": 32762,
+   "whole": 45353
+  },
+  {
+   "entry": "prettier/standalone",
+   "apps": 3,
+   "names": [
+    "formatWithCursor"
+   ],
+   "version": "3.8.1",
+   "used": 32720,
+   "whole": 32756
+  },
+  {
+   "entry": "handlebars",
+   "apps": 7,
+   "names": [
+    "compile"
+   ],
+   "version": "4.7.9",
+   "used": 32152,
+   "whole": 32148
+  },
+  {
+   "entry": "yaml",
+   "apps": 5,
+   "names": [
+    "*"
+   ],
+   "version": "2.8.3",
+   "used": 31985,
+   "whole": 31988
+  },
+  {
+   "entry": "react-select/creatable",
+   "apps": 5,
+   "names": [
+    "default"
+   ],
+   "version": "5.10.2",
+   "used": 31628,
+   "whole": 31680
+  },
+  {
+   "entry": "y-prosemirror",
+   "apps": 2,
+   "names": [
+    "absolutePositionToRelativePosition",
+    "ySyncPluginKey"
+   ],
+   "version": "1.3.7",
+   "used": 31623,
+   "whole": 80683
+  },
+  {
+   "entry": "@hello-pangea/dnd",
+   "apps": 4,
+   "names": [
+    "DragDropContext"
+   ],
+   "version": "18.0.1",
+   "used": 31488,
+   "whole": 31636
+  },
+  {
+   "entry": "@dnd-kit/react",
+   "apps": 2,
+   "names": [
+    "DragDropProvider"
+   ],
+   "version": "0.3.2",
+   "used": 31330,
+   "whole": 32996
+  },
+  {
+   "entry": "@tanstack/react-router",
+   "apps": 2,
+   "names": [
+    "Link",
+    "useLocation",
+    "useRouter",
+    "createLink",
+    "createRouter",
+    "createRootRoute",
+    "HeadContent",
+    "Outlet",
+    "Scripts",
+    "useNavigate",
+    "createFileRoute",
+    "redirect"
+   ],
+   "version": "1.168.10",
+   "used": 31266,
+   "whole": 36613
+  },
+  {
+   "entry": "he",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "1.2.0",
+   "used": 31265,
+   "whole": 31260
+  },
+  {
+   "entry": "cronstrue/i18n",
+   "apps": 2,
+   "names": [
+    "default"
+   ],
+   "version": "3.14.0",
+   "used": 31249,
+   "whole": 31251
+  },
+  {
+   "entry": "cron-parser",
+   "apps": 6,
+   "names": [
+    "default"
+   ],
+   "version": "5.5.0",
+   "used": 30462,
+   "whole": 30465
+  },
+  {
+   "entry": "jszip",
+   "apps": 4,
+   "names": [
+    "default"
+   ],
+   "version": "3.10.1",
+   "used": 30394,
+   "whole": 30395
+  },
+  {
+   "entry": "@opentelemetry/otlp-transformer",
+   "apps": 2,
+   "names": [
+    "ProtobufTraceSerializer"
+   ],
+   "version": "0.214.0",
+   "used": 30371,
+   "whole": 31864
+  }
+ ]
+}

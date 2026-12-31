@@ -1,0 +1,84 @@
+n	corpus	repo	file	line	loop	kind	first	second	label	note
+1	study08	BabylonJS/Babylon.js	packages/dev/sharedUiComponents/src/split/splitContainer.tsx	149	ForStatement	layout	fp-small		fp-small	the panes of a split view
+2	study08	BabylonJS/Babylon.js	packages/dev/core/src/Loading/loadingScreen.ts	328	forEach	layout	fp-small	fp-small	fp-small	one per canvas
+3	study08	BabylonJS/Babylon.js	packages/dev/addons/src/htmlMesh/htmlMeshRenderer.ts	644	ForOfStatement	layout	fp-small		fp-small	two containers
+4	study08	SortableJS/Sortable	st/prettify/run_prettify.js	61	ForStatement	layout	fp-tooling	fp-tooling	fp-tooling	a copy of prettify, for the docs
+5	study08	SortableJS/Sortable	st/prettify/prettify.js	43	ForStatement	layout	fp-tooling		fp-tooling	a copy of prettify, for the docs
+6	study08	ag-grid/ag-grid	packages/ag-grid-community/src/agStack/utils/browser.ts	79	WhileStatement	layout	fp-small		fp-small	doubles the height until it stops growing, about 20 steps, once
+7	study08	ag-grid/ag-grid	packages/ag-grid-community/src/agStack/rendering/agPositionableFeature.ts	742	ForStatement	layout	fp-small		fp-small	the panes next to each other
+8	study08	ag-grid/ag-grid	packages/ag-grid-community/src/agStack/popup/basePopupService.ts	806	ForStatement	layout	fp-small	fp-small	fp-small	open popups
+9	study08	elastic/kibana	x-pack/platform/plugins/shared/ml/public/application/timeseriesexplorer/components/timeseries_chart/timeseries_chart.js	401	each	layout	fp-no-repeat		fp-no-repeat	all texts are appended before the first is measured
+10	study08	elastic/kibana	x-pack/platform/plugins/shared/ml/public/application/explorer/explorer_charts/explorer_chart_single_metric.js	189	each	layout	fp-no-repeat	fp-no-repeat	fp-no-repeat	all texts are appended before the first is measured
+11	study08	elastic/kibana	x-pack/platform/plugins/shared/ml/public/application/explorer/explorer_charts/explorer_chart_distribution.js	261	each	layout	fp-no-repeat		fp-no-repeat	all texts are appended before the first is measured
+12	study08	elastic/kibana	src/platform/plugins/private/vis_types/vislib/public/vislib/lib/axis/axis_title.js	33	each	layout	fp-small		fp-small	the axes of a chart
+13	study08	highcharts/highcharts	ts/Grid/Pro/TreeView/TreeStickyRowController.ts	964	ForStatement	layout	fp-small		fp-small	sticky parent rows
+14	study08	highcharts/highcharts	ts/Grid/Core/Table/Actions/RowsVirtualizer.ts	143	WhileStatement	layout	fp-small		fp-small	about 20 steps, once
+15	study08	highcharts/highcharts	ts/Grid/Core/Table/Actions/RowsVirtualizer.ts	478	ForStatement	layout	tp	fp-small	fp-small	only runs once, when the end of the table is reached (second reader)
+16	study08	highcharts/highcharts	ts/Grid/Core/Table/Actions/RowsVirtualizer.ts	668	ForStatement	layout	fp-small		fp-small	only rows that are new since the last frame
+17	study08	highcharts/highcharts	ts/Grid/Core/Table/Actions/RowsVirtualizer.ts	811	ForStatement	layout	tp	tp	tp	per-frame. The height of each visible row is read after the one before was written, while scrolling. Read all heights first
+18	study08	highcharts/highcharts	ts/Extensions/Exporting/Exporting.ts	2830	forEach	layout	fp-cheap	fp-cheap	fp-cheap	reads colours, which need no layout
+19	study08	highcharts/highcharts	ts/Dashboards/Actions/Resizer.ts	289	ForStatement	layout	fp-small	fp-small	fp-small	cells of a row
+20	study08	highcharts/highcharts	ts/Core/Chart/Chart.ts	1940	WhileStatement	layout	fp-small		fp-small	the parents of one node
+21	study08	highcharts/highcharts	ts/Accessibility/Components/LegendComponent.ts	245	forEach	layout	fp-no-repeat		fp-no-repeat	getBBox of Highcharts keeps its result
+22	study08	makeplane/plane	packages/editor/src/core/extensions/table/plugins/drag-handles/row/utils.ts	143	forEach	layout	fp-not-dom		fp-not-dom	writes to a copy that is not attached yet
+23	study08	makeplane/plane	packages/editor/src/core/extensions/table/plugins/drag-handles/column/utils.ts	142	forEach	layout	fp-not-dom	fp-not-dom	fp-not-dom	writes to a copy that is not attached yet
+24	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/user-journey/journeyRenderer.ts	25	forEach	layout	fp-small		fp-small	hand-made: the people of a journey
+25	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/timeline/svgDraw.js	474	ForStatement	layout	fp-small		fp-small	the words of one label
+26	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/state/stateRenderer.js	147	ForOfStatement	layout	fp-small		fp-small	hand-made: the states of a diagram
+27	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/state/stateRenderer.js	248	forEach	layout	fp-small	fp-small	fp-small	hand-made: the states of a diagram
+28	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/state/shapes.js	325	ForOfStatement	layout	fp-small		fp-small	the lines of one note or title
+29	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/state/shapes.js	467	ForStatement	layout	fp-small		fp-small	the lines of one note or title
+30	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/sequence/svgDraw.js	208	ForOfStatement	layout	fp-small		fp-small	the lines of one note or title
+31	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/ishikawa/ishikawaRenderer.ts	126	ForStatement	layout	fp-small		fp-small	hand-made: the causes in a diagram
+32	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/git/gitGraphRenderer.ts	878	forEach	layout	fp-small		fp-small	hand-made: the branches of a git graph
+33	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/git/gitGraphRenderer.ts	1059	forEach	layout	fp-small		fp-small	hand-made: the branches of a git graph
+34	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/er/erRenderer.js	71	forEach	layout	fp-small	fp-small	fp-small	hand-made: the attributes or entities of a diagram. SVG text, so 1.2 ms at 100
+35	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/er/erRenderer.js	307	forEach	layout	fp-small		fp-small	hand-made: the attributes or entities of a diagram. SVG text, so 1.2 ms at 100
+36	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/class/svgDraw.js	274	forEach	layout	fp-small	fp-small	fp-small	the lines of one label
+37	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/class/svgDraw.js	357	forEach	layout	fp-small	fp-small	fp-small	the lines of one label
+38	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/class/classRenderer-v2.ts	425	ForOfStatement	layout	fp-small		fp-small	hand-made: the labels, edges or services of a diagram
+39	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/architecture/svgDraw.ts	38	map	layout	fp-small		fp-small	hand-made: the labels, edges or services of a diagram
+40	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/architecture/svgDraw.ts	283	ForOfStatement	layout	fp-small		fp-small	hand-made: the labels, edges or services of a diagram
+41	study08	mermaid-js/mermaid	packages/mermaid/src/diagrams/architecture/svgDraw.ts	370	forEach	layout	fp-small		fp-small	hand-made: the labels, edges or services of a diagram
+42	study08	mozilla/pdf.js	web/pdf_thumbnail_viewer.js	697	ForOfStatement	layout	tp	tp	tp	The height of every selected page is read after a placeholder was put in for the one before. All pages of a document can be selected. Read the heights first
+43	study08	mozilla/pdf.js	web/debugger.mjs	668	ForOfStatement	layout	fp-tooling	fp-no-repeat	fp-tooling	the debugger
+44	study08	mozilla/pdf.js	src/display/display_utils.js	647	ForOfStatement	layout	fp-cheap		fp-cheap	reads a colour of one hidden element
+45	study08	mrdoob/three.js	manual/resources/prettify.js	1536	ForStatement	layout	fp-tooling		fp-tooling	a copy of prettify, for the docs
+46	study08	mrdoob/three.js	editor/js/libs/ui.three.js	525	ForStatement	layout	fp-small		fp-small	options of a list in the editor; only one is read
+47	study08	nocodb/nocodb	packages/nc-gui/utils/svgToPng.ts	3	ForStatement	layout	fp-not-dom		fp-not-dom	writes to a copy that is not attached
+48	study08	observablehq/plot	src/marks/tip.js	213	each	layout	fp-small		fp-small	the tips that are shown, usually one
+49	study08	olifolkerd/tabulator	src/js/core/rendering/renderers/VirtualDomVertical.js	285	WhileStatement	layout	fp-no-repeat		fp-no-repeat	rows are put in a fragment first, and measured after
+50	study08	olifolkerd/tabulator	src/js/core/rendering/renderers/VirtualDomVertical.js	400	WhileStatement	layout	fp-small	tp	tp	per-frame. A row that is new is put in and measured, up to 90 in one scroll event after a jump. The first rendering in the same file puts all rows in and measures after (second reader)
+51	study08	olifolkerd/tabulator	src/js/core/rendering/renderers/VirtualDomVertical.js	522	WhileStatement	layout	fp-small		tp	the same as line 400, downwards
+52	study08	olifolkerd/tabulator	src/js/core/rendering/renderers/VirtualDomHorizontal.js	384	WhileStatement	layout	fp-small		fp-small	columns that come into view
+53	study08	outline/outline	shared/editor/utils.ts	421	ForStatement	layout	fp-small		fp-small	cursors of the people who edit
+54	study08	sanity-io/sanity	packages/sanity/src/core/components/rovingFocus/useRovingFocus.ts	162	forEach	layout	fp-cheap	fp-no-repeat	fp-cheap	focuses one element
+55	study08	strapi/strapi	packages/core/content-manager/admin/src/preview/utils/previewScript.ts	565	forEach	layout	fp-small		fp-small	the highlights of one field
+56	study08	tanstack/router	packages/router-core/src/scroll-restoration.ts	270	ForInStatement	layout	fp-small	fp-no-repeat	fp-small	elements that scroll by themselves
+57	study08	tanstack/router	packages/router-core/src/scroll-restoration-inline.ts	25	ForInStatement	layout	fp-small		fp-small	elements that scroll by themselves
+58	study08	vaadin/web-components	packages/multi-select-combo-box/src/vaadin-multi-select-combo-box-mixin.js	954	WhileStatement	layout	fp-small		fp-small	hand-made: chips of the selected items
+59	study08	vaadin/web-components	packages/multi-select-combo-box/src/vaadin-multi-select-combo-box-mixin.js	983	ForStatement	layout	fp-small	fp-small	fp-small	hand-made: chips of the selected items
+60	study08	vaadin/web-components	packages/menu-bar/src/vaadin-menu-bar-mixin.js	495	WhileStatement	layout	fp-small		fp-small	the buttons of a menu bar
+61	study08	vaadin/web-components	packages/form-layout/src/layouts/responsive-steps-layout.js	137	forEach	layout	fp-no-repeat	fp-no-repeat	fp-no-repeat	the filter reads all of them before the first write
+62	study08	vaadin/web-components	packages/form-layout/src/layouts/responsive-steps-layout.js	235	forEach	layout	fp-small		fp-small	the steps of a form layout
+63	study08	vaadin/web-components	packages/component-base/src/virtualizer-iron-list-adapter.js	295	forEach	layout	fp-small	fp-small	fp-small	virtual rows, and only those with no height yet
+64	apps	Countly/countly-server	frontend/express/public/javascripts/dom/dataTables/js/jquery.dataTables.js	3653	ForStatement	rebuild	fp-not-dom		fp-not-dom	a copy that is not attached, one per column
+65	apps	NodeBB/NodeBB	public/src/utils.js	41	ForStatement	layout	fp-small	fp-small	fp-small	six screen sizes
+66	apps	NodeBB/NodeBB	public/src/overrides.js	53	each	layout	fp-small	fp-no-repeat	fp-small	one input
+67	apps	NodeBB/NodeBB	public/src/client/world.js	253	forEach	layout	fp-small		fp-small	posts of one page, 20
+68	apps	apitable/apitable	packages/datasheet/src/pc/components/common/collapse/collapse.tsx	159	ForStatement	layout	fp-small	fp-small	fp-small	hand-made: tabs. One element outside the flow
+69	apps	apitable/apitable	packages/components/src/components/context_menu/context_menu.tsx	318	ForStatement	layout	fp-small		fp-small	levels of a menu
+70	apps	documenso/documenso	apps/remix/app/components/general/document-signing/document-signing-signature-field.tsx	214	WhileStatement	layout	fp-small	fp-small	fp-small	12 font sizes
+71	apps	laurent22/joplin	packages/lib/clipperUtils.ts	79	ForStatement	layout	fp-cheap		fp-cheap	the class has no style rule
+72	apps	laurent22/joplin	packages/app-desktop/gui/EmojiBox.tsx	45	WhileStatement	layout	fp-small		fp-small	font sizes from the height down, kept for the next time
+73	apps	laurent22/joplin	packages/app-clipper/content_scripts/index.js	144	ForStatement	layout	fp-cheap		fp-cheap	the class has no style rule
+74	apps	laurent22/joplin	packages/app-clipper/content_scripts/index.js	192	ForOfStatement	layout	fp-small		fp-small	the pre elements of one page
+75	apps	lobehub/lobe-chat	src/features/ResourceManager/components/Explorer/ListView/ListItem/TruncatedFileName.tsx	77	WhileStatement	layout	fp-small		fp-small	a binary search
+76	apps	n8n-io/n8n	packages/frontend/editor-ui/src/features/ndv/parameters/utils/buttonParameter.utils.ts	319	WhileStatement	layout	fp-small	fp-small	fp-small	a binary search
+77	apps	overleaf/overleaf	services/web/frontend/js/features/tooltip/index.ts	29	forEach	layout	fp-small	unsure	fp-small	badges that are on the page when it loads
+78	apps	overleaf/overleaf	services/web/frontend/js/features/source-editor/components/codemirror-toolbar.tsx	104	ForOfStatement	layout	fp-small		fp-small	groups of buttons in a toolbar
+79	apps	posthog/posthog	frontend/src/scenes/insights/views/BoldNumber/Textfit.tsx	25	WhileStatement	layout	fp-small	fp-small	fp-small	a binary search
+80	apps	posthog/posthog	frontend/src/lib/components/ProductSetup/useSetupHighlight.ts	65	ForOfStatement	layout	fp-small		fp-small	elements that scroll by themselves
+81	apps	tooljet/tooljet	frontend/src/AppBuilder/AppCanvas/Grid/gridUtils.js	450	ForStatement	layout	tp	fp-cheap	fp-cheap	the class only has an outline and a z-index, so nothing is laid out again (second reader, measured)
+82	apps	tooljet/tooljet	frontend/src/AppBuilder/AppCanvas/Grid/Grid.jsx	566	map	layout	fp-small	tp	fp-small	the widgets that are dragged together. The two measurements are the same on every pass and could be taken once
+83	apps	triggerdotdev/trigger.dev	apps/webapp/app/components/primitives/MiddleTruncate.tsx	66	WhileStatement	layout	tp	tp	tp	Two measurements per letter that fits, for every label in a table, on every resize. A binary search needs about ten

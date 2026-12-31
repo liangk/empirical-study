@@ -1,0 +1,214 @@
+{
+ "half": "held-out",
+ "repositories": 274,
+ "files": 293929,
+ "rules": {
+  "bundle-model.js": "fa9cfa464a38ce08acf8d48c904cd6cf",
+  "bundle-rules.js": "6806807035f556e12f6e742a639761ca"
+ },
+ "findings": 21,
+ "repositoriesWithFindings": 16,
+ "byRule": {
+  "bundle/whole-library": 16,
+  "bundle/icon-set-by-name": 5
+ },
+ "byTitle": {
+  "All of lodash is sent to the browser": 15,
+  "Every icon of @fortawesome/free-solid-svg-icons is sent to the browser": 2,
+  "Every icon of @heroicons/react/24/outline is sent to the browser": 1,
+  "All of validator is sent to the browser": 1,
+  "Every icon of @fortawesome/free-brands-svg-icons is sent to the browser": 1,
+  "Every icon of react-icons/ri is sent to the browser": 1
+ },
+ "list": [
+  {
+   "repo": "airbnb/visx",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/visx-demo/src/sandboxes/visx-shape-splitlinepath/Example.tsx",
+   "line": 2,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: chunk."
+  },
+  {
+   "repo": "vuetifyjs/vuetify",
+   "rule": "bundle/icon-set-by-name",
+   "severity": "medium",
+   "file": "packages/vuetify/dev/index.js",
+   "line": 9,
+   "title": "Every icon of @fortawesome/free-solid-svg-icons is sent to the browser",
+   "description": "Icons of '@fortawesome/free-solid-svg-icons' are looked up by name, so the bundler has to keep the whole set: about 281 KB gzipped."
+  },
+  {
+   "repo": "gitpod-io/gitpod",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "components/dashboard/src/utils.ts",
+   "line": 10,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: uniq."
+  },
+  {
+   "repo": "element-hq/element-web",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "apps/web/src/autocomplete/EmojiProvider.tsx",
+   "line": 14,
+   "title": "All of lodash is sent to the browser",
+   "description": "52 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: capitalize, chunk, clamp, cloneDeep, debounce, escape and 21 more."
+  },
+  {
+   "repo": "flagsmith/flagsmith",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "frontend/common/providers/Permission.tsx",
+   "line": 4,
+   "title": "All of lodash is sent to the browser",
+   "description": "33 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: cloneDeep, differenceBy, every, filter, find, groupBy and 9 more."
+  },
+  {
+   "repo": "hyperdxio/hyperdx",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/app/src/ChartUtils.tsx",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "14 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: isArray, isBoolean, isNull, isNumber, isPlainObject, isString and 3 more."
+  },
+  {
+   "repo": "supabase/supabase",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/common/hooks/useDebounce.tsx",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "11 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: compact, debounce, filter, flatten, isEqual, noop and 4 more."
+  },
+  {
+   "repo": "supabase/supabase",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/common/hooks/useDebounce.tsx",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "11 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: compact, debounce, filter, flatten, isEqual, noop and 4 more."
+  },
+  {
+   "repo": "supabase/supabase",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/common/hooks/useDebounce.tsx",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "11 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: compact, debounce, filter, flatten, isEqual, noop and 4 more."
+  },
+  {
+   "repo": "supabase/supabase",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/common/hooks/useDebounce.tsx",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "11 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: compact, debounce, filter, flatten, isEqual, noop and 4 more."
+  },
+  {
+   "repo": "openblocks-dev/openblocks",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "client/packages/openblocks-comps/src/comps/chartComp/chartComp.tsx",
+   "line": 11,
+   "title": "All of lodash is sent to the browser",
+   "description": "3 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: isEqual, isNil, max, min, noop, omit and 1 more."
+  },
+  {
+   "repo": "strapi/strapi",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/core/utils/src/content-types.ts",
+   "line": 1,
+   "title": "All of lodash is sent to the browser",
+   "description": "7 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: assign, concat, difference, get, has, isBoolean and 21 more."
+  },
+  {
+   "repo": "nrwl/nx",
+   "rule": "bundle/icon-set-by-name",
+   "severity": "medium",
+   "file": "nx-dev/ui-markdoc/src/lib/tags/cards.component.tsx",
+   "line": 9,
+   "title": "Every icon of @heroicons/react/24/outline is sent to the browser",
+   "description": "Icons of '@heroicons/react/24/outline' are looked up by name, so the bundler has to keep the whole set: about 40 KB gzipped."
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "apps/vscode/extension/src/WebViewMessageHandler.ts",
+   "line": 1,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: isEqual."
+  },
+  {
+   "repo": "medusajs/nextjs-starter-medusa",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "src/lib/util/compare-addresses.ts",
+   "line": 1,
+   "title": "All of lodash is sent to the browser",
+   "description": "3 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: isEqual, mapKeys, pick."
+  },
+  {
+   "repo": "TryGhost/Admin",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "app/components/editor/modals/preview/email.js",
+   "line": 2,
+   "title": "All of validator is sent to the browser",
+   "description": "26 files import 'validator' by an entry that a bundler cannot cut down, so all of it is included: about 44 KB gzipped. Used: equals, isEmail, isIn, isLength, isURL."
+  },
+  {
+   "repo": "apostrophecms/apostrophe",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/apostrophe/modules/@apostrophecms/schema/lib/newInstance.js",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "3 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: isEqual, merge."
+  },
+  {
+   "repo": "webiny/webiny-js",
+   "rule": "bundle/icon-set-by-name",
+   "severity": "medium",
+   "file": "packages/app-headless-cms/src/admin/plugins/icons.tsx",
+   "line": 4,
+   "title": "Every icon of @fortawesome/free-brands-svg-icons is sent to the browser",
+   "description": "Icons of '@fortawesome/free-brands-svg-icons' are looked up by name, so the bundler has to keep the whole set: about 225 KB gzipped."
+  },
+  {
+   "repo": "webiny/webiny-js",
+   "rule": "bundle/icon-set-by-name",
+   "severity": "medium",
+   "file": "packages/app-headless-cms/src/admin/plugins/icons.tsx",
+   "line": 5,
+   "title": "Every icon of @fortawesome/free-solid-svg-icons is sent to the browser",
+   "description": "Icons of '@fortawesome/free-solid-svg-icons' are looked up by name, so the bundler has to keep the whole set: about 281 KB gzipped."
+  },
+  {
+   "repo": "mobile-dev-inc/maestro",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "maestro-studio/web/src/api/api.ts",
+   "line": 1,
+   "title": "All of lodash is sent to the browser",
+   "description": "7 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: findIndex, get, isEqual, uniqBy."
+  },
+  {
+   "repo": "mobile-dev-inc/maestro",
+   "rule": "bundle/icon-set-by-name",
+   "severity": "medium",
+   "file": "maestro-studio/web/src/components/design-system/icon.tsx",
+   "line": 5,
+   "title": "Every icon of react-icons/ri is sent to the browser",
+   "description": "Icons of 'react-icons/ri' are looked up by name, so the bundler has to keep the whole set: about 430 KB gzipped."
+  }
+ ]
+}

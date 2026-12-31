@@ -1,0 +1,92 @@
+{
+ "versions": {
+  "lodash": "4.18.1",
+  "lodash-es": "4.18.1"
+ },
+ "functions": [
+  "debounce",
+  "throttle",
+  "isEqual",
+  "cloneDeep",
+  "get",
+  "uniq",
+  "groupBy",
+  "sortBy",
+  "omit",
+  "pick"
+ ],
+ "changed": {
+  "0": {
+   "esbuild": 26990,
+   "webpack": 24960,
+   "rollup": 25233
+  },
+  "1": {
+   "esbuild": 31823,
+   "webpack": 27534,
+   "rollup": 29442
+  },
+  "2": {
+   "esbuild": 36708,
+   "webpack": 30491,
+   "rollup": 33470
+  },
+  "3": {
+   "esbuild": 39882,
+   "webpack": 32734,
+   "rollup": 36202
+  },
+  "4": {
+   "esbuild": 40085,
+   "webpack": 32965,
+   "rollup": 36418
+  },
+  "5": {
+   "esbuild": 40640,
+   "webpack": 33386,
+   "rollup": 36992
+  },
+  "6": {
+   "esbuild": 40663,
+   "webpack": 33391,
+   "rollup": 36981
+  },
+  "7": {
+   "esbuild": 40679,
+   "webpack": 33404,
+   "rollup": 37019
+  },
+  "8": {
+   "esbuild": 40701,
+   "webpack": 33425,
+   "rollup": 37102
+  },
+  "9": {
+   "esbuild": 41496,
+   "webpack": 34041,
+   "rollup": 37715
+  },
+  "10": {
+   "esbuild": 14894,
+   "webpack": 10554,
+   "rollup": 13003
+  }
+ },
+ "es": {
+  "all": {
+   "esbuild": 10952,
+   "webpack": 8893,
+   "rollup": 8445
+  },
+  "allButOne": {
+   "esbuild": 37616,
+   "webpack": 33467,
+   "rollup": 32728
+  },
+  "withPaths": {
+   "esbuild": 20458,
+   "webpack": 14356,
+   "rollup": 16710
+  }
+ }
+}

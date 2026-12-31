@@ -1,0 +1,16 @@
+n	repo	rule	file	line	library	first	second	label	saving_bytes	note
+1	directus/directus	bundle/whole-library	app/src/components/v-form/utils/get-form-fields.ts	2	lodash	tp	tp-if-10kb	tp	12608	The Vue application. 45 functions, the .vue files included
+2	novuhq/novu	bundle/whole-library	apps/dashboard/src/components/contexts/context-overview.tsx	4	@uiw/codemirror-extensions-langs	tp	swap	tp	513290	8 languages are asked for by name; the package brings about 100. The second reader said swap: the smaller import is the package that this one wraps, so the code is the same
+3	growthbook/growthbook	bundle/whole-library	packages/front-end/components/AutoGenerateMetricsModal.tsx	11	lodash	tp	tp-if-10kb	tp	23350	20 functions
+4	lightdash/lightdash	bundle/whole-library	packages/common/src/visualizations/helpers/tooltipFormatter.ts	8	lodash	tp	tp-if-10kb	tp	25029	One import, in packages/common; all others use lodash/x
+5	RocketChat/Rocket.Chat	bundle/whole-library	apps/meteor/app/ui/client/lib/UserAction.ts	3	lodash	tp	tp-if-10kb	tp	25728	One import for debounce. lodash is not even in the package.json
+6	TryGhost/Ghost	bundle/whole-library	apps/admin-x-settings/src/components/settings/advanced/integrations/slack-modal.tsx	5	validator	tp	tp-if-10kb	tp	38284	isEmail, isFQDN, isIP, isURL
+7	TryGhost/Ghost	bundle/icon-set-by-name	apps/shade/src/components/ui/tabs.tsx	8	lucide-react	tp	tp-if-10kb	tp	149545	Names are strings in the source (Globe, User, Coins). At most 150 of the icons are used
+8	TryGhost/Ghost	bundle/whole-library	ghost/admin/app/components/editor/modals/preview/email.js	2	validator	tp	tp-if-10kb	tp	38001	The older Ember admin. 5 functions
+9	Budibase/budibase	bundle/whole-library	packages/builder/src/components/common/CodeEditor/index.ts	3	lodash	tp	tp-if-10kb	tp	25169	packages/builder, 6 functions. Its lodash/fp imports are a second copy and stay
+10	baptisteArno/typebot.io	bundle/whole-library	packages/lib/src/isURL.ts	1	validator	tp	tp-if-10kb	tp	42107	isURL, through the definitions of the forge blocks
+11	formbricks/formbricks	bundle/whole-library	apps/web/app/(app)/environments/[environmentId]/surveys/[surveyId]/(analysis)/responses/lib/utils.ts	2	lodash	tp	fp-shaken	fp-shaken	20284	Next.js rewrites named imports of lodash by itself. The first reader did not know
+12	highlight/highlight	bundle/whole-library	frontend/src/pages/Sessions/SessionsFeedV3/MinimalSessionCard/utils/utils.ts	3	validator	tp	tp-if-10kb	tp	38459	isURL
+13	outline/outline	bundle/whole-library	app/components/Lightbox.tsx	43	lodash	tp	tp-if-10kb	tp	25566	5 functions in 5 files; 113 files use lodash/x
+14	outline/outline	bundle/whole-library	app/components/Reactions/Reaction.tsx	16	validator	tp	tp-if-10kb	tp	41410	isUUID, in 7 files
+15	hoppscotch/hoppscotch	bundle/whole-library	packages/hoppscotch-js-sandbox/src/web/pre-request/index.ts	3	lodash	fp-still-there	tp-if-10kb	fp-still-there	66	insomnia-importers, in the same application, brings apiconnect-wsdl, which requires the whole library (measured)

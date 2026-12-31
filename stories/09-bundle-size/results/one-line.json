@@ -1,0 +1,253 @@
+{
+ "findings": 35,
+ "inOneFile": 11,
+ "partsElsewhere": 16,
+ "both": 5,
+ "list": [
+  {
+   "repo": "directus/directus",
+   "library": "lodash",
+   "saving": 12608,
+   "whole": 72,
+   "parts": 1
+  },
+  {
+   "repo": "novuhq/novu",
+   "library": "@uiw/codemirror-extensions-langs",
+   "saving": 513290,
+   "whole": 11,
+   "parts": 0
+  },
+  {
+   "repo": "growthbook/growthbook",
+   "library": "lodash",
+   "saving": 23350,
+   "whole": 37,
+   "parts": 41
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "library": "lodash",
+   "saving": 25029,
+   "whole": 1,
+   "parts": 91
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "library": "lodash",
+   "saving": 25728,
+   "whole": 1,
+   "parts": 0
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "library": "validator",
+   "saving": 38284,
+   "whole": 17,
+   "parts": 0
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "library": "validator",
+   "saving": 38001,
+   "whole": 23,
+   "parts": 0
+  },
+  {
+   "repo": "Budibase/budibase",
+   "library": "lodash",
+   "saving": 25169,
+   "whole": 2,
+   "parts": 0
+  },
+  {
+   "repo": "baptisteArno/typebot.io",
+   "library": "validator",
+   "saving": 42107,
+   "whole": 1,
+   "parts": 0
+  },
+  {
+   "repo": "highlight/highlight",
+   "library": "validator",
+   "saving": 38459,
+   "whole": 1,
+   "parts": 0
+  },
+  {
+   "repo": "outline/outline",
+   "library": "lodash",
+   "saving": 25566,
+   "whole": 4,
+   "parts": 110
+  },
+  {
+   "repo": "outline/outline",
+   "library": "validator",
+   "saving": 41410,
+   "whole": 7,
+   "parts": 0
+  },
+  {
+   "repo": "gitpod-io/gitpod",
+   "library": "lodash",
+   "saving": 25893,
+   "whole": 1,
+   "parts": 5
+  },
+  {
+   "repo": "element-hq/element-web",
+   "library": "lodash",
+   "saving": 20888,
+   "whole": 52,
+   "parts": 0
+  },
+  {
+   "repo": "flagsmith/flagsmith",
+   "library": "lodash",
+   "saving": 27155,
+   "whole": 33,
+   "parts": 12
+  },
+  {
+   "repo": "hyperdxio/hyperdx",
+   "library": "lodash",
+   "saving": 25343,
+   "whole": 14,
+   "parts": 7
+  },
+  {
+   "repo": "apostrophecms/apostrophe",
+   "library": "lodash",
+   "saving": 22186,
+   "whole": 3,
+   "parts": 3
+  },
+  {
+   "repo": "mobile-dev-inc/maestro",
+   "library": "lodash",
+   "saving": 19778,
+   "whole": 7,
+   "parts": 0
+  },
+  {
+   "repo": "BoostIO/BoostNote-App",
+   "library": "lodash",
+   "saving": 17392,
+   "whole": 24,
+   "parts": 3
+  },
+  {
+   "repo": "casdoor/casdoor",
+   "library": "crypto-js",
+   "saving": 15530,
+   "whole": 2,
+   "parts": 0
+  },
+  {
+   "repo": "casdoor/casdoor",
+   "library": "@uiw/codemirror-extensions-langs",
+   "saving": 513895,
+   "whole": 1,
+   "parts": 0
+  },
+  {
+   "repo": "chaos-mesh/chaos-mesh",
+   "library": "lodash",
+   "saving": 24884,
+   "whole": 21,
+   "parts": 0
+  },
+  {
+   "repo": "commercelayer/commercelayer-react-components",
+   "library": "lodash",
+   "saving": 24828,
+   "whole": 1,
+   "parts": 35
+  },
+  {
+   "repo": "elastic/eui",
+   "library": "lodash",
+   "saving": 25747,
+   "whole": 1,
+   "parts": 10
+  },
+  {
+   "repo": "jeecgboot/jeecg-boot",
+   "library": "crypto-js",
+   "saving": 19112,
+   "whole": 1,
+   "parts": 4
+  },
+  {
+   "repo": "lusaxweb/vuesax-next",
+   "library": "lodash",
+   "saving": 26343,
+   "whole": 1,
+   "parts": 0
+  },
+  {
+   "repo": "mattermost/focalboard",
+   "library": "lodash",
+   "saving": 27133,
+   "whole": 4,
+   "parts": 6
+  },
+  {
+   "repo": "papercups-io/papercups",
+   "library": "lodash",
+   "saving": 28415,
+   "whole": 14,
+   "parts": 0
+  },
+  {
+   "repo": "pingcap/tidb-dashboard",
+   "library": "lodash",
+   "saving": 20192,
+   "whole": 24,
+   "parts": 1
+  },
+  {
+   "repo": "prestashop/prestashop",
+   "library": "lodash",
+   "saving": 19216,
+   "whole": 6,
+   "parts": 2
+  },
+  {
+   "repo": "qdrant/qdrant-web-ui",
+   "library": "lodash",
+   "saving": 26275,
+   "whole": 5,
+   "parts": 3
+  },
+  {
+   "repo": "standardnotes/app",
+   "library": "lodash",
+   "saving": 17735,
+   "whole": 3,
+   "parts": 0
+  },
+  {
+   "repo": "traefik/traefik",
+   "library": "lodash",
+   "saving": 17261,
+   "whole": 2,
+   "parts": 0
+  },
+  {
+   "repo": "vendure-ecommerce/vendure",
+   "library": "lodash",
+   "saving": 25794,
+   "whole": 1,
+   "parts": 0
+  },
+  {
+   "repo": "zulip/zulip",
+   "library": "lodash",
+   "saving": 16530,
+   "whole": 63,
+   "parts": 0
+  }
+ ]
+}

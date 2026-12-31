@@ -1,0 +1,54 @@
+{
+ "findings": 12009,
+ "calls": 50817,
+ "files": 8332,
+ "repositories": 170,
+ "unread": 0,
+ "table": {
+  "repeated_pure_compute": {
+   "findings": 9612,
+   "calls": 41783,
+   "not product": 6570,
+   "other functions": 1536,
+   "other text": 721,
+   "same run": 225,
+   "other branches": 560
+  },
+  "repeated_http_fetch": {
+   "findings": 2069,
+   "calls": 7509,
+   "not product": 1668,
+   "same run": 3,
+   "other text": 105,
+   "other functions": 291,
+   "other branches": 2
+  },
+  "repeated_db_query": {
+   "findings": 219,
+   "calls": 1167,
+   "not product": 175,
+   "other functions": 7,
+   "other text": 34,
+   "same run": 3
+  },
+  "repeated_graphql_query": {
+   "findings": 109,
+   "calls": 358,
+   "not product": 98,
+   "other text": 6,
+   "other functions": 5
+  }
+ },
+ "top": {
+  "elastic/kibana": 4551,
+  "azure/azure-sdk-for-js": 1419,
+  "grafana/grafana": 663,
+  "vercel/vercel": 435,
+  "apache/superset": 361,
+  "metabase/metabase": 315,
+  "date-fns/date-fns": 314,
+  "heroku/cli": 206,
+  "mongodb/node-mongodb-native": 189,
+  "directus/directus": 179
+ }
+}

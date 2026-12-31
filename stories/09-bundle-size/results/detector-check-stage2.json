@@ -1,0 +1,184 @@
+[
+ {
+  "name": "import _ from lodash, two functions used (BM-01)",
+  "truth": "ships",
+  "code": "import _ from 'lodash';\nexport const a = _.debounce(f, 300), b = _.throttle(f, 300);",
+  "study07": [
+   "full_lodash_import"
+  ],
+  "core_engine": [
+   "bundle/whole-library:medium"
+  ]
+ },
+ {
+  "name": "import { debounce } from lodash",
+  "truth": "ships",
+  "code": "import { debounce } from 'lodash';\nexport const a = debounce(f, 300);",
+  "study07": [],
+  "core_engine": [
+   "bundle/whole-library:medium"
+  ]
+ },
+ {
+  "name": "const _ = require(lodash)",
+  "truth": "ships",
+  "code": "const _ = require('lodash');\nmodule.exports = _.debounce(f, 300);",
+  "study07": [
+   "cjs_require"
+  ],
+  "core_engine": [
+   "bundle/whole-library:medium"
+  ]
+ },
+ {
+  "name": "import _ from lodash-es, one function used",
+  "truth": "ships",
+  "code": "import _ from 'lodash-es';\nexport const a = _.debounce(f, 300);",
+  "study07": [],
+  "core_engine": [
+   "bundle/whole-library:medium"
+  ]
+ },
+ {
+  "name": "import * as Icons, looked up by name",
+  "truth": "ships",
+  "code": "import * as Icons from 'lucide-react';\nexport const Icon = ({ name }) => { const I = Icons[name]; return <I />; };",
+  "study07": [],
+  "core_engine": [
+   "bundle/icon-set-by-name:medium"
+  ]
+ },
+ {
+  "name": "library.add(fas): every Font Awesome icon",
+  "truth": "ships",
+  "code": "import { library } from '@fortawesome/fontawesome-svg-core';\nimport { fas } from '@fortawesome/free-solid-svg-icons';\nlibrary.add(fas);",
+  "study07": [],
+  "core_engine": []
+ },
+ {
+  "name": "import hljs from highlight.js, one language used",
+  "truth": "ships",
+  "code": "import hljs from 'highlight.js';\nexport const a = (s) => hljs.highlight(s, { language: 'json' }).value;",
+  "study07": [],
+  "core_engine": []
+ },
+ {
+  "name": "import CryptoJS, one function used",
+  "truth": "ships",
+  "code": "import CryptoJS from 'crypto-js';\nexport const a = (s) => CryptoJS.SHA256(s).toString();",
+  "study07": [],
+  "core_engine": [
+   "bundle/whole-library:medium"
+  ]
+ },
+ {
+  "name": "import debounce from lodash/debounce, the fix",
+  "truth": "fine",
+  "code": "import debounce from 'lodash/debounce';\nexport const a = debounce(f, 300);",
+  "study07": [],
+  "core_engine": []
+ },
+ {
+  "name": "import { debounce } from lodash-es, the fix",
+  "truth": "fine",
+  "code": "import { debounce } from 'lodash-es';\nexport const a = debounce(f, 300);",
+  "study07": [],
+  "core_engine": []
+ },
+ {
+  "name": "import { Button } from @mui/material (BM-03)",
+  "truth": "fine",
+  "code": "import { Button } from '@mui/material';\nexport const A = () => <Button />;",
+  "study07": [
+   "barrel_import"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "import { Button } from antd (BM-04)",
+  "truth": "fine",
+  "code": "import { Button } from 'antd';\nexport const A = () => <Button />;",
+  "study07": [
+   "barrel_import"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "import * as Fa from react-icons/fa, one icon (BM-05)",
+  "truth": "fine",
+  "code": "import * as Fa from 'react-icons/fa';\nexport const A = () => <Fa.FaHome />;",
+  "study07": [
+   "namespace_import"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "import * as d3 from d3, used by member",
+  "truth": "fine",
+  "code": "import * as d3 from 'd3';\nexport const a = d3.select('#x');",
+  "study07": [
+   "namespace_import"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "import * as yup / date-fns, used by member",
+  "truth": "fine",
+  "code": "import * as dates from 'date-fns';\nexport const a = dates.format(new Date(), 'yyyy');",
+  "study07": [],
+  "core_engine": []
+ },
+ {
+  "name": "import type { Moment } from moment",
+  "truth": "fine",
+  "code": "import type { Moment } from 'moment';\nexport const a = (m: Moment) => m;",
+  "study07": [],
+  "core_engine": []
+ },
+ {
+  "name": "import type _ from lodash",
+  "truth": "fine",
+  "code": "import type _ from 'lodash';\nexport const a = (m: _.Dictionary<string>) => m;",
+  "study07": [
+   "full_lodash_import"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "lodash in an Express server",
+  "truth": "fine",
+  "code": "import _ from 'lodash';\nimport express from 'express';\nexpress().get('/', (q, r) => r.json(_.pick(q.query, 'a')));",
+  "study07": [
+   "full_lodash_import"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "chalk in a command line tool",
+  "truth": "fine",
+  "code": "import chalk from 'chalk';\nconsole.log(chalk.red('no'));",
+  "study07": [],
+  "core_engine": []
+ },
+ {
+  "name": "import { map } from rxjs",
+  "truth": "fine",
+  "code": "import { map } from 'rxjs';\nexport const a = map((x) => x);",
+  "study07": [],
+  "core_engine": []
+ },
+ {
+  "name": "import { v4 } from uuid",
+  "truth": "fine",
+  "code": "import { v4 } from 'uuid';\nexport const a = v4();",
+  "study07": [],
+  "core_engine": []
+ },
+ {
+  "name": "import axios: one piece, no smaller entry",
+  "truth": "fine",
+  "code": "import axios from 'axios';\nexport const a = () => axios.get('/x');",
+  "study07": [],
+  "core_engine": []
+ }
+]

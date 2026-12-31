@@ -1,0 +1,70 @@
+{
+ "set": "tune",
+ "repositories": 51,
+ "findings": 9,
+ "list": [
+  {
+   "repo": "ether/etherpad-lite",
+   "file": "src/node/hooks/express/tokenTransfer.ts",
+   "first": 34,
+   "line": 39,
+   "title": "The same query is sent twice: db.get(`${tokenTransferKey}:${id}`)"
+  },
+  {
+   "repo": "infisical/infisical",
+   "file": "backend/src/services/secret/secret-fns.ts",
+   "first": 996,
+   "line": 1010,
+   "title": "The same query is sent twice: secretV2BridgeDAL.findBySecretKeys( folderId, secrets.map..."
+  },
+  {
+   "repo": "infisical/infisical",
+   "file": "backend/src/services/pki-sync/aws-certificate-manager/aws-certificate-manager-pki-sync-fns.ts",
+   "first": 466,
+   "line": 481,
+   "title": "The same query is sent twice: certificateDAL.findById(certificateId)"
+  },
+  {
+   "repo": "infisical/infisical",
+   "file": "backend/src/services/certificate-profile/certificate-profile-service.ts",
+   "first": 346,
+   "line": 371,
+   "title": "The same query is sent twice: certificatePolicyDAL.findById(data.certificatePolicyId)"
+  },
+  {
+   "repo": "infisical/infisical",
+   "file": "backend/src/ee/services/pam-domain/pam-domain-service.ts",
+   "first": 189,
+   "line": 241,
+   "title": "The same query is sent twice: pamDomainDAL.findMetadataByDomainIds([domainId])"
+  },
+  {
+   "repo": "nocodb/nocodb",
+   "file": "packages/nocodb/src/services/columns.service.ts",
+   "first": 5674,
+   "line": 5677,
+   "title": "The same query is sent twice: assocModel.getColumns(context)"
+  },
+  {
+   "repo": "nocodb/nocodb",
+   "file": "packages/nocodb/src/services/columns.service.ts",
+   "first": 6721,
+   "line": 6724,
+   "title": "The same query is sent twice: assocModel.getColumns(context)"
+  },
+  {
+   "repo": "nocodb/nocodb",
+   "file": "packages/nocodb/src/helpers/populateMeta.ts",
+   "first": 607,
+   "line": 610,
+   "title": "The same query is sent twice: relatedModel.getColumns(context)"
+  },
+  {
+   "repo": "nocodb/nocodb",
+   "file": "packages/nocodb/src/helpers/columnHelpers.ts",
+   "first": 591,
+   "line": 594,
+   "title": "The same query is sent twice: relatedModel.getColumns(context)"
+  }
+ ]
+}

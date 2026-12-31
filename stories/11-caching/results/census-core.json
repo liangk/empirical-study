@@ -1,0 +1,74 @@
+{
+ "findings": 10688,
+ "filesOver400KB": 36,
+ "table": {
+  "repeated-expensive-call": {
+   "all": 8560,
+   "not product": 3810,
+   "an array's": 1618,
+   "other text": 2601,
+   "same run": 466,
+   "other branches": 65
+  },
+  "api-without-cache": {
+   "all": 2128,
+   "an array's": 849,
+   "rest": 847,
+   "not product": 432
+  }
+ },
+ "sameRun": {
+  "fetch": {
+   "findings": 5,
+   "examples": [
+    "sdk.workspaceApps.fetch()",
+    "fetch(`https://${this._getBaseApiUrl()}/api/graphql`,{method",
+    "product.related('stripeProducts').fetch(options)",
+    "fetch(getApiHost()+url,init)",
+    "fetch(url,{...options,headers})"
+   ]
+  },
+  "request": {
+   "findings": 18,
+   "examples": [
+    "this.request(req)",
+    "request(app.getHttpServer())",
+    "this.helpers.request(options)"
+   ]
+  },
+  "find": {
+   "findings": 74,
+   "examples": [
+    "$(dom).find(\".http-effect-method-dropdown\")",
+    "$(wrapper).find('.sticky-header')",
+    "$(element).find('input')",
+    "datePickerDOM.find(\".calendar\")",
+    "this.el.parent().find(\"h3[aria-controls=\"+this.el.attr(\"id\")",
+    "tableWrapper.find(\".dataTables_filter\")",
+    "tableWrapper.find('.dataTables_filterinput')",
+    "tableWrapper.find('.save-table-data')"
+   ]
+  },
+  "query": {
+   "findings": 366,
+   "examples": [
+    "queryRunner.query(`DROPINDEX\"mcp_server_project_id\"`)",
+    "queryRunner.query(`DROPINDEX\"idx_piece_metadata_name_project",
+    "queryRunner.query(`DROPINDEX\"idx_run_flow_version_id\"`)",
+    "queryRunner.query(`DROPINDEX\"idx_mcp_run_project_id\"`)",
+    "queryRunner.query(`DROPINDEX\"idx_mcp_run_mcp_id\"`)",
+    "queryRunner.query(`DROPINDEX\"idx_flow_project_id\"`)",
+    "queryRunner.query(`DROPINDEX\"idx_flow_folder_id\"`)",
+    "queryRunner.query(`DROPINDEX\"idx_run_flow_id\"`)"
+   ]
+  },
+  "findMany": {
+   "findings": 3,
+   "examples": [
+    "prisma.bookingReference.findMany({where:{bookingId:unpaidBoo",
+    "tx.recipient.findMany({where:{envelopeId:envelope.id},select",
+    "this.db.subscription.findMany({where:{targetId:user.id,statu"
+   ]
+  }
+ }
+}

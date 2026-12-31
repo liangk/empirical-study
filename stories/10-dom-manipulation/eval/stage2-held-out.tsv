@@ -1,0 +1,3 @@
+repo	file	line	title	first	second	label	note
+GitSquared/edex-ui	src/classes/keyboard.class.js	62	this.container.innerHTML	fp-small	fp-small	fp-small	the rows of an on-screen keyboard
+prestashop/prestashop	js/admin/products.js	880	div.innerHTML	fp-small	fp-small	fp-small	hand-made: the accessories of one product

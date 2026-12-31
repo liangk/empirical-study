@@ -1,0 +1,160 @@
+[
+ {
+  "name": "for: innerHTML += (BM-02)",
+  "truth": "slow",
+  "code": "for (const r of rows) {\n  list.innerHTML += `<li>${r.id}</li>`;\n}",
+  "study08": [
+   "innerhtml_in_loop"
+  ],
+  "core_engine": [
+   "dom/manipulation-in-loop:high"
+  ]
+ },
+ {
+  "name": "forEach: innerHTML +=",
+  "truth": "slow",
+  "code": "rows.forEach((r) => {\n  list.innerHTML += `<li>${r.id}</li>`;\n});",
+  "study08": [],
+  "core_engine": []
+ },
+ {
+  "name": "for: read height, write height",
+  "truth": "slow",
+  "code": "for (const el of items) {\n  el.style.height = el.offsetHeight + 10 + 'px';\n}",
+  "study08": [
+   "style_mutation_in_loop",
+   "forced_sync_layout"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "forEach: read height, write height (the article's example)",
+  "truth": "slow",
+  "code": "items.forEach((el) => {\n  el.style.height = el.offsetHeight + 10 + 'px';\n});",
+  "study08": [],
+  "core_engine": []
+ },
+ {
+  "name": "while: remove the last until it fits",
+  "truth": "slow",
+  "code": "while (box.scrollHeight > box.clientHeight) {\n  box.removeChild(box.lastChild);\n}",
+  "study08": [
+   "forced_sync_layout"
+  ],
+  "core_engine": [
+   "dom/manipulation-in-loop:medium"
+  ]
+ },
+ {
+  "name": "for: append, then read scrollHeight",
+  "truth": "slow",
+  "code": "for (const r of rows) {\n  list.appendChild(row(r));\n  list.scrollTop = list.scrollHeight;\n}",
+  "study08": [
+   "forced_sync_layout"
+  ],
+  "core_engine": [
+   "dom/manipulation-in-loop:medium"
+  ]
+ },
+ {
+  "name": "for: only reads",
+  "truth": "fine",
+  "code": "let total = 0;\nfor (const el of items) {\n  total += el.offsetHeight;\n}",
+  "study08": [
+   "forced_sync_layout"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "for: offsetLeft of a plain object",
+  "truth": "fine",
+  "code": "for (const p of pointers) {\n  p.x -= appState.offsetLeft;\n}",
+  "study08": [
+   "forced_sync_layout"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "reads first, then writes",
+  "truth": "fine",
+  "code": "const h = items.map((el) => el.offsetHeight);\nfor (let i = 0; i < items.length; i++) {\n  items[i].style.height = h[i] + 10 + 'px';\n}",
+  "study08": [
+   "style_mutation_in_loop"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "for: appendChild (BM-05)",
+  "truth": "fine",
+  "code": "for (const r of rows) {\n  list.appendChild(row(r));\n}",
+  "study08": [],
+  "core_engine": [
+   "dom/manipulation-in-loop:medium"
+  ]
+ },
+ {
+  "name": "for: appendChild to a fragment, the usual fix",
+  "truth": "fine",
+  "code": "const f = document.createDocumentFragment();\nfor (const r of rows) {\n  f.appendChild(row(r));\n}\nlist.appendChild(f);",
+  "study08": [],
+  "core_engine": [
+   "dom/manipulation-in-loop:medium"
+  ]
+ },
+ {
+  "name": "while: removeChild until empty",
+  "truth": "fine",
+  "code": "while (list.firstChild) {\n  list.removeChild(list.firstChild);\n}",
+  "study08": [],
+  "core_engine": [
+   "dom/manipulation-in-loop:medium"
+  ]
+ },
+ {
+  "name": "for: innerHTML of a new element",
+  "truth": "fine",
+  "code": "for (const r of rows) {\n  const li = document.createElement('li');\n  li.innerHTML = r.html;\n  list.appendChild(li);\n}",
+  "study08": [
+   "innerhtml_in_loop"
+  ],
+  "core_engine": [
+   "dom/manipulation-in-loop:high"
+  ]
+ },
+ {
+  "name": "for: one style",
+  "truth": "fine",
+  "code": "for (const el of items) {\n  el.style.display = 'none';\n}",
+  "study08": [
+   "style_mutation_in_loop"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "for: getElementById, another id each time",
+  "truth": "fine",
+  "code": "for (const id of ids) {\n  document.getElementById(id).hidden = true;\n}",
+  "study08": [
+   "dom_query_in_loop"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "for: closest()",
+  "truth": "fine",
+  "code": "for (const el of items) {\n  if (el.closest('.open')) n++;\n}",
+  "study08": [
+   "dom_query_in_loop"
+  ],
+  "core_engine": []
+ },
+ {
+  "name": "matches() of a media query list",
+  "truth": "fine",
+  "code": "for (const q of queries) {\n  if (q.matches('x')) n++;\n}",
+  "study08": [
+   "dom_query_in_loop"
+  ],
+  "core_engine": []
+ }
+]

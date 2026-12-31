@@ -1,0 +1,7 @@
+repo	file	first	second	category	signature
+nuxt/nuxt.js	packages/webpack/src/plugins/ssr-styles.ts	448	469	repeated_http_fetch	http | this.clientCSSByIssuer | get | <dynamic:normalized>
+elastic/kibana	x-pack/platform/packages/private/security/authorization_core/src/privileges/privileges.ts	223	238	repeated_http_fetch	http | actions.api | get | <dynamic-url>
+aws-amplify/amplify-js	packages/pubsub/src/Providers/MqttOverWS.ts	379	381	repeated_http_fetch	http | this._clientIdObservers | get | <dynamic:clientId>
+knex/knex	test-tsd/tsd-tests8.test-d.ts	449	461	repeated_db_query	db | knexInstance | raw | select * from "users" where "id" = ?
+knex/knex	test-tsd/tsd-tests8.test-d.ts	604	638	repeated_db_query	db | knexInstance | raw | a
+knex/knex	test-tsd/tsd-tests8.test-d.ts	671	681	repeated_db_query	db | knexInstance | raw | true

@@ -1,0 +1,165 @@
+{
+ "chromium": "159.0.8154.112",
+ "results": [
+  {
+   "name": "pdf.js, as written",
+   "n": 100,
+   "others": 300,
+   "ms": 3.8,
+   "script": 3.8,
+   "layouts": 100,
+   "runs": 11,
+   "check": "599:106px,100px,101px"
+  },
+  {
+   "name": "pdf.js, changed",
+   "n": 100,
+   "others": 300,
+   "ms": 1.1,
+   "script": 0.4,
+   "layouts": 1,
+   "runs": 11,
+   "check": "599:106px,100px,101px"
+  },
+  {
+   "name": "pdf.js, as written",
+   "n": 1000,
+   "others": 300,
+   "ms": 256.8,
+   "script": 256.6,
+   "layouts": 1000,
+   "runs": 11,
+   "check": "5999:103px,104px,105px"
+  },
+  {
+   "name": "pdf.js, changed",
+   "n": 1000,
+   "others": 300,
+   "ms": 13.4,
+   "script": 2.2,
+   "layouts": 1,
+   "runs": 11,
+   "check": "5999:103px,104px,105px"
+  },
+  {
+   "name": "trigger.dev, as written",
+   "n": 25,
+   "others": 300,
+   "ms": 10.4,
+   "script": 10.4,
+   "layouts": 1101,
+   "runs": 11,
+   "check": "74:43,43,43"
+  },
+  {
+   "name": "trigger.dev, changed",
+   "n": 25,
+   "others": 300,
+   "ms": 1.5,
+   "script": 1.5,
+   "layouts": 150,
+   "runs": 11,
+   "check": "74:43,43,43"
+  },
+  {
+   "name": "trigger.dev, as written",
+   "n": 100,
+   "others": 300,
+   "ms": 48.2,
+   "script": 48.2,
+   "layouts": 4401,
+   "runs": 11,
+   "check": "299:43,43,43"
+  },
+  {
+   "name": "trigger.dev, changed",
+   "n": 100,
+   "others": 300,
+   "ms": 6.1,
+   "script": 6.1,
+   "layouts": 600,
+   "runs": 11,
+   "check": "299:43,43,43"
+  },
+  {
+   "name": "Highcharts Grid, as written",
+   "n": 30,
+   "others": 300,
+   "ms": 0.8,
+   "script": 0.8,
+   "layouts": 31,
+   "runs": 11,
+   "check": "89:16,16,16"
+  },
+  {
+   "name": "Highcharts Grid, changed",
+   "n": 30,
+   "others": 300,
+   "ms": 0.5,
+   "script": 0.4,
+   "layouts": 2,
+   "runs": 11,
+   "check": "89:16,16,16"
+  },
+  {
+   "name": "Highcharts Grid, as written",
+   "n": 60,
+   "others": 300,
+   "ms": 1.8,
+   "script": 1.7,
+   "layouts": 61,
+   "runs": 11,
+   "check": "179:16,16,16"
+  },
+  {
+   "name": "Highcharts Grid, changed",
+   "n": 60,
+   "others": 300,
+   "ms": 0.8,
+   "script": 0.7,
+   "layouts": 2,
+   "runs": 11,
+   "check": "179:16,16,16"
+  },
+  {
+   "name": "Tabulator, as written",
+   "n": 10,
+   "others": 300,
+   "ms": 0.4,
+   "script": 0.4,
+   "layouts": 10,
+   "runs": 11,
+   "check": "29:25,25,25"
+  },
+  {
+   "name": "Tabulator, changed",
+   "n": 10,
+   "others": 300,
+   "ms": 0.2,
+   "script": 0.2,
+   "layouts": 1,
+   "runs": 11,
+   "check": "29:25,25,25"
+  },
+  {
+   "name": "Tabulator, as written",
+   "n": 90,
+   "others": 300,
+   "ms": 3.4,
+   "script": 3.4,
+   "layouts": 90,
+   "runs": 11,
+   "check": "269:25,25,25"
+  },
+  {
+   "name": "Tabulator, changed",
+   "n": 90,
+   "others": 300,
+   "ms": 1.1,
+   "script": 1.1,
+   "layouts": 1,
+   "runs": 11,
+   "check": "269:25,25,25"
+  }
+ ]
+}

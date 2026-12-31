@@ -1,0 +1,2139 @@
+{
+ "before": "2026-04-06",
+ "tools": {
+  "esbuild": "0.28.2",
+  "webpack": "5.114.5",
+  "rollup": "5.2.1"
+ },
+ "libraries": {
+  "lodash": {
+   "version": "4.18.1",
+   "forms": {
+    "import _ from 'lodash'": {
+     "esbuild": {
+      "raw": 73816,
+      "gzip": 26810
+     },
+     "webpack": {
+      "raw": 72258,
+      "gzip": 24917
+     },
+     "rollup": {
+      "raw": 71366,
+      "gzip": 25308
+     }
+    },
+    "import { debounce } from 'lodash'": {
+     "esbuild": {
+      "raw": 73808,
+      "gzip": 26808
+     },
+     "webpack": {
+      "raw": 72258,
+      "gzip": 24917
+     },
+     "rollup": {
+      "raw": 70923,
+      "gzip": 25155
+     }
+    },
+    "import * as _ from 'lodash'": {
+     "esbuild": {
+      "raw": 73808,
+      "gzip": 26808
+     },
+     "webpack": {
+      "raw": 72258,
+      "gzip": 24917
+     },
+     "rollup": {
+      "raw": 70923,
+      "gzip": 25155
+     }
+    },
+    "import debounce from 'lodash/debounce'": {
+     "esbuild": {
+      "raw": 3486,
+      "gzip": 1634
+     },
+     "webpack": {
+      "raw": 3190,
+      "gzip": 1381
+     },
+     "rollup": {
+      "raw": 3085,
+      "gzip": 1317
+     }
+    },
+    "import { debounce } from 'lodash-es'": {
+     "esbuild": {
+      "raw": 2900,
+      "gzip": 1436
+     },
+     "webpack": {
+      "raw": 2519,
+      "gzip": 1139
+     },
+     "rollup": {
+      "raw": 2147,
+      "gzip": 1007
+     }
+    },
+    "import * as _ from 'lodash-es'": {
+     "esbuild": {
+      "raw": 2900,
+      "gzip": 1437
+     },
+     "webpack": {
+      "raw": 2519,
+      "gzip": 1139
+     },
+     "rollup": {
+      "raw": 2147,
+      "gzip": 1007
+     }
+    },
+    "import _ from 'lodash-es'": {
+     "esbuild": {
+      "raw": 92728,
+      "gzip": 34067
+     },
+     "webpack": {
+      "raw": 84022,
+      "gzip": 28035
+     },
+     "rollup": {
+      "raw": 82390,
+      "gzip": 27736
+     }
+    }
+   }
+  },
+  "underscore": {
+   "version": "1.13.8",
+   "forms": {
+    "import _ from 'underscore'": {
+     "esbuild": {
+      "raw": 20077,
+      "gzip": 7581
+     },
+     "webpack": {
+      "raw": 23211,
+      "gzip": 7697
+     },
+     "rollup": {
+      "raw": 19091,
+      "gzip": 7357
+     }
+    },
+    "import { debounce } from 'underscore'": {
+     "esbuild": {
+      "raw": 20058,
+      "gzip": 7578
+     },
+     "webpack": {
+      "raw": 23202,
+      "gzip": 7691
+     },
+     "rollup": {
+      "raw": 19087,
+      "gzip": 7360
+     }
+    }
+   }
+  },
+  "moment": {
+   "version": "2.30.1",
+   "forms": {
+    "import moment from 'moment'": {
+     "esbuild": {
+      "raw": 61916,
+      "gzip": 20156
+     },
+     "webpack": {
+      "raw": 299160,
+      "gzip": 76661
+     },
+     "rollup": {
+      "raw": 60210,
+      "gzip": 19095
+     }
+    },
+    "import dayjs from 'dayjs'": {
+     "esbuild": {
+      "raw": 7759,
+      "gzip": 3395
+     },
+     "webpack": {
+      "raw": 7417,
+      "gzip": 3109
+     },
+     "rollup": {
+      "raw": 7117,
+      "gzip": 3036
+     }
+    },
+    "import { format } from 'date-fns'": {
+     "esbuild": {
+      "raw": 19627,
+      "gzip": 5703
+     },
+     "webpack": {
+      "raw": 19036,
+      "gzip": 5420
+     },
+     "rollup": {
+      "raw": 19076,
+      "gzip": 5502
+     }
+    }
+   }
+  },
+  "moment-timezone": {
+   "version": "0.6.1",
+   "forms": {
+    "import moment from 'moment-timezone'": {
+     "esbuild": {
+      "raw": 794586,
+      "gzip": 56935
+     },
+     "webpack": {
+      "raw": 1031392,
+      "gzip": 114198
+     },
+     "rollup": {
+      "raw": 792436,
+      "gzip": 55408
+     }
+    },
+    "the build with ten years of data": {
+     "esbuild": {
+      "raw": 104339,
+      "gzip": 31375
+     },
+     "webpack": {
+      "raw": 339451,
+      "gzip": 87895
+     },
+     "rollup": {
+      "raw": 102185,
+      "gzip": 30560
+     }
+    }
+   }
+  },
+  "@mui/material": {
+   "version": "7.3.9",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 106094,
+      "gzip": 35983
+     },
+     "webpack": {
+      "raw": 100500,
+      "gzip": 33221
+     },
+     "rollup": {
+      "raw": 100450,
+      "gzip": 33057
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 105874,
+      "gzip": 36123
+     },
+     "webpack": {
+      "raw": 100500,
+      "gzip": 33221
+     },
+     "rollup": {
+      "raw": 100488,
+      "gzip": 33309
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 551514,
+      "gzip": 163771
+     },
+     "webpack": {
+      "raw": 542281,
+      "gzip": 151081
+     },
+     "rollup": {
+      "raw": 527044,
+      "gzip": 151637
+     }
+    }
+   }
+  },
+  "@mui/icons-material": {
+   "version": "7.3.9",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 82214,
+      "gzip": 29121
+     },
+     "webpack": {
+      "raw": 72927,
+      "gzip": 25453
+     },
+     "rollup": {
+      "raw": 73247,
+      "gzip": 25327
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 82214,
+      "gzip": 29081
+     },
+     "webpack": {
+      "raw": 72927,
+      "gzip": 25453
+     },
+     "rollup": {
+      "raw": 73247,
+      "gzip": 25327
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 4497692,
+      "gzip": 801443
+     },
+     "webpack": {
+      "raw": 4161863,
+      "gzip": 668516
+     },
+     "rollup": {
+      "raw": 3720804,
+      "gzip": 660068
+     }
+    }
+   }
+  },
+  "@mui/lab": {
+   "version": "7.0.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 84122,
+      "gzip": 29901
+     },
+     "webpack": {
+      "raw": 74664,
+      "gzip": 26188
+     },
+     "rollup": {
+      "raw": 75130,
+      "gzip": 26194
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 83912,
+      "gzip": 29745
+     },
+     "webpack": {
+      "raw": 74664,
+      "gzip": 26188
+     },
+     "rollup": {
+      "raw": 75096,
+      "gzip": 26085
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 166473,
+      "gzip": 53297
+     },
+     "webpack": {
+      "raw": 158941,
+      "gzip": 48717
+     },
+     "rollup": {
+      "raw": 157164,
+      "gzip": 48540
+     }
+    }
+   }
+  },
+  "antd": {
+   "version": "6.3.5",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 151967,
+      "gzip": 55200
+     },
+     "webpack": {
+      "raw": 103166,
+      "gzip": 36333
+     },
+     "rollup": {
+      "raw": 101447,
+      "gzip": 35686
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 151967,
+      "gzip": 55394
+     },
+     "webpack": {
+      "raw": 103166,
+      "gzip": 36333
+     },
+     "rollup": {
+      "raw": 101414,
+      "gzip": 35811
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 1510887,
+      "gzip": 477812
+     },
+     "webpack": {
+      "raw": 1480030,
+      "gzip": 437464
+     },
+     "rollup": {
+      "raw": 1493217,
+      "gzip": 461808
+     }
+    },
+    "four, as in the Study 07 fixture": {
+     "esbuild": {
+      "raw": 648219,
+      "gzip": 212675
+     },
+     "webpack": {
+      "raw": 634262,
+      "gzip": 195962
+     },
+     "rollup": {
+      "raw": 636690,
+      "gzip": 203702
+     }
+    }
+   }
+  },
+  "@ant-design/icons": {
+   "version": "6.1.1",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 19835,
+      "gzip": 8472
+     },
+     "webpack": {
+      "raw": 19545,
+      "gzip": 8243
+     },
+     "rollup": {
+      "raw": 17145,
+      "gzip": 7442
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 19839,
+      "gzip": 8482
+     },
+     "webpack": {
+      "raw": 19545,
+      "gzip": 8243
+     },
+     "rollup": {
+      "raw": 17139,
+      "gzip": 7449
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 1025025,
+      "gzip": 213363
+     },
+     "webpack": {
+      "raw": 992319,
+      "gzip": 185059
+     },
+     "rollup": {
+      "raw": 1920840,
+      "gzip": 461072
+     }
+    }
+   }
+  },
+  "@chakra-ui/react": {
+   "version": "3.34.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 32633,
+      "gzip": 13534
+     },
+     "webpack": {
+      "raw": 26448,
+      "gzip": 11030
+     },
+     "rollup": {
+      "raw": 25951,
+      "gzip": 10989
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 32636,
+      "gzip": 13540
+     },
+     "webpack": {
+      "raw": 26448,
+      "gzip": 11030
+     },
+     "rollup": {
+      "raw": 25947,
+      "gzip": 11035
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 1110356,
+      "gzip": 300467
+     },
+     "webpack": {
+      "raw": 1096514,
+      "gzip": 282201
+     },
+     "rollup": {
+      "raw": 1050729,
+      "gzip": 277258
+     }
+    }
+   }
+  },
+  "@mantine/core": {
+   "version": "9.0.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 39263,
+      "gzip": 12143
+     },
+     "webpack": {
+      "raw": 30019,
+      "gzip": 8949
+     },
+     "rollup": {
+      "raw": 29168,
+      "gzip": 8879
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 477178,
+      "gzip": 146665
+     },
+     "webpack": {
+      "raw": 467169,
+      "gzip": 134095
+     },
+     "rollup": {
+      "raw": 452632,
+      "gzip": 138136
+     }
+    }
+   }
+  },
+  "@mantine/hooks": {
+   "version": "9.0.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 277,
+      "gzip": 218
+     },
+     "webpack": {
+      "raw": 269,
+      "gzip": 209
+     },
+     "rollup": {
+      "raw": 278,
+      "gzip": 211
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 51982,
+      "gzip": 16894
+     },
+     "webpack": {
+      "raw": 49185,
+      "gzip": 15232
+     },
+     "rollup": {
+      "raw": 47066,
+      "gzip": 14990
+     }
+    }
+   }
+  },
+  "@headlessui/react": {
+   "version": "2.2.9",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 28726,
+      "gzip": 10424
+     },
+     "webpack": {
+      "raw": 26051,
+      "gzip": 9327
+     },
+     "rollup": {
+      "raw": 26247,
+      "gzip": 9389
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 206660,
+      "gzip": 65900
+     },
+     "webpack": {
+      "raw": 199576,
+      "gzip": 59300
+     },
+     "rollup": {
+      "raw": 198693,
+      "gzip": 60707
+     }
+    }
+   }
+  },
+  "@heroicons/react": {
+   "version": "2.2.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 684,
+      "gzip": 441
+     },
+     "webpack": {
+      "raw": 692,
+      "gzip": 446
+     },
+     "rollup": {
+      "raw": 673,
+      "gzip": 434
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 684,
+      "gzip": 441
+     },
+     "webpack": {
+      "raw": 692,
+      "gzip": 446
+     },
+     "rollup": {
+      "raw": 673,
+      "gzip": 434
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 232243,
+      "gzip": 39857
+     },
+     "webpack": {
+      "raw": 224322,
+      "gzip": 30804
+     },
+     "rollup": {
+      "raw": 220351,
+      "gzip": 32691
+     }
+    }
+   }
+  },
+  "react-bootstrap": {
+   "version": "2.10.10",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 3204,
+      "gzip": 1581
+     },
+     "webpack": {
+      "raw": 2610,
+      "gzip": 1299
+     },
+     "rollup": {
+      "raw": 2386,
+      "gzip": 1228
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 3204,
+      "gzip": 1584
+     },
+     "webpack": {
+      "raw": 2610,
+      "gzip": 1299
+     },
+     "rollup": {
+      "raw": 2386,
+      "gzip": 1229
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 134423,
+      "gzip": 44739
+     },
+     "webpack": {
+      "raw": 118278,
+      "gzip": 37934
+     },
+     "rollup": {
+      "raw": 112453,
+      "gzip": 37830
+     }
+    }
+   }
+  },
+  "reactstrap": {
+   "version": "9.2.3",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 7250,
+      "gzip": 2721
+     },
+     "webpack": {
+      "raw": 6183,
+      "gzip": 2336
+     },
+     "rollup": {
+      "raw": 5894,
+      "gzip": 2176
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 267890,
+      "gzip": 52985
+     },
+     "webpack": {
+      "raw": 248349,
+      "gzip": 44047
+     },
+     "rollup": {
+      "raw": 247177,
+      "gzip": 44838
+     }
+    }
+   }
+  },
+  "semantic-ui-react": {
+   "version": "2.1.5",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 62385,
+      "gzip": 21408
+     },
+     "webpack": {
+      "raw": 56408,
+      "gzip": 17855
+     },
+     "rollup": {
+      "raw": 54748,
+      "gzip": 17722
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 62385,
+      "gzip": 21385
+     },
+     "webpack": {
+      "raw": 56408,
+      "gzip": 17855
+     },
+     "rollup": {
+      "raw": 54753,
+      "gzip": 17699
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 276706,
+      "gzip": 81861
+     },
+     "webpack": {
+      "raw": 271637,
+      "gzip": 73437
+     },
+     "rollup": {
+      "raw": 256501,
+      "gzip": 72375
+     }
+    }
+   }
+  },
+  "grommet": {
+   "version": "2.53.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 199813,
+      "gzip": 57366
+     },
+     "webpack": {
+      "raw": 183075,
+      "gzip": 48655
+     },
+     "rollup": {
+      "raw": 178522,
+      "gzip": 49238
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 240802,
+      "gzip": 66263
+     },
+     "webpack": {
+      "raw": 223857,
+      "gzip": 55901
+     },
+     "rollup": {
+      "raw": 223179,
+      "gzip": 58504
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 678564,
+      "gzip": 196441
+     },
+     "webpack": {
+      "raw": 669429,
+      "gzip": 172809
+     },
+     "rollup": {
+      "raw": 632851,
+      "gzip": 176942
+     }
+    }
+   }
+  },
+  "evergreen-ui": {
+   "version": "7.1.9",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 125203,
+      "gzip": 32011
+     },
+     "webpack": {
+      "raw": 115538,
+      "gzip": 26668
+     },
+     "rollup": {
+      "raw": 118432,
+      "gzip": 28656
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 959593,
+      "gzip": 277814
+     },
+     "webpack": {
+      "raw": 939688,
+      "gzip": 244975
+     },
+     "rollup": {
+      "raw": 863189,
+      "gzip": 246601
+     }
+    }
+   }
+  },
+  "rsuite": {
+   "version": "6.1.2",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 106214,
+      "gzip": 35014
+     },
+     "webpack": {
+      "raw": 100076,
+      "gzip": 28998
+     },
+     "rollup": {
+      "raw": 101987,
+      "gzip": 31953
+     }
+    },
+    "path": {
+     "esbuild": {
+      "raw": 106224,
+      "gzip": 34984
+     },
+     "webpack": {
+      "raw": 100076,
+      "gzip": 28998
+     },
+     "rollup": {
+      "raw": 101949,
+      "gzip": 31508
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 657210,
+      "gzip": 219490
+     },
+     "webpack": {
+      "raw": 616701,
+      "gzip": 187439
+     },
+     "rollup": {
+      "raw": 616738,
+      "gzip": 195732
+     }
+    }
+   }
+  },
+  "primereact": {
+   "version": "10.9.7",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 100213,
+      "gzip": 27165
+     },
+     "webpack": {
+      "raw": 94057,
+      "gzip": 25366
+     },
+     "rollup": {
+      "raw": 89318,
+      "gzip": 22464
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "error": "Build failed with 2 errors:"
+     },
+     "webpack": {
+      "error": "Module not found: Error: Can't resolve 'chart.js/auto' in 'libs/primereact/node_modules/primereact'"
+     },
+     "rollup": {
+      "raw": 1248926,
+      "gzip": 309368
+     }
+    }
+   }
+  },
+  "d3": {
+   "version": "7.9.0",
+   "forms": {
+    "import * as d3 from 'd3'": {
+     "esbuild": {
+      "raw": 38511,
+      "gzip": 13023
+     },
+     "webpack": {
+      "raw": 36680,
+      "gzip": 11879
+     },
+     "rollup": {
+      "raw": 36427,
+      "gzip": 11967
+     }
+    },
+    "import { select } from 'd3'": {
+     "esbuild": {
+      "raw": 38511,
+      "gzip": 13022
+     },
+     "webpack": {
+      "raw": 36680,
+      "gzip": 11879
+     },
+     "rollup": {
+      "raw": 36427,
+      "gzip": 11967
+     }
+    },
+    "import * as d3, looked up by name": {
+     "esbuild": {
+      "raw": 283779,
+      "gzip": 96360
+     },
+     "webpack": {
+      "raw": 292053,
+      "gzip": 92057
+     },
+     "rollup": {
+      "raw": 278404,
+      "gzip": 92951
+     }
+    }
+   }
+  },
+  "three": {
+   "version": "0.183.2",
+   "forms": {
+    "import * as THREE from 'three'": {
+     "esbuild": {
+      "raw": 232594,
+      "gzip": 52661
+     },
+     "webpack": {
+      "raw": 84007,
+      "gzip": 24084
+     },
+     "rollup": {
+      "raw": 51207,
+      "gzip": 14573
+     }
+    },
+    "import { Vector3 } from 'three'": {
+     "esbuild": {
+      "raw": 232594,
+      "gzip": 52661
+     },
+     "webpack": {
+      "raw": 84007,
+      "gzip": 24084
+     },
+     "rollup": {
+      "raw": 51207,
+      "gzip": 14573
+     }
+    },
+    "import * as THREE, looked up by name": {
+     "esbuild": {
+      "raw": 721433,
+      "gzip": 186121
+     },
+     "webpack": {
+      "raw": 730948,
+      "gzip": 179890
+     },
+     "rollup": {
+      "raw": 730337,
+      "gzip": 182076
+     }
+    }
+   }
+  },
+  "rxjs": {
+   "version": "7.8.2",
+   "forms": {
+    "import * as Rx from 'rxjs'": {
+     "esbuild": {
+      "raw": 10591,
+      "gzip": 3405
+     },
+     "webpack": {
+      "raw": 9273,
+      "gzip": 2993
+     },
+     "rollup": {
+      "raw": 9258,
+      "gzip": 2920
+     }
+    },
+    "import { Subject } from 'rxjs'": {
+     "esbuild": {
+      "raw": 10591,
+      "gzip": 3405
+     },
+     "webpack": {
+      "raw": 9273,
+      "gzip": 2993
+     },
+     "rollup": {
+      "raw": 9258,
+      "gzip": 2920
+     }
+    },
+    "import * as Rx, looked up by name": {
+     "esbuild": {
+      "raw": 66208,
+      "gzip": 18561
+     },
+     "webpack": {
+      "raw": 66245,
+      "gzip": 17255
+     },
+     "rollup": {
+      "raw": 63470,
+      "gzip": 17174
+     }
+    }
+   }
+  },
+  "rxjs 5": {
+   "version": "5.5.12",
+   "forms": {
+    "import * as Rx from 'rxjs'": {
+     "esbuild": {
+      "raw": 216359,
+      "gzip": 48146
+     },
+     "webpack": {
+      "raw": 209838,
+      "gzip": 36350
+     },
+     "rollup": {
+      "raw": 219499,
+      "gzip": 46040
+     }
+    },
+    "import { Subject } from 'rxjs'": {
+     "esbuild": {
+      "raw": 216359,
+      "gzip": 48146
+     },
+     "webpack": {
+      "raw": 209838,
+      "gzip": 36350
+     },
+     "rollup": {
+      "raw": 219499,
+      "gzip": 46040
+     }
+    },
+    "import { Subject } from 'rxjs/Subject'": {
+     "esbuild": {
+      "raw": 13478,
+      "gzip": 3825
+     },
+     "webpack": {
+      "raw": 13136,
+      "gzip": 3532
+     },
+     "rollup": {
+      "raw": 13051,
+      "gzip": 3573
+     }
+    }
+   }
+  },
+  "react-icons": {
+   "version": "5.6.0",
+   "forms": {
+    "import * as Fa from 'react-icons/fa'": {
+     "esbuild": {
+      "raw": 3068,
+      "gzip": 1401
+     },
+     "webpack": {
+      "raw": 3070,
+      "gzip": 1369
+     },
+     "rollup": {
+      "raw": 2987,
+      "gzip": 1342
+     }
+    },
+    "import { FaHome } from 'react-icons/fa'": {
+     "esbuild": {
+      "raw": 3068,
+      "gzip": 1402
+     },
+     "webpack": {
+      "raw": 3070,
+      "gzip": 1369
+     },
+     "rollup": {
+      "raw": 2987,
+      "gzip": 1342
+     }
+    },
+    "import * as Fa, looked up by name": {
+     "esbuild": {
+      "raw": 1309535,
+      "gzip": 425974
+     },
+     "webpack": {
+      "raw": 1341730,
+      "gzip": 427035
+     },
+     "rollup": {
+      "raw": 1278840,
+      "gzip": 428183
+     }
+    }
+   }
+  },
+  "lucide-react": {
+   "version": "1.7.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 2396,
+      "gzip": 1174
+     },
+     "webpack": {
+      "raw": 1546,
+      "gzip": 909
+     },
+     "rollup": {
+      "raw": 2217,
+      "gzip": 997
+     }
+    },
+    "import *, looked up by name": {
+     "esbuild": {
+      "raw": 702777,
+      "gzip": 167611
+     },
+     "webpack": {
+      "raw": 760658,
+      "gzip": 153719
+     },
+     "rollup": {
+      "raw": 581112,
+      "gzip": 145282
+     }
+    },
+    "import { icons }": {
+     "esbuild": {
+      "raw": 576911,
+      "gzip": 140797
+     },
+     "webpack": {
+      "raw": 518181,
+      "gzip": 122525
+     },
+     "rollup": {
+      "raw": 478306,
+      "gzip": 121105
+     }
+    }
+   }
+  },
+  "@fortawesome/free-solid-svg-icons": {
+   "version": "7.2.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 730,
+      "gzip": 487
+     },
+     "webpack": {
+      "raw": 472,
+      "gzip": 340
+     },
+     "rollup": {
+      "raw": 631,
+      "gzip": 419
+     }
+    },
+    "import { fas }": {
+     "esbuild": {
+      "raw": 891681,
+      "gzip": 281416
+     },
+     "webpack": {
+      "raw": 885851,
+      "gzip": 277911
+     },
+     "rollup": {
+      "raw": 885160,
+      "gzip": 276939
+     }
+    }
+   }
+  },
+  "jquery": {
+   "version": "4.0.0",
+   "forms": {
+    "import $ from 'jquery'": {
+     "esbuild": {
+      "raw": 79262,
+      "gzip": 28171
+     },
+     "webpack": {
+      "raw": 78496,
+      "gzip": 27506
+     },
+     "rollup": {
+      "raw": 78707,
+      "gzip": 27633
+     }
+    }
+   }
+  },
+  "axios": {
+   "version": "1.14.0",
+   "forms": {
+    "import axios from 'axios'": {
+     "esbuild": {
+      "raw": 36953,
+      "gzip": 14911
+     },
+     "webpack": {
+      "raw": 36295,
+      "gzip": 14045
+     },
+     "rollup": {
+      "raw": 36714,
+      "gzip": 14205
+     }
+    }
+   }
+  },
+  "bluebird": {
+   "version": "3.7.2",
+   "forms": {
+    "import Promise from 'bluebird'": {
+     "esbuild": {
+      "raw": 83006,
+      "gzip": 24694
+     },
+     "webpack": {
+      "raw": 78664,
+      "gzip": 21988
+     },
+     "rollup": {
+      "raw": 79718,
+      "gzip": 22769
+     }
+    }
+   }
+  },
+  "uuid": {
+   "version": "13.0.0",
+   "forms": {
+    "import { v4 } from 'uuid'": {
+     "esbuild": {
+      "raw": 1076,
+      "gzip": 585
+     },
+     "webpack": {
+      "raw": 1029,
+      "gzip": 551
+     },
+     "rollup": {
+      "raw": 1079,
+      "gzip": 578
+     }
+    },
+    "everything": {
+     "esbuild": {
+      "raw": 10329,
+      "gzip": 3978
+     },
+     "webpack": {
+      "raw": 10355,
+      "gzip": 3860
+     },
+     "rollup": {
+      "raw": 9999,
+      "gzip": 3850
+     }
+    }
+   }
+  },
+  "validator": {
+   "version": "13.15.35",
+   "forms": {
+    "import validator from 'validator'": {
+     "esbuild": {
+      "raw": 133503,
+      "gzip": 44501
+     },
+     "webpack": {
+      "raw": 122920,
+      "gzip": 39337
+     },
+     "rollup": {
+      "raw": 133754,
+      "gzip": 41393
+     }
+    },
+    "import isEmail from 'validator/es/lib/isEmail'": {
+     "esbuild": {
+      "raw": 5503,
+      "gzip": 2014
+     },
+     "webpack": {
+      "raw": 5198,
+      "gzip": 1913
+     },
+     "rollup": {
+      "raw": 5428,
+      "gzip": 1983
+     }
+    },
+    "import isEmail from 'validator/lib/isEmail'": {
+     "esbuild": {
+      "raw": 7598,
+      "gzip": 2666
+     },
+     "webpack": {
+      "raw": 7007,
+      "gzip": 2296
+     },
+     "rollup": {
+      "raw": 7329,
+      "gzip": 2354
+     }
+    }
+   }
+  },
+  "numeral": {
+   "version": "2.0.6",
+   "forms": {
+    "import numeral from 'numeral'": {
+     "esbuild": {
+      "raw": 12160,
+      "gzip": 4370
+     },
+     "webpack": {
+      "raw": 11648,
+      "gzip": 4099
+     },
+     "rollup": {
+      "raw": 11334,
+      "gzip": 4019
+     }
+    }
+   }
+  },
+  "crypto-js": {
+   "version": "4.2.0",
+   "forms": {
+    "import CryptoJS from 'crypto-js'": {
+     "esbuild": {
+      "raw": 72774,
+      "gzip": 26849
+     },
+     "webpack": {
+      "raw": 64561,
+      "gzip": 24185
+     },
+     "rollup": {
+      "raw": 67260,
+      "gzip": 25255
+     }
+    },
+    "import { SHA256 } from 'crypto-js'": {
+     "esbuild": {
+      "raw": 72766,
+      "gzip": 26841
+     },
+     "webpack": {
+      "raw": 64561,
+      "gzip": 24185
+     },
+     "rollup": {
+      "raw": 67151,
+      "gzip": 25226
+     }
+    },
+    "import SHA256 from 'crypto-js/sha256'": {
+     "esbuild": {
+      "raw": 6402,
+      "gzip": 2714
+     },
+     "webpack": {
+      "raw": 5864,
+      "gzip": 2420
+     },
+     "rollup": {
+      "raw": 6125,
+      "gzip": 2483
+     }
+    }
+   }
+  },
+  "core-js": {
+   "version": "3.49.0",
+   "forms": {
+    "import 'core-js'": {
+     "esbuild": {
+      "raw": 286662,
+      "gzip": 105124
+     },
+     "webpack": {
+      "raw": 263963,
+      "gzip": 83109
+     },
+     "rollup": {
+      "raw": 269918,
+      "gzip": 94982
+     }
+    },
+    "import 'core-js/stable'": {
+     "esbuild": {
+      "raw": 230125,
+      "gzip": 87152
+     },
+     "webpack": {
+      "raw": 212472,
+      "gzip": 69419
+     },
+     "rollup": {
+      "raw": 217587,
+      "gzip": 78198
+     }
+    },
+    "import 'core-js/actual/array/at'": {
+     "esbuild": {
+      "raw": 15615,
+      "gzip": 6328
+     },
+     "webpack": {
+      "raw": 13687,
+      "gzip": 5142
+     },
+     "rollup": {
+      "raw": 14939,
+      "gzip": 5962
+     }
+    }
+   }
+  },
+  "chalk": {
+   "version": "5.6.2",
+   "forms": {
+    "import chalk from 'chalk'": {
+     "esbuild": {
+      "raw": 5164,
+      "gzip": 2276
+     },
+     "webpack": {
+      "raw": 5072,
+      "gzip": 2187
+     },
+     "rollup": {
+      "raw": 5095,
+      "gzip": 2183
+     }
+    },
+    "import pc from 'picocolors'": {
+     "esbuild": {
+      "raw": 1173,
+      "gzip": 610
+     },
+     "webpack": {
+      "raw": 1043,
+      "gzip": 555
+     },
+     "rollup": {
+      "raw": 765,
+      "gzip": 397
+     }
+    }
+   }
+  },
+  "highlight.js": {
+   "version": "11.11.1",
+   "forms": {
+    "import hljs from 'highlight.js'": {
+     "esbuild": {
+      "raw": 1080517,
+      "gzip": 312583
+     },
+     "webpack": {
+      "raw": 917368,
+      "gzip": 303460
+     },
+     "rollup": {
+      "raw": 962364,
+      "gzip": 307703
+     }
+    },
+    "import hljs from 'highlight.js/lib/common'": {
+     "esbuild": {
+      "raw": 161697,
+      "gzip": 53630
+     },
+     "webpack": {
+      "raw": 153979,
+      "gzip": 48592
+     },
+     "rollup": {
+      "raw": 160343,
+      "gzip": 52409
+     }
+    },
+    "core and one language": {
+     "esbuild": {
+      "raw": 27708,
+      "gzip": 10896
+     },
+     "webpack": {
+      "raw": 26926,
+      "gzip": 10150
+     },
+     "rollup": {
+      "raw": 26988,
+      "gzip": 10221
+     }
+    }
+   }
+  },
+  "echarts": {
+   "version": "6.0.0",
+   "forms": {
+    "import * as echarts from 'echarts'": {
+     "esbuild": {
+      "raw": 1126230,
+      "gzip": 373495
+     },
+     "webpack": {
+      "raw": 1110339,
+      "gzip": 355984
+     },
+     "rollup": {
+      "raw": 1104567,
+      "gzip": 358017
+     }
+    },
+    "import { init } from 'echarts'": {
+     "esbuild": {
+      "raw": 1126230,
+      "gzip": 373496
+     },
+     "webpack": {
+      "raw": 1110339,
+      "gzip": 355984
+     },
+     "rollup": {
+      "raw": 1104567,
+      "gzip": 358017
+     }
+    },
+    "core and a line chart": {
+     "esbuild": {
+      "raw": 514528,
+      "gzip": 173289
+     },
+     "webpack": {
+      "raw": 506032,
+      "gzip": 164791
+     },
+     "rollup": {
+      "raw": 498518,
+      "gzip": 164816
+     }
+    }
+   }
+  },
+  "@tabler/icons-react": {
+   "version": "3.41.1",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 1434,
+      "gzip": 741
+     },
+     "webpack": {
+      "raw": 843,
+      "gzip": 520
+     },
+     "rollup": {
+      "raw": 1479,
+      "gzip": 619
+     }
+    },
+    "import *, looked up by name": {
+     "esbuild": {
+      "raw": 3000985,
+      "gzip": 537844
+     },
+     "webpack": {
+      "raw": 2811476,
+      "gzip": 480046
+     },
+     "rollup": {
+      "raw": 2530388,
+      "gzip": 473094
+     }
+    }
+   }
+  },
+  "@phosphor-icons/react": {
+   "version": "2.1.10",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 2947,
+      "gzip": 1053
+     },
+     "webpack": {
+      "raw": 2868,
+      "gzip": 1052
+     },
+     "rollup": {
+      "raw": 2918,
+      "gzip": 1038
+     }
+    },
+    "import *, looked up by name": {
+     "esbuild": {
+      "raw": 5230073,
+      "gzip": 1126847
+     },
+     "webpack": {
+      "raw": 5109841,
+      "gzip": 1053074
+     },
+     "rollup": {
+      "raw": 5036272,
+      "gzip": 1042956
+     }
+    }
+   }
+  },
+  "@radix-ui/react-icons": {
+   "version": "1.3.2",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 1128,
+      "gzip": 681
+     },
+     "webpack": {
+      "raw": 1128,
+      "gzip": 689
+     },
+     "rollup": {
+      "raw": 1119,
+      "gzip": 671
+     }
+    },
+    "import *, looked up by name": {
+     "esbuild": {
+      "raw": 384772,
+      "gzip": 98802
+     },
+     "webpack": {
+      "raw": 393607,
+      "gzip": 99172
+     },
+     "rollup": {
+      "raw": 383410,
+      "gzip": 98901
+     }
+    }
+   }
+  },
+  "lucide-vue-next": {
+   "version": "1.0.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 9899,
+      "gzip": 4407
+     },
+     "webpack": {
+      "raw": 11301,
+      "gzip": 4904
+     },
+     "rollup": {
+      "raw": 7093,
+      "gzip": 3041
+     }
+    },
+    "import *, looked up by name": {
+     "esbuild": {
+      "raw": 707236,
+      "gzip": 161587
+     },
+     "webpack": {
+      "raw": 772628,
+      "gzip": 158422
+     },
+     "rollup": {
+      "raw": 587559,
+      "gzip": 147911
+     }
+    }
+   }
+  },
+  "simple-icons": {
+   "version": "16.15.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 1032,
+      "gzip": 606
+     },
+     "webpack": {
+      "raw": 1014,
+      "gzip": 592
+     },
+     "rollup": {
+      "raw": 1002,
+      "gzip": 582
+     }
+    },
+    "import *, looked up by name": {
+     "esbuild": {
+      "raw": 5254772,
+      "gzip": 2138355
+     },
+     "webpack": {
+      "raw": 5323101,
+      "gzip": 2140295
+     },
+     "rollup": {
+      "raw": 5240963,
+      "gzip": 2137201
+     }
+    }
+   }
+  },
+  "@fortawesome/free-brands-svg-icons": {
+   "version": "7.2.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 1722,
+      "gzip": 911
+     },
+     "webpack": {
+      "raw": 1463,
+      "gzip": 751
+     },
+     "rollup": {
+      "raw": 1622,
+      "gzip": 837
+     }
+    },
+    "import { fab }": {
+     "esbuild": {
+      "raw": 574893,
+      "gzip": 225353
+     },
+     "webpack": {
+      "raw": 571548,
+      "gzip": 222406
+     },
+     "rollup": {
+      "raw": 571523,
+      "gzip": 222237
+     }
+    }
+   }
+  },
+  "@fortawesome/free-regular-svg-icons": {
+   "version": "7.2.0",
+   "forms": {
+    "one": {
+     "esbuild": {
+      "raw": 1115,
+      "gzip": 667
+     },
+     "webpack": {
+      "raw": 855,
+      "gzip": 507
+     },
+     "rollup": {
+      "raw": 1014,
+      "gzip": 590
+     }
+    },
+    "import { far }": {
+     "esbuild": {
+      "raw": 118448,
+      "gzip": 36505
+     },
+     "webpack": {
+      "raw": 117747,
+      "gzip": 35130
+     },
+     "rollup": {
+      "raw": 117260,
+      "gzip": 34411
+     }
+    }
+   }
+  },
+  "react-syntax-highlighter": {
+   "version": "16.1.1",
+   "forms": {
+    "import Highlighter from 'react-syntax-highlighter'": {
+     "esbuild": {
+      "raw": 1024490,
+      "gzip": 296620
+     },
+     "webpack": {
+      "raw": 879842,
+      "gzip": 286756
+     },
+     "rollup": {
+      "raw": 901265,
+      "gzip": 291402
+     }
+    },
+    "import { Prism }": {
+     "esbuild": {
+      "raw": 647605,
+      "gzip": 231044
+     },
+     "webpack": {
+      "raw": 630329,
+      "gzip": 226115
+     },
+     "rollup": {
+      "raw": 638393,
+      "gzip": 226459
+     }
+    },
+    "PrismLight and one language": {
+     "esbuild": {
+      "raw": 45369,
+      "gzip": 15261
+     },
+     "webpack": {
+      "raw": 42310,
+      "gzip": 14864
+     },
+     "rollup": {
+      "raw": 44693,
+      "gzip": 15070
+     }
+    }
+   }
+  },
+  "@uiw/codemirror-extensions-langs": {
+   "version": "4.25.9",
+   "forms": {
+    "import { loadLanguage }": {
+     "esbuild": {
+      "raw": 1483649,
+      "gzip": 525319
+     },
+     "webpack": {
+      "raw": 1456585,
+      "gzip": 509963
+     },
+     "rollup": {
+      "raw": 1457358,
+      "gzip": 510544
+     }
+    },
+    "import { langs }": {
+     "esbuild": {
+      "raw": 1483608,
+      "gzip": 525296
+     },
+     "webpack": {
+      "raw": 1456549,
+      "gzip": 509951
+     },
+     "rollup": {
+      "raw": 1457322,
+      "gzip": 510532
+     }
+    },
+    "import { json } from '@codemirror/lang-json'": {
+     "esbuild": {
+      "raw": 262925,
+      "gzip": 85745
+     },
+     "webpack": {
+      "raw": 262330,
+      "gzip": 83151
+     },
+     "rollup": {
+      "raw": 260029,
+      "gzip": 83231
+     }
+    }
+   }
+  },
+  "echarts-for-react": {
+   "version": "3.0.6",
+   "forms": {
+    "import ReactECharts from 'echarts-for-react'": {
+     "esbuild": {
+      "raw": 1144682,
+      "gzip": 380108
+     },
+     "webpack": {
+      "raw": 1135189,
+      "gzip": 362378
+     },
+     "rollup": {
+      "raw": 1121607,
+      "gzip": 364442
+     }
+    },
+    "echarts-for-react/lib/core and a line chart": {
+     "esbuild": {
+      "raw": 544903,
+      "gzip": 183785
+     },
+     "webpack": {
+      "raw": 555064,
+      "gzip": 179188
+     },
+     "rollup": {
+      "raw": 528353,
+      "gzip": 174831
+     }
+    }
+   }
+  },
+  "lodash/fp": {
+   "version": "4.18.1",
+   "forms": {
+    "import { groupBy } from 'lodash/fp'": {
+     "esbuild": {
+      "raw": 84232,
+      "gzip": 30276
+     },
+     "webpack": {
+      "raw": 82581,
+      "gzip": 28960
+     },
+     "rollup": {
+      "raw": 81284,
+      "gzip": 28258
+     }
+    },
+    "import groupBy from 'lodash/fp/groupBy'": {
+     "esbuild": {
+      "raw": 52264,
+      "gzip": 20173
+     },
+     "webpack": {
+      "raw": 47657,
+      "gzip": 15341
+     },
+     "rollup": {
+      "raw": 50782,
+      "gzip": 17848
+     }
+    },
+    "five functions from lodash/fp/*": {
+     "esbuild": {
+      "raw": 53925,
+      "gzip": 20869
+     },
+     "webpack": {
+      "raw": 48889,
+      "gzip": 15750
+     },
+     "rollup": {
+      "raw": 52237,
+      "gzip": 18384
+     }
+    }
+   }
+  },
+  "lodash, more functions": {
+   "version": "4.18.1",
+   "forms": {
+    "5 from lodash-es": {
+     "esbuild": {
+      "raw": 25181,
+      "gzip": 9475
+     },
+     "webpack": {
+      "raw": 22602,
+      "gzip": 7625
+     },
+     "rollup": {
+      "raw": 20021,
+      "gzip": 6919
+     }
+    },
+    "10 from lodash-es": {
+     "esbuild": {
+      "raw": 29645,
+      "gzip": 11132
+     },
+     "webpack": {
+      "raw": 26766,
+      "gzip": 8985
+     },
+     "rollup": {
+      "raw": 25032,
+      "gzip": 8614
+     }
+    },
+    "20 from lodash-es": {
+     "esbuild": {
+      "raw": 32828,
+      "gzip": 12319
+     },
+     "webpack": {
+      "raw": 29682,
+      "gzip": 9992
+     },
+     "rollup": {
+      "raw": 27755,
+      "gzip": 9593
+     }
+    },
+    "40 from lodash-es": {
+     "esbuild": {
+      "raw": 40416,
+      "gzip": 15318
+     },
+     "webpack": {
+      "raw": 36411,
+      "gzip": 12635
+     },
+     "rollup": {
+      "raw": 34130,
+      "gzip": 12175
+     }
+    },
+    "60 from lodash-es": {
+     "esbuild": {
+      "raw": 44675,
+      "gzip": 16912
+     },
+     "webpack": {
+      "raw": 40258,
+      "gzip": 13850
+     },
+     "rollup": {
+      "raw": 37934,
+      "gzip": 13464
+     }
+    },
+    "80 from lodash-es": {
+     "esbuild": {
+      "raw": 49255,
+      "gzip": 18596
+     },
+     "webpack": {
+      "raw": 44476,
+      "gzip": 15269
+     },
+     "rollup": {
+      "raw": 42025,
+      "gzip": 14828
+     }
+    }
+   }
+  }
+ }
+}

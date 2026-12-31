@@ -1,0 +1,16 @@
+{
+ "node": "v22.24.0",
+ "microseconds": {
+  "parseInt": 0.046,
+  "encodeURIComponent": 0.112,
+  "new URL": 0.215,
+  "path.normalize": 0.23,
+  "toISOString": 0.343,
+  "JSON.parse, 1 KB": 1.227,
+  "sha256, 1 KB": 1.314,
+  "toLocaleDateString": 0.593,
+  "Map lookup, with JSON.stringify of a URL as the key": 0.15,
+  "new URL, of the same 100": 0.178,
+  "GET request to the same machine": 254.1
+ }
+}

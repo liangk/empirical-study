@@ -274,7 +274,7 @@ The commits, the criteria, every label and the scripts are in [the study reposit
 npx code-evolution-lab@latest analyze . --category loop
 ```
 
-You need 1.9.0 or later. Expect about half of what it reports to need no change. To see every `await`, regex and nested loop as well, use `--experimental`.
+You need 2.0 or later. Expect about half of what it reports to need no change. To see every `await`, regex and nested loop as well, use `--experimental`.
 
 ## Frequently Asked Questions
 

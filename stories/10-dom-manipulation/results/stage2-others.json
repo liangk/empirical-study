@@ -1,0 +1,24 @@
+{
+ "set": "others",
+ "repositories": 934,
+ "missing": 0,
+ "findings": 2,
+ "list": [
+  {
+   "repo": "GitSquared/edex-ui",
+   "file": "src/classes/keyboard.class.js",
+   "line": 62,
+   "rule": "dom/innerhtml-append-in-loop",
+   "title": "this.container.innerHTML is built up in a loop",
+   "snippet": "this.container.innerHTML += `<div class=\"keyboard_row\" id=\"`+row+`\"></div>`;"
+  },
+  {
+   "repo": "prestashop/prestashop",
+   "file": "js/admin/products.js",
+   "line": 880,
+   "rule": "dom/innerhtml-append-in-loop",
+   "title": "div.innerHTML is built up in a loop",
+   "snippet": "div.innerHTML += '<div class=\"form-control-static\"><button type=\"button\" class=\"delAccessory btn btn-default\" name=\"' + "
+  }
+ ]
+}

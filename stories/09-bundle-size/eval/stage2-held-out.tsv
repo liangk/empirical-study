@@ -1,0 +1,22 @@
+n	repo	rule	file	line	library	first	second	label	saving_bytes	note
+1	airbnb/visx	bundle/whole-library	packages/visx-demo/src/sandboxes/visx-shape-splitlinepath/Example.tsx	2	lodash	fp-not-shipped	fp-not-shipped	fp-not-shipped		The demo site of a chart library
+2	vuetifyjs/vuetify	bundle/icon-set-by-name	packages/vuetify/dev/index.js	9	@fortawesome/free-solid-svg-icons	fp-not-shipped	fp-not-shipped	fp-not-shipped		The development page of the component library, not part of the package
+3	gitpod-io/gitpod	bundle/whole-library	components/dashboard/src/utils.ts	10	lodash	tp	tp-if-10kb	tp	25893	uniq, once, in utils.ts. Others use lodash/debounce
+4	element-hq/element-web	bundle/whole-library	apps/web/src/autocomplete/EmojiProvider.tsx	14	lodash	tp	tp-if-10kb	tp	20888	lodash is lodash-es under another name in its package.json, so the named imports are cut down. One default import keeps everything
+5	flagsmith/flagsmith	bundle/whole-library	frontend/common/providers/Permission.tsx	4	lodash	tp	tp-if-10kb	tp	27155	17 functions; other files use lodash/x
+6	hyperdxio/hyperdx	bundle/whole-library	packages/app/src/ChartUtils.tsx	3	lodash	tp	tp-if-10kb	tp	25343	10 functions. Two default imports: Next.js rewrites the others
+7	supabase/supabase	bundle/whole-library	packages/common/hooks/useDebounce.tsx	3	lodash	tp	fp-shaken	fp-shaken	26550	Next.js rewrites named imports of lodash by itself. The first reader did not know. apps/www
+8	supabase/supabase	bundle/whole-library	packages/common/hooks/useDebounce.tsx	3	lodash	fp-not-shipped	fp-shaken	fp-not-shipped	26524	apps/ui-library, the documentation site of the component library
+9	supabase/supabase	bundle/whole-library	packages/common/hooks/useDebounce.tsx	3	lodash	fp-not-shipped	fp-shaken	fp-not-shipped	26790	apps/learn, course material
+10	supabase/supabase	bundle/whole-library	packages/common/hooks/useDebounce.tsx	3	lodash	fp-not-shipped	fp-shaken	fp-not-shipped	26801	apps/design-system, documentation
+11	openblocks-dev/openblocks	bundle/whole-library	client/packages/openblocks-comps/src/comps/chartComp/chartComp.tsx	11	lodash	tp	fp-still-there	fp-shaken	18180	The build of the plugin leaves lodash out and takes it from the host application. Found by the second reader
+12	strapi/strapi	bundle/whole-library	packages/core/utils/src/content-types.ts	1	lodash	fp-not-shipped	fp-not-shipped	fp-not-shipped		The admin only uses a type from @strapi/utils. The rest runs on the server
+13	nrwl/nx	bundle/icon-set-by-name	nx-dev/ui-markdoc/src/lib/tags/cards.component.tsx	9	@heroicons/react/24/outline	fp-needed	fp-needed	fp-needed		The names come from the Markdown of the documentation
+14	tldraw/tldraw	bundle/whole-library	apps/vscode/extension/src/WebViewMessageHandler.ts	1	lodash	fp-not-shipped	fp-not-shipped	fp-not-shipped		Runs in the VS Code extension host, not in the webview
+15	medusajs/nextjs-starter-medusa	bundle/whole-library	src/lib/util/compare-addresses.ts	1	lodash	tp	fp-shaken	fp-shaken	19635	Next.js rewrites named imports of lodash by itself. The first reader did not know
+16	TryGhost/Admin	bundle/whole-library	app/components/editor/modals/preview/email.js	2	validator	fp-cheap	tp-if-10kb	fp-cheap	8714	validator 7 weighs 11.8 KB, not 44
+17	apostrophecms/apostrophe	bundle/whole-library	packages/apostrophe/modules/@apostrophecms/schema/lib/newInstance.js	3	lodash	tp	tp-if-10kb	tp	22186	The admin interface: 5 functions in ui/, and merge in a file it shares with the server
+18	webiny/webiny-js	bundle/icon-set-by-name	packages/app-headless-cms/src/admin/plugins/icons.tsx	4	@fortawesome/free-brands-svg-icons	fp-needed	fp-needed	fp-needed		An icon picker
+19	webiny/webiny-js	bundle/icon-set-by-name	packages/app-headless-cms/src/admin/plugins/icons.tsx	5	@fortawesome/free-solid-svg-icons	fp-needed	fp-needed	fp-needed		An icon picker
+20	mobile-dev-inc/maestro	bundle/whole-library	maestro-studio/web/src/api/api.ts	1	lodash	tp	tp-if-10kb	tp	19778	4 functions in 7 files
+21	mobile-dev-inc/maestro	bundle/icon-set-by-name	maestro-studio/web/src/components/design-system/icon.tsx	5	react-icons/ri	tp	tp-if-10kb	tp	338038	21 icons are used of 2,538. The names are strings in the source

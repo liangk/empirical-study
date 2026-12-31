@@ -5,6 +5,8 @@
  *   CORE_ENGINE  packages/core-engine/dist/index.js
  *   APPS         the checkouts from build-apps.js
  *   RAW          a folder for one result per application; those already there are not run again
+ *   OUT          where to write, if not results/default-scan.json: later stories scan again with new rules
+ *   UNCHECKED    the categories to count as `notChecked`, if not bundle,dom,caching. Empty: none left
  *
  * Each application gets its own process and 10 minutes. One that does not finish is named in
  * the result and left out of the counts.
@@ -13,6 +15,7 @@ const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 const { APPS, CORE_ENGINE, RAW } = process.env;
+const UNCHECKED = new Set((process.env.UNCHECKED ?? 'bundle,dom,caching').split(','));
 const engine = path.resolve(CORE_ENGINE);
 
 if (process.argv[2] === 'one') {
@@ -48,11 +51,11 @@ for (const a of applications) for (const [rule, n] of Object.entries(a.rules)) {
 }
 const sorted = (o) => Object.fromEntries(Object.entries(o).sort((a, b) => b[1] - a[1]));
 const findings = Object.values(byRule).reduce((a, b) => a + b, 0);
-const notChecked = ['bundle', 'dom', 'caching'].reduce((n, c) => n + (byCategory[c] || 0), 0);
+const notChecked = [...UNCHECKED].reduce((n, c) => n + (byCategory[c] || 0), 0);
 // Kibana alone has a third of the findings, so the share of the middle application as well.
 const shares = applications.map((a) => {
   const all = Object.values(a.rules).reduce((x, y) => x + y, 0);
-  return all ? (100 * Object.entries(a.rules).reduce((n, [r, k]) => n + (/^(bundle|dom|caching)\//.test(r) ? k : 0), 0)) / all : 0;
+  return all ? (100 * Object.entries(a.rules).reduce((n, [r, k]) => n + (UNCHECKED.has(r.split('/')[0]) ? k : 0), 0)) / all : 0;
 }).sort((a, b) => a - b);
 const scores = applications.map((a) => a.score).sort((a, b) => a - b);
 const out = {
@@ -64,5 +67,5 @@ const out = {
   byCategory: sorted(byCategory), byRule: sorted(byRule),
   perApplication: applications,
 };
-fs.writeFileSync(path.join(root, 'results/default-scan.json'), `${JSON.stringify(out, null, 1)}\n`);
+fs.writeFileSync(process.env.OUT || path.join(root, 'results/default-scan.json'), `${JSON.stringify(out, null, 1)}\n`);
 console.log({ ...out, byRule: undefined, perApplication: undefined });

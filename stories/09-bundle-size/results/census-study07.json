@@ -1,0 +1,1193 @@
+{
+ "repositories": 297,
+ "client_applications": 215,
+ "repositories_with_one": 106,
+ "study07": {
+  "findings": 16338,
+  "repositories": 103,
+  "by_kind": {
+   "barrel_import": 11886,
+   "full_lodash_import": 1913,
+   "moment_import": 1724,
+   "namespace_import": 466,
+   "cjs_require": 349
+  },
+  "by_class": {
+   "not-product": 8393,
+   "shaken": 3204,
+   "no-client": 1992,
+   "whole": 1148,
+   "type": 842,
+   "one-piece": 759
+  },
+  "libraries_in_applications": {
+   "whole": 22,
+   "one-piece": 28
+  },
+  "kind_and_class": {
+   "barrel_import not-product": 7445,
+   "barrel_import shaken": 3153,
+   "full_lodash_import whole": 1092,
+   "barrel_import type": 786,
+   "moment_import no-client": 768,
+   "moment_import one-piece": 745,
+   "full_lodash_import no-client": 517,
+   "barrel_import no-client": 502,
+   "namespace_import not-product": 317,
+   "full_lodash_import not-product": 287,
+   "moment_import not-product": 196,
+   "cjs_require not-product": 148,
+   "cjs_require no-client": 131,
+   "namespace_import no-client": 74,
+   "cjs_require whole": 56,
+   "namespace_import shaken": 51,
+   "namespace_import type": 24,
+   "full_lodash_import type": 17,
+   "moment_import type": 15,
+   "cjs_require one-piece": 14
+  },
+  "whole": {
+   "lodash": 626,
+   "underscore": 522
+  },
+  "one_piece": {
+   "moment": 475,
+   "moment-timezone": 283,
+   "jquery": 1
+  }
+ },
+ "core": {
+  "findings": 22509,
+  "repositories": 162,
+  "by_kind": {
+   "heavy-package-import": 22341,
+   "namespace-import": 168
+  },
+  "by_class": {
+   "no-client": 10833,
+   "whole": 3959,
+   "shaken": 2629,
+   "type": 1947,
+   "subpath": 1325,
+   "not-product": 1059,
+   "one-piece": 756,
+   "unread": 1
+  },
+  "libraries_in_applications": {
+   "whole": 51,
+   "one-piece": 63
+  },
+  "kind_and_class": {
+   "heavy-package-import no-client": 10714,
+   "heavy-package-import whole": 3958,
+   "heavy-package-import shaken": 2601,
+   "heavy-package-import type": 1940,
+   "heavy-package-import subpath": 1324,
+   "heavy-package-import not-product": 1050,
+   "heavy-package-import one-piece": 753,
+   "namespace-import no-client": 119,
+   "namespace-import shaken": 28,
+   "namespace-import not-product": 9,
+   "namespace-import type": 7,
+   "namespace-import one-piece": 3,
+   "heavy-package-import unread": 1,
+   "namespace-import whole": 1,
+   "namespace-import subpath": 1
+  },
+  "whole": {
+   "lodash": 3338,
+   "underscore": 555,
+   "validator": 61,
+   "crypto-js": 5
+  },
+  "one_piece": {
+   "moment": 487,
+   "axios": 118,
+   "jquery": 64,
+   "bluebird": 37,
+   "chalk": 28,
+   "core-js": 17,
+   "inquirer": 2,
+   "@refinedev/inferencer": 1,
+   "@refinedev/antd": 1,
+   "chartjs-adapter-date-fns": 1
+  }
+ },
+ "applications": [
+  {
+   "repo": "BuilderIO/builder",
+   "dir": "packages/sdks/snippets/gen1-next-14",
+   "files": 99
+  },
+  {
+   "repo": "BuilderIO/builder",
+   "dir": "packages/react-tests/next14-pages",
+   "files": 121
+  },
+  {
+   "repo": "BuilderIO/builder",
+   "dir": "packages/sdks/snippets/gen1-react",
+   "files": 135
+  },
+  {
+   "repo": "BuilderIO/builder",
+   "dir": "packages/sdks/snippets/gen1-remix",
+   "files": 109
+  },
+  {
+   "repo": "BuilderIO/builder",
+   "dir": "packages/react-tests/react-remix",
+   "files": 123
+  },
+  {
+   "repo": "BuilderIO/builder",
+   "dir": "packages/react-tests/next15-app",
+   "files": 123
+  },
+  {
+   "repo": "BuilderIO/builder",
+   "dir": "packages/react-tests/react-vite",
+   "files": 123
+  },
+  {
+   "repo": "BuilderIO/builder",
+   "dir": "packages/sdks/snippets/react",
+   "files": 51
+  },
+  {
+   "repo": "GoogleChromeLabs/tooling.report",
+   "dir": "",
+   "files": 56
+  },
+  {
+   "repo": "GoogleChrome/lighthouse",
+   "dir": "",
+   "files": 405
+  },
+  {
+   "repo": "HalseySpicy/Geeker-Admin",
+   "dir": "",
+   "files": 186
+  },
+  {
+   "repo": "Infisical/infisical",
+   "dir": "frontend",
+   "files": 3310
+  },
+  {
+   "repo": "PanJiaChen/vue-element-admin",
+   "dir": "",
+   "files": 201
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "dir": "packages/fuselage-ui-kit",
+   "files": 399
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "dir": "apps/uikit-playground",
+   "files": 706
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "dir": "apps/meteor",
+   "files": 6490
+  },
+  {
+   "repo": "Shopify/polaris",
+   "dir": "polaris.shopify.com",
+   "files": 865
+  },
+  {
+   "repo": "Squidex/squidex",
+   "dir": "frontend",
+   "files": 554
+  },
+  {
+   "repo": "Thinkmill/keystatic",
+   "dir": "dev-projects/next-blocks-builder",
+   "files": 2030
+  },
+  {
+   "repo": "Thinkmill/keystatic",
+   "dir": "dev-projects/astro-content",
+   "files": 2009
+  },
+  {
+   "repo": "Thinkmill/keystatic",
+   "dir": "dev-projects/localization",
+   "files": 2014
+  },
+  {
+   "repo": "Thinkmill/keystatic",
+   "dir": "dev-projects/next-pages",
+   "files": 2010
+  },
+  {
+   "repo": "Thinkmill/keystatic",
+   "dir": "dev-projects/next-app",
+   "files": 2014
+  },
+  {
+   "repo": "Thinkmill/keystatic",
+   "dir": "dev-projects/astro",
+   "files": 2006
+  },
+  {
+   "repo": "Thinkmill/keystatic",
+   "dir": "dev-projects/remix",
+   "files": 2009
+  },
+  {
+   "repo": "ToolJet/ToolJet",
+   "dir": "frontend",
+   "files": 2718
+  },
+  {
+   "repo": "TryGhost/Admin",
+   "dir": "",
+   "files": 668
+  },
+  {
+   "repo": "airbnb/visx",
+   "dir": "packages/visx-demo",
+   "files": 590
+  },
+  {
+   "repo": "akveo/nebular",
+   "dir": "packages-smoke",
+   "files": 322
+  },
+  {
+   "repo": "angular/components",
+   "dir": "integration/ng-add-standalone",
+   "files": 781
+  },
+  {
+   "repo": "angular/components",
+   "dir": "integration/yarn-pnp-compat",
+   "files": 787
+  },
+  {
+   "repo": "angular/components",
+   "dir": "integration/ng-add",
+   "files": 781
+  },
+  {
+   "repo": "angular/components",
+   "dir": "integration/vitest",
+   "files": 782
+  },
+  {
+   "repo": "angular/components",
+   "dir": "",
+   "files": 83
+  },
+  {
+   "repo": "antfu/vueuse",
+   "dir": "",
+   "files": 61
+  },
+  {
+   "repo": "apache/superset",
+   "dir": "superset-frontend",
+   "files": 2135
+  },
+  {
+   "repo": "apostrophecms/apostrophe",
+   "dir": "packages/apostrophe",
+   "files": 407
+  },
+  {
+   "repo": "ariakit/ariakit",
+   "dir": "nextjs",
+   "files": 289
+  },
+  {
+   "repo": "ariakit/ariakit",
+   "dir": "site",
+   "files": 390
+  },
+  {
+   "repo": "bitwarden/clients",
+   "dir": "",
+   "files": 439
+  },
+  {
+   "repo": "calcom/cal.com",
+   "dir": "example-apps/credential-sync",
+   "files": 186
+  },
+  {
+   "repo": "calcom/cal.com",
+   "dir": "apps/web",
+   "files": 4124
+  },
+  {
+   "repo": "chakra-ui/chakra-ui",
+   "dir": "apps/www",
+   "files": 717
+  },
+  {
+   "repo": "clauderic/dnd-kit",
+   "dir": "apps/stories-svelte",
+   "files": 252
+  },
+  {
+   "repo": "clauderic/dnd-kit",
+   "dir": "apps/stories-solid",
+   "files": 254
+  },
+  {
+   "repo": "clauderic/dnd-kit",
+   "dir": "apps/stories-vue",
+   "files": 257
+  },
+  {
+   "repo": "codesandbox/codesandbox-client",
+   "dir": "packages/app",
+   "files": 1153
+  },
+  {
+   "repo": "cube-js/cube",
+   "dir": "packages/cubejs-playground/vizard",
+   "files": 60
+  },
+  {
+   "repo": "cypress-io/cypress",
+   "dir": "packages/frontend-shared",
+   "files": 273
+  },
+  {
+   "repo": "cypress-io/cypress",
+   "dir": "packages/reporter",
+   "files": 58
+  },
+  {
+   "repo": "cypress-io/cypress",
+   "dir": "packages/driver",
+   "files": 151
+  },
+  {
+   "repo": "cypress-io/cypress",
+   "dir": "packages/app",
+   "files": 208
+  },
+  {
+   "repo": "dagster-io/dagster",
+   "dir": "js_modules/app-oss",
+   "files": 1336
+  },
+  {
+   "repo": "dagster-io/dagster",
+   "dir": "js_modules/ui-core",
+   "files": 1212
+  },
+  {
+   "repo": "dyrector-io/dyrectorio",
+   "dir": "web/crux-ui",
+   "files": 368
+  },
+  {
+   "repo": "elastic/kibana",
+   "dir": "",
+   "files": 22507
+  },
+  {
+   "repo": "element-hq/element-web",
+   "dir": "apps/web",
+   "files": 1542
+  },
+  {
+   "repo": "facebookexperimental/Recoil",
+   "dir": "packages-ext/recoil-devtools",
+   "files": 85
+  },
+  {
+   "repo": "flagsmith/flagsmith",
+   "dir": "frontend",
+   "files": 763
+  },
+  {
+   "repo": "formbricks/formbricks",
+   "dir": "packages/surveys",
+   "files": 124
+  },
+  {
+   "repo": "formbricks/formbricks",
+   "dir": "apps/web",
+   "files": 1661
+  },
+  {
+   "repo": "framer/motion",
+   "dir": "dev/react-19",
+   "files": 494
+  },
+  {
+   "repo": "framer/motion",
+   "dir": "dev/react",
+   "files": 486
+  },
+  {
+   "repo": "framer/motion",
+   "dir": "dev/html",
+   "files": 502
+  },
+  {
+   "repo": "framer/motion",
+   "dir": "dev/next",
+   "files": 497
+  },
+  {
+   "repo": "frappe/frappe",
+   "dir": "",
+   "files": 587
+  },
+  {
+   "repo": "get-convex/convex-backend",
+   "dir": "npm-packages/dashboard-self-hosted",
+   "files": 393
+  },
+  {
+   "repo": "get-convex/convex-backend",
+   "dir": "npm-packages/dashboard-storybook",
+   "files": 653
+  },
+  {
+   "repo": "get-convex/convex-backend",
+   "dir": "npm-packages/dashboard",
+   "files": 651
+  },
+  {
+   "repo": "getsentry/sentry",
+   "dir": "",
+   "files": 6596
+  },
+  {
+   "repo": "gitpod-io/gitpod",
+   "dir": "components/dashboard",
+   "files": 515
+  },
+  {
+   "repo": "gluestack/gluestack-ui",
+   "dir": "apps/starter-kit-monorepo/apps/next",
+   "files": 540
+  },
+  {
+   "repo": "gluestack/gluestack-ui",
+   "dir": "apps/starter-kit-next",
+   "files": 561
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/grafana-pyroscope-datasource",
+   "files": 967
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/grafana-testdata-datasource",
+   "files": 977
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "e2e-playwright/test-plugins/grafana-extensionstest-app",
+   "files": 970
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "e2e-playwright/test-plugins/grafana-test-datasource",
+   "files": 951
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "e2e-playwright/test-plugins/grafana-test-panel",
+   "files": 948
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/cloud-monitoring",
+   "files": 988
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/azuremonitor",
+   "files": 1057
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/graphite",
+   "files": 984
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/opentsdb",
+   "files": 960
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/jaeger",
+   "files": 976
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/zipkin",
+   "files": 974
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/parca",
+   "files": 960
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/tempo",
+   "files": 1017
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "public/app/plugins/datasource/loki",
+   "files": 1029
+  },
+  {
+   "repo": "grafana/grafana",
+   "dir": "",
+   "files": 5550
+  },
+  {
+   "repo": "growthbook/growthbook",
+   "dir": "packages/front-end",
+   "files": 1208
+  },
+  {
+   "repo": "highcharts/highcharts",
+   "dir": "",
+   "files": 1224
+  },
+  {
+   "repo": "histoire-dev/histoire",
+   "dir": "packages/histoire-controls-stories",
+   "files": 52
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "dir": "packages/hoppscotch-selfhost-web",
+   "files": 830
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "dir": "packages/hoppscotch-sh-admin",
+   "files": 89
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "dir": "packages/hoppscotch-desktop",
+   "files": 806
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "dir": "packages/hoppscotch-common",
+   "files": 779
+  },
+  {
+   "repo": "hyperdxio/hyperdx",
+   "dir": "packages/app",
+   "files": 343
+  },
+  {
+   "repo": "jekip/naive-ui-admin",
+   "dir": "",
+   "files": 221
+  },
+  {
+   "repo": "laurent22/joplin",
+   "dir": "packages/app-desktop",
+   "files": 446
+  },
+  {
+   "repo": "laurent22/joplin",
+   "dir": "packages/pdf-viewer",
+   "files": 605
+  },
+  {
+   "repo": "leantime/leantime",
+   "dir": "",
+   "files": 94
+  },
+  {
+   "repo": "lit/lit",
+   "dir": "packages/labs/gen-wrapper-vue/test-output",
+   "files": 132
+  },
+  {
+   "repo": "lit/lit",
+   "dir": "packages/lit-starter-js",
+   "files": 114
+  },
+  {
+   "repo": "lit/lit",
+   "dir": "packages/lit-starter-ts",
+   "files": 114
+  },
+  {
+   "repo": "makeplane/plane",
+   "dir": "apps/admin",
+   "files": 898
+  },
+  {
+   "repo": "makeplane/plane",
+   "dir": "apps/space",
+   "files": 1273
+  },
+  {
+   "repo": "makeplane/plane",
+   "dir": "apps/web",
+   "files": 3187
+  },
+  {
+   "repo": "mantinedev/mantine",
+   "dir": "apps/help.mantine.dev",
+   "files": 993
+  },
+  {
+   "repo": "mantinedev/mantine",
+   "dir": "apps/mantine.dev",
+   "files": 1408
+  },
+  {
+   "repo": "matomo-org/matomo",
+   "dir": "",
+   "files": 457
+  },
+  {
+   "repo": "mattermost/mattermost-webapp",
+   "dir": "",
+   "files": 2230
+  },
+  {
+   "repo": "medusajs/medusa",
+   "dir": "www/apps/api-reference",
+   "files": 1059
+  },
+  {
+   "repo": "medusajs/medusa",
+   "dir": "www/packages/docs-ui",
+   "files": 916
+  },
+  {
+   "repo": "medusajs/medusa",
+   "dir": "www/apps/user-guide",
+   "files": 976
+  },
+  {
+   "repo": "medusajs/medusa",
+   "dir": "www/apps/resources",
+   "files": 988
+  },
+  {
+   "repo": "medusajs/medusa",
+   "dir": "www/apps/bloom",
+   "files": 981
+  },
+  {
+   "repo": "medusajs/medusa",
+   "dir": "www/apps/cloud",
+   "files": 981
+  },
+  {
+   "repo": "medusajs/medusa",
+   "dir": "www/apps/book",
+   "files": 1006
+  },
+  {
+   "repo": "medusajs/medusa",
+   "dir": "www/apps/ui",
+   "files": 996
+  },
+  {
+   "repo": "medusajs/nextjs-starter-medusa",
+   "dir": "",
+   "files": 183
+  },
+  {
+   "repo": "metabase/metabase",
+   "dir": "",
+   "files": 7692
+  },
+  {
+   "repo": "microsoft/playwright",
+   "dir": "",
+   "files": 76
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "dir": "packages/frontend/@n8n/design-system",
+   "files": 335
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "dir": "packages/frontend/editor-ui",
+   "files": 2211
+  },
+  {
+   "repo": "ng-bootstrap/ng-bootstrap",
+   "dir": "",
+   "files": 152
+  },
+  {
+   "repo": "ngrx/platform",
+   "dir": "",
+   "files": 129
+  },
+  {
+   "repo": "niklasvh/html2canvas",
+   "dir": "www",
+   "files": 126
+  },
+  {
+   "repo": "nocodb/nocodb",
+   "dir": "packages/nocodb",
+   "files": 1152
+  },
+  {
+   "repo": "novuhq/novu",
+   "dir": "apps/dashboard",
+   "files": 2782
+  },
+  {
+   "repo": "nrwl/nx",
+   "dir": "nx-dev/nx-dev",
+   "files": 563
+  },
+  {
+   "repo": "openblocks-dev/openblocks",
+   "dir": "client/packages/openblocks-plugin-demo",
+   "files": 109
+  },
+  {
+   "repo": "openblocks-dev/openblocks",
+   "dir": "client/packages/openblocks",
+   "files": 812
+  },
+  {
+   "repo": "openreplay/openreplay",
+   "dir": "tracker/tracker-testing-playground",
+   "files": 88
+  },
+  {
+   "repo": "openreplay/openreplay",
+   "dir": "frontend",
+   "files": 2194
+  },
+  {
+   "repo": "outline/outline",
+   "dir": "",
+   "files": 1889
+  },
+  {
+   "repo": "palantir/blueprint",
+   "dir": "packages/table-dev-app",
+   "files": 277
+  },
+  {
+   "repo": "palantir/blueprint",
+   "dir": "packages/landing-app",
+   "files": 205
+  },
+  {
+   "repo": "palantir/blueprint",
+   "dir": "packages/demo-app",
+   "files": 370
+  },
+  {
+   "repo": "palantir/blueprint",
+   "dir": "packages/docs-app",
+   "files": 448
+  },
+  {
+   "repo": "passbolt/passbolt_browser_extension",
+   "dir": "",
+   "files": 770
+  },
+  {
+   "repo": "pastelsky/bundlephobia",
+   "dir": "",
+   "files": 114
+  },
+  {
+   "repo": "petyosi/react-virtuoso",
+   "dir": "packages/reactive-engine-examples",
+   "files": 72
+  },
+  {
+   "repo": "petyosi/react-virtuoso",
+   "dir": "apps/virtuoso.dev",
+   "files": 70
+  },
+  {
+   "repo": "pmndrs/react-spring",
+   "dir": ".github/publish-ci/cra5",
+   "files": 106
+  },
+  {
+   "repo": "pmndrs/react-spring",
+   "dir": ".github/publish-ci/next",
+   "files": 107
+  },
+  {
+   "repo": "pmndrs/react-spring",
+   "dir": ".github/publish-ci/vite",
+   "files": 107
+  },
+  {
+   "repo": "pocketbase/pocketbase",
+   "dir": "ui",
+   "files": 164
+  },
+  {
+   "repo": "posthog/posthog",
+   "dir": "services/mcp",
+   "files": 190
+  },
+  {
+   "repo": "posthog/posthog",
+   "dir": "frontend",
+   "files": 4266
+  },
+  {
+   "repo": "prefecthq/prefect",
+   "dir": "ui-v2",
+   "files": 945
+  },
+  {
+   "repo": "prefecthq/prefect",
+   "dir": "ui",
+   "files": 99
+  },
+  {
+   "repo": "primefaces/primereact",
+   "dir": "",
+   "files": 171
+  },
+  {
+   "repo": "pure-admin/vue-pure-admin",
+   "dir": "",
+   "files": 475
+  },
+  {
+   "repo": "quasarframework/quasar",
+   "dir": "app-webpack/playground-js",
+   "files": 527
+  },
+  {
+   "repo": "quasarframework/quasar",
+   "dir": "app-webpack/playground-ts",
+   "files": 529
+  },
+  {
+   "repo": "quasarframework/quasar",
+   "dir": "app-vite/playground-js",
+   "files": 525
+  },
+  {
+   "repo": "quasarframework/quasar",
+   "dir": "app-vite/playground-ts",
+   "files": 527
+  },
+  {
+   "repo": "radix-ui/primitives",
+   "dir": "apps/ssr-testing",
+   "files": 229
+  },
+  {
+   "repo": "react-dnd/react-dnd",
+   "dir": "packages/test-suite-next",
+   "files": 112
+  },
+  {
+   "repo": "react-dnd/react-dnd",
+   "dir": "packages/test-suite-vite",
+   "files": 111
+  },
+  {
+   "repo": "react-dnd/react-dnd",
+   "dir": "packages/test-suite-cra",
+   "files": 112
+  },
+  {
+   "repo": "react-dnd/react-dnd",
+   "dir": "packages/docsite",
+   "files": 142
+  },
+  {
+   "repo": "react-hook-form/react-hook-form",
+   "dir": "app",
+   "files": 151
+  },
+  {
+   "repo": "refinedev/refine",
+   "dir": "packages/live-previews",
+   "files": 852
+  },
+  {
+   "repo": "refinedev/refine",
+   "dir": "packages/refine-ui",
+   "files": 358
+  },
+  {
+   "repo": "resend/react-email",
+   "dir": "apps/web",
+   "files": 319
+  },
+  {
+   "repo": "saleor/storefront",
+   "dir": "",
+   "files": 271
+  },
+  {
+   "repo": "sanity-io/sanity",
+   "dir": "dev/e2e-embedded-studio-vite",
+   "files": 3043
+  },
+  {
+   "repo": "sanity-io/sanity",
+   "dir": "dev/page-building-studio",
+   "files": 3095
+  },
+  {
+   "repo": "sanity-io/sanity",
+   "dir": "dev/embedded-studio",
+   "files": 3042
+  },
+  {
+   "repo": "sanity-io/sanity",
+   "dir": "dev/design-studio",
+   "files": 3062
+  },
+  {
+   "repo": "sanity-io/sanity",
+   "dir": "dev/test-studio",
+   "files": 3332
+  },
+  {
+   "repo": "shadcn-ui/ui",
+   "dir": "apps/v4",
+   "files": 1828
+  },
+  {
+   "repo": "shopify/react-native-skia",
+   "dir": "apps/web-app",
+   "files": 331
+  },
+  {
+   "repo": "signoz/signoz",
+   "dir": "frontend",
+   "files": 2724
+  },
+  {
+   "repo": "storybookjs/storybook",
+   "dir": "test-storybooks/external-docs",
+   "files": 127
+  },
+  {
+   "repo": "storybookjs/storybook",
+   "dir": "code",
+   "files": 1482
+  },
+  {
+   "repo": "supabase/supabase",
+   "dir": "apps/design-system",
+   "files": 576
+  },
+  {
+   "repo": "supabase/supabase",
+   "dir": "apps/lite-studio",
+   "files": 503
+  },
+  {
+   "repo": "supabase/supabase",
+   "dir": "apps/ui-library",
+   "files": 807
+  },
+  {
+   "repo": "supabase/supabase",
+   "dir": "apps/studio",
+   "files": 3716
+  },
+  {
+   "repo": "supabase/supabase",
+   "dir": "packages/ui",
+   "files": 223
+  },
+  {
+   "repo": "supabase/supabase",
+   "dir": "apps/learn",
+   "files": 541
+  },
+  {
+   "repo": "supabase/supabase",
+   "dir": "blocks/vue",
+   "files": 85
+  },
+  {
+   "repo": "supabase/supabase",
+   "dir": "apps/www",
+   "files": 1269
+  },
+  {
+   "repo": "tanstack/query",
+   "dir": "integrations/react-webpack-4",
+   "files": 90
+  },
+  {
+   "repo": "tanstack/query",
+   "dir": "integrations/react-webpack-5",
+   "files": 90
+  },
+  {
+   "repo": "tanstack/query",
+   "dir": "integrations/angular-cli-20",
+   "files": 65
+  },
+  {
+   "repo": "tanstack/query",
+   "dir": "integrations/react-next-14",
+   "files": 93
+  },
+  {
+   "repo": "tanstack/query",
+   "dir": "integrations/react-next-15",
+   "files": 96
+  },
+  {
+   "repo": "tanstack/query",
+   "dir": "integrations/react-next-16",
+   "files": 96
+  },
+  {
+   "repo": "tanstack/query",
+   "dir": "integrations/react-vite",
+   "files": 91
+  },
+  {
+   "repo": "tanstack/query",
+   "dir": "integrations/solid-vite",
+   "files": 81
+  },
+  {
+   "repo": "tanstack/query",
+   "dir": "integrations/vue-vite",
+   "files": 57
+  },
+  {
+   "repo": "tinacms/tinacms",
+   "dir": "experimental-examples/tina-cloud-starter",
+   "files": 550
+  },
+  {
+   "repo": "tinacms/tinacms",
+   "dir": "experimental-examples/kitchen-sink",
+   "files": 534
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "dir": "apps/dotcom/sync-worker",
+   "files": 770
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "dir": "apps/dotcom/client",
+   "files": 900
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "dir": "apps/bemo-worker",
+   "files": 710
+  },
+  {
+   "repo": "tremorlabs/tremor",
+   "dir": "",
+   "files": 54
+  },
+  {
+   "repo": "trpc/trpc",
+   "dir": "www",
+   "files": 221
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "dir": "packages/twenty-apps/community/linkedin-browser-extension/browser-extension",
+   "files": 861
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "dir": "packages/twenty-website-new",
+   "files": 341
+  },
+  {
+   "repo": "umami-software/umami",
+   "dir": "",
+   "files": 635
+  },
+  {
+   "repo": "valor-software/ngx-bootstrap",
+   "dir": "",
+   "files": 111
+  },
+  {
+   "repo": "vendure-ecommerce/storefront-angular-starter",
+   "dir": "",
+   "files": 128
+  },
+  {
+   "repo": "vercel/commerce",
+   "dir": "",
+   "files": 66
+  },
+  {
+   "repo": "visgl/deck.gl",
+   "dir": "showcases/ascii",
+   "files": 489
+  },
+  {
+   "repo": "visgl/deck.gl",
+   "dir": "showcases/graph",
+   "files": 491
+  },
+  {
+   "repo": "visgl/deck.gl",
+   "dir": "showcases/wind",
+   "files": 507
+  },
+  {
+   "repo": "vueComponent/pro-components",
+   "dir": "site",
+   "files": 113
+  },
+  {
+   "repo": "wagtail/wagtail",
+   "dir": "",
+   "files": 217
+  },
+  {
+   "repo": "webiny/webiny-js",
+   "dir": "",
+   "files": 83
+  },
+  {
+   "repo": "windmill-labs/windmill",
+   "dir": "cli",
+   "files": 91
+  },
+  {
+   "repo": "woocommerce/woocommerce",
+   "dir": "plugins/woocommerce/client/blocks",
+   "files": 1805
+  },
+  {
+   "repo": "woocommerce/woocommerce",
+   "dir": "plugins/woocommerce/client/admin",
+   "files": 884
+  }
+ ]
+}

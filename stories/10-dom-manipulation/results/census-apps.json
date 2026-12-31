@@ -1,0 +1,91 @@
+{
+ "repositories": 51,
+ "files": 234710,
+ "unread": 73,
+ "study08": {
+  "findings": 958,
+  "repositories": 36,
+  "classes": {
+   "dom_query_in_loop": {
+    "all": 393,
+    "getElementsByTagName": 16,
+    "closest": 18,
+    "not product": 162,
+    "getElementById": 11,
+    "querySelectorAll": 158,
+    "querySelector": 25,
+    "matches": 2,
+    "getElementsByClassName": 1
+   },
+   "style_mutation_in_loop": {
+    "all": 203,
+    "one style": 46,
+    "not product": 115,
+    "two or more styles": 34,
+    "with a read in the same loop": 8
+   },
+   "forced_sync_layout": {
+    "all": 316,
+    "not product": 171,
+    "only reads": 116,
+    "reads and writes": 26,
+    "not once per pass": 3
+   },
+   "innerhtml_in_loop": {
+    "all": 46,
+    "sets innerHTML": 17,
+    "not product": 28,
+    "adds to innerHTML": 1
+   }
+  }
+ },
+ "core": {
+  "findings": 320,
+  "repositories": 21,
+  "classes": {
+   "innerhtml-user-input": {
+    "all": 16,
+    "not product": 8,
+    "product": 8
+   },
+   "manipulation-in-loop": {
+    "all": 303,
+    "innerHTML, removeChild": 3,
+    "innerHTML, appendChild": 8,
+    "innerHTML": 6,
+    "not product": 152,
+    "appendChild": 66,
+    "removeChild, appendChild": 1,
+    "removeChild": 37,
+    "appendChild, insertBefore": 1,
+    "insertBefore, appendChild": 2,
+    "insertAdjacentHTML": 1,
+    "insertAdjacentElement": 1,
+    "insertBefore, removeChild": 5,
+    "insertBefore": 9,
+    "removeChild, insertBefore": 1,
+    "appendChild, replaceChild": 1,
+    "appendChild, removeChild": 1,
+    "removeChild, insertBefore, appendChild": 1,
+    "appendChild, innerHTML": 2,
+    "appendChild, replaceChild, removeChild, innerHTML": 1,
+    "appendChild, replaceChild, removeChild": 2,
+    "replaceChild": 2
+   },
+   "document-write": {
+    "all": 1,
+    "product": 1
+   }
+  }
+ },
+ "loops": {
+  "layout": {
+   "places": 26,
+   "repositories": 14
+  },
+  "rebuild": {
+   "places": 1,
+   "repositories": 1
+  }
+ }
+}

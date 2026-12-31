@@ -1,0 +1,39 @@
+{
+ "published": 2789,
+ "found": 2787,
+ "notRead": 2,
+ "ofThoseVue": 0,
+ "classes": {
+  "forced_sync_layout": {
+   "all": 859,
+   "only reads": 481,
+   "reads and writes": 61,
+   "not product": 313,
+   "not once per pass": 4
+  },
+  "style_mutation_in_loop": {
+   "all": 691,
+   "one style": 126,
+   "with a read in the same loop": 45,
+   "not product": 344,
+   "two or more styles": 176
+  },
+  "dom_query_in_loop": {
+   "all": 1110,
+   "not product": 653,
+   "getElementsByTagName": 25,
+   "getElementById": 34,
+   "querySelectorAll": 297,
+   "matches": 25,
+   "querySelector": 59,
+   "closest": 15,
+   "getElementsByName": 2
+  },
+  "innerhtml_in_loop": {
+   "all": 127,
+   "not product": 90,
+   "sets innerHTML": 36,
+   "not once per pass": 1
+  }
+ }
+}

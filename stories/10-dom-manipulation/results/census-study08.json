@@ -1,0 +1,93 @@
+{
+ "repositories": 227,
+ "files": 290687,
+ "unread": 132,
+ "study08": {
+  "findings": 3165,
+  "repositories": 155,
+  "classes": {
+   "forced_sync_layout": {
+    "all": 982,
+    "only reads": 593,
+    "reads and writes": 68,
+    "not product": 317,
+    "not once per pass": 4
+   },
+   "style_mutation_in_loop": {
+    "all": 803,
+    "one style": 190,
+    "not product": 355,
+    "two or more styles": 209,
+    "with a read in the same loop": 49
+   },
+   "dom_query_in_loop": {
+    "all": 1252,
+    "not product": 705,
+    "querySelectorAll": 328,
+    "getElementsByTagName": 26,
+    "getElementById": 39,
+    "querySelector": 61,
+    "matches": 73,
+    "closest": 18,
+    "getElementsByName": 2
+   },
+   "innerhtml_in_loop": {
+    "all": 128,
+    "not product": 90,
+    "sets innerHTML": 37,
+    "not once per pass": 1
+   }
+  }
+ },
+ "core": {
+  "findings": 1104,
+  "repositories": 107,
+  "classes": {
+   "innerhtml-user-input": {
+    "all": 92,
+    "product": 24,
+    "not product": 68
+   },
+   "manipulation-in-loop": {
+    "all": 1007,
+    "appendChild": 254,
+    "removeChild": 154,
+    "removeChild, appendChild": 2,
+    "not product": 454,
+    "replaceChild, appendChild, insertBefore": 3,
+    "removeChild, insertBefore": 3,
+    "insertBefore": 77,
+    "appendChild, removeChild": 1,
+    "insertBefore, appendChild": 7,
+    "innerHTML, appendChild": 11,
+    "innerHTML": 21,
+    "insertBefore, removeChild": 3,
+    "appendChild, replaceChild": 1,
+    "removeChild, insertBefore, replaceChild": 1,
+    "replaceChild": 4,
+    "appendChild, insertBefore": 4,
+    "appendChild, innerHTML": 1,
+    "appendChild, insertBefore, removeChild": 1,
+    "innerHTML, replaceChild": 1,
+    "appendChild, removeChild, insertBefore": 1,
+    "insertBefore, appendChild, removeChild": 1,
+    "innerHTML, insertAdjacentElement": 1,
+    "appendChild, removeChild, replaceChild": 1
+   },
+   "document-write": {
+    "all": 5,
+    "product": 5
+   }
+  }
+ },
+ "loops": {
+  "layout": {
+   "places": 100,
+   "repositories": 40
+  },
+  "rebuild": {
+   "places": 0,
+   "repositories": 0
+  }
+ }
+}

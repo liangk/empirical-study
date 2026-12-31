@@ -1,0 +1,158 @@
+{
+ "half": "tune",
+ "repositories": 51,
+ "files": 220984,
+ "rules": {
+  "bundle-model.js": "fa9cfa464a38ce08acf8d48c904cd6cf",
+  "bundle-rules.js": "6806807035f556e12f6e742a639761ca"
+ },
+ "findings": 15,
+ "repositoriesWithFindings": 12,
+ "byRule": {
+  "bundle/whole-library": 14,
+  "bundle/icon-set-by-name": 1
+ },
+ "byTitle": {
+  "All of lodash is sent to the browser": 8,
+  "All of @uiw/codemirror-extensions-langs is sent to the browser": 1,
+  "All of validator is sent to the browser": 5,
+  "Every icon of lucide-react is sent to the browser": 1
+ },
+ "list": [
+  {
+   "repo": "directus/directus",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "app/src/components/v-form/utils/get-form-fields.ts",
+   "line": 2,
+   "title": "All of lodash is sent to the browser",
+   "description": "72 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: assign, clamp, clone, cloneDeep, debounce, flatten and 27 more."
+  },
+  {
+   "repo": "novuhq/novu",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "apps/dashboard/src/components/contexts/context-overview.tsx",
+   "line": 4,
+   "title": "All of @uiw/codemirror-extensions-langs is sent to the browser",
+   "description": "11 files import '@uiw/codemirror-extensions-langs' by an entry that a bundler cannot cut down, so all of it is included: about 525 KB gzipped. Used: go, javascript, json, php, python, shell and 2 more."
+  },
+  {
+   "repo": "growthbook/growthbook",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/front-end/components/AutoGenerateMetricsModal.tsx",
+   "line": 11,
+   "title": "All of lodash is sent to the browser",
+   "description": "37 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: capitalize, cloneDeep, debounce, groupBy, isEmpty, isEqual and 13 more."
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/common/src/visualizations/helpers/tooltipFormatter.ts",
+   "line": 8,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: toNumber."
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "apps/meteor/app/ui/client/lib/UserAction.ts",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: debounce."
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "apps/admin-x-settings/src/components/settings/advanced/integrations/slack-modal.tsx",
+   "line": 5,
+   "title": "All of validator is sent to the browser",
+   "description": "17 files import 'validator' by an entry that a bundler cannot cut down, so all of it is included: about 44 KB gzipped. Used: isEmail, isFQDN, isIP, isURL."
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "rule": "bundle/icon-set-by-name",
+   "severity": "medium",
+   "file": "apps/shade/src/components/ui/tabs.tsx",
+   "line": 8,
+   "title": "Every icon of lucide-react is sent to the browser",
+   "description": "Icons of 'lucide-react' are looked up by name, so the bundler has to keep the whole set: about 168 KB gzipped."
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "ghost/admin/app/components/editor/modals/preview/email.js",
+   "line": 2,
+   "title": "All of validator is sent to the browser",
+   "description": "23 files import 'validator' by an entry that a bundler cannot cut down, so all of it is included: about 44 KB gzipped. Used: equals, isEmail, isIn, isLength, isURL."
+  },
+  {
+   "repo": "Budibase/budibase",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/builder/src/components/common/CodeEditor/index.ts",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "2 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: cloneDeep, groupBy."
+  },
+  {
+   "repo": "baptisteArno/typebot.io",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/lib/src/isURL.ts",
+   "line": 1,
+   "title": "All of validator is sent to the browser",
+   "description": "One file imports 'validator' by an entry that a bundler cannot cut down, so all of it is included: about 44 KB gzipped. Used: isURL."
+  },
+  {
+   "repo": "formbricks/formbricks",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "apps/web/app/(app)/environments/[environmentId]/surveys/[surveyId]/(analysis)/responses/lib/utils.ts",
+   "line": 2,
+   "title": "All of lodash is sent to the browser",
+   "description": "6 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: capitalize, debounce."
+  },
+  {
+   "repo": "highlight/highlight",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "frontend/src/pages/Sessions/SessionsFeedV3/MinimalSessionCard/utils/utils.ts",
+   "line": 3,
+   "title": "All of validator is sent to the browser",
+   "description": "One file imports 'validator' by an entry that a bundler cannot cut down, so all of it is included: about 44 KB gzipped. Used: isURL."
+  },
+  {
+   "repo": "outline/outline",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "app/components/Lightbox.tsx",
+   "line": 43,
+   "title": "All of lodash is sent to the browser",
+   "description": "4 files import 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: findIndex, isArray, isEqual, isNumber, map."
+  },
+  {
+   "repo": "outline/outline",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "app/components/Reactions/Reaction.tsx",
+   "line": 16,
+   "title": "All of validator is sent to the browser",
+   "description": "7 files import 'validator' by an entry that a bundler cannot cut down, so all of it is included: about 44 KB gzipped. Used: isUUID."
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "rule": "bundle/whole-library",
+   "severity": "medium",
+   "file": "packages/hoppscotch-js-sandbox/src/web/pre-request/index.ts",
+   "line": 3,
+   "title": "All of lodash is sent to the browser",
+   "description": "One file imports 'lodash' by an entry that a bundler cannot cut down, so all of it is included: about 27 KB gzipped. Used: cloneDeep."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "oneByOne": [
+  "GET /twice: 2x [\"SELECT * FROM users WHERE id = $1\",[1]]",
+  "GET /knex: 2x [\"select * from \\\"users\\\" where \\\"id\\\" = $1 limit $2\",[1,1]]"
+ ],
+ "atOnce": {
+  "requests": 15,
+  "twiceShouldGive": 5,
+  "found": {
+   "GET /knex: 2x [\"select * from \\\"users\\\" where \\\"id\\\" = $1 limit $2\",[1,1]]": 5
+  }
+ }
+}

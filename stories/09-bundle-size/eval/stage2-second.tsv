@@ -1,0 +1,33 @@
+n	repo	rule	file	line	library	first	second	label	saving_bytes	note
+1	angular-university/angular-security-course	bundle/whole-library	src/app/common/rbac-allow.directive.ts	8	lodash	fp-not-shipped	fp-not-shipped	fp-not-shipped	27300	The sample application of a course
+2	backstage/backstage	bundle/whole-library	packages/catalog-model/src/entity/policies/DefaultNamespaceEntityPolicy.ts	17	lodash	fp-still-there	tp-if-10kb	fp-still-there	-1967	@stoplight/spectral-core, through the AsyncAPI viewer that is loaded on demand, requires the whole library (measured)
+3	BoostIO/BoostNote-App	bundle/whole-library	src/cloud/components/Application.tsx	75	lodash	tp	tp-if-10kb	tp	17392	The web application. 10 functions
+4	casdoor/casdoor	bundle/whole-library	web/src/auth/Obfuscator.js	15	crypto-js	tp	tp-if-10kb	tp	15530	AES, DES, SHA256 and their helpers
+5	casdoor/casdoor	bundle/whole-library	web/src/common/Editor.js	18	@uiw/codemirror-extensions-langs	tp	swap	tp	513895	5 languages are asked for by name. The second reader said swap: the smaller import is the package that this one wraps, so the code is the same
+6	chaos-mesh/chaos-mesh	bundle/whole-library	ui/app/src/components/AutoForm/data.ts	17	lodash	tp	tp-if-10kb	tp	24884	25 functions in 21 files
+7	commercelayer/commercelayer-react-components	bundle/whole-library	packages/react-components/src/utils/getPrices.tsx	1	lodash	tp	tp-if-10kb	tp	24828	One import in a published component library; 36 files use lodash/x
+8	CorentinTh/it-tools	bundle/whole-library	src/tools/otp-code-generator-and-validator/otp.service.ts	1	crypto-js	fp-needed	fp-needed	fp-needed		The hash and encryption tools use nearly all of it, in .vue files the scanner does not read
+9	discordjs/discord.js	bundle/icon-set-by-name	apps/guide/src/lib/source.ts	2	lucide-react	fp-not-shipped	fp-not-shipped	fp-not-shipped		The documentation site, and it runs at build time
+10	elastic/eui	bundle/whole-library	packages/eui-theme-common/src/services/vis_color_store.ts	12	lodash	tp	tp-if-10kb	tp	25747	uniqueId, once, in a published component library. All other files use lodash/x
+11	gatsbyjs/gatsby	bundle/whole-library	deprecated-packages/gatsby-admin/src/components/recipes-gui/index.js	12	lodash	fp-not-shipped	fp-not-shipped	fp-not-shipped	27457	A package that is no longer built
+12	hasura/graphql-engine	bundle/whole-library	frontend/libs/console/legacy-ce/src/lib/features/ConnectDBRedesign/hooks/useConnectDatabaseDrivers.tsx	1	lodash	fp-still-there	fp-still-there	fp-still-there	-157	graphql-voyager and jsonwebtoken require the whole library
+13	jeecgboot/jeecg-boot	bundle/whole-library	jeecgboot-vue3/src/utils/cipher.ts	8	crypto-js	tp	tp-if-10kb	tp	19112	CryptoJS.mode.CBC. The seven lines above it import the parts one by one
+14	lusaxweb/vuesax-next	bundle/whole-library	packages/vuesax/src/components/vsTable/Base/vsTable.ts	1	lodash	tp	tp-if-10kb	tp	26343	isArray, in a published component library
+15	m3db/m3	bundle/whole-library	src/ctl/ui/src/hocs/api.js	24	lodash	tp	fp-needed	fp-needed	23907	_.chain in PolicyEditor.js, found by the second reader. The rule had not seen that a .js file with JSX runs in a browser
+16	mattermost/focalboard	bundle/whole-library	webapp/src/components/markdownEditorInput/markdownEditorInput.tsx	15	lodash	tp	tp-if-10kb	tp	27133	debounce, in 4 files. Others use lodash/x
+17	Molunerfinn/PicGo	bundle/whole-library	src/renderer/hooks/useConfigForm.ts	1	lodash	fp-not-shipped	fp-not-shipped	fp-not-shipped		A desktop application
+18	novu-co/novu	bundle/whole-library	apps/dashboard/src/components/contexts/context-overview.tsx	4	@uiw/codemirror-extensions-langs	duplicate		duplicate	513290	novuhq/novu of the tuning set under its new name. Not counted
+19	papercups-io/papercups	bundle/whole-library	assets/src/components/auth/SocketProvider.tsx	3	lodash	tp	tp-if-10kb	tp	28415	5 functions
+20	pingcap/tidb-dashboard	bundle/whole-library	ui/packages/tidb-dashboard-lib/src/apps/ContinuousProfiling/pages/Detail.tsx	7	lodash	tp	tp-if-10kb	tp	20192	18 functions
+21	portainer/portainer	bundle/whole-library	app/docker/helpers/networkHelper.js	1	lodash-es	fp-shaken	fp-shaken	fp-shaken	18976	babel-plugin-lodash handles lodash-es as well. The rule did not look for it there
+22	portainer/portainer	bundle/icon-set-by-name	app/react/components/Icon.tsx	3	lucide-react	tp	tp-if-10kb	tp	135574	49 names in AngularJS templates; 212 icons are used in all
+23	prestashop/prestashop	bundle/whole-library	admin-dev/themes/new-theme/js/app/pages/stock/store/actions.ts	29	lodash	tp	tp-if-10kb	tp	19216	8 functions
+24	qdrant/qdrant-web-ui	bundle/whole-library	src/components/CodeEditorWindow/Menu/CommandsDrawer/CommandSearch.jsx	3	lodash	tp	tp-if-10kb	tp	26275	3 functions
+25	ReactiveX/rxjs	bundle/whole-library	apps/rxjs.dev/tools/transforms/angular-api-package/processors/extractDecoratedClasses.js	1	lodash	fp-not-shipped	fp-not-shipped	fp-not-shipped		The build of the documentation
+26	standardnotes/app	bundle/whole-library	packages/models/src/Domain/Runtime/Collection/Collection.ts	2	lodash	tp	tp-if-10kb	tp	17735	7 functions in 3 files
+27	stream-labs/streamlabs-obs	bundle/whole-library	app/components-react/root/Chat.tsx	7	lodash	fp-not-shipped	fp-not-shipped	fp-not-shipped	27007	A desktop application
+28	traefik/traefik	bundle/whole-library	webui/src/components/resources/UsedByRoutersSection.tsx	2	lodash	tp	tp-if-10kb	tp	17261	5 functions
+29	usebruno/bruno	bundle/whole-library	packages/bruno-app/src/components/CodeEditor/index.js	9	lodash	fp-not-shipped	fp-not-shipped	fp-not-shipped	-594	A desktop application, and jshint requires the whole library
+30	vendure-ecommerce/vendure	bundle/whole-library	packages/admin-ui/src/lib/core/src/providers/breadcrumb/breadcrumb.service.ts	3	lodash	tp	tp-if-10kb	tp	25794	flatten, once
+31	vercel/next.js	bundle/icon-set-by-name	turbopack/benchmark-apps/lucide-react-all/App.tsx	2	lucide-react	fp-not-shipped	fp-not-shipped	fp-not-shipped		A benchmark
+32	zulip/zulip	bundle/whole-library	web/src/activity_ui.ts	2	lodash	tp	tp-if-10kb	tp	16530	15 functions in 63 files

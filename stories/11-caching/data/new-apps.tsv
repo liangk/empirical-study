@@ -1,0 +1,79 @@
+repo	commit	committed_at	product_files	database	outcome
+medusajs/medusa					known to an earlier story
+ghostfolio/ghostfolio	a2d4088b3103e255f6b80e8e729e2d32f1f6983e	2026-12-30T21:11:11+01:00	930	@prisma/client	in
+immich-app/immich					known to an earlier story
+karakeep-app/karakeep	77ea55346c6da30bca38e0a4b66417fdf249efc3	2026-12-30T20:38:27+00:00	1109	better-sqlite3 drizzle-orm	in
+umami-software/umami					known to an earlier story
+dubinc/dub	583cebf4b435774dbf3bcd74c8eecf489a479820	2026-12-26T14:46:28+08:00	2066	@planetscale/database @prisma/client	in
+mfts/papermark	ed19717ec02a1ac79aecf5569159aa9d2d869312	2026-08-28T15:58:23+00:00	1373	@prisma/client	in
+langfuse/langfuse	5222c2ee230d7d330ec3f4109c46928c89b71530	2026-12-30T20:16:13+00:00	6463	@prisma/client kysely	in
+openstatusHQ/openstatus	fc000ce0880e6a6ff0884cc72df127b1a5424540	2026-12-30T21:07:07+01:00	3011	@libsql/client drizzle-orm	in
+boxyhq/saas-starter-kit	abc9b686823cbfb4973c79bc36fea37a3244be6c	2026-05-08T23:28:06+01:00	258	@prisma/client	in
+unkeyed/unkey					not found
+logto-io/logto					known to an earlier story
+civitai/civitai	0306e9d677cbb3a25d3a7472b3609f1dc17594a9	2026-12-30T20:51:07-07:00	10666	pg kysely @prisma/client mongodb	in
+Peppermint-Lab/peppermint	ba6e2179f9409db76abeb9a3007a262160e24628	2025-09-21T11:59:02+01:00	182	@prisma/client prisma	in
+lukevella/rallly	d90f350706c742b92356c05b88b506f0ca17a05f	2026-12-30T22:40:21+00:00	1168	@prisma/client pg	in
+linkwarden/linkwarden	3bfe4e55aeacdfdc07f1c1a39ec441d7f86c6493	2026-12-27T22:29:02-05:00	586	@prisma/client prisma	in
+danny-avila/LibreChat	1587bdc6226d5f812e98844c5f25fcec46e3d11a	2026-12-29T13:23:37-05:00	6059	mongodb mongoose pg	in
+FlowiseAI/Flowise	9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb	2026-08-13T13:38:19+01:00	1580	mongodb mysql2 pg typeorm sqlite3	in
+erxes/erxes	3e07c2187e05e44b16f004b2419e293b8bb407d4	2026-12-30T23:13:04+08:00	2755	drizzle-orm pg	in
+medplum/medplum	61b6a6ff2d3161d745080fc8f042deb9f38ea7cd	2026-12-30T16:26:21-08:00	1330	pg	in
+teableio/teable	377c3c60059bdcfe65d71104f194165b6f07b329	2026-12-31T12:23:47+08:00	6237	@prisma/client knex kysely pg prisma postgres	in
+automatisch/automatisch	41f3c56a163103cae761bb44f03638cb84e859ee	2026-01-15T10:57:39+01:00	2262	knex objection pg	in
+botpress/botpress					known to an earlier story
+misskey-dev/misskey	152bf543d3f124627b097f4500a3d78d96f08f07	2026-12-31T12:16:22+09:00	1838	pg typeorm	in
+Chocobozzz/PeerTube	9c6ab6d5058041758c5bd37009dab2d775e7935e	2026-12-30T15:32:31+01:00	2552	pg sequelize sequelize-typescript	in
+seerr-team/seerr	40978f217a84f737371198872584a7684f69d327	2026-12-29T23:29:47+05:00	599	pg sqlite3 typeorm	in
+advplyr/audiobookshelf	e37e387a6aba2bc96f48d9e4f3fe73e2ea45bdb4	2026-12-30T17:12:25-06:00	428	sequelize sqlite3	in
+nocobase/nocobase	b51461dc0fe18493d734708a8d08e74cef1cdf53	2026-12-31T12:11:39+08:00	6089	better-sqlite3 mysql2 pg knex	in
+refly-ai/refly	052b3412b47232c95fdde79713845a70bb0ff8ab	2026-12-23T20:49:05+08:00	1360	@prisma/client prisma	in
+midday-ai/midday	51587319f26a0ffaa9dfccab1920373cb65689b7	2026-06-13T15:40:29+02:00	1710	drizzle-orm pg	in
+Dokploy/dokploy	9c7844a2811acd24cc7dfd0bf06fb148bfb28e8f	2026-12-30T17:12:24-06:00	1099	drizzle-orm postgres	in
+Openpanel-dev/openpanel	a8ac25a95beb2a8deab1e5c083ab0a081329d8df	2026-12-22T23:27:29+01:00	1644	@prisma/client	in
+CapSoftware/Cap	540de8a3ab9f6bf9b8908f701ac8d14b70ae03e5	2026-12-30T06:05:54+00:00	2082	mysql2 drizzle-orm @planetscale/database	in
+plankanban/planka	b899c99ab4eba3c504ea020f2d1f5ec3673b275d	2026-12-16T16:52:26+01:00	1205	knex pg	in
+docmost/docmost	793705123521bbce4e5de9589a0a2d444921cd73	2026-12-30T11:27:49-08:00	2117	kysely postgres	in
+standardnotes/server	b6029d5fd8c7835cfb41edb1d17392b12c500cf0	2026-12-02T14:11:49+00:00	1564	mysql2 typeorm sqlite3	in
+hackmdio/codimd	b1188a5648a23d970b9ad58612376e6602431f6f	2025-10-01T13:36:19+08:00	97	mysql mysql2 pg sequelize	fewer than 100 files
+hedgedoc/hedgedoc					known to an earlier story
+bluesky-social/atproto	83c6d6cf4d458fd9154f98f46eb08ecb2514d65d	2026-12-30T14:55:34-05:00	2182	kysely pg better-sqlite3	in
+evershopcommerce/evershop	935c5b568c7aa281b9aa309bcf7ad6c3fb72d6fb	2026-12-01T23:23:52+07:00	2570	pg	in
+thedevs-network/kutt	3a561c11a2f4a284467d29effd8bfc8f4cd3e15a	2026-12-28T19:56:20+03:30	57	better-sqlite3 knex mysql2 pg	fewer than 100 files
+Mailtrain-org/mailtrain	89b189d0f5fcb3bb069dde7c2da72d5acd071dd5	2026-11-19T15:16:30+11:00	273	knex mysql	in
+usertour/usertour	751ca21f413d4691e98292446e81f622b57f1cab	2026-12-30T12:19:18+08:00	2275	@prisma/client pg prisma	in
+Tiledesk/tiledesk-server					not found
+electerious/Ackee	bc120b9607bbf1e39b01eda11754b52ed467f504	2026-12-19T15:51:08+01:00	111	mongoose	in
+TriliumNext/Trilium	887f1a6e97a42a88cd5cdc58f18d3ec0de1ce5e5	2026-12-31T00:01:59+02:00	2500	better-sqlite3	in
+freeCodeCamp/freeCodeCamp	08edc915ecdfca7dd56694a56c8800095f8b7b61	2026-12-30T19:15:02+00:00	569	@prisma/client	in
+codecombat/codecombat	510aaec4f43c16fbfb714d727c4f318cb891cce8	2026-12-11T13:28:44+08:00	884		no database client
+actualbudget/actual					known to an earlier story
+boxyhq/jackson	e13ed6541ec026dc37243f975b6d88be9488b687	2026-07-27T21:17:26+00:00	382	mysql2 pg typeorm mongodb better-sqlite3	in
+hcengineering/platform	a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc	2026-11-09T15:14:09+01:00	3343	postgres mongodb	in
+tegonhq/tegon	e9d07e4db7c7c162c605853f85f176337d73054a	2025-03-30T15:53:21+05:30	1524	@prisma/client knex pg prisma	in
+ever-co/ever-demand	4aa4fd1c00665567773df160c6aa679ceab726f0	2026-12-14T20:02:10+01:00	1406	mongoose typeorm @nestjs/typeorm mongodb	in
+sct/overseerr	98ea135f2d370faba0362d259fccf51d8fd44a16	2026-02-15T00:55:10+00:00	451	sqlite3 typeorm	in
+gristlabs/grist-core	7764864a51c747168000400e7713b64125672306	2026-12-29T12:07:53-05:00	1089	pg typeorm	in
+getredash/redash	9c5f14bc6e26cef3501cda26c6b21095d16ab72d	2026-12-27T12:35:02+02:00	470		no database client
+inventree/InvenTree	b39599cc12acd3effaba299cba6509955f97b813	2026-12-31T14:01:55+11:00	537		no database client
+OneUptime/oneuptime	bad7e7db846204b655be598c3b64a275f65b6442	2026-12-31T03:22:49+00:00	13864		no database client
+wanderer-org/wanderer					not found
+pawelmalak/flame	3e03c25138df4321143c4fbd1a99468ff375ebb2	2026-04-25T09:12:28+02:00	220	sequelize sqlite3	in
+Fallenbagel/jellyseerr	40978f217a84f737371198872584a7684f69d327	2026-12-29T23:29:47+05:00	599	pg sqlite3 typeorm	in
+koel/koel	f832b9539d08bec4dd72e6ff2a5aebc11a5bcc0e	2026-12-30T20:37:44+01:00	188		no database client
+makerdao/spock					not found
+payloadcms/payload					known to an earlier story
+keystonejs/keystone					known to an earlier story
+prisma/studio	34c5067cd6ac975b7d6df1aeec50928ec585d96d	2026-12-22T16:38:56+01:00	352	kysely	in
+open-condo-software/condo	09bb13b99fa2c62a38e3cbffb1d44a1fd2a9e8b1	2026-12-30T12:30:20+05:00	3956	pg knex	in
+Requestly/requestly-proxy	494e52f3757fe67069793bda5233878b9b9421df	2026-12-29T12:55:14+05:30	49		no database client
+Budibase/server	e4b578263f38608d0a20cb6e4bc14e16de9c2f17	2026-12-30T13:14:45+01:00	1984	knex pouchdb mongodb mysql2 pg	in
+amplication/amplication					known to an earlier story
+novuhq/dashboard					not found
+maybe-finance/maybe-archive	04bf3d135bdbb1fdaa2dd669dca4738c797cc382	2024-02-02T09:23:15-06:00	577	@prisma/client pg prisma	in
+ItzCrazyKns/Perplexica	81b04e803e4b286f5be6b4a937d4d5904542b298	2026-12-02T00:15:16+05:30	163	better-sqlite3 drizzle-orm	in
+simstudioai/sim	856f949a34188e5dbad4f056e957957859ade084	2026-12-28T11:09:21+00:00	12089	drizzle-orm postgres mongodb mysql2	in
+onlook-dev/onlook	82402817babd73d42ae4ad4e7f1184424c708bb6	2026-12-23T23:50:35+01:00	1565		no database client
+mckaywrigley/chatbot-ui	81328b61d2a4ab597a7a057be70e785cf756d9f8	2024-06-22T11:14:46-06:00	256		no database client
+supermemoryai/supermemory	d6ca462209f0f00da12966e4edb322c4ba95d4c6	2026-12-31T01:31:33+00:00	123		no database client
+Mintplex-Labs/anything-llm	7bb5ce47b96c67ff9a98b8d645a09f2244b79407	2026-12-30T21:54:14-06:00	1240	@prisma/client mysql2 pg prisma	in

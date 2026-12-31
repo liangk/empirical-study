@@ -1,0 +1,363 @@
+{
+ "all": 547,
+ "sameEveryPass": 59,
+ "onTheItem": 194,
+ "notOncePerPass": 294,
+ "notFound": 0,
+ "same": [
+  {
+   "repo": "airbnb/lottie-web",
+   "file": "player/js/utils/FontManager.js",
+   "line": 206,
+   "code": "loadedSelector = document.querySelectorAll('link[f-forigin=\"g\"], link[f-origin=\"1\"]');"
+  },
+  {
+   "repo": "airbnb/lottie-web",
+   "file": "player/js/utils/FontManager.js",
+   "line": 225,
+   "code": "loadedSelector = document.querySelectorAll('script[f-forigin=\"t\"], script[f-origin=\"2\"]');"
+  },
+  {
+   "repo": "apexcharts/apexcharts.js",
+   "file": "src/modules/axes/YAxis.js",
+   "line": 90,
+   "code": "w.dom.baseEl.querySelectorAll("
+  },
+  {
+   "repo": "cytoscape/cytoscape.js",
+   "file": "src/collection/algorithms/betweenness-centrality.mjs",
+   "line": 78,
+   "code": "let vEle = cy.getElementById( v );"
+  },
+  {
+   "repo": "hotwired/turbo",
+   "file": "src/core/streams/stream_message_renderer.js",
+   "line": 31,
+   "code": "for (const streamElement of fragment.querySelectorAll(\"turbo-stream\")) {"
+  },
+  {
+   "repo": "ionic-team/ionic-framework",
+   "file": "core/src/utils/focus-controller/index.ts",
+   "line": 77,
+   "code": "const content = referenceEl.querySelector<HTMLElement>('main, [role=\"main\"]');"
+  },
+  {
+   "repo": "ionic-team/ionic-framework",
+   "file": "core/src/utils/focus-controller/index.ts",
+   "line": 84,
+   "code": "const headingOne = referenceEl.querySelector<HTMLElement>('h1, [role=\"heading\"][aria-level=\"1\"]');"
+  },
+  {
+   "repo": "ionic-team/ionic-framework",
+   "file": "core/src/utils/focus-controller/index.ts",
+   "line": 91,
+   "code": "const header = referenceEl.querySelector<HTMLElement>('header, [role=\"banner\"]');"
+  },
+  {
+   "repo": "mrdoob/three.js",
+   "file": "manual/resources/threejs-post-processing-3dlut.js",
+   "line": 41,
+   "code": "[ ...svg.querySelectorAll( '[id^=Effect]' ) ].forEach( ( elem ) => {"
+  },
+  {
+   "repo": "nolimits4web/swiper",
+   "file": "src/swiper-element.mjs",
+   "line": 70,
+   "code": "this.shadowRoot.querySelector('.swiper-wrapper').appendChild(slideEl);"
+  },
+  {
+   "repo": "plotly/plotly.js",
+   "file": "src/plots/gl3d/index.js",
+   "line": 49,
+   "code": "container: gd.querySelector('.gl-container'),"
+  },
+  {
+   "repo": "pwa-builder/pwabuilder",
+   "file": "apps/pwabuilder-chromium-extension/src/partnerCenter.ts",
+   "line": 43,
+   "code": "header = document.querySelector('.page-title-header');"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1257,
+   "code": "if (borderWidth2 === void 0 && tokenStream.matches(LENGTH, UNSUPPORTED_LENGTH_UNIT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1259,
+   "code": "} else if (borderColor2 === void 0 && tokenStream.matches(COLOR)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1261,
+   "code": "} else if (borderStyle === void 0 && tokenStream.matches(BORDER_STYLE)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1328,
+   "code": "if (offsetX === void 0 && tokenStream.matches(LENGTH, UNSUPPORTED_LENGTH_UNIT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1333,
+   "code": "if (tokenStream.matches(SPACE) && tokenStream.matches(LENGTH, UNSUPPORTED_LENGTH_UNIT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1333,
+   "code": "if (tokenStream.matches(SPACE) && tokenStream.matches(LENGTH, UNSUPPORTED_LENGTH_UNIT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1338,
+   "code": "} else if (color === void 0 && tokenStream.matches(COLOR)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1393,
+   "code": "if (flexGrow === void 0 && tokenStream.matches(NUMBER)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1396,
+   "code": "if (tokenStream.matches(SPACE) && tokenStream.matches(NUMBER)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1396,
+   "code": "if (tokenStream.matches(SPACE) && tokenStream.matches(NUMBER)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1401,
+   "code": "} else if (flexBasis === void 0 && tokenStream.matches(LENGTH, UNSUPPORTED_LENGTH_UNIT, PERCENT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1403,
+   "code": "} else if (flexBasis === void 0 && tokenStream.matches(AUTO)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1434,
+   "code": "if (flexWrap === void 0 && tokenStream.matches(FLEX_WRAP)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1436,
+   "code": "} else if (flexDirection === void 0 && tokenStream.matches(FLEX_DIRECTION)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1484,
+   "code": "if (tokenStream.matches(NORMAL))"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1486,
+   "code": "else if (fontStyle === void 0 && tokenStream.matches(STYLE)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1488,
+   "code": "} else if (fontWeight2 === void 0 && tokenStream.matches(WEIGHT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1490,
+   "code": "} else if (fontVariant2 === void 0 && tokenStream.matches(VARIANT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1560,
+   "code": "if (line === void 0 && tokenStream.matches(LINE)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1563,
+   "code": "if (lines[0] !== \"none\" && tokenStream.matches(SPACE) && tokenStream.matches(LINE)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1563,
+   "code": "if (lines[0] !== \"none\" && tokenStream.matches(SPACE) && tokenStream.matches(LINE)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1570,
+   "code": "} else if (style === void 0 && tokenStream.matches(STYLE$1)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.node.js",
+   "line": 1572,
+   "code": "} else if (color === void 0 && tokenStream.matches(COLOR)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1257,
+   "code": "if (borderWidth2 === void 0 && tokenStream.matches(LENGTH, UNSUPPORTED_LENGTH_UNIT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1259,
+   "code": "} else if (borderColor2 === void 0 && tokenStream.matches(COLOR)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1261,
+   "code": "} else if (borderStyle === void 0 && tokenStream.matches(BORDER_STYLE)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1328,
+   "code": "if (offsetX === void 0 && tokenStream.matches(LENGTH, UNSUPPORTED_LENGTH_UNIT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1333,
+   "code": "if (tokenStream.matches(SPACE) && tokenStream.matches(LENGTH, UNSUPPORTED_LENGTH_UNIT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1333,
+   "code": "if (tokenStream.matches(SPACE) && tokenStream.matches(LENGTH, UNSUPPORTED_LENGTH_UNIT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1338,
+   "code": "} else if (color === void 0 && tokenStream.matches(COLOR)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1393,
+   "code": "if (flexGrow === void 0 && tokenStream.matches(NUMBER)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1396,
+   "code": "if (tokenStream.matches(SPACE) && tokenStream.matches(NUMBER)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1396,
+   "code": "if (tokenStream.matches(SPACE) && tokenStream.matches(NUMBER)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1401,
+   "code": "} else if (flexBasis === void 0 && tokenStream.matches(LENGTH, UNSUPPORTED_LENGTH_UNIT, PERCENT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1403,
+   "code": "} else if (flexBasis === void 0 && tokenStream.matches(AUTO)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1434,
+   "code": "if (flexWrap === void 0 && tokenStream.matches(FLEX_WRAP)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1436,
+   "code": "} else if (flexDirection === void 0 && tokenStream.matches(FLEX_DIRECTION)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1484,
+   "code": "if (tokenStream.matches(NORMAL))"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1486,
+   "code": "else if (fontStyle === void 0 && tokenStream.matches(STYLE)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1488,
+   "code": "} else if (fontWeight2 === void 0 && tokenStream.matches(WEIGHT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1490,
+   "code": "} else if (fontVariant2 === void 0 && tokenStream.matches(VARIANT)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1560,
+   "code": "if (line === void 0 && tokenStream.matches(LINE)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1563,
+   "code": "if (lines[0] !== \"none\" && tokenStream.matches(SPACE) && tokenStream.matches(LINE)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1563,
+   "code": "if (lines[0] !== \"none\" && tokenStream.matches(SPACE) && tokenStream.matches(LINE)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1570,
+   "code": "} else if (style === void 0 && tokenStream.matches(STYLE$1)) {"
+  },
+  {
+   "repo": "vercel/next.js",
+   "file": "packages/next/src/compiled/@vercel/og/index.edge.js",
+   "line": 1572,
+   "code": "} else if (color === void 0 && tokenStream.matches(COLOR)) {"
+  },
+  {
+   "repo": "vitejs/vite",
+   "file": "packages/vite/src/client/client.ts",
+   "line": 242,
+   "code": "document.querySelectorAll<HTMLLinkElement>('link'),"
+  }
+ ]
+}

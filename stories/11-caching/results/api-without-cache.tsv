@@ -1,0 +1,848 @@
+repo	file	line	method	code
+Countly/countly-server	plugins/hooks/frontend/public/javascripts/countly.hooks.effects.js	13	find	($(dom).find("[name=custom-code-input]")[0]).innerHTML = code;
+Countly/countly-server	plugins/hooks/frontend/public/javascripts/countly.hooks.effects.js	130	find	$(dom).find("#http-effect-url").val(configuration.url);
+Countly/countly-server	plugins/hooks/frontend/public/javascripts/countly.hooks.effects.js	131	find	$(dom).find(".http-effect-method-dropdown").clySelectSetSelection(configuration.method,
+Countly/countly-server	plugins/hooks/frontend/public/javascripts/countly.hooks.effects.js	133	find	($(dom).find("[name=http-effect-params]")[0]).innerHTML = configuration.requestData;
+Countly/countly-server	plugins/dbviewer/frontend/public/javascripts/countly.views.js	213	fetch	this.fetch(true);
+Countly/countly-server	plugins/dashboards/frontend/public/javascripts/countly.views.js	1554	request	screenfull.request();
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.vue.legacy.js	191	find	$(this.$refs.datePicker).find(".date-picker").show();
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.vue.legacy.js	319	find	$(this.$refs.datePicker).find(".date-picker-ext-wrapper").show();
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.template.js	235	find	if (!this.el.parent().find("h3[aria-controls=" + this.el.attr("id") + "]").find('.icon-button').length) {
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.template.js	237	find	$('<a class="icon-button green" data-localize="management-applications.plugins.save" href="#">Save</a>').hide().appendTo
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.template.js	242	find	this.el.find('.cly-select').each(function(i, select) {
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.template.js	248	find	this.el.find(' input[type=number]').off('input').on('input', function() {
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.template.js	252	find	this.el.find('input[type=text], input[type=password]').off('input').on('input', function() {
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.template.js	256	find	this.el.find('input[type=file]').off('change').on('change', function() {
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.template.js	260	find	this.el.find('.on-off-switch input').on("change", function() {
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.template.js	267	find	self.el.parent().find("h3[aria-controls=" + self.el.attr("id") + "]").find('.icon-button').off('click').on('click', self
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.template.js	270	find	this.el.parent().find("h3[aria-controls=" + this.el.attr("id") + "]").find('.icon-button').show();
+Countly/countly-server	frontend/express/public/javascripts/countly/countly.template.js	273	find	this.el.parent().find("h3[aria-controls=" + this.el.attr("id") + "]").find('.icon-button').hide();
+Countly/countly-server	api/jobs/userMerge.js	90	find	db.collection('app_users' + app_id).find({"uid": {"$in": [olduid, user.merged_to]}}).toArray((err5, docs)=>{
+Countly/countly-server	api/jobs/userMerge.js	188	find	db.collection('app_user_merges').find({"lu": {"$lt": date}}).limit(limit).toArray(function(err, mergedocs) {
+IMA-WorldHealth/bhima	server/lib/renderers/xlsxReport.js	104	find	const rows = find(data, options); // get all rows to set in the sheet
+IMA-WorldHealth/bhima	server/lib/renderers/xlsx.js	88	find	const rows = find(data, options); // get all rows to set in the sheet
+NodeBB/NodeBB	public/src/modules/userFilter.js	34	find	el.find('[component="user/filter/selected"]').html(html);
+NodeBB/NodeBB	public/src/modules/uploader.js	45	find	uploadModal.find('#upload-progress-bar').css('width', '0%');
+NodeBB/NodeBB	public/src/modules/uploader.js	46	find	uploadModal.find('#upload-progress-box').show().removeClass('hide');
+NodeBB/NodeBB	public/src/modules/uploader.js	48	find	const fileInput = uploadModal.find('#fileInput');
+NodeBB/NodeBB	public/src/modules/topicList.js	205	find	const topicEls = topicListEl.find('[component="category/topic"]');
+NodeBB/NodeBB	public/src/modules/topicList.js	246	find	infinitescroll.removeExtra(topicListEl.find('[component="category/topic"]'), direction, Math.max(60, config.topicsPerPag
+NodeBB/NodeBB	public/src/modules/topicList.js	249	find	html.find('.timeago').timeago();
+NodeBB/NodeBB	public/src/modules/tagFilter.js	169	find	el.find('[component="tag/filter/list"]')
+NodeBB/NodeBB	public/src/modules/tagFilter.js	170	find	.html(html.find('[component="tag/filter/list"]').html());
+NodeBB/NodeBB	public/src/modules/tagFilter.js	172	find	const bsDropdown = bootstrap.Dropdown.getInstance(el.find('.dropdown-toggle').get(0));
+NodeBB/NodeBB	public/src/modules/tagFilter.js	192	find	el.find('button').replaceWith($('<div/>').html(html).find('button'));
+NodeBB/NodeBB	public/src/modules/tagFilter.js	192	find	el.find('button').replaceWith($('<div/>').html(html).find('button'));
+NodeBB/NodeBB	public/src/modules/pictureCropper.js	208	find	data.uploadModal.find('#fileUploadSubmitBtn').removeClass('disabled');
+NodeBB/NodeBB	public/src/modules/pictureCropper.js	210	find	data.uploadModal.find('#alert-' + type).translateText(message).removeClass('hide');
+NodeBB/NodeBB	public/src/modules/pictureCropper.js	212	find	const fileInput = data.uploadModal.find('#fileInput');
+NodeBB/NodeBB	public/src/modules/navigator.js	216	find	const thumb = $(ev.target).find('.scroller-thumb');
+NodeBB/NodeBB	public/src/modules/navigator.js	225	find	const thumbIcon = thumb.find('.scroller-thumb-icon');
+NodeBB/NodeBB	public/src/modules/navigator.js	238	find	paginationBlockEl.find('.dropdown-menu').parent()
+NodeBB/NodeBB	public/src/modules/navigator.js	251	find	const thumbIcon = dragThumb.find('.scroller-thumb-icon');
+NodeBB/NodeBB	public/src/modules/navigator.js	283	find	paginationBlockEl.find('.dropdown-menu.show').removeClass('show');
+NodeBB/NodeBB	public/src/modules/navigator.js	331	find	const thumbIcon = thumb.find('.scroller-thumb-icon');
+NodeBB/NodeBB	public/src/modules/navigator.js	352	find	paginationBlockEl.find('.dropdown-menu.show').removeClass('show');
+NodeBB/NodeBB	public/src/modules/navigator.js	410	find	if (!index || renderPostIndex === index || !paginationBlockEl.find('.post-content').is(':visible')) {
+NodeBB/NodeBB	public/src/modules/navigator.js	418	find	paginationBlockEl
+NodeBB/NodeBB	public/src/modules/categorySearch.js	100	find	el.find('[component="category/list"]')
+NodeBB/NodeBB	public/src/modules/categorySearch.js	101	find	.html(html.find('[component="category/list"]').html());
+NodeBB/NodeBB	public/src/modules/categorySearch.js	102	find	el.find('[component="category/list"] [component="category/no-matches"]')
+NodeBB/NodeBB	public/src/modules/categorySearch.js	105	find	const bsDropdown = bootstrap.Dropdown.getInstance(el.find('.dropdown-toggle').get(0));
+NodeBB/NodeBB	public/src/modules/categoryFilter.js	117	find	el.find('button').replaceWith($('<div/>').html(html).find('button'));
+NodeBB/NodeBB	public/src/modules/categoryFilter.js	117	find	el.find('button').replaceWith($('<div/>').html(html).find('button'));
+NodeBB/NodeBB	public/src/modules/accounts/picture.js	177	find	uploadModal.find('.upload-btn').on('click', function () {
+NodeBB/NodeBB	public/src/modules/accounts/picture.js	178	find	const url = uploadModal.find('#uploadFromUrl').val();
+NodeBB/NodeBB	public/src/client/world.js	156	find	$this.find('[component="bookmark-count"]').text(
+NodeBB/NodeBB	public/src/client/world.js	161	find	$this.find('i').toggleClass('fa text-primary', !isBookmarked)
+NodeBB/NodeBB	public/src/client/world.js	180	find	$this.find('[component="upvote-count"]').text(
+NodeBB/NodeBB	public/src/client/world.js	185	find	$this.find('i').toggleClass('fa text-danger', !isUpvoted)
+NodeBB/NodeBB	public/src/client/world.js	231	find	category.find(
+NodeBB/NodeBB	public/src/client/users.js	126	find	html.find('.timeago').timeago();
+NodeBB/NodeBB	public/src/client/topic.js	91	find	form.find('[component="search/fields"] input[name="query"]').val('in:topic-' + ajaxify.data.tid + ' ');
+NodeBB/NodeBB	public/src/client/topic.js	206	find	.attr('src', $(this).find('img').attr('src'));
+NodeBB/NodeBB	public/src/client/search.js	279	find	$('[component="category/filter/button"]').toggleClass(
+NodeBB/NodeBB	public/src/client/search.js	309	find	el.find('[component="user/filter/button"]').toggleClass(
+NodeBB/NodeBB	public/src/client/search.js	322	find	el.find('[component="tag/filter/selected"]').html(html);
+NodeBB/NodeBB	public/src/client/post-queue.js	58	find	const inputEl = el.parents('[data-id]').find(editableClass);
+NodeBB/NodeBB	public/src/client/post-queue.js	59	find	const displayEl = el.parents('[data-id]').find(displayClass);
+NodeBB/NodeBB	public/src/client/post-queue.js	62	find	inputEl.removeClass('hidden').find(inputSelector).focus();
+NodeBB/NodeBB	public/src/client/post-queue.js	68	find	const preview = textarea.parent().parent().find(displayClass);
+NodeBB/NodeBB	public/src/client/post-queue.js	77	find	preview.find('.title-text').text(data.postData.title);
+NodeBB/NodeBB	public/src/client/post-queue.js	105	find	if ($this.find('.category-text').length) {
+NodeBB/NodeBB	public/src/client/post-queue.js	106	find	$this.find('.category-text').text(html.find('.topic-category .category-text').text());
+NodeBB/NodeBB	public/src/client/post-queue.js	106	find	$this.find('.category-text').text(html.find('.topic-category .category-text').text());
+NodeBB/NodeBB	public/src/client/post-queue.js	109	find	$this.replaceWith(html.find('.topic-category'));
+NodeBB/NodeBB	public/src/client/post-queue.js	291	find	(i, el) => $(el).find('input[type="checkbox"]').is(':checked')
+NodeBB/NodeBB	public/src/client/category.js	105	find	html.find('.timeago').timeago();
+NodeBB/NodeBB	public/src/client/topic/threadTools.js	227	find	const dropdownMenu = $this.find('.dropdown-menu');
+NodeBB/NodeBB	public/src/client/topic/posts.js	402	find	$(postEl).find('[component="post/content"] img').each(function (idx, imgEl) {
+NodeBB/NodeBB	public/src/client/topic/postTools.js	32	find	const dropdownMenu = $this.find('.dropdown-menu');
+NodeBB/NodeBB	public/src/client/topic/move.js	47	find	modal.find('#move_thread_commit').prop('disabled', false);
+NodeBB/NodeBB	public/src/client/topic/move.js	51	find	const commitEl = modal.find('#move_thread_commit');
+NodeBB/NodeBB	public/src/client/topic/move-post.js	74	find	const tidInput = moveModal.find('#topicId');
+NodeBB/NodeBB	public/src/client/topic/events.js	107	find	const editorEl = postContainer.find('[component="post/editor"]').filter(function (index, el) {
+NodeBB/NodeBB	public/src/client/topic/events.js	111	find	const navbarTitle = components.get('navbar/title').find('span');
+NodeBB/NodeBB	public/src/client/topic/events.js	137	find	editedPostEl.find('img:not(.not-responsive)').addClass('img-fluid');
+NodeBB/NodeBB	public/src/client/topic/events.js	150	find	postContainer.find('[component="post/edit-indicator"]')
+NodeBB/NodeBB	public/src/client/topic/events.js	153	find	postContainer.find('[component="post/editor"] .timeago').timeago();
+NodeBB/NodeBB	public/src/client/topic/events.js	161	find	parentEl.find('[component="post/parent/content"]').html(
+NodeBB/NodeBB	public/src/client/topic/events.js	164	find	parentEl.find('img:not(.not-responsive)').addClass('img-fluid');
+NodeBB/NodeBB	public/src/client/topic/events.js	165	find	parentEl.find('[component="post/parent/content"] img:not(.emoji)').each(function () {
+NodeBB/NodeBB	public/src/client/topic/crosspost.js	71	find	modal.find('#crosspost_thread_commit').prop('disabled', false);
+NodeBB/NodeBB	public/src/client/topic/crosspost.js	76	find	const commitEl = modal.find('#crosspost_thread_commit');
+NodeBB/NodeBB	public/src/client/groups/memberlist.js	46	find	modal.find('[data-uid][data-selected]').each(function (index, el) {
+NodeBB/NodeBB	public/src/client/groups/memberlist.js	63	find	$(this).find('i').toggleClass('invisible');
+NodeBB/NodeBB	public/src/client/groups/memberlist.js	65	find	modal.find('input').on('keyup', function () {
+NodeBB/NodeBB	public/src/client/groups/memberlist.js	77	find	modal.find('#search-result').html(html);
+NodeBB/NodeBB	public/src/client/chats/recent.js	60	find	html.find('.timeago').timeago();
+NodeBB/NodeBB	public/src/client/chats/pinned-messages.js	24	find	const listEl = container.find('[component="chat/messages/pinned"]');
+NodeBB/NodeBB	public/src/client/chats/pinned-messages.js	28	find	const lastIndex = listEl.find('[data-index]').last().attr('data-index');
+NodeBB/NodeBB	public/src/client/chats/pinned-messages.js	32	find	container.find('[component="chat/messages/pinned"]').append(html);
+NodeBB/NodeBB	public/src/client/chats/messages.js	104	find	const chatMsgEls = chatContentEl.find('[data-mid]');
+NodeBB/NodeBB	public/src/client/chats/messages.js	108	find	chatContentEl.find('[data-mid].new').removeClass('new');
+NodeBB/NodeBB	public/src/client/chats/messages.js	305	find	msgEl.find(cmp).replaceWith(html.find(cmp));
+NodeBB/NodeBB	public/src/client/chats/messages.js	305	find	msgEl.find(cmp).replaceWith(html.find(cmp));
+NodeBB/NodeBB	public/src/client/chats/messages.js	311	find	parentEl.find('[component="chat/message/parent/content"]').html(
+NodeBB/NodeBB	public/src/client/chats/messages.js	312	find	html.find('[component="chat/message/body"]').html()
+NodeBB/NodeBB	public/src/client/chats/messages.js	329	find	msgEl.find('[component="chat/message/body"]')
+NodeBB/NodeBB	public/src/client/chats/messages.js	333	find	parentEl.find('[component="chat/message/parent/content"]')
+NodeBB/NodeBB	public/src/client/chats/messages.js	346	find	msgEl.find('[component="chat/message/body"]')
+NodeBB/NodeBB	public/src/client/chats/messages.js	352	find	parentEl.find('[component="chat/message/parent/content"]')
+NodeBB/NodeBB	public/src/client/chats/events.js	84	find	const titleEl = roomEl.find('[component="chat/room/title"]');
+NodeBB/NodeBB	public/src/client/chats/create.js	35	find	const roomName = modal.find('[component="chat/room/name"]').val();
+NodeBB/NodeBB	public/src/client/chats/create.js	36	find	const uids = modal.find('[component="chat/room/users"] [component="chat/user"]').find('[data-uid]').map(
+NodeBB/NodeBB	public/src/client/chats/create.js	39	find	const type = modal.find('[component="chat/room/type"]').val();
+NodeBB/NodeBB	public/src/client/chats/create.js	40	find	const groups = modal.find('[component="chat/room/groups"]').val();
+NodeBB/NodeBB	public/src/client/chats/create.js	70	find	const chatRoomUsersList = modal.find('[component="chat/room/users"]');
+NodeBB/NodeBB	public/src/client/chats/create.js	84	find	modal.find('[component="chat/room/type"]').on('change', function () {
+NodeBB/NodeBB	public/src/client/chats/create.js	86	find	modal.find('[component="chat/room/public/options"]').toggleClass('hidden', type === 'private');
+NodeBB/NodeBB	public/src/client/category/tools.js	304	find	$(categoryLabelSelector).replaceWith(html.find(categoryLabelSelector));
+NodeBB/NodeBB	public/src/client/category/tools.js	331	find	baseIndex = parseInt(topicListEl.find('[component="category/topic"].pinned').first().attr('data-index'), 10);
+NodeBB/NodeBB	public/src/client/category/tools.js	335	find	const pinnedTopicEls = topicListEl.find('[component="category/topic"].pinned');
+NodeBB/NodeBB	public/src/client/account/topics.js	48	find	html.find('.timeago').timeago();
+NodeBB/NodeBB	public/src/client/account/settings.js	234	find	$el.find('i').first().toggleClass('hidden', !isTurnedOn);
+NodeBB/NodeBB	public/src/client/account/settings.js	235	find	$el.find('i').last().toggleClass('hidden', isTurnedOn);
+NodeBB/NodeBB	public/src/client/account/settings.js	238	find	const isNotifOn = row.find('[data-type="notification"]').attr('data-value') === '1';
+NodeBB/NodeBB	public/src/client/account/settings.js	239	find	const isEmailOn = row.find('[data-type="email"]').attr('data-value') === '1';
+NodeBB/NodeBB	public/src/client/account/settings.js	244	find	row.find('input[data-property]').val(newSelectValue);
+NodeBB/NodeBB	public/src/client/account/posts.js	46	find	html.find('img:not(.not-responsive)').addClass('img-fluid');
+NodeBB/NodeBB	public/src/client/account/posts.js	47	find	html.find('.timeago').timeago();
+NodeBB/NodeBB	public/src/client/account/info.js	36	find	html.find('.timeago').timeago();
+NodeBB/NodeBB	public/src/client/account/info.js	44	find	const contentArea = parent.find('[component="account/moderation-note/content-area"]');
+NodeBB/NodeBB	public/src/client/account/info.js	45	find	const editArea = parent.find('[component="account/moderation-note/edit-area"]');
+NodeBB/NodeBB	public/src/client/account/info.js	48	find	adjustTextareaHeight(editArea.find('textarea'));
+NodeBB/NodeBB	public/src/client/account/info.js	49	find	editArea.find('textarea').trigger('focus').putCursorAtEnd();
+NodeBB/NodeBB	public/src/client/account/info.js	54	find	const contentArea = parent.find('[component="account/moderation-note/content-area"]');
+NodeBB/NodeBB	public/src/client/account/info.js	55	find	const editArea = parent.find('[component="account/moderation-note/edit-area"]');
+NodeBB/NodeBB	public/src/client/account/info.js	57	find	const textarea = editArea.find('textarea');
+NodeBB/NodeBB	public/src/client/account/info.js	71	find	contentArea.find('.content').html(notes[0].note);
+NodeBB/NodeBB	public/src/client/account/info.js	77	find	const contentArea = parent.find('[component="account/moderation-note/content-area"]');
+NodeBB/NodeBB	public/src/client/account/info.js	78	find	const editArea = parent.find('[component="account/moderation-note/edit-area"]');
+NodeBB/NodeBB	public/src/client/account/edit.js	90	find	const confirmBtn = modal.find('.btn-primary');
+NodeBB/NodeBB	public/src/client/account/edit.js	116	find	modal.find('input').focus();
+NodeBB/NodeBB	public/src/client/account/edit.js	164	find	groupEl.find('[component="group/toggle/show"]').removeClass('hidden');
+NodeBB/NodeBB	public/src/client/account/edit.js	176	find	groupEl.find('[component="group/toggle/hide"]').removeClass('hidden');
+NodeBB/NodeBB	public/src/client/account/categories.js	35	find	category.find(
+NodeBB/NodeBB	public/src/client/account/edit/password.js	52	find	password_confirm_notify.find('.msg').html('');
+NodeBB/NodeBB	public/src/client/account/edit/password.js	68	find	btn.addClass('disabled').find('i').removeClass('hide');
+NodeBB/NodeBB	public/src/client/account/edit/password.js	82	find	btn.removeClass('disabled').find('i').addClass('hide');
+NodeBB/NodeBB	public/src/admin/settings/api.js	74	find	$(rowEl).find('.timeago').timeago();
+NodeBB/NodeBB	public/src/admin/settings/api.js	117	find	$(newEl).find('.timeago').timeago();
+NodeBB/NodeBB	public/src/admin/settings/api.js	171	find	$(newEl).find('.timeago').timeago();
+NodeBB/NodeBB	public/src/admin/modules/dashboard-line-graph.js	147	find	modal.find('#startRange').val(targetEl.attr('data-startRange') || yesterday);
+NodeBB/NodeBB	public/src/admin/modules/dashboard-line-graph.js	148	find	modal.find('#endRange').val(targetEl.attr('data-endRange') || today);
+NodeBB/NodeBB	public/src/admin/modules/dashboard-line-graph.js	153	find	const formData = modal.find('form').serializeObject();
+NodeBB/NodeBB	public/src/admin/modules/dashboard-line-graph.js	163	find	modal.find('.alert-danger').removeClass('hidden');
+NodeBB/NodeBB	public/src/admin/modules/dashboard-line-graph.js	177	find	targetEl.find('option[value="range"]').text(formData.startRange + ' - ' + formData.endRange);
+NodeBB/NodeBB	public/src/admin/manage/users.js	366	find	$('.users-table [component="user/select/single"]:checked').parents('.user-row').find('.validated-by-admin .email').text(
+NodeBB/NodeBB	public/src/admin/manage/users.js	616	find	modal.find('#create-user-name').focus();
+NodeBB/NodeBB	public/src/admin/manage/users.js	703	find	html.find('.timeago').timeago();
+NodeBB/NodeBB	public/src/admin/manage/users.js	769	find	$this.find('i').toggleClass('fa-check', !$this.find('i').hasClass('fa-check'));
+NodeBB/NodeBB	public/src/admin/manage/users.js	769	find	$this.find('i').toggleClass('fa-check', !$this.find('i').hasClass('fa-check'));
+NodeBB/NodeBB	public/src/admin/manage/tags.js	101	find	newName: modal.find('[data-name="value"]').val(),
+NodeBB/NodeBB	public/src/admin/manage/groups.js	101	find	groupsEl.find('[data-groupname]').remove();
+NodeBB/NodeBB	public/src/admin/manage/groups.js	102	find	groupsEl.find('tbody').append(html);
+NodeBB/NodeBB	public/src/admin/manage/category.js	190	find	modal.find('.modal-footer button').prop('disabled', false);
+NodeBB/NodeBB	public/src/admin/manage/categories.js	343	find	if (container.find('.category-row').length) {
+NodeBB/NodeBB	public/src/admin/manage/categories.js	344	find	container.find('.category-row').after(html);
+NodeBB/NodeBB	public/src/admin/federation/rules.js	121	find	modal.find('[name="cid"]').val(selectedCategory.cid);
+Putaitu/hashbrown-cms	src/Client/Entity/View/ResourceEditor/ContentEditor.js	206	request	await HashBrown.Service.RequestService.request('post', 'content/republish');
+Putaitu/hashbrown-cms	src/Client/Entity/View/Panel/MediaPanel.js	60	request	await HashBrown.Service.RequestService.request('post', 'media/renameFolder', { from: path, to: newPath });
+Putaitu/hashbrown-cms	src/Client/Entity/View/Panel/MediaPanel.js	89	request	await HashBrown.Service.RequestService.request('post', 'media/' + media.id, { folder: path });
+Putaitu/hashbrown-cms	src/Client/Entity/View/Panel/MediaPanel.js	104	request	await HashBrown.Service.RequestService.request('post', 'media/' + itemId, { folder: parentId });
+Putaitu/hashbrown-cms	src/Client/Entity/View/Panel/ContentPanel.js	61	request	await HashBrown.Service.RequestService.request('post', `content/${itemId}/insert?parentId=${parentId || ''}&position=${p
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/UploadMedia.js	61	request	let resource = await HashBrown.Service.RequestService.request(
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/RemoveContent.js	43	request	await HashBrown.Service.RequestService.request('delete', 'content/' + this.model.contentId + '?removeChildren=' + (this.
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/ProjectSettings.js	73	request	let token = await HashBrown.Service.RequestService.request('post', `projects/${this.model.id}/sync/token`, { username: u
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/ProjectBackups.js	47	request	let timestamp = await HashBrown.Service.RequestService.request('post', 'projects/' + this.model.id + '/backups/new');
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/ProjectBackups.js	72	request	let timestamp = await HashBrown.Service.RequestService.request('post', 'projects/' + this.model.id + '/backups/upload', 
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/ProjectBackups.js	100	request	let timestamp = await HashBrown.Service.RequestService.request('post', 'projects/' + this.model.id + '/backups/' + this.
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/ProjectBackups.js	129	request	await HashBrown.Service.RequestService.request('delete', 'projects/' + this.model.id + '/backups/' + this.state.backupTi
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/MigrateEnvironments.js	41	request	await HashBrown.Service.RequestService.request('post', 'projects/' + this.model.id + '/migrate', {
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/DeleteProject.js	23	request	await HashBrown.Service.RequestService.request('delete', 'projects/' + this.model.id);
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/CreateProject.js	36	request	await HashBrown.Service.RequestService.request('post', 'projects/new', { name: this.state.projectName, id: this.state.pr
+Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/AddEnvironment.js	29	request	await HashBrown.Service.RequestService.request('post', 'projects/' + this.model.id + '/environments/new', {
+Putaitu/hashbrown-cms	src/Client/Entity/View/ListItem/Project.js	63	request	await HashBrown.Service.RequestService.request('delete', 'projects/' + this.model.id + '/environments/' + environmentNam
+RocketChat/Rocket.Chat	ee/packages/abac/src/index.ts	595	find	const cursor = Users.find(query, { projection: { __rooms: 0 } });
+RocketChat/Rocket.Chat	ee/packages/abac/src/index.ts	652	find	const cursor = Rooms.find(
+RocketChat/Rocket.Chat	ee/packages/abac/src/index.ts	668	find	const cursor = Rooms.find(query, { projection: { _id: 1 } });
+RocketChat/Rocket.Chat	apps/meteor/server/routes/avatar/user.ts	13	fetch	const response = await fetch(externalProviderUrl.replace('{username}', username), {
+RocketChat/Rocket.Chat	apps/meteor/reporters/rocketchat.ts	41	fetch	const res = await fetch(this.url, {
+RocketChat/Rocket.Chat	apps/meteor/ee/server/apps/communication/websockets.ts	93	fetch	const appPackage = await this.orch.getAppSourceStorage()!.fetch(storageItem);
+RocketChat/Rocket.Chat	apps/meteor/client/views/room/body/DropTargetOverlay.tsx	47	fetch	const response = await fetch(src);
+RocketChat/Rocket.Chat	apps/meteor/app/ui-master/server/index.ts	129	find	const colors = await Settings.find({ _id: /theme-color-rc/i }, { projection: { value: 1, editor: 1 } }).toArray();
+TryGhost/Ghost	ghost/core/core/server/services/stripe/services/webhook/checkout-session-event-service.js	143	fetch	const subscriptions = await member.related('stripeSubscriptions').fetch();
+TryGhost/Ghost	ghost/core/core/server/models/product.js	76	findAll	const existingBenefits = await ghostBookshelf.model('Benefit').findAll(Object.assign({
+TryGhost/Ghost	ghost/core/core/server/models/post.js	865	findAll	return ghostBookshelf.model('MobiledocRevision')
+TryGhost/Ghost	ghost/core/core/server/models/post.js	920	findAll	const revisionModels = await ghostBookshelf.model('PostRevision')
+TryGhost/Ghost	ghost/core/core/server/models/member.js	344	findAll	return ghostBookshelf.model('Label')
+TryGhost/Ghost	ghost/core/core/server/data/importer/importers/data/base.js	215	find	let userFromFile = _.find(this.requiredFromFile.users, {id: obj[key]});
+TryGhost/Ghost	ghost/core/core/server/data/importer/importers/data/base.js	219	find	let existingUser = _.find(this.requiredExistingData.users, {id: obj[key].toString()});
+TryGhost/Ghost	ghost/core/core/server/data/importer/importers/data/base.js	241	find	let userToImport = _.find(this.dataToImport, {slug: userFromFile.slug});
+TryGhost/Ghost	ghost/core/core/server/data/importer/importers/data/base.js	254	find	let importedUser = _.find(this.requiredImportedData.users, {email: userFromFile.email});
+TryGhost/Ghost	ghost/core/core/server/data/importer/importers/data/base.js	263	find	let existingUser = _.find(this.requiredExistingData.users, {slug: userFromFile.slug});
+TryGhost/Ghost	ghost/core/core/server/data/importer/importers/data/base.js	267	find	existingUser = _.find(this.requiredExistingData.users, {id: userFromFile.id.toString()});
+TryGhost/Ghost	ghost/admin/app/services/state-bridge.js	115	fetch	this.feature.fetch();
+TryGhost/Ghost	apps/portal/src/data-attributes.js	253	fetch	fetch(`${siteUrl}/members/api/session`, {
+TryGhost/Ghost	apps/portal/src/data-attributes.js	261	fetch	return fetch(`${siteUrl}/members/api/create-stripe-update-session/`, {
+TryGhost/Ghost	apps/portal/src/data-attributes.js	316	fetch	fetch(`${siteUrl}/members/api/session`, {
+TryGhost/Ghost	apps/portal/src/data-attributes.js	324	fetch	return fetch(`${siteUrl}/members/api/create-stripe-billing-portal-session/`, {
+TryGhost/Ghost	apps/portal/src/data-attributes.js	360	fetch	fetch(`${siteUrl}/members/api/session`, {
+TryGhost/Ghost	apps/portal/src/data-attributes.js	405	fetch	return fetch(`${siteUrl}/members/api/session`, {
+TryGhost/Ghost	apps/portal/src/data-attributes.js	414	fetch	return fetch(`${siteUrl}/members/api/subscriptions/${subscriptionId}/`, {
+TryGhost/Ghost	apps/portal/src/data-attributes.js	455	fetch	return fetch(`${siteUrl}/members/api/session`, {
+TryGhost/Ghost	apps/portal/src/data-attributes.js	464	fetch	return fetch(`${siteUrl}/members/api/subscriptions/${subscriptionId}/`, {
+TryGhost/Ghost	apps/admin-x-settings/src/components/settings/growth/explore/testimonials-modal.tsx	50	fetch	const response = await fetch(exploreTestimonialsUrl, {
+TryGhost/Ghost	apps/admin/src/layout/app-sidebar/user-menu.tsx	68	fetch	fetch("/ghost/api/admin/session", {
+activepieces/activepieces	packages/pieces/community/supabase/src/lib/actions/upsert-row.ts	62	fetch	const response = await fetch(`${url}/rest/v1/`, {
+activepieces/activepieces	packages/pieces/community/hedy/src/lib/triggers/webhook/factory.ts	41	request	const response = await client.request<WebhookRegistration>({
+activepieces/activepieces	packages/pieces/community/hedy/src/lib/triggers/webhook/factory.ts	72	request	await client.request({
+activepieces/activepieces	packages/pieces/community/gcloud-pubsub/src/lib/trigger/new-message-in-topic.ts	58	request	await client.request({
+activepieces/activepieces	packages/pieces/community/gcloud-pubsub/src/lib/trigger/new-message-in-topic.ts	78	request	await client.request({
+apitable/apitable	packages/widget-sdk/src/ui/cell_value/cell_options/cell_options.tsx	40	find	const color = find(options, { id: option.id })?.color;
+appsmithorg/appsmith	app/client/src/widgets/TabsWidget/widget/index.tsx	654	find	const selectedTab = find(visibleTabs, {
+appsmithorg/appsmith	app/client/src/components/editorComponents/form/fields/DropdownField.tsx	32	find	const obj = _.find(props.options, (o) => {
+badges/shields	services/youtube/youtube-base.js	88	fetch	const json = await this.fetch({ id })
+badges/shields	services/wordpress/wordpress-version.service.js	46	fetch	const { version } = await this.fetch({
+badges/shields	services/wordpress/wordpress-rating.service.js	59	fetch	const { rating, num_ratings: numRatings } = await this.fetch({
+badges/shields	services/wordpress/wordpress-rating.service.js	101	fetch	const { rating } = await this.fetch({
+badges/shields	services/wordpress/wordpress-platform.service.js	49	fetch	const { requires: wordpressVersion } = await this.fetch({
+badges/shields	services/wordpress/wordpress-platform.service.js	89	fetch	const { tested: testedVersion } = await this.fetch({
+badges/shields	services/wordpress/wordpress-platform.service.js	135	fetch	const { requires_php: requiresPhp } = await this.fetch({
+badges/shields	services/wordpress/wordpress-last-update.service.js	50	fetch	const { last_updated: lastUpdated } = await this.fetch({
+badges/shields	services/wordpress/wordpress-downloads.service.js	93	fetch	const { downloaded: _downloads } = await this.fetch({
+badges/shields	services/wordpress/wordpress-downloads.service.js	152	fetch	const { active_installs: installCount } = await this.fetch({
+badges/shields	services/winget/winget-version.service.js	96	fetch	const json = await this.fetch({ name })
+badges/shields	services/whatpulse/whatpulse.service.js	129	fetch	const json = await this.fetch({ userType, id, metric })
+badges/shields	services/weblate/weblate-user-statistic.service.js	72	fetch	const data = await this.fetch({ user, server })
+badges/shields	services/weblate/weblate-project-translated-percentage.service.js	67	fetch	const { translated_percent: translatedPercent } = await this.fetch({
+badges/shields	services/weblate/weblate-entities.service.js	57	fetch	const { count } = await this.fetch({ type, server })
+badges/shields	services/weblate/weblate-component-license.service.js	54	fetch	const { license } = await this.fetch({ project, component, server })
+badges/shields	services/w3c/w3c-validation.service.js	158	fetch	const { url, messages } = await this.fetch(targetUrl, preset, parser)
+badges/shields	services/vpm/vpm-version.service.js	71	fetch	const data = await this.fetch({ repositoryUrl })
+badges/shields	services/visual-studio-marketplace/visual-studio-marketplace-version.service.js	67	fetch	const json = await this.fetch({ extensionId })
+badges/shields	services/visual-studio-marketplace/visual-studio-marketplace-release-date.service.js	37	fetch	const json = await this.fetch({ extensionId })
+badges/shields	services/visual-studio-marketplace/visual-studio-marketplace-rating.service.js	58	fetch	const json = await this.fetch({ extensionId })
+badges/shields	services/visual-studio-marketplace/visual-studio-marketplace-last-updated.service.js	37	fetch	const json = await this.fetch({ extensionId })
+badges/shields	services/visual-studio-marketplace/visual-studio-marketplace-downloads.service.js	49	fetch	const json = await this.fetch({ extensionId })
+badges/shields	services/visual-studio-marketplace/visual-studio-marketplace-azure-devops-installs.service.js	55	fetch	const json = await this.fetch({ extensionId })
+badges/shields	services/vaadin-directory/vaadin-directory-version.service.js	30	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/vaadin-directory/vaadin-directory-status.service.js	36	fetch	const { status } = await this.fetch({ packageName })
+badges/shields	services/vaadin-directory/vaadin-directory-release-date.service.js	30	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/vaadin-directory/vaadin-directory-rating.service.js	54	fetch	const { averageRating } = await this.fetch({ packageName })
+badges/shields	services/vaadin-directory/vaadin-directory-rating-count.service.js	38	fetch	const { ratingCount } = await this.fetch({ packageName })
+badges/shields	services/uptimerobot/uptimerobot-status.service.js	63	fetch	const { monitors } = await this.fetch({ monitorSpecificKey })
+badges/shields	services/uptimerobot/uptimerobot-ratio.service.js	46	fetch	const { monitors } = await this.fetch({ monitorSpecificKey, numberOfDays })
+badges/shields	services/uptimeobserver/uptimeobserver-status.service.js	60	fetch	const response = await this.fetch({ monitorKey })
+badges/shields	services/uptimeobserver/uptimeobserver-ratio.service.js	60	fetch	const response = await this.fetch({ monitorKey })
+badges/shields	services/ubuntu/ubuntu.service.js	82	fetch	const data = await this.fetch({ packageName, series })
+badges/shields	services/twitch/twitch.service.js	63	fetch	const data = await this.fetch({ user })
+badges/shields	services/twitch/twitch-extension-version.service.js	50	fetch	const data = await this.fetch({ extensionId })
+badges/shields	services/treeware/treeware-trees.service.js	61	fetch	const { total } = await this.fetch({ reference })
+badges/shields	services/testspace/testspace-test-summary.service.js	43	fetch	const json = await this.fetch({ org, project, space })
+badges/shields	services/testspace/testspace-test-pass-ratio.service.js	47	fetch	const json = await this.fetch({ org, project, space })
+badges/shields	services/testspace/testspace-test-count.service.js	72	fetch	const json = await this.fetch({ org, project, space })
+badges/shields	services/terraform/terraform-provider-downloads.service.js	44	fetch	const json = await this.fetch({
+badges/shields	services/terraform/terraform-module-downloads.service.js	50	fetch	const json = await this.fetch({
+badges/shields	services/teamcity/teamcity-coverage.service.js	82	fetch	const data = await this.fetch({
+badges/shields	services/teamcity/teamcity-build.service.js	84	fetch	const json = await this.fetch({
+badges/shields	services/symfony/symfony-insight-violations.service.js	75	fetch	const data = await this.fetch({ projectUuid })
+badges/shields	services/symfony/symfony-insight-stars.service.js	54	fetch	const data = await this.fetch({ projectUuid })
+badges/shields	services/symfony/symfony-insight-grade.service.js	46	fetch	const data = await this.fetch({ projectUuid })
+badges/shields	services/swagger/swagger.service.js	84	fetch	const json = await this.fetch({ specUrl })
+badges/shields	services/steam/steam-workshop.service.js	141	fetch	const json = await this.fetch({
+badges/shields	services/steam/steam-workshop.service.js	176	fetch	const json = await this.fetch({ schema: fileFoundOrNotSchema, options })
+badges/shields	services/stackexchange/stackexchange-taginfo.service.js	53	fetch	const parsedData = await this.fetch({
+badges/shields	services/stackexchange/stackexchange-reputation.service.js	55	fetch	const parsedData = await this.fetch({
+badges/shields	services/stackexchange/stackexchange-monthlyquestions.service.js	56	fetch	const parsedData = await this.fetch({
+badges/shields	services/spiget/spiget-tested-versions.service.js	49	fetch	const { testedVersions } = await this.fetch({ resourceId })
+badges/shields	services/spiget/spiget-rating.service.js	50	fetch	const { rating } = await this.fetch({ resourceId })
+badges/shields	services/spiget/spiget-latest-version.service.js	38	fetch	const { name } = await this.fetch({
+badges/shields	services/spiget/spiget-downloads.service.js	29	fetch	const { downloads } = await this.fetch({ resourceId })
+badges/shields	services/spiget/spiget-download-size.service.js	43	fetch	const { file } = await this.fetch({ resourceId })
+badges/shields	services/spack/spack.service.js	45	fetch	const pkg = await this.fetch({ packageName })
+badges/shields	services/sourceforge/sourceforge-translations.service.js	42	fetch	const body = await this.fetch({ project, schema })
+badges/shields	services/sourceforge/sourceforge-platform.service.js	44	fetch	const body = await this.fetch({ project, schema })
+badges/shields	services/sourceforge/sourceforge-open-tickets.service.js	61	fetch	const { count } = await this.fetch({ type, project })
+badges/shields	services/sourceforge/sourceforge-last-commit.service.js	56	fetch	const body = await this.fetch({ project, repo })
+badges/shields	services/sourceforge/sourceforge-languages.service.js	42	fetch	const body = await this.fetch({ project, schema })
+badges/shields	services/sourceforge/sourceforge-downloads.service.js	107	fetch	const { total: downloads } = await this.fetch({ interval, project, folder })
+badges/shields	services/sourceforge/sourceforge-contributors.service.js	39	fetch	const body = await this.fetch({ project, schema })
+badges/shields	services/sourceforge/sourceforge-commit-count.service.js	57	fetch	const body = await this.fetch({ project, repo })
+badges/shields	services/sonar/sonar-violations.service.js	168	fetch	const json = await this.fetch({
+badges/shields	services/sonar/sonar-tests.service.js	110	fetch	const json = await this.fetch({
+badges/shields	services/sonar/sonar-tests.service.js	261	fetch	const json = await this.fetch({
+badges/shields	services/sonar/sonar-tech-debt.service.js	55	fetch	const json = await this.fetch({
+badges/shields	services/sonar/sonar-quality-gate.service.js	58	fetch	const json = await this.fetch({
+badges/shields	services/sonar/sonar-generic.service.js	127	fetch	const json = await this.fetch({
+badges/shields	services/sonar/sonar-fortify-rating.service.js	68	fetch	const json = await this.fetch({
+badges/shields	services/sonar/sonar-documented-api-density.service.js	58	fetch	const json = await this.fetch({
+badges/shields	services/sonar/sonar-coverage.service.js	53	fetch	const json = await this.fetch({
+badges/shields	services/snapcraft/snapcraft-version.service.js	87	fetch	const parsedData = await this.fetch(versionSchema, { packageName })
+badges/shields	services/snapcraft/snapcraft-licence.service.js	37	fetch	const parsedData = await this.fetch(licenseSchema, { packageName })
+badges/shields	services/snapcraft/snapcraft-last-update.service.js	83	fetch	const parsedData = await this.fetch(lastUpdateSchema, { packageName })
+badges/shields	services/scoop/scoop-version.service.js	44	fetch	const { version } = await this.fetch(
+badges/shields	services/scoop/scoop-license.service.js	52	fetch	const { license } = await this.fetch(
+badges/shields	services/revolt/revolt.service.js	72	fetch	const { member_count: memberCount } = await this.fetch({
+badges/shields	services/reuse/reuse-compliance.service.js	49	fetch	const { status } = await this.fetch({ remote })
+badges/shields	services/reproducible-central/reproducible-central.service.js	88	fetch	const versions = await this.fetch({
+badges/shields	services/reddit/user-karma.service.js	86	fetch	const json = await this.fetch({ user })
+badges/shields	services/reddit/subreddit-subscribers.service.js	69	fetch	const json = await this.fetch({ subreddit })
+badges/shields	services/raycast/installs.service.js	51	fetch	const json = await this.fetch({ user, extension })
+badges/shields	services/pypi/pypi-wheel.service.js	37	fetch	const packageData = await this.fetch({ egg, pypiBaseUrl })
+badges/shields	services/pypi/pypi-version.service.js	30	fetch	} = await this.fetch({ egg, pypiBaseUrl })
+badges/shields	services/pypi/pypi-types.service.js	43	fetch	const packageData = await this.fetch({ egg, pypiBaseUrl })
+badges/shields	services/pypi/pypi-status.service.js	43	fetch	const packageData = await this.fetch({ egg, pypiBaseUrl })
+badges/shields	services/pypi/pypi-python-versions.service.js	50	fetch	const packageData = await this.fetch({ egg, pypiBaseUrl })
+badges/shields	services/pypi/pypi-license.service.js	26	fetch	const packageData = await this.fetch({ egg, pypiBaseUrl })
+badges/shields	services/pypi/pypi-implementation.service.js	30	fetch	const packageData = await this.fetch({ egg, pypiBaseUrl })
+badges/shields	services/pypi/pypi-framework-versions.service.js	93	fetch	const packageData = await this.fetch({ egg: packageName, pypiBaseUrl })
+badges/shields	services/pypi/pypi-format.service.js	42	fetch	const packageData = await this.fetch({ egg, pypiBaseUrl })
+badges/shields	services/pypi/pypi-downloads.service.js	73	fetch	const { data } = await this.fetch({ packageName })
+badges/shields	services/puppetforge/puppetforge-user-release-count.service.js	36	fetch	const data = await this.fetch({ user })
+badges/shields	services/puppetforge/puppetforge-user-module-count.service.js	36	fetch	const data = await this.fetch({ user })
+badges/shields	services/puppetforge/puppetforge-module-version.service.js	34	fetch	const data = await this.fetch({ user, moduleName })
+badges/shields	services/puppetforge/puppetforge-module-quality-score.service.js	41	fetch	const data = await this.fetch({ user, moduleName })
+badges/shields	services/puppetforge/puppetforge-module-pdk-version.service.js	34	fetch	const data = await this.fetch({ user, moduleName })
+badges/shields	services/puppetforge/puppetforge-module-feedback.service.js	41	fetch	const data = await this.fetch({ user, moduleName })
+badges/shields	services/puppetforge/puppetforge-module-endorsement.service.js	45	fetch	const { endorsement } = await this.fetch({ user, moduleName })
+badges/shields	services/puppetforge/puppetforge-module-downloads.service.js	34	fetch	const { downloads } = await this.fetch({ user, moduleName })
+badges/shields	services/pulsar/pulsar-stargazers.service.js	47	fetch	const packageData = await this.fetch({ packageName })
+badges/shields	services/pulsar/pulsar-downloads.service.js	47	fetch	const packageData = await this.fetch({ packageName })
+badges/shields	services/pub/pub.service.js	60	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/pub/pub-publisher.service.js	50	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/pub/pub-points.service.js	51	fetch	const score = await this.fetch({ packageName })
+badges/shields	services/pub/pub-likes.service.js	50	fetch	const score = await this.fetch({ packageName })
+badges/shields	services/pub/pub-downloads.service.js	49	fetch	const score = await this.fetch({ packageName })
+badges/shields	services/powershellgallery/powershellgallery.service.js	54	fetch	const { Tags: tagStr } = await fetch(this, {
+badges/shields	services/polymart/polymart-rating.service.js	51	fetch	const { response } = await this.fetch({ resourceId })
+badges/shields	services/polymart/polymart-latest-version.service.js	32	fetch	const { response } = await this.fetch({ resourceId })
+badges/shields	services/polymart/polymart-downloads.service.js	32	fetch	const { response } = await this.fetch({ resourceId })
+badges/shields	services/poeditor/poeditor.service.js	102	fetch	} = await this.fetch({ projectId, token })
+badges/shields	services/piwheels/piwheels-version.service.js	100	fetch	const { releases } = await this.fetch({ wheel })
+badges/shields	services/pingpong/pingpong-uptime.service.js	44	fetch	const { uptime } = await this.fetch({ apiKey, schema })
+badges/shields	services/pingpong/pingpong-status.service.js	53	fetch	const { status } = await this.fetch({ apiKey, schema })
+badges/shields	services/pepy/pepy-downloads.service.js	56	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/packagist/packagist-version.service.js	77	fetch	const json = await this.fetch({
+badges/shields	services/packagist/packagist-license.service.js	83	fetch	const json = await this.fetch({ user, repo, schema, server })
+badges/shields	services/packagist/packagist-dependency-version.service.js	126	fetch	const allData = await this.fetch({
+badges/shields	services/packagecontrol/packagecontrol.service.js	102	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/osslifecycle/osslifecycle.service.js	83	fetch	const { buffer } = await this.fetch({
+badges/shields	services/ossf-scorecard/ossf-scorecard.service.js	61	fetch	const { score } = await this.fetch({ host, orgName, repoName })
+badges/shields	services/ore/ore-version.service.js	46	fetch	const data = await this.fetch({ pluginId })
+badges/shields	services/ore/ore-stars.service.js	38	fetch	const { stats } = await this.fetch({ pluginId })
+badges/shields	services/ore/ore-sponge-versions.service.js	49	fetch	const data = await this.fetch({ pluginId })
+badges/shields	services/ore/ore-license.service.js	46	fetch	const data = await this.fetch({ pluginId })
+badges/shields	services/ore/ore-downloads.service.js	29	fetch	const { stats } = await this.fetch({ pluginId })
+badges/shields	services/ore/ore-category.service.js	42	fetch	const data = await this.fetch({ pluginId })
+badges/shields	services/opm/opm-version.service.js	62	fetch	const version = await this.fetch({ user, moduleName })
+badges/shields	services/open-vsx/open-vsx-version.service.js	37	fetch	const { version } = await this.fetch({ namespace, extension })
+badges/shields	services/open-vsx/open-vsx-release-date.service.js	35	fetch	const { timestamp } = await this.fetch({ namespace, extension })
+badges/shields	services/open-vsx/open-vsx-rating.service.js	62	fetch	const { averageRating, reviewCount } = await this.fetch({
+badges/shields	services/open-vsx/open-vsx-downloads.service.js	55	fetch	const { version: tag, downloadCount: downloads } = await this.fetch({
+badges/shields	services/obs/obs.service.js	68	fetch	const resp = await this.fetch({
+badges/shields	services/nuget/nuget-v3-service-family.js	155	fetch	const json = await fetch(this, { baseUrl, packageName })
+badges/shields	services/nuget/nuget-v3-service-family.js	198	fetch	const json = await fetch(this, { baseUrl, packageName })
+badges/shields	services/nuget/nuget-v2-service-family.js	128	fetch	const packageData = await fetch(this, {
+badges/shields	services/nuget/nuget-v2-service-family.js	181	fetch	const packageData = await fetch(this, {
+badges/shields	services/npm/npm-unpacked-size.service.js	78	fetch	const { dist } = await this.fetch({
+badges/shields	services/npm/npm-last-update.service.js	60	fetch	const packageData = await this.fetch({
+badges/shields	services/npm/npm-last-update.service.js	109	fetch	const packageData = await this.fetch({
+badges/shields	services/nodeping/nodeping-uptime.service.js	82	fetch	const { uptime } = await this.fetch({ checkUuid })
+badges/shields	services/nodeping/nodeping-status.service.js	64	fetch	const { isUp } = await this.fetch({ checkUuid })
+badges/shields	services/nexus/nexus.service.js	306	fetch	const { actualNexusVersion, json } = await this.fetch({
+badges/shields	services/netlify/netlify.service.js	65	fetch	const { message: status } = await this.fetch({ projectId })
+badges/shields	services/mozilla-observatory/mozilla-observatory.service.js	79	fetch	const scan = await this.fetch({ host })
+badges/shields	services/mbin/mbin.service.js	68	fetch	const members = await this.fetch({ magazine })
+badges/shields	services/maven-metadata/maven-metadata.service.js	145	fetch	const data = await this.fetch({ metadataUrl })
+badges/shields	services/maven-central/maven-central-last-update.service.js	38	fetch	const { metadata } = await this.fetch({
+badges/shields	services/matrix/matrix.service.js	248	fetch	const members = await this.fetch({ roomAlias, serverFQDN, fetchMode })
+badges/shields	services/mastodon/mastodon-follow.service.js	74	fetch	const data = await this.fetch({ id, domain })
+badges/shields	services/luarocks/luarocks.service.js	63	fetch	const moduleInfo = await this.fetch({ user, moduleName })
+badges/shields	services/localizely/localizely.service.js	146	fetch	const json = await this.fetch({ projectId, branch, apiToken })
+badges/shields	services/liberapay/liberapay-receives.service.js	20	fetch	const data = await this.fetch({ entity })
+badges/shields	services/liberapay/liberapay-patrons.service.js	30	fetch	const data = await this.fetch({ entity })
+badges/shields	services/liberapay/liberapay-goal.service.js	43	fetch	const { goal, receiving } = await this.fetch({ entity })
+badges/shields	services/liberapay/liberapay-gives.service.js	20	fetch	const data = await this.fetch({ entity })
+badges/shields	services/lemmy/lemmy.service.js	71	fetch	const members = await this.fetch({ community })
+badges/shields	services/keybase/keybase-zec.service.js	71	fetch	const data = await this.fetch({
+badges/shields	services/keybase/keybase-xlm.service.js	69	fetch	const data = await this.fetch({
+badges/shields	services/keybase/keybase-pgp.service.js	67	fetch	const data = await this.fetch({
+badges/shields	services/keybase/keybase-btc.service.js	71	fetch	const data = await this.fetch({
+badges/shields	services/jsr/jsr-version.service.js	57	fetch	const { latest } = await this.fetch({ scope, packageName })
+badges/shields	services/jsdelivr/jsdelivr-hits-npm.service.js	59	fetch	const { total } = await this.fetch({
+badges/shields	services/jsdelivr/jsdelivr-hits-github.service.js	42	fetch	const { total } = await this.fetch({ period, user, repo })
+badges/shields	services/jitpack/jitpack-version.service.js	51	fetch	const { version } = await this.fetch({ groupId, artifactId })
+badges/shields	services/jenkins/jenkins-tests.service.js	112	fetch	const json = await this.fetch({
+badges/shields	services/jenkins/jenkins-plugin-version.service.js	44	fetch	const versions = await this.fetch()
+badges/shields	services/jenkins/jenkins-plugin-installs.service.js	63	fetch	const json = await this.fetch({ plugin })
+badges/shields	services/jenkins/jenkins-coverage.service.js	144	fetch	const json = await this.fetch({
+badges/shields	services/jenkins/jenkins-build.service.js	77	fetch	const json = await this.fetch({
+badges/shields	services/itunes/itunes.service.js	43	fetch	const data = await this.fetch({ bundleId })
+badges/shields	services/hsts/hsts.service.js	65	fetch	const { status } = await this.fetch({ domain })
+badges/shields	services/homebrew/homebrew-formula-version.service.js	38	fetch	const data = await this.fetch({ formula })
+badges/shields	services/homebrew/homebrew-formula-downloads.service.js	75	fetch	} = await this.fetch({ formula })
+badges/shields	services/homebrew/homebrew-cask-version.service.js	35	fetch	const data = await this.fetch({ cask })
+badges/shields	services/homebrew/homebrew-cask-downloads.service.js	75	fetch	} = await this.fetch({ cask })
+badges/shields	services/hexpm/hexpm.service.js	73	fetch	const json = await this.fetch({ packageName })
+badges/shields	services/hexpm/hexpm.service.js	104	fetch	const json = await this.fetch({ packageName })
+badges/shields	services/hexpm/hexpm.service.js	157	fetch	const json = await this.fetch({ packageName })
+badges/shields	services/hangar/hangar-watchers.service.js	40	fetch	} = await this.fetch({ slug })
+badges/shields	services/hangar/hangar-views.service.js	40	fetch	} = await this.fetch({ slug })
+badges/shields	services/hangar/hangar-stars.service.js	40	fetch	} = await this.fetch({ slug })
+badges/shields	services/hangar/hangar-downloads.service.js	31	fetch	} = await this.fetch({ slug })
+badges/shields	services/hackernews/hackernews-user-karma.service.js	58	fetch	const json = await this.fetch({ id })
+badges/shields	services/hackage/hackage-version.service.js	39	fetch	const { buffer } = await this.fetch({ packageName })
+badges/shields	services/greasyfork/greasyfork-version.service.js	22	fetch	const data = await this.fetch({ scriptId })
+badges/shields	services/greasyfork/greasyfork-rating.service.js	38	fetch	const data = await this.fetch({ scriptId })
+badges/shields	services/greasyfork/greasyfork-license.service.js	34	fetch	const data = await this.fetch({ scriptId })
+badges/shields	services/greasyfork/greasyfork-downloads.service.js	32	fetch	const data = await this.fetch({ scriptId })
+badges/shields	services/gitlab/gitlab-top-language.service.js	68	fetch	const languageData = await this.fetch({
+badges/shields	services/gitlab/gitlab-tag.service.js	102	fetch	const tags = await this.fetch({ project, baseUrl })
+badges/shields	services/gitlab/gitlab-stars.service.js	67	fetch	const { star_count: starCount } = await this.fetch({
+badges/shields	services/gitlab/gitlab-release.service.js	124	fetch	const releases = await this.fetch({ project, baseUrl, isSemver, orderBy })
+badges/shields	services/gitlab/gitlab-pipeline-status.service.js	99	fetch	const data = await this.fetch({
+badges/shields	services/gitlab/gitlab-pipeline-coverage.service.js	112	fetch	const { message: coverage } = await this.fetch({
+badges/shields	services/gitlab/gitlab-merge-requests.service.js	126	fetch	const data = await this.fetch({
+badges/shields	services/gitlab/gitlab-license.service.js	67	fetch	const { license: licenseObject } = await this.fetch({
+badges/shields	services/gitlab/gitlab-last-commit.service.js	84	fetch	const data = await this.fetch({ project, baseUrl, ref, path })
+badges/shields	services/gitlab/gitlab-languages-count.service.js	67	fetch	const data = await this.fetch({
+badges/shields	services/gitlab/gitlab-issues.service.js	122	fetch	const { statistics } = await this.fetch({
+badges/shields	services/gitlab/gitlab-go-mod.service.js	127	fetch	const content = await this.fetch({
+badges/shields	services/gitlab/gitlab-forks.service.js	70	fetch	const { forks_count: forkCount } = await this.fetch({
+badges/shields	services/github/github-top-language.service.js	45	fetch	const data = await this.fetch({ user, repo })
+badges/shields	services/github/github-tag.service.js	108	fetch	const json = await this.fetch({ user, repo, limit })
+badges/shields	services/github/github-sponsors.service.js	80	fetch	const json = await this.fetch({ user })
+badges/shields	services/github/github-size.service.js	65	fetch	const body = await this.fetch({ user, repo, path, branch })
+badges/shields	services/github/github-repo-size.service.js	45	fetch	const { size } = await this.fetch({ user, repo })
+badges/shields	services/github/github-release-date.service.js	77	fetch	const body = await this.fetch({ variant, user, repo })
+badges/shields	services/github/github-milestone.service.js	86	fetch	const milestones = await this.fetch({ user, repo, variant })
+badges/shields	services/github/github-milestone-detail.service.js	104	fetch	const milestone = await this.fetch({ user, repo, number })
+badges/shields	services/github/github-last-commit.service.js	101	fetch	const body = await this.fetch({ user, repo, branch, path })
+badges/shields	services/github/github-language-count.service.js	38	fetch	const data = await this.fetch({ user, repo })
+badges/shields	services/github/github-labels.service.js	54	fetch	const { color } = await this.fetch({ user, repo, name })
+badges/shields	services/github/github-issues.service.js	186	fetch	const { issueCount } = await this.fetch({
+badges/shields	services/github/github-issues-search.service.js	78	fetch	const issueCount = await this.fetch({ query })
+badges/shields	services/github/github-issues-search.service.js	111	fetch	const issueCount = await this.fetch({ query })
+badges/shields	services/github/github-issue-detail.service.js	249	fetch	const json = await this.fetch({ issueKind, property, user, repo, number })
+badges/shields	services/github/github-hacktoberfest.service.js	200	fetch	const { suggestedIssueCount, contributionCount } = await this.fetch({
+badges/shields	services/github/github-discussions-total.service.js	68	fetch	const json = await this.fetch({ user, repo })
+badges/shields	services/github/github-discussions-custom-search.service.js	77	fetch	const discussionCount = await this.fetch({ query })
+badges/shields	services/github/github-discussions-custom-search.service.js	110	fetch	const discussionCount = await this.fetch({ query })
+badges/shields	services/github/github-directory-file-count.service.js	149	fetch	const json = await this.fetch({ user, repo, path })
+badges/shields	services/github/github-deployments.service.js	134	fetch	const json = await this.fetch({ user, repo, environment })
+badges/shields	services/github/github-commit-activity.service.js	211	fetch	const json = await this.fetch({ interval, user, repo, branch })
+badges/shields	services/github/github-code-size.service.js	35	fetch	const data = await this.fetch({ user, repo })
+badges/shields	services/github/github-actions-workflow-status.service.js	72	fetch	const { status } = await this.fetch({ user, repo, workflow, branch, event })
+badges/shields	services/github/gist/github-gist-stars.service.js	110	fetch	const data = await this.fetch({ gistId })
+badges/shields	services/github/gist/github-gist-last-commit.service.js	38	fetch	const { updated_at: commitDate } = await this.fetch({ gistId })
+badges/shields	services/gitea/gitea-stars.service.js	69	fetch	const { stars_count: starCount } = await this.fetch({
+badges/shields	services/gitea/gitea-release.service.js	132	fetch	const releases = await this.fetch({
+badges/shields	services/gitea/gitea-last-commit.service.js	134	fetch	const body = await this.fetch({
+badges/shields	services/gitea/gitea-languages-count.service.js	69	fetch	const data = await this.fetch({
+badges/shields	services/gitea/gitea-forks.service.js	69	fetch	const { forks_count: forkCount } = await this.fetch({
+badges/shields	services/gerrit/gerrit.service.js	79	fetch	const data = await this.fetch({ changeId, baseUrl })
+badges/shields	services/gem/gem-version.service.js	74	fetch	const { version } = await this.fetch({ gem })
+badges/shields	services/gem/gem-rank.service.js	77	fetch	const json = await this.fetch({ period, gem })
+badges/shields	services/gem/gem-owner.service.js	43	fetch	const json = await this.fetch({ user })
+badges/shields	services/freecodecamp/freecodecamp-points.service.js	77	fetch	const response = await this.fetch({ username })
+badges/shields	services/factorio-mod-portal/factorio-mod-portal.service.js	71	fetch	const resp = await this.fetch({ modName })
+badges/shields	services/factorio-mod-portal/factorio-mod-portal.service.js	104	fetch	const resp = await this.fetch({ modName })
+badges/shields	services/factorio-mod-portal/factorio-mod-portal.service.js	134	fetch	const resp = await this.fetch({ modName })
+badges/shields	services/factorio-mod-portal/factorio-mod-portal.service.js	167	fetch	const resp = await this.fetch({ modName })
+badges/shields	services/f-droid/f-droid.service.js	90	fetch	const json = await this.fetch({ baseUrl, appId })
+badges/shields	services/ecologi/ecologi-trees.service.js	44	fetch	const { total } = await this.fetch({ username })
+badges/shields	services/ecologi/ecologi-carbon.service.js	44	fetch	const { total } = await this.fetch({ username })
+badges/shields	services/eclipse-marketplace/eclipse-marketplace-version.service.js	40	fetch	const { marketplace } = await this.fetch({
+badges/shields	services/eclipse-marketplace/eclipse-marketplace-update.service.js	37	fetch	const { marketplace } = await this.fetch({
+badges/shields	services/eclipse-marketplace/eclipse-marketplace-license.service.js	47	fetch	const { marketplace } = await this.fetch({
+badges/shields	services/eclipse-marketplace/eclipse-marketplace-favorites.service.js	43	fetch	const { marketplace } = await this.fetch({
+badges/shields	services/eclipse-marketplace/eclipse-marketplace-downloads.service.js	49	fetch	const { marketplace } = await this.fetch({
+badges/shields	services/dynamic/json-path.js	40	fetch	const data = await this.fetch({
+badges/shields	services/dub/dub-version.service.js	32	fetch	const version = await this.fetch({ packageName })
+badges/shields	services/dub/dub-score.service.js	42	fetch	let { score } = await this.fetch({ packageName })
+badges/shields	services/dub/dub-license.service.js	34	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/dub/dub-download.service.js	106	fetch	const json = await this.fetch({ packageName, version })
+badges/shields	services/docsrs/docsrs.service.js	69	fetch	const { doc_status: docStatus } = await this.fetch({ crate, version })
+badges/shields	services/docker/docker-version.service.js	168	fetch	data = await this.fetch({ user, repo })
+badges/shields	services/docker/docker-stars.service.js	67	fetch	const resp = await this.fetch({ user, repo })
+badges/shields	services/docker/docker-size.service.js	220	fetch	data = await this.fetch({ user, repo })
+badges/shields	services/docker/docker-size.service.js	228	fetch	data = await this.fetch({ user, repo, tag })
+badges/shields	services/docker/docker-pulls.service.js	64	fetch	const data = await this.fetch({ user, repo })
+badges/shields	services/docker/docker-automated.service.js	69	fetch	const data = await this.fetch({ user, repo })
+badges/shields	services/discourse/discourse.service.js	79	fetch	const data = await this.fetch({ server })
+badges/shields	services/discourse/discourse.service.js	113	fetch	await this.fetch({ server })
+badges/shields	services/discord/discord.service.js	80	fetch	const data = await this.fetch({ serverId })
+badges/shields	services/depfu/depfu.service.js	61	fetch	const { text, colorscheme } = await this.fetch({ vcsType, project })
+badges/shields	services/ctan/ctan.service.js	52	fetch	const json = await this.fetch({ library })
+badges/shields	services/ctan/ctan.service.js	80	fetch	const json = await this.fetch({ library })
+badges/shields	services/crates/crates-version.service.js	23	fetch	const json = await this.fetch({ crate })
+badges/shields	services/crates/crates-user-downloads.service.js	28	fetch	const json = await this.fetch({ userId })
+badges/shields	services/crates/crates-size.service.js	42	fetch	const json = await this.fetch({ crate, version })
+badges/shields	services/crates/crates-msrv.service.js	64	fetch	const json = await this.fetch({ crate, version })
+badges/shields	services/crates/crates-license.service.js	49	fetch	const json = await this.fetch({ crate, version })
+badges/shields	services/crates/crates-downloads.service.js	94	fetch	const json = await this.fetch({ crate, version })
+badges/shields	services/crates/crates-dependents.service.js	55	fetch	const json = await this.fetch({ crate })
+badges/shields	services/cran/cran.service.js	44	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/cran/cran.service.js	70	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/cpan/cpan-version.service.js	23	fetch	const { version } = await this.fetch({ packageName })
+badges/shields	services/cpan/cpan-license.service.js	30	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/coveralls/coveralls.service.js	76	fetch	const json = await this.fetch({ vcsType, user, repo, branch })
+badges/shields	services/cookbook/cookbook.service.js	31	fetch	const { version } = await this.fetch({ cookbook })
+badges/shields	services/conda/conda-version.service.js	36	fetch	const json = await this.fetch({ channel, packageName })
+badges/shields	services/conda/conda-platform.service.js	42	fetch	const json = await this.fetch({ channel, packageName })
+badges/shields	services/conda/conda-downloads.service.js	41	fetch	const json = await this.fetch({ channel, packageName })
+badges/shields	services/codeship/codeship.service.js	76	fetch	const { message: status } = await this.fetch({ projectId, branch })
+badges/shields	services/coderabbit/coderabbit-pull-request.service.js	66	fetch	const data = await this.fetch({ provider, org, repo })
+badges/shields	services/codecov/codecov.service.js	218	fetch	const data = await this.fetch({
+badges/shields	services/cocoapods/cocoapods-version.service.js	24	fetch	const { version } = await this.fetch({ spec })
+badges/shields	services/cocoapods/cocoapods-platform.service.js	31	fetch	const { platforms } = await this.fetch({ spec })
+badges/shields	services/cocoapods/cocoapods-license.service.js	38	fetch	const data = await this.fetch({ spec })
+badges/shields	services/cocoapods/cocoapods-docs.service.js	44	fetch	const data = await this.fetch({ spec })
+badges/shields	services/clojars/clojars-version.service.js	48	fetch	const json = await this.fetch({ clojar })
+badges/shields	services/clojars/clojars-downloads.service.js	25	fetch	const json = await this.fetch({ clojar })
+badges/shields	services/clearlydefined/clearlydefined-score.service.js	87	fetch	const data = await this.fetch({ type, provider, namespace, name, revision })
+badges/shields	services/chrome-web-store/chrome-web-store-version.service.js	27	fetch	const chromeWebStore = await this.fetch({ storeId })
+badges/shields	services/chrome-web-store/chrome-web-store-users.service.js	27	fetch	const chromeWebStore = await this.fetch({ storeId })
+badges/shields	services/chrome-web-store/chrome-web-store-size.service.js	40	fetch	const chromeWebStore = await this.fetch({ storeId })
+badges/shields	services/chrome-web-store/chrome-web-store-rating.service.js	42	fetch	const chromeWebStore = await this.fetch({ storeId })
+badges/shields	services/chrome-web-store/chrome-web-store-rating.service.js	78	fetch	const chromeWebStore = await this.fetch({
+badges/shields	services/chrome-web-store/chrome-web-store-rating.service.js	117	fetch	const chromeWebStore = await this.fetch({ storeId })
+badges/shields	services/chrome-web-store/chrome-web-store-last-updated.service.js	29	fetch	const chromeWebStore = await this.fetch({ storeId })
+badges/shields	services/cdnjs/cdnjs.service.js	41	fetch	const json = await this.fetch({ library })
+badges/shields	services/bundlephobia/bundlephobia.service.js	134	fetch	const json = await this.fetch({ scope, packageName, version })
+badges/shields	services/bundlejs/bundlejs-package.service.js	134	fetch	const json = await this.fetch({ scope, packageName, exports, externals })
+badges/shields	services/buildkite/buildkite.service.js	54	fetch	const json = await this.fetch({ identifier, branch })
+badges/shields	services/bugzilla/bugzilla.service.js	101	fetch	const data = await this.fetch({ bugNumber, baseUrl })
+badges/shields	services/bstats/bstats-servers.service.js	53	fetch	const json = await this.fetch({ pluginid })
+badges/shields	services/bstats/bstats-players.service.js	53	fetch	const json = await this.fetch({ pluginid })
+badges/shields	services/bower/bower-version.service.js	34	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/bower/bower-license.service.js	24	fetch	const data = await this.fetch({ packageName })
+badges/shields	services/bluesky/bluesky-posts.service.js	53	fetch	const data = await this.fetch({ actor })
+badges/shields	services/bluesky/bluesky-followers.service.js	53	fetch	const data = await this.fetch({ actor })
+badges/shields	services/bitrise/bitrise.service.js	95	fetch	const { status } = await this.fetch({ appId, branch, token })
+badges/shields	services/bitbucket/bitbucket-pull-request.service.js	131	fetch	const data = await this.fetch({ server, user, repo })
+badges/shields	services/bitbucket/bitbucket-pipelines.service.js	99	fetch	const data = await this.fetch({ user, repo, branch })
+badges/shields	services/bitbucket/bitbucket-last-commit.service.js	66	fetch	const data = await this.fetch({ user, repo, branch, path })
+badges/shields	services/bitbucket/bitbucket-issues.service.js	65	fetch	const data = await this.fetch({ user, repo })
+badges/shields	services/azure-devops/azure-devops-release.service.js	60	fetch	const props = await fetch(this, {
+badges/shields	services/azure-devops/azure-devops-coverage.service.js	127	fetch	const json = await this.fetch({
+badges/shields	services/azure-devops/azure-devops-build.service.js	115	fetch	const { status } = await fetch(this, {
+badges/shields	services/aur/aur.service.js	85	fetch	const json = await this.fetch({ packageName })
+badges/shields	services/aur/aur.service.js	116	fetch	const json = await this.fetch({ packageName })
+badges/shields	services/aur/aur.service.js	146	fetch	const json = await this.fetch({ packageName })
+badges/shields	services/aur/aur.service.js	178	fetch	} = await this.fetch({ packageName })
+badges/shields	services/aur/aur.service.js	213	fetch	} = await this.fetch({ packageName })
+badges/shields	services/aur/aur.service.js	245	fetch	const json = await this.fetch({ packageName })
+badges/shields	services/appveyor/appveyor-tests.service.js	83	fetch	const data = await this.fetch({ user, repo, branch })
+badges/shields	services/appveyor/appveyor-job-build.service.js	58	fetch	const data = await this.fetch({ user, repo, branch })
+badges/shields	services/appveyor/appveyor-build.service.js	35	fetch	const data = await this.fetch({ user, repo, branch })
+badges/shields	services/ansible/ansible-role.service.js	44	fetch	const json = await this.fetch({ namespace, name })
+badges/shields	services/ansible/ansible-collection-version.service.js	41	fetch	const { highest_version: highestVersion } = await this.fetch({
+badges/shields	services/ansible/ansible-collection-downloads.service.js	40	fetch	const { download_count: downloads } = await this.fetch({
+badges/shields	services/amo/amo-version.service.js	20	fetch	const data = await this.fetch({ addonId })
+badges/shields	services/amo/amo-users.service.js	28	fetch	const data = await this.fetch({ addonId })
+badges/shields	services/amo/amo-rating.service.js	41	fetch	const data = await this.fetch({ addonId })
+badges/shields	services/amo/amo-downloads.service.js	35	fetch	const data = await this.fetch({ addonId })
+badges/shields	core/token-pooling/sql-token-persistence.js	31	query	return await this.pool.query(
+badges/shields	core/token-pooling/sql-token-persistence.js	38	query	return await this.pool.query(
+baptisteArno/typebot.io	packages/blocks/webhook/src/api/handleExecuteWebhook.ts	80	find	const block = parseGroups(typebot.groups, {
+baptisteArno/typebot.io	packages/blocks/webhook/src/api/handleExecuteWebhook.ts	141	fetch	await PartySocket.fetch(
+baptisteArno/typebot.io	packages/blocks/webhook/src/api/handleExecuteTestWebhookWhatsApp.ts	76	find	const block = parseGroups(typebot.groups, {
+baptisteArno/typebot.io	packages/blocks/webhook/src/api/handleExecuteTestWebhook.ts	74	find	const block = parseGroups(typebot.groups, {
+baptisteArno/typebot.io	packages/blocks/webhook/src/api/handleExecuteTestWebhook.ts	86	fetch	await PartySocket.fetch(
+baptisteArno/typebot.io	packages/billing/src/api/handleStripeWebhook.ts	349	findMany	const typebots = await prisma.typebot.findMany({
+baptisteArno/typebot.io	apps/viewer/src/app/api/[[...rest]]/handleListTypebots.ts	9	findMany	const typebots = await prisma.typebot.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/workspace/api/handleListWorkspaces.ts	10	findMany	const workspaces = await prisma.workspace.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/workspace/api/handleCreateWorkspace.ts	28	findMany	const existingWorkspaceNames = (await prisma.workspace.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/user/server/handleListApiTokens.ts	16	findMany	const apiTokens = await prisma.apiToken.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/typebot/api/handleListTypebots.ts	38	findMany	const typebots = await prisma.typebot.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/theme/api/handleListThemeTemplates.ts	28	findMany	const themeTemplates = (await prisma.themeTemplate.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/results/api/handleGetResults.ts	79	findMany	const results = await prisma.result.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/results/api/handleGetResultLogs.ts	51	findMany	const logs = await prisma.log.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/results/api/handleGetResult.ts	56	findMany	const results = await prisma.result.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/folders/api/handleListFolders.ts	27	findMany	const folders = await prisma.dashboardFolder.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/credentials/api/handleListCredentials.ts	39	findMany	const credentials = await prisma.userCredentials.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/collaboration/api/handleListInvitations.ts	17	findMany	const invitations = await prisma.invitation.findMany({
+baptisteArno/typebot.io	apps/builder/src/features/blocks/integrations/httpRequest/api/handleUnsubscribeHttpRequest.ts	40	find	const httpRequestBlock = groups
+baptisteArno/typebot.io	apps/builder/src/features/blocks/integrations/httpRequest/api/handleTestHttpRequest.ts	70	find	const block = parsedTypebot.groups
+baptisteArno/typebot.io	apps/builder/src/features/blocks/integrations/httpRequest/api/handleSubscribeHttpRequest.ts	41	find	const httpRequestBlock = groups
+baptisteArno/typebot.io	apps/builder/src/components/ImageUploadContent/UploadButton.tsx	44	fetch	const upload = await fetch(data.presignedUrl, {
+calcom/cal.com	packages/features/webhooks/lib/handleWebhookScheduledTriggers.ts	17	findMany	const jobsToRun = await prisma.webhookScheduledTriggers.findMany({
+calcom/cal.com	packages/features/webhooks/lib/handleWebhookScheduledTriggers.ts	67	fetch	fetch(job.subscriberUrl, {
+calcom/cal.com	packages/features/credentials/handleDeleteCredential.ts	74	findMany	const eventTypes = await prisma.eventType.findMany({
+calcom/cal.com	packages/features/credentials/handleDeleteCredential.ts	215	findMany	const unpaidBookings = await prisma.booking.findMany({
+calcom/cal.com	packages/features/bookings/lib/handleConfirmation.ts	167	findMany	const unconfirmedRecurringBookings = await prisma.booking.findMany({
+calcom/cal.com	packages/features/bookings/lib/service/RegularBookingService.ts	2258	findMany	const credentialPaymentAppCategories = await deps.prismaClient.credential.findMany({
+calcom/cal.com	packages/app-store/zoomvideo/api/callback.ts	19	fetch	const result = await fetch(
+calcom/cal.com	packages/app-store/zoomvideo/api/callback.ts	61	findMany	const existingCredentialZoomVideo = await prisma.credential.findMany({
+calcom/cal.com	packages/app-store/zohocrm/api/callback.ts	66	axios	const zohoCrmTokenInfo = await axios({
+calcom/cal.com	packages/app-store/wipemycalother/api/wipe.ts	29	findMany	const todayBookings = await prisma.booking.findMany({
+calcom/cal.com	packages/app-store/webex/api/callback.ts	37	fetch	const result = await fetch("https://webexapis.com/v1/access_token", options);
+calcom/cal.com	packages/app-store/webex/api/callback.ts	69	findMany	const existingCredentialWebexVideo = await prisma.credential.findMany({
+calcom/cal.com	packages/app-store/vital/api/webhook.ts	113	findMany	const todayBookings = await prisma.booking.findMany({
+calcom/cal.com	packages/app-store/tandemvideo/api/callback.ts	31	fetch	const result = await fetch(`${baseUrl}/api/v1/oauth/v2/token`, {
+calcom/cal.com	packages/app-store/tandemvideo/api/callback.ts	46	findMany	const existingCredentialTandemVideo = await prisma.credential.findMany({
+calcom/cal.com	packages/app-store/salesforce/lib/CrmService.ts	907	findMany	const salesforceEvents = await prisma.bookingReference.findMany({
+calcom/cal.com	packages/app-store/salesforce/lib/CrmService.ts	929	query	const salesforceEvent = (await conn.query(`SELECT WhoId FROM Event WHERE Id = '${this.sanitizeSoqlValue(event.uid)}'`)) 
+calcom/cal.com	packages/app-store/salesforce/lib/CrmService.ts	935	query	const contactQuery = (await conn.query(
+calcom/cal.com	packages/app-store/salesforce/lib/CrmService.ts	938	query	const leadQuery = (await conn.query(
+calcom/cal.com	packages/app-store/pipedrive-crm/api/callback.ts	40	fetch	const tokenResponse = await fetch("https://oauth.pipedrive.com/oauth/token", {
+calcom/cal.com	packages/app-store/office365video/api/callback.ts	52	fetch	const response = await fetch("https://login.microsoftonline.com/common/oauth2/v2.0/token", {
+calcom/cal.com	packages/app-store/office365video/api/callback.ts	66	fetch	const whoami = await fetch("https://graph.microsoft.com/v1.0/me", {
+calcom/cal.com	packages/app-store/office365video/api/callback.ts	86	findMany	const existingCredentialOfficeVideo = await prisma.credential.findMany({
+calcom/cal.com	packages/app-store/office365calendar/api/callback.ts	57	fetch	const response = await fetch("https://login.microsoftonline.com/common/oauth2/v2.0/token", {
+calcom/cal.com	packages/app-store/office365calendar/api/callback.ts	71	fetch	const whoami = await fetch("https://graph.microsoft.com/v1.0/me", {
+calcom/cal.com	packages/app-store/office365calendar/api/callback.ts	88	fetch	const calRequest = await fetch(requestUrl, {
+calcom/cal.com	packages/app-store/nextcloudtalk/api/callback.ts	24	fetch	const result = await fetch(`${hostUrl}/index.php/apps/oauth2/api/v1/token`, {
+calcom/cal.com	packages/app-store/lyra/api/callback.ts	31	fetch	const result = await fetch(`${LYRA_API_URL}/api/oauth/token`, {
+calcom/cal.com	packages/app-store/jelly/api/callback.ts	21	fetch	const result = await fetch(`https://www.jellyjelly.com/login/oauth/access_token`, {
+calcom/cal.com	packages/app-store/intercom/lib/configure/link.ts	75	findMany	const eventTypes = await prisma.eventType.findMany({
+calcom/cal.com	packages/app-store/intercom/api/callback.ts	35	fetch	const response = await fetch(`https://api.intercom.io/auth/eagle/token`, {
+calcom/cal.com	packages/app-store/intercom/api/callback.ts	55	fetch	const admin = await fetch(`https://api.intercom.io/me`, {
+calcom/cal.com	packages/app-store/dub/api/callback.ts	38	fetch	const result = await fetch(codeExchangeUrl, {
+calcom/cal.com	packages/app-store/basecamp3/components/EventTypeAppSettingsInterface.tsx	38	fetch	await fetch("/api/integrations/basecamp3/projectMutation", {
+calcom/cal.com	packages/app-store/basecamp3/api/projects.ts	40	fetch	const resp = await fetch(url, {
+calcom/cal.com	packages/app-store/basecamp3/api/projectMutation.ts	53	fetch	const scheduleResponse = await fetch(
+calcom/cal.com	packages/app-store/basecamp3/api/callback.ts	25	fetch	const accessTokenResponse = await fetch(
+calcom/cal.com	packages/app-store/basecamp3/api/callback.ts	52	fetch	const userAuthResponse = await fetch("https://launchpad.37signals.com/authorization.json", {
+calcom/cal.com	example-apps/credential-sync/pages/api/setTokenInCalCom.ts	32	fetch	const result = await fetch(
+calcom/cal.com	apps/web/components/setup/AdminUser.tsx	80	fetch	const response = await fetch("/api/auth/setup", {
+calcom/cal.com	apps/web/app/api/social/og/image/route.tsx	40	fetch	fetch(new URL("/fonts/cal.ttf", WEBAPP_URL)).then((res) => res.arrayBuffer()),
+calcom/cal.com	apps/web/app/api/social/og/image/route.tsx	41	fetch	fetch(new URL("/fonts/Inter-Regular.ttf", WEBAPP_URL)).then((res) => res.arrayBuffer()),
+calcom/cal.com	apps/web/app/api/social/og/image/route.tsx	42	fetch	fetch(new URL("/fonts/Inter-Medium.ttf", WEBAPP_URL)).then((res) => res.arrayBuffer()),
+directus/directus	api/src/operations/request/index.ts	34	axios	const result = await axios({
+documenso/documenso	packages/ui/components/document/document-share-button.tsx	107	fetch	await fetch(`${NEXT_PUBLIC_WEBAPP_URL()}/share/${slug}/opengraph`, {
+documenso/documenso	packages/lib/universal/field-renderer/render-radio-field.ts	63	find	const circles = fieldGroup.find('.radio-circle').sort((a, b) => a.id().localeCompare(b.id()));
+documenso/documenso	packages/lib/universal/field-renderer/render-radio-field.ts	64	find	const checkmarks = fieldGroup.find('.radio-dot').sort((a, b) => a.id().localeCompare(b.id()));
+documenso/documenso	packages/lib/universal/field-renderer/render-radio-field.ts	65	find	const text = fieldGroup.find('.radio-text').sort((a, b) => a.id().localeCompare(b.id()));
+documenso/documenso	packages/lib/universal/field-renderer/render-checkbox-field.ts	66	find	const squares = fieldGroup
+documenso/documenso	packages/lib/universal/field-renderer/render-checkbox-field.ts	69	find	const checkmarks = fieldGroup
+documenso/documenso	packages/lib/universal/field-renderer/render-checkbox-field.ts	72	find	const text = fieldGroup
+elastic/kibana	x-pack/solutions/workplaceai/plugins/workplace_ai_app/public/application/components/ears_connections_section.tsx	168	fetch	const userInfoResponse = await fetch('https://www.googleapis.com/oauth2/v3/userinfo', {
+elastic/kibana	x-pack/solutions/security/plugins/security_solution/public/threat_intelligence/modules/indicators/hooks/use_column_settings.ts	90	find	const enabled = Boolean(currentColumns.find(columnsMatchingId));
+elastic/kibana	x-pack/solutions/security/plugins/security_solution/public/threat_intelligence/modules/indicators/hooks/use_column_settings.ts	104	find	const enabled = Boolean(currentlyVisibleColumns.find(matchById));
+elastic/kibana	x-pack/solutions/security/plugins/security_solution/public/entity_analytics/components/entity_resolution_file_uploader/entity_resolution_file_uploader.tsx	71	fetch	const result = await http.fetch<ResolutionCsvUploadResponse>(
+elastic/kibana	x-pack/solutions/security/plugins/security_solution/public/entity_analytics/components/entity_resolution/resolution_group_tab.tsx	128	fetch	const newEntityGroup = await http.fetch<ResolutionGroup>(RESOLUTION_GROUP_ROUTE, {
+elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/routes/suggestions/suggestions_route.ts	175	find	const data = await savedObjectsClient.find<EncryptedSyntheticsMonitorAttributes>({
+elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/routes/suggestions/suggestions_route.ts	187	find	const legacyData = await savedObjectsClient.find<any>({
+elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/routes/settings/private_locations/get_location_monitors.ts	55	find	const locationMonitors = await soClient.find({
+elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/routes/settings/private_locations/delete_private_location.ts	60	find	const data = await monitorConfigRepository.find({
+elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/routes/monitor_cruds/get_monitors_list.ts	33	find	return monitorConfigRepository.find({
+elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/routes/monitor_cruds/get_monitors_list.ts	44	find	monitorConfigRepository.find<EncryptedSyntheticsMonitorAttributes>({
+elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/routes/monitor_cruds/project_monitor/get_monitor_project.ts	43	find	await monitorConfigRepository.find<EncryptedSyntheticsMonitorAttributes>({
+elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/routes/monitor_cruds/project_monitor/delete_monitor_project.ts	45	find	await monitorConfigRepository.find<EncryptedSyntheticsMonitorAttributes>({
+elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/routes/filters/filters.ts	58	find	const data = await savedObjectsClient.find({
+elastic/kibana	x-pack/solutions/observability/plugins/slo/server/routes/slo/fetch_historical_summary.ts	27	fetch	return await historicalSummaryClient.fetch(params.body);
+elastic/kibana	x-pack/solutions/observability/plugins/slo/server/routes/slo/composite_slo/fetch_composite_historical_summary.ts	36	fetch	return await client.fetch(params.body);
+elastic/kibana	x-pack/platform/plugins/shared/streams_app/public/components/stream_list_view/classic_stream_creation_flyout.tsx	86	fetch	await streamsRepositoryClient.fetch('POST /internal/streams/_create_classic', {
+elastic/kibana	x-pack/platform/plugins/shared/streams_app/public/components/stream_list_view/classic_stream_creation_flyout.tsx	144	fetch	const response = await streamsRepositoryClient.fetch(
+elastic/kibana	x-pack/platform/plugins/shared/streams_app/public/components/query_streams/query_stream_schema_editor.tsx	96	fetch	await streamsRepositoryClient.fetch('PUT /api/streams/{name}/_query 2023-10-31', {
+elastic/kibana	x-pack/platform/plugins/shared/streams_app/public/components/query_streams/edit_query_stream_flyout.tsx	36	fetch	await streamsRepositoryClient.fetch('PUT /api/streams/{name}/_query 2023-10-31', {
+elastic/kibana	x-pack/platform/plugins/shared/streams_app/public/components/query_streams/create_query_stream_flyout.tsx	62	fetch	await streamsRepositoryClient.fetch('PUT /api/streams/{name}/_query 2023-10-31', {
+elastic/kibana	x-pack/platform/plugins/shared/streams/server/routes/internal/streams/time_series/route.ts	58	query	Builder.expression.query([
+elastic/kibana	x-pack/platform/plugins/shared/streams/server/routes/internal/streams/time_series/route.ts	79	query	const response = await scopedClusterClient.asCurrentUser.esql.query({
+elastic/kibana	x-pack/platform/plugins/shared/stack_alerts/public/rule_types/es_query/test_query_row/use_test_query.ts	68	fetch	await fetch();
+elastic/kibana	x-pack/platform/plugins/shared/saved_objects_tagging/public/components/base/tag_selector.tsx	164	find	if (newSelectedOptions.find(isCreateOption)) {
+elastic/kibana	x-pack/platform/plugins/shared/osquery/public/saved_queries/saved_queries_dropdown.tsx	81	find	const selectedSavedQuery = find(['id', newSelectedOptions[0].value.id], data?.data);
+elastic/kibana	x-pack/platform/plugins/shared/osquery/public/agents/agents_table.tsx	137	find	const agentOptions = find(['label', label], options);
+elastic/kibana	x-pack/platform/plugins/shared/observability_ai_assistant/server/routes/conversations/route.ts	67	find	const conversations = await client.find({ query: params?.body?.query });
+elastic/kibana	x-pack/platform/plugins/shared/fleet/server/services/epm/elasticsearch/datastream_ilm/install.ts	159	request	esClient.transport.request({
+elastic/kibana	x-pack/platform/plugins/shared/fleet/server/services/agents/agentless_agent.ts	911	axios	async () => await axios(requestConfig),
+elastic/kibana	x-pack/platform/plugins/shared/cases/server/workflows/steps/find_cases.ts	30	find	const response = await casesClient.cases.find(findRequest);
+elastic/kibana	x-pack/platform/plugins/shared/cases/server/routes/api/user_actions/find_user_actions.ts	41	find	const res: userActionApiV1.UserActionFindResponse = await casesClient.userActions.find({
+elastic/kibana	x-pack/platform/plugins/shared/cases/server/routes/api/internal/find_user_actions.ts	39	find	await casesClient.userActions.find({
+elastic/kibana	x-pack/platform/plugins/shared/cases/server/routes/api/comments/find_comments.ts	38	find	const res: attachmentApiV1.AttachmentsFindResponse = await client.attachments.find({
+elastic/kibana	x-pack/platform/plugins/shared/cases/server/routes/api/cases/find_cases.ts	30	find	const res: caseApiV1.CasesFindResponse = await casesClient.cases.find({ ...options });
+elastic/kibana	x-pack/platform/plugins/shared/agent_builder/server/step_types/run_agent_step.ts	87	find	const roundEvent = events.find(isRoundCompleteEvent);
+elastic/kibana	x-pack/platform/plugins/private/reporting/server/routes/common/jobs/get_job_routes.ts	131	fetch	const result = await taskManager.fetch({
+elastic/kibana	x-pack/platform/plugins/private/canvas/public/components/saved_elements_modal/saved_elements_modal.tsx	37	find	const { customElements: foundElements } = await customElementService.find(search);
+elastic/kibana	x-pack/platform/packages/shared/kbn-elastic-assistant/impl/data_anonymization_editor/context_editor_modal/index.tsx	103	find	const persistedField = find(anonymizationAllFields.data, ['field', item.field]) as
+elastic/kibana	src/platform/plugins/shared/files/server/routes/find.ts	67	find	const { files: results, total } = await fileService.asCurrentUser().find({
+elastic/kibana	src/platform/plugins/shared/files/server/routes/file_kind/list.ts	52	find	const body: Endpoint['output'] = await fileService.asCurrentUser().find({
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	146	find	find(testSubject).length === count;
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	174	find	const formInput = typeof input === 'string' ? find(input) : input;
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	188	find	const formSelect = typeof select === 'string' ? find(select) : select;
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	205	find	const checkBox = find(testSubject);
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	213	find	const checkBox = find(testSubject);
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	224	find	const comboBox = find(comboBoxTestSubject);
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	237	find	errorMessagesWrappers = find(wrapper).find('div.euiFormErrorText');
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	240	find	? wrapper.find('div.euiFormErrorText')
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	241	find	: component.find('div.euiFormErrorText');
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	258	find	const table = find(tableTestSubject);
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	264	find	const rows = table
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	269	find	columns: row.find('div.euiTableCellContent').map((col) => ({
+elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	273	find	value: col.find('div.euiTableCellContent').text(),
+elastic/kibana	src/platform/packages/shared/kbn-esql-utils/src/utils/append_to_query/append_where.ts	183	findAll	const existingMultiValueFunctions = Walker.findAll(
+formbricks/formbricks	apps/web/modules/storage/file-upload.ts	55	fetch	const response = await fetch("/api/v1/management/storage", {
+formbricks/formbricks	apps/web/modules/storage/file-upload.ts	110	fetch	const uploadResponse = await fetch(signedUrl, {
+formbricks/formbricks	apps/web/app/api/v1/integrations/slack/callback/route.ts	68	fetch	const response = await fetch("https://slack.com/api/oauth.v2.access", {
+formbricks/formbricks	apps/web/app/api/v1/integrations/notion/callback/route.ts	68	fetch	const response = await fetch("https://api.notion.com/v1/oauth/token", {
+hedgedoc/hedgedoc	backend/src/realtime/realtime-note/realtime-note.service.ts	128	find	const realtimeNote = this.realtimeNoteStore.find(noteId);
+hedgedoc/hedgedoc	backend/src/realtime/realtime-note/realtime-note.service.ts	146	find	const realtimeNote = this.realtimeNoteStore.find(noteId);
+hedgedoc/hedgedoc	backend/src/realtime/realtime-note/realtime-note.service.ts	186	find	const realtimeNote = this.realtimeNoteStore.find(noteId);
+highlight/highlight	frontend/src/pages/ErrorsV2/ErrorInstance/ErrorInstance.tsx	104	query	client.query({
+highlight/highlight	frontend/src/pages/ErrorsV2/ErrorInstance/ErrorInstance.tsx	116	query	client.query({
+immich-app/immich	web/src/service-worker/request.ts	37	fetch	pendingRequest.promise = fetch(request, { signal: pendingRequest.controller.signal })
+infisical/infisical	frontend/src/pages/pam/SettingsPage/components/PamRecordingConfigTab.tsx	109	fetch	await fetch(corsProbeUrl, { mode: "cors" });
+infisical/infisical	backend/src/ee/services/pam-web-access/pam-postgres-connection-controller.ts	158	query	const result = await pgClient.query<{ result: string }>(query.text, query.values);
+infisical/infisical	backend/src/ee/services/pam-web-access/pam-postgres-connection-controller.ts	228	query	const cursor = pgClient.query(new Cursor(stmtSql.trim(), null, { types: pgTypes }));
+laurent22/joplin	packages/fork-htmlparser2/src/FeedHandler.ts	63	fetch	const updated = fetch("updated", childs);
+laurent22/joplin	packages/fork-htmlparser2/src/FeedHandler.ts	85	fetch	fetch("summary", children) ||
+laurent22/joplin	packages/fork-htmlparser2/src/FeedHandler.ts	86	fetch	fetch("content", children);
+laurent22/joplin	packages/fork-htmlparser2/src/FeedHandler.ts	91	fetch	const pubDate = fetch("updated", children);
+laurent22/joplin	packages/fork-htmlparser2/src/FeedHandler.ts	108	fetch	const updated = fetch("lastBuildDate", childs);
+laurent22/joplin	packages/fork-htmlparser2/src/FeedHandler.ts	134	fetch	const pubDate = fetch("pubDate", children);
+laurent22/joplin	packages/app-desktop/utils/customProtocols/handleCustomProtocols.ts	226	fetch	response = await net.fetch(asFileUrl);
+lightdash/lightdash	packages/frontend/src/features/apps/hooks/useAppSdkBridge.ts	175	fetch	const res = await fetch(path, {
+lobehub/lobe-chat	src/hooks/useImgToClipboard.ts	18	fetch	const blob = await fetch(dataUrl).then((res) => res.blob());
+lobehub/lobe-chat	src/app/[variants]/(main)/agent/cron/[cronId]/index.tsx	307	query	const groups = await lambdaClient.topic.getCronTopicsGroupedByCronJob.query({
+lobehub/lobe-chat	src/app/[variants]/(auth)/signin/useSignIn.ts	117	fetch	const response = await fetch('/api/auth/check-user', {
+lobehub/lobe-chat	src/app/(backend)/market/oidc/[[...segments]]/route.ts	185	fetch	const response = await fetch(userInfoUrl, {
+lobehub/lobe-chat	packages/builtin-tool-cloud-sandbox/src/client/Render/ExportFile/index.tsx	34	fetch	const response = await fetch(pluginState.downloadUrl);
+logto-io/logto	packages/experience/src/hooks/use-check-single-sign-on.ts	44	request	const [error, result] = await request(email);
+logto-io/logto	packages/core/src/oidc/grants/token-exchange/actor-token.ts	30	find	const actorToken = await trySafe(async () => AccessToken.find(String(params.actor_token)));
+n8n-io/n8n	packages/nodes-base/nodes/Onfleet/Onfleet.node.ts	146	request	await this.helpers.request(options);
+n8n-io/n8n	packages/nodes-base/nodes/Onfleet/GenericFunctions.ts	43	request	return await this.helpers.request(options);
+n8n-io/n8n	packages/nodes-base/nodes/OneSimpleApi/GenericFunctions.ts	38	request	const responseData = await this.helpers.request(options);
+nocodb/nocodb	packages/nocodb/src/helpers/webhookHelpers.ts	440	axios	const response = await axios(reqPayload);
+novuhq/novu	enterprise/workers/socket/src/handlers/websocket.ts	11	query	const jwtToken = context.req.query('token');
+novuhq/novu	enterprise/workers/socket/src/handlers/websocket.ts	37	fetch	return stub.fetch(requestWithUserInfo);
+outline/outline	shared/editor/plugins/UploadPlugin.ts	82	fetch	void fetch(imageSrc)
+outline/outline	server/routes/app.ts	197	findAll	analytics = await Integration.findAll({
+outline/outline	server/queues/tasks/CommentUpdatedNotificationsTask.ts	114	findAll	Comment.findAll({
+outline/outline	server/queues/processors/ImportsProcessor.ts	239	findAll	const collections = await Collection.findAll({
+outline/outline	app/scenes/Document/components/Document.tsx	210	find	editorRef.commands.find({ text: searchTerm });
+outline/outline	app/hooks/useTableRequest.ts	70	request	const response = await request();
+outline/outline	app/hooks/useImportDocument.ts	42	fetch	const document = await documents.fetch(documentId);
+outline/outline	app/editor/extensions/PasteHandler.tsx	129	fetch	void stores.documents
+outline/outline	app/editor/extensions/PasteHandler.tsx	174	fetch	stores.collections
+outline/outline	app/editor/components/FindAndReplace.tsx	190	find	editor.commands.find({
+outline/outline	app/editor/components/FindAndReplace.tsx	204	find	editor.commands.find({
+outline/outline	app/editor/components/FindAndReplace.tsx	277	find	editor.commands.find({
+overleaf/overleaf	services/web/frontend/js/features/project-list/hooks/use-tag.tsx	55	find	const tag = find(tags, ['_id', tagId])
+overleaf/overleaf	services/web/frontend/js/features/project-list/hooks/use-tag.tsx	74	find	const tag = find(tags, ['_id', tagId])
+overleaf/overleaf	services/web/frontend/js/features/project-list/hooks/use-tag.tsx	93	find	const tag = find(tags, ['_id', tagId])
+posthog/posthog	services/oauth-proxy/src/handlers/register.ts	36	fetch	fetch(`${POSTHOG_US_BASE_URL}/oauth/register/`, {
+posthog/posthog	services/oauth-proxy/src/handlers/register.ts	41	fetch	fetch(`${POSTHOG_EU_BASE_URL}/oauth/register/`, {
+posthog/posthog	services/oauth-proxy/src/handlers/passthrough.ts	27	fetch	const usResponse = await fetch(new URL('/oauth/introspect/', POSTHOG_US_BASE_URL).toString(), {
+posthog/posthog	services/oauth-proxy/src/handlers/passthrough.ts	47	fetch	const euResponse = await fetch(new URL('/oauth/introspect/', POSTHOG_EU_BASE_URL).toString(), {
+posthog/posthog	services/mcp/src/index.ts	375	fetch	server = MCP.serve('/mcp').fetch(request, env, ctx)
+posthog/posthog	nodejs/src/cdp/legacy-plugins/_destinations/sendgrid/index.ts	76	fetch	const exportContactsResponse = await fetch('https://api.sendgrid.com/v3/marketing/contacts', {
+posthog/posthog	nodejs/src/cdp/legacy-plugins/_destinations/rudderstack-posthog/index.ts	245	fetch	await fetch(global.dataPlaneUrl, {
+posthog/posthog	nodejs/src/cdp/legacy-plugins/_destinations/posthog-plugin-replicator/index.ts	77	fetch	await fetch(`https://${config.host.replace(/\/$/, '')}/e`, {
+posthog/posthog	nodejs/src/cdp/legacy-plugins/_destinations/posthog-patterns-app/index.ts	34	fetch	const response: FetchResponse = await fetch(config.webhookUrl, {
+posthog/posthog	nodejs/src/cdp/legacy-plugins/_destinations/posthog-laudspeaker-app/index.ts	320	fetch	await fetch(global.dataPlaneUrl, {
+posthog/posthog	nodejs/src/cdp/legacy-plugins/_destinations/posthog-engage-so/index.ts	30	fetch	await fetch('https://api.engage.so/posthog', {
+posthog/posthog	nodejs/src/cdp/legacy-plugins/_destinations/posthog-avo/index.ts	84	fetch	await fetch('https://api.avo.app/inspector/posthog/v1/track', {
+posthog/posthog	nodejs/src/cdp/legacy-plugins/_destinations/pace-posthog-integration/index.ts	12	fetch	await fetch('https://data.production.paceapp.com/events', {
+posthog/posthog	frontend/src/scenes/authentication/VercelConnect.tsx	104	fetch	fetch('/api/vercel/connect/complete', {
+posthog/posthog	frontend/src/lib/integrations/VercelIntegrationSuffix.tsx	105	fetch	fetch(`/api/organizations/@current/integrations/${integration.id}/environment-mapping/`, {
+posthog/posthog	frontend/src/lib/components/TakeScreenshot/ScreenShotEditor.tsx	353	fetch	const res = await fetch(dataurl)
+reactioncommerce/reaction	packages/file-collections/src/node/RemoteUrlWorker.js	131	fetch	const response = await fetch(remoteURL);
+reactioncommerce/reaction	packages/api-plugin-products/src/utils/createHandle.js	16	find	const handleCount = await context.collections.Products.find({
+requarks/wiki	server/modules/rendering/core/renderer.mjs	130	query	const results = await WIKI.db.pages.query().column('id', 'path', 'locale').where(builder => {
+requarks/wiki	server/modules/rendering/core/renderer.mjs	165	query	await WIKI.db.pageLinks.query().insert(missingLinks.map(lnk => ({
+requarks/wiki	server/modules/rendering/core/renderer.mjs	172	query	await WIKI.db.pageLinks.query().insert({
+requarks/wiki	server/modules/rendering/core/renderer.mjs	188	query	await WIKI.db.pageLinks.query().delete().whereIn('id', _.map(outdatedLinks, 'id'))
+requarks/wiki	server/models/renderers.mjs	78	find	const rendererConfig = get(find(dbRenderers, ['module', renderer.key]), 'config', {})
+requarks/wiki	server/models/renderers.mjs	113	query	const renderersDb = await WIKI.db.renderers.query().where('isEnabled', true)
+requarks/wiki	server/models/renderers.mjs	116	find	const renderer = find(WIKI.data.renderers, ['key', rdr.module])
+requarks/wiki	server/graph/resolvers/rendering.mjs	9	find	const rendererInfo = _.find(WIKI.data.renderers, ['key', rdr.key]) || {}
+toeverything/AFFiNE	packages/frontend/media-capture-playground/web/components/saved-recording-item.tsx	762	fetch	const response = await fetch(`/api/recordings/${recording.wav}`, {
+toeverything/AFFiNE	packages/frontend/media-capture-playground/web/components/saved-recording-item.tsx	833	fetch	const response = await fetch(
+toeverything/AFFiNE	packages/frontend/media-capture-playground/web/components/global-record-button.tsx	26	fetch	fetch(endpoint, { method: 'POST' })
+toeverything/AFFiNE	packages/frontend/media-capture-playground/web/components/app-item.tsx	30	fetch	void fetch(`/api/apps/${recordingApp.processId}/stop`, {
+toeverything/AFFiNE	packages/frontend/media-capture-playground/web/components/app-item.tsx	36	fetch	void fetch(`/api/apps/${recordingApp.processId}/record`, {
+toeverything/AFFiNE	packages/frontend/core/src/mobile/pages/workspace/search.tsx	143	query	searchService.recentDocs.query(v);
+toeverything/AFFiNE	packages/frontend/core/src/mobile/pages/workspace/search.tsx	144	query	searchService.collections.query(v);
+toeverything/AFFiNE	packages/frontend/core/src/mobile/pages/workspace/search.tsx	145	query	searchService.docs.query(v);
+toeverything/AFFiNE	packages/frontend/core/src/mobile/pages/workspace/search.tsx	146	query	searchService.tags.query(v);
+toeverything/AFFiNE	packages/frontend/core/src/blocksuite/ai/actions/doc-handler.ts	241	find	const selection = host.selection.find(TextSelection);
+toeverything/AFFiNE	packages/frontend/apps/electron/src/main/protocol.ts	121	fetch	return net.fetch(pathToFileURL(filepath).toString(), clonedRequest);
+tooljet/tooljet	server/src/modules/apps/services/app-import-export.service.ts	2468	find	const moduleComponents = await manager.find(Component, {
+tooljet/tooljet	server/src/modules/app/module.ts	203	query	await this.tooljetDbManager.query("NOTIFY pgrst, 'reload schema'");
+tooljet/tooljet	frontend/src/modules/onboarding/services/onboarding.service.ce.js	66	fetch	return fetch(`${config.apiUrl}/onboarding/setup-account-from-token`, requestOptions)
+triggerdotdev/trigger.dev	references/nextjs-realtime/src/trigger/csv.ts	15	fetch	const response = await fetch(file.url);
+triggerdotdev/trigger.dev	packages/cli-v3/src/commands/deploy.ts	1051	fetch	fetch(uploadUrl, {
+triggerdotdev/trigger.dev	internal-packages/zod-worker/src/pgListen.server.ts	29	query	this.#poolClient.query(`LISTEN "${channelName}"`).then(null, (error) => {
+twentyhq/twenty	packages/twenty-website/src/app/_components/contributors/ProfileSharing.tsx	65	fetch	const response = await fetch(imageSrc);
+twentyhq/twenty	packages/twenty-server/src/modules/workflow/workflow-trigger/automated-trigger/listeners/workflow-database-event-trigger.listener.ts	350	find	const eventListeners = await workflowAutomatedTriggerRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/workflow/workflow-trigger/automated-trigger/crons/jobs/workflow-cron-trigger-cron.job.ts	49	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/workflow/workflow-trigger/automated-trigger/crons/jobs/workflow-cron-trigger-cron.job.ts	63	query	const workflowAutomatedCronTriggers = await this.coreDataSource.query(
+twentyhq/twenty	packages/twenty-server/src/modules/workflow/workflow-runner/workflow-run-queue/workspace-services/workflow-handle-staled-runs.workspace-service.ts	33	find	const staledWorkflowRuns = await workflowRunRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/workflow/workflow-runner/workflow-run-queue/jobs/workflow-clean-workflow-runs.job.ts	41	query	const workflowRunsToDelete = await this.dataSource.query(
+twentyhq/twenty	packages/twenty-server/src/modules/workflow/workflow-runner/workflow-run-queue/cron/jobs/workflow-handle-staled-runs.cron.job.ts	47	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/workflow/workflow-runner/workflow-run-queue/cron/jobs/workflow-clean-workflow-runs.cron.job.ts	51	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/workflow/common/workspace-services/workflow-common.workspace-service.ts	315	find	const workflowVersions = await workflowVersionRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/monitoring/crons/jobs/messaging-message-channel-sync-status-monitoring.cron.job.ts	42	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/monitoring/crons/jobs/messaging-message-channel-sync-status-monitoring.cron.job.ts	59	find	const messageChannels = await messageChannelRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/message-import-manager/jobs/messaging-ongoing-stale.job.ts	45	find	const messageChannels = await messageChannelRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/message-import-manager/crons/jobs/messaging-relaunch-failed-message-channels.cron.job.ts	45	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/message-import-manager/crons/jobs/messaging-relaunch-failed-message-channels.cron.job.ts	55	query	const failedMessageChannels = await this.coreDataSource.query(
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/message-import-manager/crons/jobs/messaging-ongoing-stale.cron.job.ts	37	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/message-import-manager/crons/jobs/messaging-messages-import.cron.job.ts	46	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/message-import-manager/crons/jobs/messaging-messages-import.cron.job.ts	58	query	const [messageChannels] = await this.coreDataSource.query(
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/message-import-manager/crons/jobs/messaging-message-list-fetch.cron.job.ts	41	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/message-import-manager/crons/jobs/messaging-message-list-fetch.cron.job.ts	53	query	const [messageChannels] = await this.coreDataSource.query(
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/blocklist-manager/jobs/messaging-blocklist-reimport-messages.job.ts	50	find	const messageChannels = await messageChannelRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/blocklist-manager/jobs/messaging-blocklist-item-delete-messages.job.ts	50	find	const blocklist = await blocklistRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/blocklist-manager/jobs/messaging-blocklist-item-delete-messages.job.ts	100	find	const messageChannels = await messageChannelRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/messaging/blocklist-manager/jobs/messaging-blocklist-item-delete-messages.job.ts	140	find	await messageChannelMessageAssociationRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/calendar-event-import-manager/jobs/calendar-ongoing-stale.job.ts	45	find	const calendarChannels = await calendarChannelRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/calendar-event-import-manager/crons/jobs/calendar-relaunch-failed-calendar-channels.cron.job.ts	45	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/calendar-event-import-manager/crons/jobs/calendar-relaunch-failed-calendar-channels.cron.job.ts	55	query	const failedCalendarChannels = await this.coreDataSource.query(
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/calendar-event-import-manager/crons/jobs/calendar-ongoing-stale.cron.job.ts	37	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/calendar-event-import-manager/crons/jobs/calendar-events-import.cron.job.ts	41	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/calendar-event-import-manager/crons/jobs/calendar-events-import.cron.job.ts	53	query	const [calendarChannels] = await this.coreDataSource.query(
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/calendar-event-import-manager/crons/jobs/calendar-event-list-fetch.cron.job.ts	43	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/calendar-event-import-manager/crons/jobs/calendar-event-list-fetch.cron.job.ts	55	query	const [calendarChannels] = await this.coreDataSource.query(
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/blocklist-manager/jobs/blocklist-reimport-calendar-events.job.ts	50	find	const calendarChannels = await calendarChannelRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/blocklist-manager/jobs/blocklist-item-delete-calendar-events.job.ts	49	find	const blocklist = await blocklistRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/blocklist-manager/jobs/blocklist-item-delete-calendar-events.job.ts	94	find	const calendarChannels = await calendarChannelRepository.find({
+twentyhq/twenty	packages/twenty-server/src/modules/calendar/blocklist-manager/jobs/blocklist-item-delete-calendar-events.job.ts	133	find	await calendarChannelEventAssociationRepository.find({
+twentyhq/twenty	packages/twenty-server/src/engine/workspace-manager/workspace-cleaner/crons/clean-suspended-workspaces.job.ts	28	find	const suspendedWorkspaceIds = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/engine/workspace-manager/workspace-cleaner/crons/clean-onboarding-workspaces.job.ts	32	find	const onboardingWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/engine/workspace-manager/workspace-cleaner/commands/clean-onboarding-workspaces.command.ts	46	find	const onboardingWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/engine/metadata-modules/object-permission/object-permission.service.ts	226	find	const objectMetadata = await this.objectMetadataRepository.find({
+twentyhq/twenty	packages/twenty-server/src/engine/core-modules/workspace/services/workspace.service.ts	490	find	const userWorkspaces = await this.userWorkspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/engine/core-modules/workspace/crons/jobs/check-custom-domain-valid-records.cron.job.ts	29	find	const workspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/engine/core-modules/public-domain/crons/jobs/check-public-domains-valid-records.cron.job.ts	28	find	const publicDomains = await this.publicDomainRepository.find({
+twentyhq/twenty	packages/twenty-server/src/engine/core-modules/logic-function/logic-function-trigger/triggers/cron/cron-trigger.cron.job.ts	37	find	const activeWorkspaces = await this.workspaceRepository.find({
+twentyhq/twenty	packages/twenty-server/src/engine/core-modules/logic-function/logic-function-trigger/triggers/cron/cron-trigger.cron.job.ts	48	find	await this.logicFunctionRepository.find({
+twentyhq/twenty	packages/twenty-sdk/src/front-component-renderer/remote/worker/remote-worker.ts	62	fetch	const response = await fetch(renderContext.componentUrl, {
+twentyhq/twenty	packages/twenty-front/src/modules/object-record/record-table/empty-state/components/RecordTableEmptyStateSoftDelete.tsx	34	find	const deletedFilter = currentRecordFilters.find(
+twentyhq/twenty	packages/twenty-front/src/modules/object-record/object-options-dropdown/hooks/useObjectOptionsForBoard.ts	178	find	availableColumnDefinitions.find(
+wekan/wekan	client/lib/inlinedform.js	32	find	const input = this.find('textarea,input[type=text]');
+wekan/wekan	client/lib/datepicker.js	50	find	const dateInput = this.find('#date');
+wekan/wekan	client/lib/datepicker.js	51	find	const timeInput = this.find('#time');
+wekan/wekan	client/components/swimlanes/swimlanes.js	368	find	const $handles = $parent.find('.js-list-handle');
+wekan/wekan	client/components/swimlanes/swimlanes.js	1020	find	const $handles = $parent.find('.js-list-handle');
+wekan/wekan	client/components/sidebar/sidebar.js	1471	find	this.find('.js-search-member-input').focus();
+wekan/wekan	client/components/main/editor.js	194	find	const fBtn = toolbar.find('.btn-fullscreen');
+wekan/wekan	client/components/lists/listBody.js	914	find	this.spinner = this.find('.sk-spinner-list');
+wekan/wekan	client/components/lists/list.js	40	find	const andNOthers = $cards.find('.js-minicard.is-checked').length - 1;
+wekan/wekan	client/components/import/import.js	299	find	this.find('.js-map-member input').focus();
+wekan/wekan	client/components/import/import.js	334	find	this.find('.js-search-member-input').focus();
+wekan/wekan	client/components/boards/boardHeader.js	253	find	const title = this.find('.js-new-board-title').value;

@@ -1,0 +1,437 @@
+{
+ "repositories": 51,
+ "client_applications": 65,
+ "repositories_with_one": 35,
+ "study07": {
+  "findings": 5305,
+  "repositories": 37,
+  "by_kind": {
+   "moment_import": 1868,
+   "barrel_import": 1388,
+   "cjs_require": 985,
+   "full_lodash_import": 952,
+   "namespace_import": 112
+  },
+  "by_class": {
+   "no-client": 2168,
+   "shaken": 1333,
+   "one-piece": 705,
+   "whole": 564,
+   "not-product": 441,
+   "type": 94
+  },
+  "libraries_in_applications": {
+   "whole": 11,
+   "one-piece": 26
+  },
+  "kind_and_class": {
+   "barrel_import shaken": 1297,
+   "moment_import no-client": 928,
+   "cjs_require no-client": 863,
+   "moment_import one-piece": 695,
+   "full_lodash_import whole": 547,
+   "full_lodash_import no-client": 310,
+   "moment_import not-product": 235,
+   "cjs_require not-product": 95,
+   "full_lodash_import not-product": 94,
+   "barrel_import type": 73,
+   "namespace_import no-client": 62,
+   "namespace_import shaken": 36,
+   "cjs_require whole": 17,
+   "barrel_import not-product": 13,
+   "moment_import type": 10,
+   "namespace_import type": 10,
+   "cjs_require one-piece": 10,
+   "barrel_import no-client": 5,
+   "namespace_import not-product": 4,
+   "full_lodash_import type": 1
+  },
+  "whole": {
+   "lodash": 516,
+   "underscore": 48
+  },
+  "one_piece": {
+   "moment": 545,
+   "moment-timezone": 159,
+   "jquery": 1
+  }
+ },
+ "core": {
+  "findings": 16715,
+  "repositories": 43,
+  "by_kind": {
+   "heavy-package-import": 16614,
+   "namespace-import": 101
+  },
+  "by_class": {
+   "no-client": 7994,
+   "whole": 2994,
+   "shaken": 1946,
+   "type": 1379,
+   "subpath": 912,
+   "one-piece": 747,
+   "not-product": 743
+  },
+  "libraries_in_applications": {
+   "whole": 27,
+   "one-piece": 41
+  },
+  "kind_and_class": {
+   "heavy-package-import no-client": 7925,
+   "heavy-package-import whole": 2993,
+   "heavy-package-import shaken": 1923,
+   "heavy-package-import type": 1372,
+   "heavy-package-import subpath": 911,
+   "heavy-package-import one-piece": 747,
+   "heavy-package-import not-product": 743,
+   "namespace-import no-client": 69,
+   "namespace-import shaken": 23,
+   "namespace-import type": 7,
+   "namespace-import whole": 1,
+   "namespace-import subpath": 1
+  },
+  "whole": {
+   "lodash": 2843,
+   "underscore": 90,
+   "validator": 58,
+   "crypto-js": 3
+  },
+  "one_piece": {
+   "moment": 572,
+   "axios": 122,
+   "chalk": 18,
+   "jquery": 18,
+   "core-js": 6,
+   "numeral": 6,
+   "request": 3,
+   "inquirer": 2
+  }
+ },
+ "applications": [
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "dir": "packages/fuselage-ui-kit",
+   "files": 399
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "dir": "apps/uikit-playground",
+   "files": 706
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "dir": "apps/meteor",
+   "files": 6482
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "dir": "apps/admin-x-design-system",
+   "files": 92
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "dir": "apps/admin-x-framework",
+   "files": 233
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "dir": "apps/admin-x-settings",
+   "files": 197
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "dir": "ghost/admin",
+   "files": 657
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "dir": "apps/admin",
+   "files": 742
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "dir": "apps/posts",
+   "files": 317
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "dir": "apps/shade",
+   "files": 70
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "dir": "apps/stats",
+   "files": 299
+  },
+  {
+   "repo": "activepieces/activepieces",
+   "dir": "",
+   "files": 1524
+  },
+  {
+   "repo": "apitable/apitable",
+   "dir": "packages/datasheet",
+   "files": 4165
+  },
+  {
+   "repo": "appsmithorg/appsmith",
+   "dir": "app/client",
+   "files": 4721
+  },
+  {
+   "repo": "baptisteArno/typebot.io",
+   "dir": "apps/landing-page",
+   "files": 512
+  },
+  {
+   "repo": "baptisteArno/typebot.io",
+   "dir": "apps/builder",
+   "files": 1708
+  },
+  {
+   "repo": "baptisteArno/typebot.io",
+   "dir": "apps/viewer",
+   "files": 952
+  },
+  {
+   "repo": "calcom/cal.com",
+   "dir": "example-apps/credential-sync",
+   "files": 173
+  },
+  {
+   "repo": "calcom/cal.com",
+   "dir": "apps/web",
+   "files": 2935
+  },
+  {
+   "repo": "documenso/documenso",
+   "dir": "apps/remix",
+   "files": 1614
+  },
+  {
+   "repo": "elastic/kibana",
+   "dir": "",
+   "files": 23379
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "dir": "apps/gauzy",
+   "files": 1755
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "dir": "",
+   "files": 56
+  },
+  {
+   "repo": "formbricks/formbricks",
+   "dir": "packages/surveys",
+   "files": 122
+  },
+  {
+   "repo": "formbricks/formbricks",
+   "dir": "apps/web",
+   "files": 1618
+  },
+  {
+   "repo": "growthbook/growthbook",
+   "dir": "packages/front-end",
+   "files": 1291
+  },
+  {
+   "repo": "hedgedoc/hedgedoc",
+   "dir": "frontend",
+   "files": 879
+  },
+  {
+   "repo": "highlight/highlight",
+   "dir": "highlight.io",
+   "files": 488
+  },
+  {
+   "repo": "highlight/highlight",
+   "dir": "packages/ui",
+   "files": 633
+  },
+  {
+   "repo": "highlight/highlight",
+   "dir": "frontend",
+   "files": 2043
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "dir": "packages/hoppscotch-selfhost-web",
+   "files": 822
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "dir": "packages/hoppscotch-sh-admin",
+   "files": 88
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "dir": "packages/hoppscotch-desktop",
+   "files": 798
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "dir": "packages/hoppscotch-common",
+   "files": 771
+  },
+  {
+   "repo": "immich-app/immich",
+   "dir": "web",
+   "files": 620
+  },
+  {
+   "repo": "infisical/infisical",
+   "dir": "frontend",
+   "files": 3487
+  },
+  {
+   "repo": "laurent22/joplin",
+   "dir": "packages/app-desktop",
+   "files": 443
+  },
+  {
+   "repo": "laurent22/joplin",
+   "dir": "packages/pdf-viewer",
+   "files": 596
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "dir": "packages/frontend",
+   "files": 1948
+  },
+  {
+   "repo": "lobehub/lobe-chat",
+   "dir": "",
+   "files": 4694
+  },
+  {
+   "repo": "logto-io/logto",
+   "dir": "packages/experience",
+   "files": 299
+  },
+  {
+   "repo": "logto-io/logto",
+   "dir": "packages/account",
+   "files": 87
+  },
+  {
+   "repo": "logto-io/logto",
+   "dir": "packages/console",
+   "files": 909
+  },
+  {
+   "repo": "louislam/uptime-kuma",
+   "dir": "",
+   "files": 452
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "dir": "packages/frontend/@n8n/design-system",
+   "files": 334
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "dir": "packages/@n8n/mcp-browser-extension",
+   "files": 349
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "dir": "packages/frontend/editor-ui",
+   "files": 2293
+  },
+  {
+   "repo": "nocodb/nocodb",
+   "dir": "packages/nocodb",
+   "files": 1204
+  },
+  {
+   "repo": "novuhq/novu",
+   "dir": "apps/dashboard",
+   "files": 2613
+  },
+  {
+   "repo": "outline/outline",
+   "dir": "",
+   "files": 1815
+  },
+  {
+   "repo": "overleaf/overleaf",
+   "dir": "services/web",
+   "files": 2172
+  },
+  {
+   "repo": "posthog/posthog",
+   "dir": "services/mcp",
+   "files": 209
+  },
+  {
+   "repo": "posthog/posthog",
+   "dir": "frontend",
+   "files": 4651
+  },
+  {
+   "repo": "requarks/wiki",
+   "dir": "ux",
+   "files": 150
+  },
+  {
+   "repo": "subnub/myDrive",
+   "dir": "",
+   "files": 251
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "dir": "packages/frontend/component",
+   "files": 331
+  },
+  {
+   "repo": "tooljet/tooljet",
+   "dir": "frontend",
+   "files": 2718
+  },
+  {
+   "repo": "triggerdotdev/trigger.dev",
+   "dir": "references/realtime-hooks-test",
+   "files": 297
+  },
+  {
+   "repo": "triggerdotdev/trigger.dev",
+   "dir": "references/d3-openai-agents",
+   "files": 295
+  },
+  {
+   "repo": "triggerdotdev/trigger.dev",
+   "dir": "references/realtime-streams",
+   "files": 298
+  },
+  {
+   "repo": "triggerdotdev/trigger.dev",
+   "dir": "references/nextjs-realtime",
+   "files": 331
+  },
+  {
+   "repo": "triggerdotdev/trigger.dev",
+   "dir": "references/d3-chat",
+   "files": 303
+  },
+  {
+   "repo": "triggerdotdev/trigger.dev",
+   "dir": "apps/webapp",
+   "files": 1618
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "dir": "packages/twenty-apps/community/linkedin-browser-extension/browser-extension",
+   "files": 746
+  },
+  {
+   "repo": "umami-software/umami",
+   "dir": "",
+   "files": 792
+  }
+ ]
+}

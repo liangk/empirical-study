@@ -1,0 +1,10 @@
+repo	file	first_line	line	first	second	label	note
+ether/etherpad-lite	src/node/hooks/express/tokenTransfer.ts	34	39	tp	fp-cheap	fp-cheap	ueberdb2 keeps the last 10,000 keys in memory, so the second answer does not leave the process (second reader, checked in ueberdb2 5.0.23)
+infisical/infisical	backend/src/ee/services/pam-domain/pam-domain-service.ts	189	241	tp	tp	tp	The metadata of the domain is read again when there was nothing to update
+infisical/infisical	backend/src/services/certificate-profile/certificate-profile-service.ts	346	371	tp	tp	tp	The policy is read to check its project, and read again to check the defaults
+infisical/infisical	backend/src/services/pki-sync/aws-certificate-manager/aws-certificate-manager-pki-sync-fns.ts	466	481	tp	tp	tp	The certificate is read again 15 lines later, in the loop over all certificates
+infisical/infisical	backend/src/services/secret/secret-fns.ts	996	1010	tp	tp	fp-other-run	The second only runs when a secret gets a new name, and none of the five callers passes one. Found after both readings, while writing it up
+nocodb/nocodb	packages/nocodb/src/helpers/columnHelpers.ts	591	594	tp	fp-other-run	fp-other-run	The same code as populateMeta.ts, in a function that nothing calls (second reader)
+nocodb/nocodb	packages/nocodb/src/helpers/populateMeta.ts	607	610	tp	tp	tp	Listed, thrown away and listed again. Only when the table has no primary key. Redis as above
+nocodb/nocodb	packages/nocodb/src/services/columns.service.ts	5674	5677	tp	tp	tp	The columns of the junction table are listed for each of its two columns. With Redis it is a round trip, without it the cache is in the process
+nocodb/nocodb	packages/nocodb/src/services/columns.service.ts	6721	6724	tp	tp	tp	The same as line 5677

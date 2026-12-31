@@ -1,0 +1,41 @@
+n	repo	file	line	method	code	label	note
+1	badges/shields	services/youtube/youtube-base.js	88	fetch	const json = await this.fetch({ id })	fp-cheap	the badge that is made from it is sent with cache headers
+2	twentyhq/twenty	packages/twenty-server/src/modules/calendar/calendar-event-import-manager/crons/jobs/calendar-event-list-fetch.cron.job.ts	43	find	const activeWorkspaces = await this.workspaceRepository.find({	fp-on-purpose	a scheduled job that asks once for the list as it is now
+3	twentyhq/twenty	packages/twenty-server/src/modules/messaging/monitoring/crons/jobs/messaging-message-channel-sync-status-monitoring.cron.job.ts	42	find	const activeWorkspaces = await this.workspaceRepository.find({	fp-on-purpose	a scheduled job that asks once for the list as it is now
+4	badges/shields	services/sonar/sonar-tech-debt.service.js	55	fetch	const json = await this.fetch({	fp-cheap	the badge that is made from it is sent with cache headers
+5	badges/shields	services/ossf-scorecard/ossf-scorecard.service.js	61	fetch	const { score } = await this.fetch({ host, orgName, repoName })	fp-cheap	the badge that is made from it is sent with cache headers
+6	badges/shields	services/dub/dub-version.service.js	32	fetch	const version = await this.fetch({ packageName })	fp-cheap	the badge that is made from it is sent with cache headers
+7	NodeBB/NodeBB	public/src/client/search.js	309	find	el.find('[component="user/filter/button"]').toggleClass(	fp-cheap	looks for an element on the page
+8	triggerdotdev/trigger.dev	packages/cli-v3/src/commands/deploy.ts	1051	fetch	fetch(uploadUrl, {	fp-changed	sends or deletes something; it is not a read
+9	badges/shields	services/chrome-web-store/chrome-web-store-rating.service.js	117	fetch	const chromeWebStore = await this.fetch({ storeId })	fp-cheap	the badge that is made from it is sent with cache headers
+10	badges/shields	services/reuse/reuse-compliance.service.js	49	fetch	const { status } = await this.fetch({ remote })	fp-cheap	the badge that is made from it is sent with cache headers
+11	Putaitu/hashbrown-cms	src/Client/Entity/View/ListItem/Project.js	63	request	await HashBrown.Service.RequestService.request('delete', 'projects/' + this.model.id + '/environments/' + environmentNam	fp-changed	sends or deletes something; it is not a read
+12	NodeBB/NodeBB	public/src/client/groups/memberlist.js	77	find	modal.find('#search-result').html(html);	fp-cheap	looks for an element on the page
+13	elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	213	find	const checkBox = find(testSubject);	fp-cheap	looks for an element on the page
+14	twentyhq/twenty	packages/twenty-server/src/modules/messaging/message-import-manager/crons/jobs/messaging-messages-import.cron.job.ts	46	find	const activeWorkspaces = await this.workspaceRepository.find({	fp-on-purpose	a scheduled job that asks once for the list as it is now
+15	NodeBB/NodeBB	public/src/admin/modules/dashboard-line-graph.js	177	find	targetEl.find('option[value="range"]').text(formData.startRange + ' - ' + formData.endRange);	fp-cheap	looks for an element on the page
+16	Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/AddEnvironment.js	29	request	await HashBrown.Service.RequestService.request('post', 'projects/' + this.model.id + '/environments/new', {	fp-changed	sends or deletes something; it is not a read
+17	NodeBB/NodeBB	public/src/modules/categorySearch.js	105	find	const bsDropdown = bootstrap.Dropdown.getInstance(el.find('.dropdown-toggle').get(0));	fp-cheap	looks for an element on the page
+18	Putaitu/hashbrown-cms	src/Client/Entity/View/Modal/DeleteProject.js	23	request	await HashBrown.Service.RequestService.request('delete', 'projects/' + this.model.id);	fp-changed	sends or deletes something; it is not a read
+19	twentyhq/twenty	packages/twenty-website/src/app/_components/contributors/ProfileSharing.tsx	65	fetch	const response = await fetch(imageSrc);	fp-cheap	an image, which the browser keeps
+20	NodeBB/NodeBB	public/src/modules/uploader.js	48	find	const fileInput = uploadModal.find('#fileInput');	fp-cheap	looks for an element on the page
+21	elastic/kibana	x-pack/platform/plugins/shared/cases/server/workflows/steps/find_cases.ts	30	find	const response = await casesClient.cases.find(findRequest);	unsure	what somebody searches for; nothing says how old an answer may be
+22	NodeBB/NodeBB	public/src/admin/manage/tags.js	101	find	newName: modal.find('[data-name="value"]').val(),	fp-cheap	looks for an element on the page
+23	posthog/posthog	nodejs/src/cdp/legacy-plugins/_destinations/rudderstack-posthog/index.ts	245	fetch	await fetch(global.dataPlaneUrl, {	fp-changed	sends or deletes something; it is not a read
+24	overleaf/overleaf	services/web/frontend/js/features/project-list/hooks/use-tag.tsx	55	find	const tag = find(tags, ['_id', tagId])	fp-cheap	looks in an array
+25	elastic/kibana	x-pack/platform/plugins/shared/streams/server/routes/internal/streams/time_series/route.ts	58	query	Builder.expression.query([	fp-cheap	builds a query
+26	wekan/wekan	client/lib/inlinedform.js	32	find	const input = this.find('textarea,input[type=text]');	fp-cheap	looks for an element on the page
+27	calcom/cal.com	apps/web/app/api/social/og/image/route.tsx	40	fetch	fetch(new URL("/fonts/cal.ttf", WEBAPP_URL)).then((res) => res.arrayBuffer()),	unsure	a font file for every picture. It never changes, but the framework may keep it already
+28	TryGhost/Ghost	apps/portal/src/data-attributes.js	405	fetch	return fetch(`${siteUrl}/members/api/session`, {	fp-on-purpose	the session as it is now
+29	elastic/kibana	src/platform/packages/shared/kbn-test-jest-helpers/src/testbed/testbed.ts	258	find	const table = find(tableTestSubject);	fp-cheap	looks for an element on the page
+30	TryGhost/Ghost	apps/portal/src/data-attributes.js	464	fetch	return fetch(`${siteUrl}/members/api/subscriptions/${subscriptionId}/`, {	fp-changed	sends or deletes something; it is not a read
+31	calcom/cal.com	packages/app-store/zoomvideo/api/callback.ts	19	fetch	const result = await fetch(	fp-changed	exchanges a code that works once
+32	calcom/cal.com	packages/app-store/dub/api/callback.ts	38	fetch	const result = await fetch(codeExchangeUrl, {	fp-changed	exchanges a code that works once
+33	elastic/kibana	x-pack/solutions/observability/plugins/synthetics/server/routes/settings/private_locations/get_location_monitors.ts	55	find	const locationMonitors = await soClient.find({	unsure	what somebody searches for; nothing says how old an answer may be
+34	calcom/cal.com	packages/app-store/webex/api/callback.ts	69	findMany	const existingCredentialWebexVideo = await prisma.credential.findMany({	fp-on-purpose	looks for what exists just before it writes
+35	toeverything/AFFiNE	packages/frontend/media-capture-playground/web/components/app-item.tsx	36	fetch	void fetch(`/api/apps/${recordingApp.processId}/record`, {	fp-changed	sends or deletes something; it is not a read
+36	calcom/cal.com	packages/app-store/salesforce/lib/CrmService.ts	938	query	const leadQuery = (await conn.query(	fp-on-purpose	a lead as it is now, before a booking is written
+37	TryGhost/Ghost	ghost/core/core/server/data/importer/importers/data/base.js	267	find	existingUser = _.find(this.requiredExistingData.users, {id: userFromFile.id.toString()});	fp-cheap	looks in an array
+38	appsmithorg/appsmith	app/client/src/components/editorComponents/form/fields/DropdownField.tsx	32	find	const obj = _.find(props.options, (o) => {	fp-cheap	looks in an array
+39	elastic/kibana	x-pack/platform/plugins/shared/streams/server/routes/internal/streams/time_series/route.ts	79	query	const response = await scopedClusterClient.asCurrentUser.esql.query({	unsure	what somebody searches for; nothing says how old an answer may be
+40	calcom/cal.com	example-apps/credential-sync/pages/api/setTokenInCalCom.ts	32	fetch	const result = await fetch(	fp-changed	exchanges a code that works once
