@@ -1,0 +1,161 @@
+rule	repo	file	line	first	second	label	note
+payload/unbounded-query	erxes/erxes	apps/api/src/modules/automations/runs.ts	40	fp-bounded-by-key	fp-bounded-by-key	fp-bounded-by-key	Rows are matched on (automationId, version), the table's primary key, from a list the caller passes.
+payload/unbounded-query	docmost/docmost	apps/server/src/core/attachment/services/attachment.service.ts	561	unsure	fp-bounded-by-key	fp-bounded-by-key	An avatar upload deletes the previous avatar attachment, so a user has one by construction.
+payload/unbounded-query	Dokploy/dokploy	packages/server/src/utils/notifications/docker-cleanup.ts	27	unsure	unsure	unsure	Notification channels an organisation configures; nothing in the code caps them.
+payload/unbounded-query	FlowiseAI/Flowise	packages/server/src/utils/buildAgentflow.ts	2318	tp	tp	tp	Loads every chat message of the chat or session, which grows with use.
+payload/unbounded-query	advplyr/audiobookshelf	server/utils/queries/adminStats.js	13	tp	tp	tp	Loads every playback session of all users in a year.
+payload/unbounded-query	mfts/papermark	pages/api/teams/[teamId]/index.ts	126	tp	tp	tp	Loads every blob-stored document of a team with its versions and pages.
+payload/unbounded-query	freeCodeCamp/freeCodeCamp	api/src/exam-environment/routes/exam-environment.ts	968	tp	tp	tp	All exam attempts of a user; retakes add rows and only a wait time separates them, no cap.
+payload/unbounded-query	karakeep-app/karakeep	apps/workers/workers/backupWorker.ts	48	tp	tp	tp	A daily job loads every user with backups enabled.
+payload/unbounded-query	seerr-team/seerr	server/lib/notifications/agents/email.ts	348	tp	tp	tp	Loads the whole user table to pick admins in memory.
+payload/unbounded-query	CapSoftware/Cap	apps/web/lib/video-edit-operation.ts	108	unsure	fp-bounded-by-key	fp-bounded-by-key	videoId is the primary key of video_processing_jobs, so at most one row.
+payload/unbounded-query	hcengineering/platform	services/gmail/pod-gmail/src/message/v1/message.ts	94	unsure	unsure	unsure	Attachments of one email message; few in practice but nothing in the code caps them.
+payload/unbounded-query	ghostfolio/ghostfolio	apps/api/src/services/activities/activities.service.ts	445	tp	tp	tp	Reads the distinct assets over all of a user's activities, which grows with use.
+payload/unbounded-query	hcengineering/platform	server/account/src/utils.ts	602	fp-bounded-elsewhere	fp-bounded-elsewhere	fp-bounded-elsewhere	A limit of 1 is passed as the third argument of find.
+payload/unbounded-query	plankanban/planka	server/db/upgrade.js	694	fp-not-served	fp-not-served	fp-not-served	One-off database upgrade script.
+payload/unbounded-query	CapSoftware/Cap	apps/web/lib/infra-credit-reversal.ts	211	unsure	tp	tp	All refund and adjustment transactions of a credit account, filtered in memory afterwards.
+payload/unbounded-query	bluesky-social/atproto	packages/pds/src/actor-store/blob/transactor.ts	275	fp-bounded-by-key	tp	tp	The blob ids are chunked, but one blob can be linked from any number of space records, as the comment says.
+payload/unbounded-query	linkwarden/linkwarden	apps/web/lib/api/controllers/tags/bulkTagDelete.ts	28	tp	tp	tp	Loads the id of every link that has any of the user's tags.
+payload/unbounded-query	plankanban/planka	server/db/upgrade.js	772	fp-not-served	fp-not-served	fp-not-served	One-off database upgrade script.
+payload/unbounded-query	Fallenbagel/jellyseerr	server/lib/refreshToken.ts	10	tp	tp	tp	A scheduled job loads every user with a Plex token.
+payload/unbounded-query	ItzCrazyKns/Perplexica	src/app/api/chats/route.ts	5	tp	tp	tp	Returns every chat in the table.
+payload/unbounded-query	midday-ai/midday	packages/db/src/queries/insights.ts	1236	tp	tp	tp	All draft invoices of a team, no limit.
+payload/unbounded-query	midday-ai/midday	packages/db/src/queries/reports.ts	2190	tp	tp	tp	All recurring income transactions of a team over six months.
+payload/unbounded-query	boxyhq/saas-starter-kit	delete-team.js	160	fp-not-served	fp-not-served	fp-not-served	Command line script for deleting a team.
+payload/unbounded-query	openstatusHQ/openstatus	packages/services/src/notification/internal.ts	34	fp-bounded-by-key	fp-bounded-by-key	fp-bounded-by-key	Lookup by the notification's primary key, ended with .get().
+payload/unbounded-query	danny-avila/LibreChat	packages/data-schemas/src/methods/listingModeration.ts	1285	unsure	fp-bounded-by-key	fp-bounded-by-key	A unique index on (tenantId, listingId, type) leaves one takedown job per listing.
+payload/unbounded-query	linkwarden/linkwarden	apps/web/lib/api/controllers/tags/mergeTags.ts	27	tp	tp	tp	Loads the id of every link that carries the merged tags.
+payload/unbounded-query	maybe-finance/maybe-archive	libs/server/features/src/email/email.processor.ts	53	tp	tp	tp	An email job loads every user whose trial ends within three days, which grows with the user base.
+payload/unbounded-query	advplyr/audiobookshelf	server/managers/RssFeedManager.js	18	unsure	tp	tp	Server start loads every RSS feed row.
+payload/unbounded-query	danny-avila/LibreChat	packages/data-schemas/src/methods/usedFiles.ts	112	fp-bounded-by-key	tp	tp	All files a user has in a batch of conversations; the conversations are batched but the files are not limited.
+payload/unbounded-query	teableio/teable	packages/v2/adapter-table-repository-postgres/src/record/computed/activity/PostgresComputedActivityReader.ts	794	unsure	fp-bounded-by-key	fp-bounded-by-key	One activity row per computed field of one table, so bounded by the table's fields.
+payload/unbounded-query	Dokploy/dokploy	packages/server/src/utils/notifications/database-backup.ts	43	unsure	unsure	unsure	Notification channels an organisation configures; nothing in the code caps them.
+payload/unbounded-query	plankanban/planka	server/db/upgrade.js	546	fp-not-served	fp-not-served	fp-not-served	One-off database upgrade script.
+payload/unbounded-query	Chocobozzz/PeerTube	server/core/models/runner/runner-job.ts	328	fp-bounded-elsewhere	fp-bounded-elsewhere	fp-bounded-elsewhere	The query object built above carries offset and limit from the API parameters.
+payload/unbounded-query	seerr-team/seerr	server/lib/notifications/agents/telegram.ts	268	tp	tp	tp	Loads the whole user table to pick admins in memory.
+payload/unbounded-query	lukevella/rallly	apps/web/src/features/space/member/mutations.ts	294	tp	tp	tp	All scheduled events a user created in a space.
+payload/unbounded-query	advplyr/audiobookshelf	server/utils/queries/userStats.js	15	tp	tp	tp	All of a user's playback sessions in a year.
+payload/unbounded-query	civitai/civitai	apps/moderator/src/lib/server/training-moderation.service.ts	204	fp-bounded-by-key	unsure	unsure	Versions of a limited page of models; versions per model are few in practice but not capped here.
+payload/unbounded-query	refly-ai/refly	apps/api/src/modules/action/action.service.ts	116	tp	unsure	unsure	Messages of one action result version; few in practice but nothing caps them.
+payload/unbounded-query	freeCodeCamp/freeCodeCamp	api/src/exam-environment/routes/exam-environment.ts	1100	tp	tp	tp	All attempts of a user at one exam; retakes add rows and nothing caps them.
+payload/unbounded-query	civitai/civitai	apps/moderator/src/lib/server/cases/case-link.ts	45	fp-bounded-by-key	fp-bounded-by-key	fp-bounded-by-key	Matches two public references, and public_ref is unique.
+payload/large-return	openstatusHQ/openstatus	packages/services/src/page/lookup.ts	21	fp-bounded-by-key	fp-bounded-by-key	fp-bounded-by-key	Lookup by the page's primary key, ended with .get().
+payload/large-return	standardnotes/server	packages/auth/src/Infra/TypeORM/TypeORMRevokedSessionRepository.ts	48	tp	tp	tp	All revoked sessions of a user, a table that grows with use.
+payload/large-return	simstudioai/sim	apps/sim/lib/mothership/agent-cli/project-file-write-transport.integration.ts	201	fp-not-served	fp-not-served	fp-not-served	Helper inside an integration test file.
+payload/large-return	nocobase/nocobase	dev/db/playground/server/services/orders.ts	23	fp-not-served	fp-not-served	fp-not-served	Service of a development playground app, not of the product.
+payload/large-return	lukevella/rallly	apps/web/src/features/poll/data.ts	989	tp	tp	tp	All comments of a poll, no limit.
+payload/large-return	Chocobozzz/PeerTube	server/core/models/actor/actor-follow.ts	600	tp	tp	tp	A clean-up job loads every follow with a score of zero or less.
+payload/large-return	simstudioai/sim	apps/sim/lib/table/application/row-audit.integration.ts	209	fp-not-served	fp-not-served	fp-not-served	Helper inside an integration test file.
+payload/large-return	mfts/papermark	ee/features/conversations/lib/api/messages/index.ts	113	tp	tp	tp	All unread messages over a user's conversations.
+payload/large-return	civitai/civitai	src/server/services/knights/sampling.ts	327	fp-bounded-by-key	fp-bounded-by-key	fp-bounded-by-key	Post ids are chunked by 200 and a post holds at most 20 images; image ids are chunked too.
+payload/large-return	Openpanel-dev/openpanel	packages/core/src/modules/custom-event/custom-event.service.ts	20	unsure	unsure	unsure	Custom events a project configures; nothing in the code caps them.
+payload/large-return	nocobase/nocobase	packages/plugins/app-plugin-notification-web-push/server/subscriptions.ts	207	unsure	fp-bounded-by-key	fp-bounded-by-key	A user's devices are capped by the maxDevices check in save.
+payload/large-return	openstatusHQ/openstatus	packages/services/src/escalation/list-run-events.ts	24	tp	unsure	unsure	Event log of one escalation run; few in practice but nothing caps it.
+payload/large-return	mfts/papermark	ee/features/conversations/lib/api/messages/index.ts	136	tp	tp	tp	All unread messages over a viewer's conversations.
+payload/large-return	boxyhq/saas-starter-kit	models/session.ts	16	unsure	tp	tp	Its only caller asks for all sessions of a user, and nothing limits them.
+payload/large-return	simstudioai/sim	apps/sim/lib/workspace-source/application/staging.integration.ts	178	fp-not-served	fp-not-served	fp-not-served	Helper inside an integration test file.
+payload/large-return	Chocobozzz/PeerTube	server/core/models/application/upload-image.ts	109	unsure	fp-bounded-by-key	fp-bounded-by-key	Four image types per actor, and replacing one deletes the old rows, so few by construction.
+payload/large-return	civitai/civitai	packages/civitai-db-queries/src/hot-reads-5.db.ts	133	tp	unsure	unsure	Version ids of one model; few in practice but nothing caps them.
+payload/large-return	Chocobozzz/PeerTube	server/core/models/runner/runner-job.ts	266	tp	tp	tp	A watchdog job loads every stalled runner job with no limit.
+payload/large-return	nocobase/nocobase	packages/plugins/app-plugin-notification-web-push/server/subscriptions.ts	204	tp	fp-not-served	fp-not-served	Only tests call enabled(); no server code path uses it.
+payload/large-return	langfuse/langfuse	packages/shared/src/server/media-deletion.ts	81	tp	tp	tp	A retention job loads all expired media of a project.
+payload/large-return	karakeep-app/karakeep	packages/trpc/models/feeds.repo.ts	50	unsure	fp-bounded-by-key	fp-bounded-by-key	Feeds per user are capped by maxRssFeedsPerUser (default 1000) when one is created.
+payload/large-return	simstudioai/sim	apps/sim/lib/auth/lifecycle-audit.integration.ts	116	fp-not-served	fp-not-served	fp-not-served	Helper inside an integration test file.
+payload/large-return	openstatusHQ/openstatus	packages/services/src/escalation/internal.ts	93	fp-bounded-by-key	fp-bounded-by-key	fp-bounded-by-key	Lookup by workspace and idempotency key, which have a unique index, ended with .get().
+payload/large-return	docmost/docmost	apps/server/src/database/repos/page/page-permission.repo.ts	992	fp-bounded-by-key	fp-bounded-by-key	fp-bounded-by-key	Rows are matched on page primary keys passed by the caller.
+payload/large-return	refly-ai/refly	apps/api/src/modules/tool-call/tool-call.service.ts	198	tp	unsure	unsure	Tool calls of one sandbox execution; few in practice but nothing caps them.
+payload/large-return	erxes/erxes	apps/api/src/modules/assistant/works/escalations.service.ts	63	tp	tp	tp	All active members with a permission; the slice of the user table grows with the organisation.
+payload/large-return	nocobase/nocobase	packages/plugins/app-plugin-knowledge/server/services/store.ts	390	tp	tp	tp	All documents of the given spaces, no limit.
+payload/large-return	midday-ai/midday	packages/db/src/queries/transactions.ts	2009	tp	tp	tp	All transactions of a bank account.
+payload/large-return	refly-ai/refly	apps/api/src/modules/tool-call/tool-call.service.ts	183	tp	unsure	unsure	Tool calls of one action result version; few in practice but nothing caps them.
+payload/large-return	Chocobozzz/PeerTube	server/core/models/runner/runner-job.ts	277	unsure	fp-bounded-by-key	fp-bounded-by-key	Children are the follow-up transcoding jobs of one video job, set by the fixed list of resolutions.
+payload/api-response	langfuse/langfuse	web/src/features/datasets/server/dataset-router.ts	663	tp	tp	tp	A tRPC procedure returns all runs of a dataset.
+payload/api-response	civitai/civitai	src/server/services/challenge.service.ts	3783	tp	tp	tp	A tRPC procedure returns every challenge event, a table that keeps growing.
+payload/api-response	openstatusHQ/openstatus	packages/services/src/chat-session/internal.ts	20	fp-bounded-by-key	fp-bounded-by-key	fp-bounded-by-key	Lookup by the chat session's primary key, ended with .get().
+payload/api-response	advplyr/audiobookshelf	server/managers/RssFeedManager.js	415	unsure	tp	tp	The feeds endpoint returns every open feed with its episodes.
+payload/api-response	mfts/papermark	pages/api/teams/[teamId]/documents/search.ts	46	tp	tp	tp	Search returns every team document whose name matches, no limit.
+payload/api-response	Peppermint-Lab/peppermint	apps/api/src/controllers/ticket.ts	470	tp	tp	tp	Endpoint returns every unassigned open ticket.
+payload/api-response	Peppermint-Lab/peppermint	apps/api/src/controllers/users.ts	17	tp	tp	tp	Endpoint returns every internal user.
+payload/api-response	Peppermint-Lab/peppermint	apps/api/src/controllers/ticket.ts	443	tp	tp	tp	Endpoint returns every completed ticket.
+payload/api-response	Dokploy/dokploy	apps/dokploy/server/api/routers/notification.ts	494	unsure	unsure	unsure	Notification channels an organisation configures; nothing in the code caps them.
+payload/api-response	civitai/civitai	apps/moderator/src/lib/server/moderation-memory.service.ts	35	tp	tp	tp	All moderator notes on a user, an append-style log with no limit, returned by the user-memory endpoint.
+payload/api-response	tegonhq/tegon	apps/server/src/modules/conversation-history/conversation-history.service.ts	69	tp	tp	tp	A controller returns the whole history of a conversation.
+payload/api-response	civitai/civitai	src/server/services/model-cover.service.ts	181	fp-not-a-response	unsure	unsure	Versions of one model; few in practice but nothing caps them.
+payload/api-response	midday-ai/midday	packages/db/src/queries/tracker-entries.ts	269	fp-bounded-by-key	unsure	unsure	Entries of a team on the dates of the request; few in practice but nothing caps them.
+payload/api-response	advplyr/audiobookshelf	server/controllers/UserController.js	35	tp	tp	tp	Endpoint returns every user.
+payload/api-response	tegonhq/tegon	apps/server/src/modules/people/people.service.ts	56	tp	tp	tp	A controller returns every person, optionally of one company.
+payload/api-response	pawelmalak/flame	controllers/bookmarks/getAllBookmarks.js	20	tp	tp	tp	Endpoint returns every bookmark.
+payload/api-response	nocobase/nocobase	dev/db/playground/server/routes/customers.ts	16	fp-not-served	fp-not-served	fp-not-served	Route of a development playground app, not of the product.
+payload/api-response	nocobase/nocobase	dev/db/playground/server/routes/customers.ts	32	fp-not-served	fp-not-served	fp-not-served	Route of a development playground app, not of the product.
+payload/api-response	mfts/papermark	pages/api/teams/[teamId]/workflow-links.ts	37	tp	tp	tp	Endpoint returns every active link of a team.
+payload/api-response	ItzCrazyKns/Perplexica	src/app/api/chats/[id]/route.ts	20	tp	tp	tp	Endpoint returns every message of a chat.
+payload/api-response	civitai/civitai	apps/moderator/src/lib/server/user-signals.service.ts	230	unsure	unsure	unsure	Social links of one user; few in practice but nothing caps them.
+payload/api-response	simstudioai/sim	apps/sim/lib/table/jobs/service.ts	405	fp-bounded-elsewhere	unsure	unsure	Running exports plus those of the last ten minutes; few in practice but there is no cap.
+payload/api-response	midday-ai/midday	packages/db/src/queries/tracker-entries.ts	41	tp	unsure	unsure	Time entries of a team on one date; few in practice but nothing caps them.
+payload/api-response	Peppermint-Lab/peppermint	apps/api/src/controllers/ticket.ts	416	tp	tp	tp	Endpoint returns every open ticket of a user.
+payload/api-response	Dokploy/dokploy	apps/dokploy/server/api/routers/user.ts	520	tp	tp	tp	Returns every session, of all users for an owner, no limit.
+payload/api-response	midday-ai/midday	packages/db/src/queries/accounting-sync.ts	150	tp	tp	tp	transactionIds is optional for the MCP tool, so it returns every sync record of the team.
+payload/api-response	tegonhq/tegon	apps/server/src/modules/issues/issues.service.ts	846	tp	tp	tp	A controller returns every issue that matches the filter.
+payload/api-response	nocobase/nocobase	dev/db/playground/server/routes/contacts.ts	17	fp-not-served	fp-not-served	fp-not-served	Route of a development playground app, not of the product.
+payload/api-response	mfts/papermark	pages/api/webhooks/services/[...path]/index.ts	304	tp	tp	tp	The webhook endpoint returns every link of a team.
+payload/api-response	Dokploy/dokploy	apps/dokploy/server/api/routers/notification.ts	1002	unsure	unsure	unsure	Notification channels an organisation configures; nothing in the code caps them.
+payload/deep-include	usertour/usertour	apps/server/src/modules/admin/services/admin.service.ts	479	tp	tp	tp	project, users, user, files; the members of a project have no limit.
+payload/deep-include	civitai/civitai	src/server/services/comics/public-comics.service.ts	688	tp	tp	tp	chapters, panels, image; chapters and panels are to-many without a limit.
+payload/deep-include	usertour/usertour	apps/server/src/modules/delivery/services/event-tracking.service.ts	928	tp	tp	tp	version, versionOnLocalization, localization, plus all events of the session; the to-many ones have no limit.
+payload/deep-include	advplyr/audiobookshelf	server/utils/queries/libraryItemsBookFilters.js	1232	tp	tp	tp	bookSeries, book, libraryItem; the books of a series have no limit.
+payload/deep-include	dubinc/dub	apps/web/app/app.dub.co/(invites)/[slug]/invite/page.tsx	51	tp	tp	tp	project, users, user; the members have no limit.
+payload/deep-include	civitai/civitai	src/server/routers/comics.router.ts	1433	tp	tp	tp	chapters, panels, image; chapters and panels are to-many without a limit.
+payload/deep-include	mfts/papermark	pages/api/links/download/dataroom-document.ts	41	fp-to-one	fp-to-one	fp-to-one	(dataroomId, documentId) is unique, so documents gives one row, and versions has take 1.
+payload/deep-include	advplyr/audiobookshelf	server/utils/queries/libraryItemsBookFilters.js	732	tp	tp	tp	bookSeries, book, libraryItem and authors; bookSeries has no limit.
+payload/deep-include	mfts/papermark	ee/features/conversations/lib/trigger/conversation-message-notification.ts	19	fp-to-one	fp-to-one	fp-to-one	viewer is to-one, views has take 1 and link is to-one.
+payload/deep-include	mfts/papermark	pages/api/links/[id]/annotations.ts	22	tp	tp	tp	document, annotations, images; annotations and images have no limit.
+payload/deep-include	advplyr/audiobookshelf	server/models/Playlist.js	47	tp	tp	tp	playlistMediaItems, book, authors and series; the items have no limit.
+payload/deep-include	langfuse/langfuse	web/src/features/rbac/server/allMembersRoutes.ts	154	tp	tp	tp	groupMemberships, group, roleAssignments; memberships and assignments have no limit, only the member preview has.
+payload/deep-include	langfuse/langfuse	packages/shared/src/in-app-agent/server/automationExecution.ts	37	tp	tp	tp	groupMemberships, group, roleAssignments; both to-many relations have no limit.
+payload/deep-include	dubinc/dub	apps/web/app/(ee)/api/cron/domains/renewal-reminders/route.ts	45	tp	tp	tp	project, users, user; the owners of a workspace have no limit.
+payload/deep-include	Dokploy/dokploy	packages/server/src/services/project.ts	150	tp	tp	tp	environments, applications and other services, server; both to-many levels have no limit.
+payload/deep-include	civitai/civitai	src/server/routers/comics.router.ts	3136	tp	tp	tp	references, reference, images, image; references and images have no limit.
+payload/deep-include	usertour/usertour	apps/server/src/modules/analytics/services/analytics.service.ts	2339	tp	tp	tp	bizUser, bizUsersOnCompany, bizCompany, plus all events of each session, without a limit.
+payload/deep-include	dubinc/dub	apps/web/app/(ee)/api/workflows/renew-domains/route.ts	240	tp	tp	tp	workspace, users, user; the owners have no limit.
+payload/deep-include	lukevella/rallly	apps/web/src/features/scheduled-event/data.ts	593	fp-to-one	fp-to-one	fp-to-one	scheduledEvent is to-one, polls has take 1 and user is to-one.
+payload/deep-include	langfuse/langfuse	worker/src/features/batchAction/handleBatchActionJob.ts	583	tp	tp	tp	assignments, evaluator, versions; versions has take 1 but assignments has no limit.
+payload/deep-include	mfts/papermark	lib/trigger/export-visits.ts	502	tp	tp	tp	documents, document, versions; documents and versions have no limit.
+payload/deep-include	refly-ai/refly	apps/api/src/modules/skill-package/skill-package-executor.service.ts	101	tp	tp	tp	skillPackage, workflows, dependencies; workflows and dependencies have no limit.
+payload/deep-include	civitai/civitai	src/server/routers/comics.router.ts	1695	tp	tp	tp	chapters, panels, image; chapters and panels are to-many without a limit.
+payload/deep-include	langfuse/langfuse	web/src/server/auth.ts	898	tp	tp	tp	organizationMemberships, organization, projects; memberships and projects have no limit.
+payload/deep-include	advplyr/audiobookshelf	server/utils/queries/libraryFilters.js	261	tp	tp	tp	bookSeries, book, libraryItem; the books of a series have no limit.
+payload/deep-include	Dokploy/dokploy	packages/server/src/services/project-export-import/queries.ts	47	tp	tp	tp	environments, compose and databases, domains and mounts, all to-many without a limit.
+payload/deep-include	Dokploy/dokploy	packages/server/src/services/schedule.ts	147	fp-to-one	fp-to-one	fp-to-one	Every relation is to-one: application, environment, project, server, organization.
+payload/deep-include	Dokploy/dokploy	packages/server/src/services/server.ts	217	tp	tp	tp	applications and other services, environment, project; the services of a server have no limit.
+payload/deep-include	openstatusHQ/openstatus	packages/services/src/public-status-page/get-report.ts	21	tp	tp	tp	statusReportsToPageComponents, pageComponent, monitor; components and updates have no limit.
+payload/deep-include	openstatusHQ/openstatus	packages/services/src/public-status-page/get-maintenance.ts	21	tp	tp	tp	maintenancesToPageComponents, pageComponent, monitor; components and updates have no limit.
+payload/select-star	teableio/teable	packages/v2/adapter-table-repository-postgres/src/record/data-query/compileCursorRecords.ts	313	fp-not-returned	fp-not-returned	fp-not-returned	The star is in an inner CTE; the outer query selects a listed set of columns.
+payload/select-star	dubinc/dub	apps/web/lib/planetscale/get-domain-via-edge.ts	18	tp	tp	tp	Runs SELECT * on Domain by slug and returns the row.
+payload/select-star	Openpanel-dev/openpanel	packages/core/src/modules/chart/src/retention.sql.ts	101	fp-not-returned	fp-not-returned	fp-not-returned	The star is in an inner subquery; the outer query returns only date and a user count.
+payload/select-star	maybe-finance/maybe-archive	libs/server/features/src/account/account-query.service.ts	160	fp-not-returned	fp-not-returned	fp-not-returned	The star is in a subquery of a CTE; the outer query lists its columns.
+payload/select-star	dubinc/dub	apps/web/lib/planetscale/get-shortlink-via-edge.ts	6	tp	tp	tp	Runs SELECT * on Link by short link and returns the row.
+payload/select-star	hcengineering/platform	services/telegram-bot/pod-telegram-bot/src/db.ts	148	tp	tp	tp	Runs SELECT * on the channels table and returns the rows.
+payload/select-star	evershopcommerce/evershop	packages/evershop/src/modules/pageBuilder/services/loadActiveOps.ts	57	tp	tp	tp	Runs SELECT op.* on changeset_operation and returns the rows.
+payload/select-star	tegonhq/tegon	apps/server/src/modules/replication/replication.service.ts	107	tp	tp	tp	Runs SELECT * on the pg_replication_slots catalog and reads the rows.
+payload/select-star	nocobase/nocobase	packages/plugins/app-plugin-knowledge/server/extension/sqlite-vec/backend.ts	234	tp	tp	tp	Runs SELECT * on the control table and reads the row.
+payload/select-star	dubinc/dub	apps/web/lib/planetscale/get-link-via-edge.ts	26	tp	tp	tp	Runs SELECT * on Link by domain and key and returns the row.
+payload/select-star	misskey-dev/misskey	packages/backend/src/server/api/endpoints/admin/get-index-stats.ts	42	tp	tp	tp	Runs SELECT * on the pg_indexes catalog and returns the rows.
+payload/select-star	Openpanel-dev/openpanel	packages/core/src/modules/session/src/sql.ts	305	tp	tp	tp	Query fragment that selects every column of the sessions table for the session query.
+payload/select-star	medplum/medplum	packages/server/src/fhir/operations/db-configure-indexes.ts	201	tp	tp	tp	Reads every column of the temporary table that the operation filled.
+payload/select-star	Openpanel-dev/openpanel	packages/core/src/modules/event/src/sql.ts	399	tp	tp	tp	Query fragment that selects every column of the bot events table.
+payload/select-star	erxes/erxes	apps/api/src/modules/leads/report.ts	55	fp-not-returned	fp-not-returned	fp-not-returned	The star is in a CTE; the outer query returns only aggregates.
+payload/select-star	nocobase/nocobase	packages/plugins/app-plugin-knowledge/server/extension/pgvector/backend.ts	270	tp	tp	tp	Runs SELECT * on the control table and reads the row.
+payload/select-star	civitai/civitai	src/server/services/app-access-request.service.ts	172	fp-not-returned	fp-not-returned	fp-not-returned	SELECT * is over a CTE whose RETURNING clause already lists the columns.
+payload/select-star	simstudioai/sim	packages/db/public-share-ownership-lock-contention.integration.ts	77	fp-not-served	fp-not-served	fp-not-served	Statement inside an integration test file.
+payload/select-star	simstudioai/sim	apps/sim/lib/people/repository.ts	585	fp-not-returned	fp-not-returned	fp-not-returned	The stars are in inner CTEs; the outer query lists its columns.
+payload/select-star	simstudioai/sim	apps/sim/lib/billing/usage-rollup/maintenance.ts	152	fp-not-returned	fp-not-returned	fp-not-returned	The star is over a two-column subquery used only in a row comparison.
+payload/select-star	teableio/teable	packages/v2/adapter-table-repository-postgres/src/record/computed/reliability/PostgresComputedReliabilityStore.ts	225	tp	tp	tp	Runs select i.* on the issue table and returns the rows.
+payload/select-star	CapSoftware/Cap	packages/database/loops/jobs.ts	31	tp	tp	tp	Runs SELECT * on loops_sync_jobs and returns the jobs.
+payload/select-star	civitai/civitai	src/server/jobs/prepare-leaderboard.ts	520	fp-not-returned	fp-not-returned	fp-not-returned	SELECT * is over the image_scores CTE that the leaderboard query itself defines.
+payload/select-star	gristlabs/grist-core	app/server/lib/DocStorage.ts	420	tp	fp-not-served	fp-not-served	Statement inside a document storage migration.
+payload/select-star	langfuse/langfuse	web/src/features/prompts/server/routers/promptRouter.ts	1806	fp-not-returned	fp-not-returned	fp-not-returned	p.* is in a CTE; the outer query selects a passed column list.
+payload/select-star	gristlabs/grist-core	app/server/lib/DocStorage.ts	257	fp-not-served	fp-not-served	fp-not-served	Statement inside a document storage migration.
+payload/select-star	Openpanel-dev/openpanel	packages/core/src/modules/profile/src/sql.ts	523	tp	tp	tp	Query fragment that selects every column of a profile's sessions.
+payload/select-star	evershopcommerce/evershop	packages/evershop/src/lib/metafield/definition.ts	110	tp	tp	tp	Runs SELECT * on metafield_definition and returns the rows.
+payload/select-star	hcengineering/platform	services/telegram-bot/pod-telegram-bot/src/db.ts	155	tp	tp	tp	Runs SELECT * on the channels table and returns the row.
+payload/select-star	evershopcommerce/evershop	packages/evershop/src/modules/promotion/services/landingPage/replaceHomepage.ts	278	tp	tp	tp	Runs SELECT * on landing_page by uuid and reads the row.

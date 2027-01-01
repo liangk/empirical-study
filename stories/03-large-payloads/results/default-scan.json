@@ -1,0 +1,587 @@
+{
+ "applications": 51,
+ "notFinished": [],
+ "files": 221228,
+ "findings": 1402,
+ "notChecked": 0,
+ "notCheckedPercent": 0,
+ "notCheckedPercentMedian": 0,
+ "score": {
+  "lowest": 90,
+  "median": 99,
+  "highest": 100
+ },
+ "byCategory": {
+  "n1": 486,
+  "payload": 396,
+  "index": 237,
+  "redos": 124,
+  "blocking-io": 118,
+  "memory": 27,
+  "bundle": 14
+ },
+ "byRule": {
+  "n1/query-in-loop": 486,
+  "payload/unbounded-query": 236,
+  "index/missing-fk-index": 209,
+  "blocking-io/sync-file-operation": 117,
+  "redos/dangerous-pattern": 114,
+  "payload/deep-include": 81,
+  "payload/select-star": 53,
+  "index/missing-filter-index": 28,
+  "payload/api-response": 26,
+  "bundle/whole-library": 14,
+  "memory/missing-effect-cleanup": 10,
+  "redos/regex-user-input": 10,
+  "memory/missing-event-removal": 7,
+  "memory/missing-subscription": 7,
+  "memory/missing-lifecycle-cleanup": 2,
+  "blocking-io/sync-zlib-operation": 1,
+  "memory/missing-timer-cleanup": 1
+ },
+ "perApplication": [
+  {
+   "repo": "nocodb/nocodb",
+   "files": 1724,
+   "score": 99,
+   "rules": {
+    "n1/query-in-loop": 29,
+    "redos/dangerous-pattern": 2,
+    "payload/unbounded-query": 4,
+    "payload/select-star": 10
+   }
+  },
+  {
+   "repo": "directus/directus",
+   "files": 1888,
+   "score": 100,
+   "rules": {
+    "memory/missing-event-removal": 1,
+    "payload/unbounded-query": 1,
+    "n1/query-in-loop": 10,
+    "bundle/whole-library": 1
+   }
+  },
+  {
+   "repo": "calcom/cal.com",
+   "files": 4448,
+   "score": 98,
+   "rules": {
+    "n1/query-in-loop": 25,
+    "index/missing-fk-index": 58,
+    "payload/api-response": 1,
+    "payload/deep-include": 26,
+    "index/missing-filter-index": 8,
+    "payload/unbounded-query": 20,
+    "redos/dangerous-pattern": 1
+   }
+  },
+  {
+   "repo": "documenso/documenso",
+   "files": 1740,
+   "score": 97,
+   "rules": {
+    "n1/query-in-loop": 22,
+    "index/missing-fk-index": 21,
+    "payload/unbounded-query": 5,
+    "index/missing-filter-index": 2,
+    "payload/deep-include": 20
+   }
+  },
+  {
+   "repo": "infisical/infisical",
+   "files": 6504,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 38,
+    "payload/unbounded-query": 1,
+    "redos/dangerous-pattern": 4,
+    "payload/select-star": 1
+   }
+  },
+  {
+   "repo": "logto-io/logto",
+   "files": 4571,
+   "score": 100,
+   "rules": {
+    "blocking-io/sync-file-operation": 1,
+    "redos/dangerous-pattern": 2,
+    "payload/select-star": 9
+   }
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "files": 8483,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 42,
+    "payload/api-response": 1,
+    "redos/dangerous-pattern": 12,
+    "payload/unbounded-query": 9,
+    "payload/deep-include": 8,
+    "payload/select-star": 2
+   }
+  },
+  {
+   "repo": "novuhq/novu",
+   "files": 5118,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 11,
+    "payload/unbounded-query": 25,
+    "redos/dangerous-pattern": 6,
+    "bundle/whole-library": 1
+   }
+  },
+  {
+   "repo": "posthog/posthog",
+   "files": 6455,
+   "score": 100,
+   "rules": {
+    "redos/dangerous-pattern": 9,
+    "payload/select-star": 5
+   }
+  },
+  {
+   "repo": "reactioncommerce/reaction",
+   "files": 1473,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 9
+   }
+  },
+  {
+   "repo": "tooljet/tooljet",
+   "files": 4350,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 10,
+    "memory/missing-lifecycle-cleanup": 1,
+    "payload/unbounded-query": 1,
+    "payload/deep-include": 2,
+    "payload/select-star": 1
+   }
+  },
+  {
+   "repo": "triggerdotdev/trigger.dev",
+   "files": 2093,
+   "score": 95,
+   "rules": {
+    "n1/query-in-loop": 17,
+    "index/missing-fk-index": 81,
+    "index/missing-filter-index": 2,
+    "payload/deep-include": 15,
+    "payload/unbounded-query": 4
+   }
+  },
+  {
+   "repo": "umami-software/umami",
+   "files": 821,
+   "score": 100,
+   "rules": {
+    "redos/dangerous-pattern": 1,
+    "n1/query-in-loop": 1
+   }
+  },
+  {
+   "repo": "appsmithorg/appsmith",
+   "files": 5038,
+   "score": 100,
+   "rules": {
+    "redos/dangerous-pattern": 4,
+    "memory/missing-effect-cleanup": 3
+   }
+  },
+  {
+   "repo": "louislam/uptime-kuma",
+   "files": 294,
+   "score": 98,
+   "rules": {
+    "blocking-io/sync-file-operation": 5,
+    "memory/missing-lifecycle-cleanup": 1
+   }
+  },
+  {
+   "repo": "growthbook/growthbook",
+   "files": 2141,
+   "score": 99,
+   "rules": {
+    "blocking-io/sync-file-operation": 17,
+    "payload/api-response": 4,
+    "redos/dangerous-pattern": 2,
+    "payload/unbounded-query": 14,
+    "n1/query-in-loop": 3,
+    "bundle/whole-library": 1
+   }
+  },
+  {
+   "repo": "lightdash/lightdash",
+   "files": 3147,
+   "score": 99,
+   "rules": {
+    "n1/query-in-loop": 37,
+    "payload/api-response": 3,
+    "blocking-io/sync-file-operation": 1,
+    "payload/unbounded-query": 10,
+    "redos/dangerous-pattern": 6,
+    "bundle/whole-library": 1,
+    "payload/select-star": 2
+   }
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "files": 7310,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 6,
+    "memory/missing-event-removal": 1,
+    "redos/regex-user-input": 7,
+    "redos/dangerous-pattern": 5,
+    "bundle/whole-library": 1
+   }
+  },
+  {
+   "repo": "NodeBB/NodeBB",
+   "files": 813,
+   "score": 100,
+   "rules": {
+    "redos/dangerous-pattern": 1,
+    "redos/regex-user-input": 1,
+    "n1/query-in-loop": 1
+   }
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "files": 3151,
+   "score": 99,
+   "rules": {
+    "memory/missing-event-removal": 1,
+    "n1/query-in-loop": 19,
+    "blocking-io/sync-file-operation": 1,
+    "bundle/whole-library": 2,
+    "redos/dangerous-pattern": 2,
+    "payload/unbounded-query": 11,
+    "redos/regex-user-input": 1,
+    "payload/select-star": 1
+   }
+  },
+  {
+   "repo": "Budibase/budibase",
+   "files": 1827,
+   "score": 99,
+   "rules": {
+    "blocking-io/sync-file-operation": 6,
+    "n1/query-in-loop": 6,
+    "bundle/whole-library": 1,
+    "redos/dangerous-pattern": 3,
+    "payload/unbounded-query": 1
+   }
+  },
+  {
+   "repo": "HabitRPG/habitica",
+   "files": 754,
+   "score": 99,
+   "rules": {
+    "n1/query-in-loop": 10,
+    "blocking-io/sync-file-operation": 1,
+    "payload/unbounded-query": 12
+   }
+  },
+  {
+   "repo": "IMA-WorldHealth/bhima",
+   "files": 1124,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 7,
+    "payload/select-star": 13
+   }
+  },
+  {
+   "repo": "Countly/countly-server",
+   "files": 897,
+   "score": 90,
+   "rules": {
+    "blocking-io/sync-file-operation": 76,
+    "redos/dangerous-pattern": 3,
+    "payload/unbounded-query": 6,
+    "n1/query-in-loop": 8,
+    "redos/regex-user-input": 1
+   }
+  },
+  {
+   "repo": "Putaitu/hashbrown-cms",
+   "files": 270,
+   "score": 100,
+   "rules": {}
+  },
+  {
+   "repo": "activepieces/activepieces",
+   "files": 8600,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 3,
+    "payload/unbounded-query": 1,
+    "payload/select-star": 4
+   }
+  },
+  {
+   "repo": "apitable/apitable",
+   "files": 4789,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 10,
+    "memory/missing-effect-cleanup": 2,
+    "redos/dangerous-pattern": 2,
+    "payload/unbounded-query": 1
+   }
+  },
+  {
+   "repo": "baptisteArno/typebot.io",
+   "files": 1949,
+   "score": 99,
+   "rules": {
+    "redos/dangerous-pattern": 3,
+    "n1/query-in-loop": 1,
+    "index/missing-fk-index": 18,
+    "index/missing-filter-index": 1,
+    "payload/unbounded-query": 2,
+    "bundle/whole-library": 1
+   }
+  },
+  {
+   "repo": "formbricks/formbricks",
+   "files": 1689,
+   "score": 99,
+   "rules": {
+    "n1/query-in-loop": 5,
+    "index/missing-fk-index": 6,
+    "memory/missing-event-removal": 1,
+    "payload/deep-include": 3,
+    "index/missing-filter-index": 3,
+    "payload/unbounded-query": 5
+   }
+  },
+  {
+   "repo": "hedgedoc/hedgedoc",
+   "files": 1134,
+   "score": 100,
+   "rules": {
+    "memory/missing-effect-cleanup": 2,
+    "n1/query-in-loop": 2,
+    "payload/unbounded-query": 3,
+    "redos/dangerous-pattern": 1
+   }
+  },
+  {
+   "repo": "immich-app/immich",
+   "files": 716,
+   "score": 99,
+   "rules": {
+    "memory/missing-event-removal": 2,
+    "n1/query-in-loop": 7,
+    "payload/unbounded-query": 4
+   }
+  },
+  {
+   "repo": "ether/etherpad-lite",
+   "files": 234,
+   "score": 99,
+   "rules": {
+    "blocking-io/sync-file-operation": 2,
+    "n1/query-in-loop": 1
+   }
+  },
+  {
+   "repo": "lobehub/lobe-chat",
+   "files": 4780,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 16,
+    "payload/api-response": 7,
+    "payload/unbounded-query": 20,
+    "redos/dangerous-pattern": 1,
+    "payload/select-star": 1
+   }
+  },
+  {
+   "repo": "ever-co/ever-gauzy",
+   "files": 7754,
+   "score": 100,
+   "rules": {
+    "memory/missing-subscription": 7,
+    "payload/api-response": 9,
+    "n1/query-in-loop": 23,
+    "blocking-io/sync-file-operation": 1,
+    "payload/unbounded-query": 18,
+    "payload/deep-include": 1,
+    "redos/dangerous-pattern": 3
+   }
+  },
+  {
+   "repo": "highlight/highlight",
+   "files": 2255,
+   "score": 100,
+   "rules": {
+    "memory/missing-effect-cleanup": 2,
+    "blocking-io/sync-zlib-operation": 1,
+    "bundle/whole-library": 2
+   }
+  },
+  {
+   "repo": "mojaloop/central-ledger",
+   "files": 369,
+   "score": 99,
+   "rules": {
+    "n1/query-in-loop": 3,
+    "payload/unbounded-query": 2
+   }
+  },
+  {
+   "repo": "outline/outline",
+   "files": 1877,
+   "score": 99,
+   "rules": {
+    "memory/missing-effect-cleanup": 1,
+    "n1/query-in-loop": 32,
+    "bundle/whole-library": 2,
+    "payload/unbounded-query": 16,
+    "payload/deep-include": 1
+   }
+  },
+  {
+   "repo": "overleaf/overleaf",
+   "files": 2862,
+   "score": 100,
+   "rules": {
+    "memory/missing-event-removal": 1,
+    "payload/unbounded-query": 10,
+    "n1/query-in-loop": 2
+   }
+  },
+  {
+   "repo": "requarks/wiki",
+   "files": 188,
+   "score": 99,
+   "rules": {
+    "blocking-io/sync-file-operation": 1,
+    "n1/query-in-loop": 1,
+    "payload/unbounded-query": 3
+   }
+  },
+  {
+   "repo": "subnub/myDrive",
+   "files": 251,
+   "score": 99,
+   "rules": {
+    "n1/query-in-loop": 3
+   }
+  },
+  {
+   "repo": "timeoff-management/application",
+   "files": 158,
+   "score": 99,
+   "rules": {
+    "payload/unbounded-query": 4,
+    "payload/deep-include": 1
+   }
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "files": 6054,
+   "score": 99,
+   "rules": {
+    "n1/query-in-loop": 13,
+    "index/missing-fk-index": 12,
+    "payload/api-response": 1,
+    "redos/dangerous-pattern": 2,
+    "payload/unbounded-query": 10,
+    "index/missing-filter-index": 10
+   }
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "files": 11659,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 31,
+    "payload/deep-include": 4,
+    "payload/unbounded-query": 7,
+    "payload/select-star": 4
+   }
+  },
+  {
+   "repo": "wekan/wekan",
+   "files": 409,
+   "score": 99,
+   "rules": {
+    "n1/query-in-loop": 6,
+    "redos/dangerous-pattern": 2
+   }
+  },
+  {
+   "repo": "laurent22/joplin",
+   "files": 2215,
+   "score": 100,
+   "rules": {
+    "redos/dangerous-pattern": 2,
+    "n1/query-in-loop": 7,
+    "payload/unbounded-query": 2
+   }
+  },
+  {
+   "repo": "thelounge/thelounge",
+   "files": 195,
+   "score": 97,
+   "rules": {
+    "blocking-io/sync-file-operation": 4,
+    "memory/missing-timer-cleanup": 1
+   }
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "files": 890,
+   "score": 98,
+   "rules": {
+    "index/missing-fk-index": 13,
+    "index/missing-filter-index": 2,
+    "payload/unbounded-query": 1,
+    "n1/query-in-loop": 2,
+    "bundle/whole-library": 1
+   }
+  },
+  {
+   "repo": "elastic/kibana",
+   "files": 62835,
+   "score": 100,
+   "rules": {
+    "blocking-io/sync-file-operation": 1,
+    "redos/dangerous-pattern": 27,
+    "n1/query-in-loop": 5
+   }
+  },
+  {
+   "repo": "badges/shields",
+   "files": 1202,
+   "score": 99,
+   "rules": {
+    "redos/dangerous-pattern": 8
+   }
+  },
+  {
+   "repo": "PipedreamHQ/pipedream",
+   "files": 19613,
+   "score": 100,
+   "rules": {
+    "n1/query-in-loop": 2
+   }
+  },
+  {
+   "repo": "cnpm/cnpmjs.org",
+   "files": 117,
+   "score": 99,
+   "rules": {
+    "payload/unbounded-query": 3
+   }
+  }
+ ]
+}

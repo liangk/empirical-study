@@ -286,6 +286,40 @@ Sequelize `include` alternative where eager loading applies.
 immich-app/immich's `asset.repository.ts` case needs no explanation: a method named
 `deleteBulkMetadata()` runs one `DELETE` per item inside its own loop.
 
+## Step 9 — Does it belong in a default scan? (2027-01-01)
+
+Steps 3 to 7 asked whether a finding is a query that runs once per round. That was right 212 times in 213. But a seed
+script passes that test too. The later stories ask for more: a rule runs by default only if at least half of its findings are
+worth changing, on code that it was not built on. The criteria for that (`eval/default-scan-criteria.md`) were written
+before any finding was read.
+
+**On 51 applications used for tuning, about one in three was worth changing** (first reading of 60 findings). About 26 of the
+60 were in migrations, seeds, scripts and other tooling. The rest looped over a fixed list, already asked for a block of rows,
+or waited for a request in each round.
+
+**What changed.** Those findings are still made, and marked so that a default scan leaves them out. They show with
+`--category n1`. Calls that send nothing are not reported at all: `raw()` as a piece of a query, MongoDB bulk
+operations, IndexedDB, and `model.get('field')`.
+
+**The score.** From the 52 applications of the caching story, the 6 on this story's candidate list were left out. In the other
+46 the rule makes 1,440 findings, 866 of them in a default scan. 80 were drawn, at most 4 from one application:
+
+| Label | |
+|---|---:|
+| **`tp`** | **42 of 80 (53%)** |
+| `fp-few` | 13 |
+| `fp-item-work` | 9 |
+| `fp-tooling` | 7 |
+| `fp-not-a-query` | 6 |
+| `fp-batched` | 3 |
+
+The bar was half, so the rule stays on, with little to spare. With 80 findings the real share could be anywhere from about 42
+to 63%. Two readers, the second without seeing the first labels, agree on real or not for 75 (kappa 0.87). The other five are
+settled the second one's way: it found limits that the first had missed, such as a cap of 5 invitations in another file. The first
+reader alone had 47.
+
+After the scoring, `regex.exec()` and integration tests were taken out. That has not been scored again.
+
 ## Reproducing this from scratch
 
 ```bash

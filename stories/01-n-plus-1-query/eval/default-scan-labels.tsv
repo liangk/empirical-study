@@ -1,0 +1,81 @@
+repo	file	line	first	second	label	note
+hcengineering/platform	server-plugins/card-resources/src/index.ts	992	tp	tp	tp	Trigger looks up one card by id per transaction; one findAll with $in would load them.
+simstudioai/sim	apps/sim/lib/credential-groups/__integration__/asker-account.integration.ts	240	fp-tooling	fp-tooling	fp-tooling	Setup code of an integration test.
+Openpanel-dev/openpanel	packages/core/src/modules/profile/profile-deletion.service.ts	673	tp	tp	tp	One updateMany per deletion request with its own session ids; one bulk update could do it.
+karakeep-app/karakeep	apps/workers/workers/importWorker.ts	513	tp	tp	tp	Counts and updates per import session; a grouped count and an IN update would do the same.
+Chocobozzz/PeerTube	server/core/lib/job-queue/handlers/video-stats.ts	28	tp	tp	tp	Loads a video and inserts a stats row per video id; an IN lookup and a bulk insert would do.
+Fallenbagel/jellyseerr	server/entity/DiscoverSlider.ts	18	fp-few	fp-few	fp-few	Iterates the constant defaultSliders list at startup.
+sct/overseerr	server/routes/settings/discover.ts	17	tp	tp	tp	One findOne and one save per slider in the request body, which has no cap.
+danny-avila/LibreChat	packages/data-schemas/src/methods/discord/application.ts	94	fp-item-work	fp-item-work	fp-item-work	Repeats only while the owner it just wrote has changed, so each round depends on the read before.
+advplyr/audiobookshelf	server/scanner/LibraryScanner.js	400	fp-item-work	fp-item-work	fp-item-work	Each round scans the files of a library folder, so the library lookup is not what it waits for.
+tegonhq/tegon	apps/webapp/src/store/integration-accounts/save-data.ts	12	fp-not-a-query	fp-not-a-query	fp-not-a-query	The named update is an in-memory MobX store; the other call is a put to the browser's IndexedDB copy.
+evershopcommerce/evershop	packages/evershop/src/modules/catalog/api/createVariantGroup/[bodyParser]saveGroup.js	20	tp	tp	tp	Selects the options of each attribute sent in the request; one IN query would do.
+tegonhq/tegon	apps/webapp/src/store/action/save-data.ts	12	fp-not-a-query	fp-not-a-query	fp-not-a-query	The named update is an in-memory MobX store; the other call is a put to the browser's IndexedDB copy.
+simstudioai/sim	apps/sim/lib/knowledge/__integration__/workspace-lifecycle.integration.ts	55	fp-tooling	fp-tooling	fp-tooling	Cleanup in the afterEach of an integration test.
+teableio/teable	apps/nestjs-backend/src/features/dashboard/dashboard.service.ts	798	tp	tp	tp	Inserts one plugin install per round on import; ids are made in code so a bulk insert works.
+CapSoftware/Cap	apps/web/lib/developer-transcript-store.ts	1267	tp	fp-item-work	fp-item-work	Each round claims one stale transcript and then deletes its files from object storage.
+nocobase/nocobase	packages/plugins/app-plugin-agents/server/core/runs/sweeper.ts	257	fp-batched	fp-few	fp-few	Iterates the subject kinds registered in code, and the query inside runs per page of 200 runs.
+Mailtrain-org/mailtrain	server/models/settings.js	44	fp-few	fp-few	fp-few	Only the seven keys of the constant allowedKeys set reach the query.
+docmost/docmost	apps/server/src/core/page/services/page.service.ts	968	tp	tp	tp	Loads each moved or orphaned page by id; one IN query would do.
+lukevella/rallly	apps/web/src/features/poll/mutations.ts	1429	tp	tp	tp	Updates the start time of each legacy date option; one statement with a value per row would do.
+bluesky-social/atproto	packages/bsky/src/data-plane/server/indexing/plugins/post.ts	185	fp-few	fp-few	fp-few	separateEmbeds returns at most two embeds for a post.
+open-condo-software/condo	apps/condo/domains/meter/tasks/deleteReadingsOfDeletedMeter.js	21	fp-item-work	fp-item-work	fp-item-work	The Keystone model update runs hooks, validation and history for each reading.
+docmost/docmost	apps/server/src/core/page/transclusion/transclusion.service.ts	74	tp	tp	tp	Inserts or updates one row per transclusion in the page; insertMany exists in the repo.
+seerr-team/seerr	server/subscriber/MediaRequestSubscriber.ts	1065	tp	tp	tp	Saves the same approved status for every season of a request; one IN update would do.
+lukevella/rallly	apps/web/src/features/webhook/mutations.ts	211	tp	tp	tp	One conditional update per due delivery, up to 100; one update with IN and RETURNING would claim them.
+docmost/docmost	apps/server/src/core/page/services/trash-cleanup.service.ts	35	fp-batched	fp-batched	fp-batched	One select per workspace, a tenant with its own retention date, followed by a cleanup per page.
+evershopcommerce/evershop	packages/evershop/src/modules/catalog/api/variantSearch/loadVariants.js	72	tp	tp	tp	Selects the attributes of each variant by product id; one IN query would do.
+danny-avila/LibreChat	packages/data-schemas/src/models/plugins/mongoMeili.ts	1340	fp-not-a-query	fp-not-a-query	fp-not-a-query	The map only merges search hits with rows already loaded in one query before it.
+open-condo-software/condo	packages/keystone/databaseAdapters/adapters/BalancingReplicaKnexAdapter/adapter.js	182	fp-not-a-query	fp-not-a-query	fp-not-a-query	Closes the connection pools; no query is sent.
+misskey-dev/misskey	packages/backend/src/core/AntennaService.ts	295	tp	tp	tp	Updates one antenna per round; one statement with a value per row would do.
+simstudioai/sim	apps/sim/lib/billing/sponsorships/team-issue.integration.ts	2346	fp-tooling	fp-tooling	fp-tooling	Helper of an integration test file.
+FlowiseAI/Flowise	packages/server/src/enterprise/middleware/passport/SessionPersistance.ts	126	fp-not-a-query	fp-not-a-query	fp-not-a-query	Executes a Redis pipeline for a scan page of session keys; no database query.
+langfuse/langfuse	worker/src/ee/usageThresholds/bulkUpdates.ts	65	tp	tp	tp	One organization update per item inside each chunk; the values could go in one bulk statement.
+Dokploy/dokploy	packages/server/src/services/git-provider.ts	32	tp	tp	tp	Looks up the owner and updates the providers per organization; one IN lookup and one update with values would do.
+refly-ai/refly	apps/api/src/modules/credit/credit.service.ts	808	tp	tp	tp	One balance update per recharge record in the transaction; one statement with values would do.
+ghostfolio/ghostfolio	apps/api/src/services/data-provider/manual/manual.service.ts	160	tp	tp	tp	Finds the latest market data per symbol; a DISTINCT ON or lateral join would do it in one query.
+standardnotes/server	packages/auth/src/Domain/UseCase/RenewSharedSubscriptions/RenewSharedSubscriptions.ts	35	tp	fp-few	fp-few	Accepted invitations of one subscription are capped by MAX_NUMBER_OF_INVITES = 5.
+hcengineering/platform	server-plugins/tracker-resources/src/index.ts	217	tp	tp	tp	Trigger runs a findAll per issue or time report transaction; ids could go in one $in query.
+FlowiseAI/Flowise	packages/server/src/enterprise/services/login-method.service.ts	147	fp-few	fp-few	fp-few	The providers are the four SSO providers that the settings page lists literally.
+misskey-dev/misskey	packages/backend/src/misc/reset-db.ts	15	fp-tooling	fp-tooling	fp-tooling	Resets the database for tests; the only caller throws unless NODE_ENV is test.
+ghostfolio/ghostfolio	apps/api/src/services/queues/data-gathering/data-gathering.service.ts	104	fp-item-work	fp-item-work	fp-item-work	Each profile first waits for the data enhancers, which call external services, and then is upserted.
+standardnotes/server	packages/scheduler/src/Domain/UseCase/UpdatePredicateStatus/UpdatePredicateStatus.ts	18	fp-few	fp-few	fp-few	A job is created with a single predicate and only those with the given name are saved.
+Budibase/server	packages/server/src/api/controllers/row/staticFormula.ts	63	fp-few	fp-few	fp-few	Iterates the tables with formulas related to one table, bounded by its schema and not by rows.
+bluesky-social/atproto	packages/bsky/src/data-plane/server/indexing/processor.ts	260	fp-batched	fp-batched	fp-batched	Each round is a chunk of 500 notifications inserted in one statement.
+maybe-finance/maybe-archive	libs/server/features/src/providers/teller/teller.etl.ts	142	tp	tp	tp	One account upsert per bank account from the provider; a bulk upsert would do.
+CapSoftware/Cap	apps/web/workflows/transfer-organization-content.ts	367	tp	tp	tp	Selects and inserts per folder of the plan with ids made beforehand; IN and a bulk insert would do.
+misskey-dev/misskey	packages/backend/src/core/CustomEmojiService.ts	220	tp	tp	tp	Updates the aliases of each emoji in the request; one statement with values would do.
+Openpanel-dev/openpanel	packages/core/src/modules/report/report.service.ts	440	tp	tp	tp	One layout upsert per report in the request; a bulk upsert would do.
+standardnotes/server	packages/revisions/src/Domain/UseCase/CopyRevisions/CopyRevisions.ts	26	tp	tp	tp	Inserts one copy per revision; a bulk insert would do.
+boxyhq/jackson	npm/src/sso-traces/index.ts	174	tp	tp	tp	Deletes stale traces one by one although the store has deleteMany.
+advplyr/audiobookshelf	server/Database.js	801	tp	tp	tp	Startup cleanup deletes duplicate progress rows one by one; one IN delete would do.
+refly-ai/refly	apps/api/src/modules/canvas/canvas.service.ts	1181	tp	tp	tp	Selects the steps of each result; one query over all result ids and versions would do.
+nocobase/nocobase	packages/plugins/app-plugin-api-keys/server/system-keys.ts	1033	fp-item-work	fp-item-work	fp-item-work	Each notice is delivered to its manager and the result is recorded as it goes.
+gristlabs/grist-core	app/server/utils/gristify.ts	104	fp-tooling	fp-tooling	fp-tooling	Command line utility that strips Grist tables from a SQLite file.
+gristlabs/grist-core	app/server/lib/DocStorage.ts	1716	fp-few	fp-batched	fp-batched	One CREATE INDEX per table and column; such statements can't be merged.
+langfuse/langfuse	web/src/features/models/server/publicApiModelService.ts	123	tp	tp	tp	Creates one price row per usage type in the request; createMany would do.
+misskey-dev/misskey	packages/backend/src/core/ReactionsBufferingService.ts	169	tp	tp	tp	One reactions update per buffered note; a TODO above the loop asks to merge them into one SQL.
+sct/overseerr	server/entity/DiscoverSlider.ts	18	fp-few	fp-few	fp-few	Iterates the constant defaultSliders list at startup.
+Chocobozzz/PeerTube	server/core/models/video/video-live-schedule.ts	56	tp	fp-few	fp-few	Validation caps the schedules of a live at 10.
+boxyhq/jackson	npm/src/directory-sync/batch-events/queue.ts	238	tp	tp	tp	Deletes each delivered event of a batch by id although the store has deleteMany.
+hcengineering/platform	plugins/training-resources/src/actions/trainingReleaseAction.ts	27	fp-not-a-query	fp-few	fp-few	A comment says there are only 0 or 1 released versions; the update is also staged until commit.
+boxyhq/jackson	npm/src/controller/api.ts	771	fp-item-work	fp-item-work	fp-item-work	Each deletion is followed by a webhook HTTP request for that connection.
+Fallenbagel/jellyseerr	server/lib/scanners/sonarr/index.ts	337	fp-item-work	fp-item-work	fp-item-work	Each show is first checked against the Sonarr servers over HTTP before it is saved.
+Mailtrain-org/mailtrain	server/setup/knex/fixes/fix-20190726150000_shorten_field_column_names.js	56	fp-tooling	fp-tooling	fp-tooling	One-off fix script for a migration.
+linkwarden/linkwarden	apps/web/lib/api/controllers/tags/createOrUpdateTags.ts	11	tp	tp	tp	One upsert per tag in the request, which has no cap; a bulk upsert would do.
+langfuse/langfuse	web/src/__e2e__/ai-gateway/gatewayE2eHarness.ts	1023	fp-tooling	fp-tooling	fp-tooling	Restores state in an end-to-end test harness.
+Openpanel-dev/openpanel	packages/core/src/modules/assistant/src/persistence.ts	94	tp	fp-few	fp-few	A chat turn saves the user message, the response and any just repaired messages.
+hcengineering/platform	server-plugins/notification-resources/src/index.ts	1616	tp	tp	tp	Trigger looks up a person and subscriptions per transaction; $in queries would do.
+linkwarden/linkwarden	apps/web/pages/api/v1/worker/preservation.tsx	99	tp	tp	tp	Updates each broken link one by one with values computed from loaded rows; a bulk update would do.
+seerr-team/seerr	server/lib/scanners/baseScanner.ts	798	tp	tp	tp	Loads each candidate media by id; one IN query would do for the lookup.
+teableio/teable	apps/nestjs-backend/src/features/table/table-move.service.ts	849	tp	tp	tp	Increments the version of each changed field; one IN update would do.
+advplyr/audiobookshelf	server/models/Book.js	521	tp	tp	tp	Finds or creates and links each series in the request; IN lookup and bulk insert would do.
+Dokploy/dokploy	packages/server/src/services/project-export-import/import.ts	540	tp	tp	tp	Inserts one environment per round from the bundle; a bulk insert with returning would do.
+Dokploy/dokploy	packages/server/src/services/project-export-import/import.ts	359	tp	tp	tp	Inserts one port per round from the bundle; the rows could go in one insert.
+CapSoftware/Cap	apps/web/workflows/edit-video.ts	887	tp	tp	tp	Updates the timestamp of each comment of a video; one statement with values would do.
+Chocobozzz/PeerTube	server/core/lib/upload-image.ts	45	tp	fp-few	fp-few	Iterates the sizes of UPLOAD_IMAGES_SIZE, a constant with one size per type.
+ghostfolio/ghostfolio	apps/api/src/services/activities/activities.service.ts	462	tp	tp	tp	Deletes market data and profile per symbol; both deletes could take all symbols at once.
+Mailtrain-org/mailtrain	server/services/triggers.js	149	tp	tp	tp	Inserts a trigger message and adds one to a counter per subscriber; both could be done once for all.
+evershopcommerce/evershop	packages/evershop/src/lib/theme/landingPages.ts	56	fp-not-a-query	fp-not-a-query	fp-not-a-query	exec is RegExp.exec on a route path.
+usertour/usertour	apps/server/src/modules/projects/services/project-purge.service.ts	74	fp-item-work	fp-item-work	fp-item-work	Purging a project runs many deletes, file removal and external teardown; the update only reschedules a failure.
+refly-ai/refly	apps/api/src/modules/skill-package/skill-package.service.ts	230	tp	tp	tp	Creates one workflow row per workflow id in the request; createMany would do.

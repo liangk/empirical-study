@@ -27,6 +27,7 @@ repository alone (see Step 5).
 | 1 | Reproduce Study 09 on its own corpus and commits, reconcile its numbers, and calibrate the two payload rules core-engine already had | Done (2026-09-24). Steps 0–5 below; results go in the report |
 | 2 | Bring core-engine's payload detection to full coverage: every pattern any of the three detectors claims, each calibrated the same way | Done (2026-10-02). Items 1–6 below |
 | 3 | Publish the research report on stackinsight.dev | Done (2026-10-06). Benchmark in `benchmark/`, draft in `content/large-payloads-detection-story.md`, published as `astro-blog/src/content/blog/large-payloads-detection-story.md` |
+| 4 | Decide which rules run in a default scan, scored on applications that they were not built on | Done (2027-01-01). Four of six |
 
 # Stage 1 — Reproduce Study 09
 
@@ -656,6 +657,44 @@ The 106 left without a suggestion:
 On the labelled true positives, 104 of 109 get a suggestion: 54 of 59 in the
 Stage 1 sample, 31 of 31 in the builder sample, and 19 of 19 in the
 api-response set.
+
+# Stage 4 — Which rules belong in a default scan (2027-01-01)
+
+Stages 1 and 2 scored the rules on the repositories that they were corrected on, and left out the findings that could not be
+decided. For the row-limit rules that was about half. Stage 4 counts those as not real, and scores each rule on 52
+applications that are not among the 283 repositories. The labels are those of `eval/criteria.md`, and the bar is half
+(`eval/default-scan-criteria.md`, written before any finding was read).
+
+**What was wrong.** On 51 applications used for tuning, the queries were real and had no limit, but in a sample of 110 only
+about one in three read a table that grows. The others read roles, view fields, providers and other lists that somebody
+fills by hand.
+
+**What changed.** The code doesn't say how many rows a table has, but it does name the table. A default scan now
+reports a missing row limit only if the last word of that name is a thing that grows with use, such as message, order or log
+(`table-growth.ts` in core-engine). The other findings are still made, and show with `--category payload`.
+
+| Rule | Findings, 52 applications | In a default scan | Real | |
+|---|---:|---:|---:|---|
+| `payload/unbounded-query` | 5,105 | 935 | **22 of 40 (55%)** | on |
+| `payload/api-response` | 390 | 44 | **19 of 30 (63%)** | on |
+| `payload/deep-include` | 60 | 60 | **26 of 30 (87%)** | on |
+| `payload/select-star` | 119 | 119 | **18 of 30 (60%)** | on |
+| `payload/large-return` | 390 | 85 | 11 of 30 (37%) | off |
+| `payload/unbounded-graphql` | 0 | 0 | nothing to score | off |
+
+Two readers, the second without seeing the first labels, agree on real or not for 146 of 160 (kappa between 0.60 for
+`large-return` and 1.00 for `deep-include`). The final label is the second one's (`eval/default-scan-labels.tsv`). It decided
+`large-return`: the first reader had 15 of 30, exactly half.
+
+**What this does not show.** A name is a guess about a table. A `role` table with a million rows is now missed by a default
+scan, and we did not count how many such queries were left out. For `select-star` and `deep-include`, real means that the query does what the
+rule says, not that it is slow. And 30 findings are few: 18 of 30 could be anywhere from about 42 to 75%.
+
+After the scoring three causes were fixed: Drizzle's `.get()`, which returns one row, integration tests, and `upgrade.js`. That
+has not been scored again.
+
+A default scan of the 51 applications now makes 1,402 findings. Before this stage and Step 9 of the N+1 story it was 3,858
+(`results/default-scan.json`).
 
 ## Reproduce
 
