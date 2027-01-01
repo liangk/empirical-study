@@ -1,0 +1,36 @@
+{
+  "scored": "2027-01-01",
+  "applications": 52,
+  "note": "No names, as in the Disclosure section of the README.",
+  "findings": 84,
+  "distinct": 70,
+  "sampled": 60,
+  "rules": {
+    "redos/dangerous-pattern": {
+      "sampled": 55,
+      "applications": 28,
+      "labels": {
+        "tp": 31,
+        "fp-fixed-text": 9,
+        "fp-tooling": 8,
+        "fp-fast": 7
+      },
+      "overOneSecond": 44,
+      "between0.9and1": 10
+    },
+    "redos/regex-user-input": {
+      "sampled": 5,
+      "applications": 5,
+      "labels": {
+        "fp-fixed-text": 5
+      },
+      "overOneSecond": 3,
+      "between0.9and1": 0
+    }
+  },
+  "second reader, condition 2": {
+    "agree": 52,
+    "of": 60,
+    "kappa": 0.69
+  }
+}

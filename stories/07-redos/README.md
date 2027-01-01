@@ -12,6 +12,7 @@ can reach them was part of the question and was dropped (see Step 2).
 | 1 | Reproduce Study 10 on its own corpus and commits, reconcile its numbers, and measure which regexes in the corpus really backtrack | Steps 0 and 1 done 2026-12-30: 313 of 313 repositories reproduce; 1,930 of 37,819 product regexes hang. Step 2 (which of them an attacker can reach) dropped |
 | 2 | Recalibrate core-engine's `redos/*` rules and add a solution generator | Done 2026-12-30: 131 of 133 findings hang, 59 get a checked rewrite and 74 a note |
 | 3 | Publish the research report on stackinsight.dev, and correct the Study 10 article | Article and correction drafted 2026-12-30 |
+| 4 | Score the rules on applications kept apart | Done 2027-01-01: 31 of 55 for `dangerous-pattern`, 0 of 5 for `regex-user-input`, which now reports less |
 
 **Disclosure.** A regex that an attacker can hang is a vulnerability. Findings that
 measure as exploitable are not committed here, or named anywhere public, until the
@@ -297,6 +298,48 @@ not a single one.
 
 `/(user|username)+$/`, given there as an example of exponential backtracking, has only one
 way to split a text and does not hang.
+
+# Stage 4 — Do the rules belong in a default scan? (2027-01-01)
+
+Stage 2 asked whether a reported regex hangs, on the corpus the rules were tuned on: 131 of 133. That says nothing about a
+regex in a build script, or one that only ever sees a constant. So the question here is wider. The criteria
+(`eval/default-scan-criteria.md`) were written before any finding was read, and two things have to hold:
+
+1. V8 takes over a second on a text of at most 2,000 characters. This was run, with the text that `recheck` finds and with the one
+   the rule found.
+2. The code runs in the product, and the text is not fixed or cut short before the regex sees it. This was read, by two people,
+   the second without seeing the first labels. They agree on 52 of 60 (kappa 0.69), and the second label counts.
+
+None of the 52 applications of the caching story is in Study 10's corpus.
+
+| | Scored | Both hold | Hangs | Product, and text of open length |
+|---|---:|---:|---:|---:|
+| `dangerous-pattern` | 55 | **31 (56%)** | 44 | 38 |
+| `regex-user-input` | 5 | **0** | 3 | 0 |
+
+The bar was half. Labels are not committed, because they would name the projects (see Disclosure); the counts are in
+`results/default-scan-held-out.json`.
+
+**The 56% depends on the clock.** 7 of the 38 took between 0.7 and 0.97 seconds and count as not real. Another 7 took between 1.1
+and 1.2, and would miss on a machine a fifth faster. What doesn't move is that 17 of the 55 are in code that is not the product, or
+get a text that can't be long.
+
+**What was wrong with `regex-user-input`.** Four of the five match an address or a header. Node refuses a request whose
+address and headers are over 16 KB together, and at that length `/\/+$/` takes 0.08 seconds. The rule reckoned with 100,000 characters,
+which is right for a body only. The fifth is `{8,100}`, a loop with a maximum: the rule measured how the work grows up to 120 characters,
+and took the growth further.
+
+**Changed afterwards, and not scored again:**
+
+- Anything but the body is taken to be 16,384 characters at most, and a loop with a maximum is followed further.
+- On request data, a regex that needs more than 2,000 characters is left out of a default scan. One that hangs on less is
+  still reported.
+- `buildtools` folders and copies of jQuery plugins are skipped.
+
+On the same applications the two rules go from 84 findings to 72 in a default scan. On the 51 applications of the loops story they go from
+124 to 113, and a default scan makes 1,391 findings in all (`results/default-scan.json`).
+
+**The generator** was checked on all 84: 28 rewrites, which all parse and remove their finding, and 56 notes. All 28 were read.
 
 ## Reproduce
 

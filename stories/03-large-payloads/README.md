@@ -696,6 +696,11 @@ has not been scored again.
 A default scan of the 51 applications now makes 1,402 findings. Before this stage and Step 9 of the N+1 story it was 3,858
 (`results/default-scan.json`).
 
+**The generator, on the same 52 applications** (2027-01-01). Of 5,735 findings with a missing limit 4,910 get one written in, and all of them
+parse. 4,677 are gone in a new scan of the file. The other 233 need the whole application to be found, so they were only parsed.
+Reading 38 of them found a mistake: in `findMany({ ...pagination })` the new `take: 100` came last and replaced the page size that
+was there. 143 suggestions had that form. Now the limit goes first, and one that is there already wins.
+
 ## Reproduce
 
 ```bash

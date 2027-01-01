@@ -320,6 +320,16 @@ reader alone had 47.
 
 After the scoring, `regex.exec()` and integration tests were taken out. That has not been scored again.
 
+### The suggested fix, on applications it had not seen
+
+core-engine's generator moves a query out of the loop only if it can read the batched form from the code. On the 51 tuning
+applications it did that for 12 of 1,125 findings, on the 52 others for 4 of 1,690. Pasted in, all 16 parse, and a new scan finds
+the query gone for all but one, which is in an outer loop too.
+
+Reading the 4 showed what a scan can't. In three of them the loop reads each row again on purpose, right before it pays out
+money or deletes an account for good. Read before the loop, the row can be minutes old by then. A note said so, and that
+is not enough. Now there is no code if the loop waits for anything else, only the note on what to batch. That leaves 2 of 2,815.
+
 ## Reproducing this from scratch
 
 ```bash

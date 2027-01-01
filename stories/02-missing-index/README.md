@@ -357,6 +357,32 @@ A default scan of the 51 applications of the loops story now makes 3,858 finding
 
 Not measured: whether any of these queries is slow. That needs the size of the table.
 
+## Foreign keys in a default scan (2027-01-01)
+
+The parser reads foreign keys exactly as Prisma does, so a finding is right about the schema. Whether an index would be used
+was never asked. Now it is, with criteria written before any finding was read (`eval/foreign-key-criteria.md`), on the 52 applications
+kept apart for the caching story. 16 of them have a Prisma schema with a finding, 452 findings in all.
+
+| | Findings |
+|---|---:|
+| Sampled, at most 4 per application | 60 |
+| **The product filters or joins on the key, or deletes the parents, and the table grows** | **44 (73%)** |
+| Nothing reads by the key, and parents are not deleted | 6 |
+| The table stays small, or is never filled | 4 |
+| A copy of the schema, as a template | 3 |
+| An index that leads with one column of the key is enough | 2 |
+| Not decidable | 1 |
+
+The bar was half, so the rule stays on. Two readers, the second without seeing the first labels, agree on 54 of 60 (kappa
+0.74). The label is the second one's (`eval/foreign-key-labels.tsv`).
+
+**Changed afterwards, and not scored again:** a model that is in several schemas is reported once, and a key of two columns
+is left alone if an index leads with the one that holds the parent's generated id. On the same applications that leaves
+439 findings. `foreignKeyCoverage()`, which the figures at the top of this page rest on, has not changed.
+
+18 of the 44 are about deletes only: no query filters on the key, but without the index the database reads the whole table
+for each parent that goes. How often that happens was not measured.
+
 ## Reproducing
 
 Scripts run in this order; each reads what the one before wrote.

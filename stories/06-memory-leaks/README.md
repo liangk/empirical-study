@@ -16,6 +16,7 @@ holds them after the component is gone.
 | 1 | Reproduce Study 03 on its own corpus and commits, reconcile its numbers, and calibrate core-engine's memory rules | Step 0 done 2026-12-28; Step 1 done 2026-12-29 (396 of 398 repositories reproduce exactly; 46,455 of 46,494 distinct findings); Step 2 labels and estimate done 2026-12-29 (about 3.5% of the reported locations are leaks) |
 | 2 | Bring core-engine's memory leak detection to full coverage and add a solution generator | Rules recalibrated 2026-12-29 (24,347 findings to 108, 87 of them leaks); solution generator done 2026-12-29 (59 of the 108 get a rewrite) |
 | 3 | Publish the research report on stackinsight.dev | Draft 2026-12-29 (`content/memory-leaks-detection-story.md`) |
+| 4 | Score the rules on applications kept apart | Done 2027-01-01: 26 of 29 are leaks, 19 of them in one application |
 
 ## What is known going in
 
@@ -598,6 +599,33 @@ The other 49 get a note and no code, because the fix does not fit in one place:
 
 The rewrites were not type-checked inside the projects. The parameter types added to
 named handlers were checked under `strict` for 54 events on three targets.
+
+# Stage 4 — Do the rules belong in a default scan? (2027-01-01)
+
+Stage 2 scored the rules on the repositories they were tuned on: 87 of 108. Newer rules run by default only if at least
+half of their findings are real on applications kept apart, so these are now held to that too. The criteria
+(`eval/default-scan-criteria.md`) were written before any finding was read. The 52 applications of the caching story are
+not in this story's corpus.
+
+| | Findings | Leaks |
+|---|---:|---:|
+| All | 29 | **26 (90%)** |
+| At most 4 per application, and three forks of one project counted once | 11 | 8 or 9 |
+
+**Look at the second row.** 19 of the 29 come from one Angular application that subscribes to the language in every table and
+never ends it, and three others are the same hook in three forks. So this is 26 real findings in 5 applications, not proof
+of a 90% rate elsewhere. Both rows are over the bar, and the rules stay in the default scan.
+
+The three wrong ones: a header that only the root component renders, a zoom handler made once for the life of the page, and a
+timer that the parent component clears through `@ViewChild`.
+
+Two readers, the second without seeing the first labels: they agree on 28 of 29 (kappa 0.78). The label is the
+second one's (`eval/default-scan-labels.tsv`).
+
+**The generator** was checked on the same 29: 17 rewrites, which all parse and remove their finding, and 12 notes. All were
+read and none was wrong. Where one uses `takeUntil`, the file already imports it.
+
+Also, 45 of the 52 applications have no finding at all. The rules are made to be quiet, and what they miss was not measured.
 
 ## Reproduce
 
