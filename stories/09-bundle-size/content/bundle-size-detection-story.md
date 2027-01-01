@@ -1,12 +1,12 @@
 ---
 title: "Fixing 9 of 10 lodash Imports Made the Bundle Bigger"
-pubDate: "2026-12-31"
+pubDate: "2027-01-01"
 heroImage: "../../assets/bundle-size-detection-story.webp"
 author: "Ko-Hsin Liang"
 repo: "https://github.com/liangk/empirical-study"
-description: "A bundler adds lodash once, so changing 9 of 10 imports saves nothing. I measured 38 real cases in 1,294 repositories. Here's how to find the last one."
+description: "A bundler adds lodash once, so changing 9 of 10 imports saves nothing. We measured 38 real cases in 1,294 repositories. Here's how to find the last one."
 excerpt: "In April I multiplied 3,637 imports by the size of the library and got 77 MB of dead code. A bundler doesn't work like that. It adds a library once, and it keeps all of it until the last import is gone. In 11 of 35 projects, that last import is the only one."
-lastmod: "2026-12-31"
+lastmod: "2027-01-01"
 canonical_url: "https://stackinsight.dev/blog/bundle-size-detection-story"
 twitter_card: "summary_large_image"
 twitter_site: "@stackinsightDev"
@@ -55,11 +55,11 @@ series_order: 9
 
 # Fixing 9 of 10 lodash Imports Made the Bundle Bigger
 
-In April I counted [3,637 imports of lodash and moment](/blog/bundle-bloat-empirical-study) in open-source frontends, multiplied them by the size of the library, and told you it came to 77 MB of dead code. I've now gone back to the same code. Those 3,637 imports are 44 libraries in 29 applications, and by April's own sizes they add up to 0.8 MB at most.
+In April I counted [3,637 imports of lodash and moment](/blog/bundle-bloat-empirical-study) in open-source frontends, multiplied them by the size of the library, and told you it came to 77 MB of dead code. We've now gone back to the same code. Those 3,637 imports are 44 libraries in 29 applications, and by April's own sizes they add up to 0.8 MB at most.
 
 A bundler adds a library once. The second import is free, and so is the hundredth. But it works the other way too: take out 99 of a hundred, and all of lodash is still there.
 
-So I stopped counting imports. I looked for the ones that keep a whole library in, changed them, and weighed the bundle before and after. In 1,294 repositories I found 38 cases where it's worth doing. In 11 of them the whole library is there because of one line.
+So we stopped counting imports. We looked for the ones that keep a whole library in, changed them, and weighed the bundle before and after. In 1,294 repositories we found 38 cases where it's worth doing. In 11 of them the whole library is there because of one line.
 
 ---
 
@@ -73,13 +73,13 @@ import { toNumber } from 'lodash';
 
 Ninety-one other files of the same application import `lodash/groupBy`, `lodash/uniq` and so on, one function at a time. Somebody did that work. Then there's [this file](https://github.com/lightdash/lightdash/blob/8c507d1f26a503d9746951eadf7c0d506febc16f/packages/common/src/visualizations/helpers/tooltipFormatter.ts#L8).
 
-I bundled everything that needs lodash there, gzipped, and changed that one import. It went from 48 KB to 23 KB. One line weighed more than the other 91 files together.
+We bundled everything that needs lodash there, gzipped, and changed that one import. It went from 48 KB to 23 KB. One line weighed more than the other 91 files together.
 
 It doesn't look wrong. It names one function, so you'd expect to get one function. But the main file of lodash is a single block of code, and a bundler can't take it apart.
 
 ## What Happens on the Way to Zero
 
-I wanted to see what you get for doing half of the job. So I made a small project with ten files, each importing one lodash function: `debounce`, `isEqual`, `cloneDeep`, `get` and six more. Then I changed them to `lodash/debounce` and so on, one file at a time.
+We wanted to see what you get for doing half of the job. So we made a small project with ten files, each importing one lodash function: `debounce`, `isEqual`, `cloneDeep`, `get` and six more. Then we changed them to `lodash/debounce` and so on, one file at a time.
 
 | Files changed | esbuild | webpack | Rollup |
 |---:|---:|---:|---:|
@@ -89,15 +89,15 @@ I wanted to see what you get for doing half of the job. So I made a small projec
 | 9 of 10 | **41.5 KB** | **34.0 KB** | **37.7 KB** |
 | 10 of 10 | **14.9 KB** | **10.6 KB** | **13.0 KB** |
 
-Until the last file is changed, the bundle is bigger than when I started. `lodash/debounce` is a different file from the `debounce` inside `lodash`, so as long as one import of the whole library is left, you ship both.
+Until the last file is changed, the bundle is bigger than when we started. `lodash/debounce` is a different file from the `debounce` inside `lodash`, so as long as one import of the whole library is left, you ship both.
 
 If your bundle report didn't move after a cleanup like this, look for the import you missed.
 
 ## Re-running Study 07
 
-I scanned the same repositories at the commits of April, and 294 of 298 gave exactly the same findings. (I wrote 500 in April. 197 of those could never be cloned, and five were scanned twice.)
+We scanned the same repositories at the commits of April, and 294 of 298 gave exactly the same findings. (I wrote 500 in April. 197 of those could never be cloned, and five were scanned twice.)
 
-Then I sorted the 3,637 imports I'd called "genuinely impactful bundle bloat":
+Then we sorted the 3,637 imports I'd called "genuinely impactful bundle bloat":
 
 | Where they are | Imports |
 |---|---:|
@@ -108,24 +108,24 @@ Then I sorted the 3,637 imports I'd called "genuinely impactful bundle bloat":
 
 Those 1,837 are 44 libraries: 22 times lodash and 22 times moment. The biggest group in my report was one library, imported a few hundred times.
 
-April's benchmark holds, and I could extend it. An import like `import { Button } from '@mui/material'` costs nothing extra with webpack and Rollup either, not just with esbuild. I checked 16 component and icon packages. Leave those imports alone.
+April's benchmark holds, and we could extend it. An import like `import { Button } from '@mui/material'` costs nothing extra with webpack and Rollup either, not just with esbuild. We checked 16 component and icon packages. Leave those imports alone.
 
 But I'd only tested `import _ from 'lodash'`. I never tried the line that Lightdash has, and my scanner didn't report it.
 
 ## When Is an Import Worth Changing?
 
-I wrote this down before looking at any project. All four have to hold:
+We wrote this down before looking at any project. All four have to hold:
 
 1. **It ships.** It ends up in code that a browser downloads. Not a server, a test or a script.
 2. **There's a smaller import of the same code.** Switching to another library is a different decision.
 3. **The rest really goes.** Nothing else in the application brings the whole library back.
 4. **It saves at least 10 KB**, gzipped.
 
-The last two can't be judged by reading. So I installed each application's packages at the versions in its lockfile, bundled them the way the application imports them, changed the imports of one library, and bundled again.
+The last two can't be judged by reading. So we installed each application's packages at the versions in its lockfile, bundled them the way the application imports them, changed the imports of one library, and bundled again.
 
-## What I Found
+## What We Found
 
-Let me start with 51 applications I already knew from [the loops story](/blog/loops-detection-story). My published scanner, version 1.8.0, reported 16,715 bundle findings there. They come from 68 libraries. For 41 of those, only another library would be smaller. Of the other 27, nine are worth changing.
+Let's start with 51 applications we already knew from [the loops story](/blog/loops-detection-story). My published scanner, version 1.8.0, reported 16,715 bundle findings there. They come from 68 libraries. For 41 of those, only another library would be smaller. Of the other 27, nine are worth changing.
 
 Why not the other 18?
 
@@ -137,7 +137,7 @@ Why not the other 18?
 | Another package brings it in anyway | 2 |
 | Saves less than 10 KB | 2 |
 
-Then I built new rules from that, and ran them on 1,243 more repositories. Here's what the real ones look like.
+Then we built new rules from that, and ran them on 1,243 more repositories. Here's what the real ones look like.
 
 ## 1. One line vs. all the others
 
@@ -172,7 +172,7 @@ These all give you the same `debounce`. With esbuild, gzipped:
 | `import debounce from 'lodash/debounce'` | 1.6 KB |
 | `import { debounce } from 'lodash-es'` | 1.4 KB |
 
-The second line is the one I see most. The third is what you get if you follow half of my advice from April: replace `lodash` with `lodash-es`, and leave the rest of the line as it was. It's bigger than what you had.
+The second line is the one we see most. The third is what you get if you follow half of my advice from April: replace `lodash` with `lodash-es`, and leave the rest of the line as it was. It's bigger than what you had.
 
 lodash isn't the only one. Outline, a team wiki, uses `import { isUUID } from 'validator'` [to tell a custom emoji from a normal one](https://github.com/outline/outline/blob/c54194f97a49076e91e1b6356a7220dc60b0f188/app/components/Reactions/Reaction.tsx#L16). It gets every check in the package, for email addresses, credit cards, passport numbers and more than 80 others. 44 KB, where 3 would do.
 
@@ -204,7 +204,7 @@ Sometimes the import is exactly the bad one, and changing it does nothing.
 
 **Next.js may have done it for you.** Since version 13.4.9 it turns `import { debounce } from 'lodash'` into `lodash/debounce` when it builds. You won't find that in your code. It doesn't touch `import _ from 'lodash'`, though. GrowthBook has 36 files with named imports, which are fine, and [one default import](https://github.com/growthbook/growthbook/blob/d728dd5dacf4b0d4fd849a208960cacd9a319b6c/packages/front-end/components/EventWebHooks/EventWebHookLogs/EventWebHookLogs.tsx#L2) that adds 23 KB.
 
-**A dependency may undo it.** Hoppscotch has three imports of lodash in its application. I changed them and saved 66 bytes. It also imports `insomnia-importers`, which needs `apiconnect-wsdl`, which requires all of lodash.
+**A dependency may undo it.** Hoppscotch has three imports of lodash in its application. We changed them and saved 66 bytes. It also imports `insomnia-importers`, which needs `apiconnect-wsdl`, which requires all of lodash.
 
 **You may need all of it.** `_.chain(...)` only works on the whole library. So does handing `_` itself to other code.
 
@@ -212,11 +212,11 @@ Sometimes the import is exactly the bad one, and changing it does nothing.
 
 Code Evolution Lab, the scanner I maintain, had two bundle rules. One reported 15 package names wherever it saw them, on servers too, and it also reported `lodash/debounce`. The other reported `import * as`, for which my own benchmark had found no difference.
 
-I replaced them with one that asks different questions. Does this run in a browser? Which parts are used? Is something already taking care of it? It reports a library once per application, with a list of the functions. A second rule does the same for icon sets.
+We replaced them with one that asks different questions. Does this run in a browser? Which parts are used? Is something already taking care of it? It reports a library once per application, with a list of the functions. A second rule does the same for icon sets.
 
-I'd written down what would turn a rule on by default: at least half of its findings real, on code I hadn't used to build it. The first version made 21 findings in 274 repositories. **Seven were real.** That's a third.
+We'd written down what would turn a rule on by default: at least half of its findings real, on code we hadn't used to build it. The first version made 21 findings in 274 repositories. **Seven were real.** That's a third.
 
-The main reason was Next.js, which I hadn't known about until a second reader pointed at it. So I changed the rules, and since I'd now seen those 274, I needed new ones. I took the 969 other repositories from the earlier stories in this series.
+The main reason was Next.js, which we hadn't known about until a second reader pointed at it. So we changed the rules, and since we'd now seen those 274, we needed new ones. We took the 969 other repositories from the earlier stories in this series.
 
 | On repositories kept apart | Findings | Real |
 |---|---:|---:|
@@ -251,7 +251,7 @@ Many of those only use single functions, which is fine. A bundle analyzer shows 
 import debounce from 'lodash/debounce';
 ```
 
-`lodash-es` with a named import is a little smaller, 11.0 KB against 14.9 for my ten functions. Take it only if nothing else in your bundle uses `lodash`, because the two don't share code. Half and half gave me 20.5 KB.
+`lodash-es` with a named import is a little smaller, 11.0 KB against 14.9 for our ten functions. Take it only if nothing else in your bundle uses `lodash`, because the two don't share code. Half and half gave us 20.5 KB.
 
 **And keep it out.** Most of these projects had already fixed it once. This ESLint rule stops the next one:
 
@@ -272,15 +272,15 @@ const icons = { RiAlertLine, RiPlayLine };
 
 `icons[iconName]` works as before, and TypeScript tells you when a name is missing.
 
-And moment? With webpack it's worse than I wrote: 76.7 KB, because webpack adds every locale. esbuild and Rollup don't. Four of the applications that I looked at already tell webpack to leave the locales out. If yours doesn't, [that's one line](https://webpack.js.org/plugins/ignore-plugin/) and saves more than the switch to dayjs would after it.
+And moment? With webpack it's worse than I wrote: 76.7 KB, because webpack adds every locale. esbuild and Rollup don't. Four of the applications that we looked at already tell webpack to leave the locales out. If yours doesn't, [that's one line](https://webpack.js.org/plugins/ignore-plugin/) and saves more than the switch to dayjs would after it.
 
 ## Can You Trust These Numbers?
 
-**The sizes are measured. The rest was read by AI agents.** Whether something ships, or whether a plugin rewrites it, comes from reading the configuration. One agent read every finding, and a second one read them again without seeing the first labels. On the first two sets they agreed on 30 of 36 (Cohen's kappa 0.64), on the last one on 28 of 31 (0.80). I settled the rest from the code or by bundling it.
+**The sizes are measured. The rest was read by AI agents.** Whether something ships, or whether a plugin rewrites it, comes from reading the configuration. One agent read every finding, and a second one read them again without seeing the first labels. On the first two sets they agreed on 30 of 36 (Cohen's kappa 0.64), on the last one on 28 of 31 (0.80). The rest were settled from the code or by bundling it.
 
-**I bundled the packages, not the applications.** I didn't build each application with its own configuration. I installed the packages each one imports and bundled those with esbuild. Your bundler will give slightly different numbers, as in the first table.
+**We bundled the packages, not the applications.** We didn't build each application with its own configuration. We installed the packages each one imports and bundled those with esbuild. Your bundler will give slightly different numbers, as in the first table.
 
-**One label is a matter of taste.** The packages for single CodeMirror languages aren't the package that Novu and Casdoor import. The second reader called that a switch to another library. I count it, because it's the same code. Without Casdoor, the last score is 16 of 28.
+**One label is a matter of taste.** The packages for single CodeMirror languages aren't the package that Novu and Casdoor import. The second reader called that a switch to another library. We count it, because it's the same code. Without Casdoor, the last score is 16 of 28.
 
 ## Running This Yourself
 
@@ -304,14 +304,14 @@ Only with named imports. `import { debounce } from 'lodash-es'` adds 1.4 KB, but
 One import of the whole library is probably left, in your code or in a dependency. Until it's gone, the bundle has all of lodash plus the single functions. Search for `from 'lodash'`, and run `npm explain lodash`.
 
 **Do barrel imports from MUI or antd make a bundle bigger?**
-Not with esbuild, webpack 5 or Rollup. I measured 16 component and icon packages, and importing by name was never larger than importing by path. It only goes wrong when you look a component or icon up by a name that's in a variable.
+Not with esbuild, webpack 5 or Rollup. We measured 16 component and icon packages, and importing by name was never larger than importing by path. It only goes wrong when you look a component or icon up by a name that's in a variable.
 
 ## Caveats
 
-**38 is what my rules found, not all there is.** They know lodash, validator, crypto-js, one CodeMirror package and the common icon sets. highlight.js and echarts are as large, and they aren't reported, because the code rarely shows which languages or charts you use.
+**38 is what our rules found, not all there is.** They know lodash, validator, crypto-js, one CodeMirror package and the common icon sets. highlight.js and echarts are as large, and they aren't reported, because the code rarely shows which languages or charts you use.
 
-**A saving isn't always on the first page.** Some of this code is loaded later. I counted what an application sends in all.
+**A saving isn't always on the first page.** Some of this code is loaded later. We counted what an application sends in all.
 
 **They don't read `.vue` or `.svelte` files.** If only a component file has the import, they miss it.
 
-**25 KB is small.** It's one compressed photo. I'd fix it because it's one line, not because your users will notice.
+**25 KB is small.** It's one compressed photo. We'd fix it because it's one line, not because your users will notice.

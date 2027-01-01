@@ -1,12 +1,12 @@
 ---
-title: "The Slow Loops I Found Don't Look Like Loops"
-pubDate: "2026-12-31"
+title: "The Slow Loops We Found Don't Look Like Loops"
+pubDate: "2027-01-01"
 heroImage: "../../assets/loops-detection-story.webp"
 author: "Ko-Hsin Liang"
 repo: "https://github.com/liangk/empirical-study"
-description: "I read 365 loops from 71 JavaScript repositories. 23 were worth fixing, and most of them hide in find(), filter() or reduce(). See how to spot yours."
-excerpt: "In February I told you to hunt for nested loops and replace them with a Map. I've now read 365 loops in real projects. 23 are worth fixing, and only two of those are nested for loops. Most of the others hide in places my scanner wasn't looking."
-lastmod: "2026-12-31"
+description: "We checked 365 loops from 71 JavaScript repositories. 23 were worth fixing, and most of them hide in find(), filter() or reduce(). See how to spot yours."
+excerpt: "In February I told you to hunt for nested loops and replace them with a Map. We've now read 365 loops in real projects. 23 are worth fixing, and only two of those are nested for loops. Most of the others hide in places my scanner wasn't looking."
+lastmod: "2027-01-01"
 canonical_url: "https://stackinsight.dev/blog/loops-detection-story"
 twitter_card: "summary_large_image"
 twitter_site: "@stackinsightDev"
@@ -53,9 +53,9 @@ series: "Detector Application Reports"
 series_order: 8
 ---
 
-# The Slow Loops I Found Don't Look Like Loops
+# The Slow Loops We Found Don't Look Like Loops
 
-In February I told you to [find your nested loops](/blog/loop-performance-empirical-study) and replace them with a `Map` immediately. I've now read 365 loops, sampled from 71 JavaScript repositories, to see which ones are worth fixing. 23 are. Two of those are nested `for` loops.
+In February I told you to [find your nested loops](/blog/loop-performance-empirical-study) and replace them with a `Map` immediately. We've now read 365 loops, sampled from 71 JavaScript repositories, to see which ones are worth fixing. 23 are. Two of those are nested `for` loops.
 
 Fifteen are a `find()`, a `filter()`, an `includes()` or a `reduce()` that copies. There's a second loop in each of them, but it's inside a method call, and the scanner I used in February wasn't looking for those.
 
@@ -65,7 +65,7 @@ It did notice `Promise.all`, though. It reported the fix I recommended as a prob
 
 ## The Pattern
 
-A loop is worth fixing when it repeats work for every item and the number of items can grow. Here's one my new rules found in Activepieces, an automation tool with its own data tables:
+A loop is worth fixing when it repeats work for every item and the number of items can grow. Here's one our new rules found in Activepieces, an automation tool with its own data tables:
 
 ```ts
 records.map((record) => {
@@ -75,7 +75,7 @@ records.map((record) => {
 
 [It's one line](https://github.com/activepieces/activepieces/blob/f63b3ebab57b55ec54e97a5fa42595b638036af3/packages/server/api/src/app/tables/record/record.service.ts#L111), and it reads well. But `filter` walks every cell in the table, and it does that once for every record. A table can hold [10,000 records by default](https://github.com/activepieces/activepieces/blob/f63b3ebab57b55ec54e97a5fa42595b638036af3/packages/server/api/src/app/helper/system/system.ts#L57). With 10 fields, that's 100,000 cells walked 10,000 times: a billion comparisons.
 
-I timed that line on made-up rows, 10 fields each:
+We timed that line on made-up rows, 10 fields each:
 
 | Records | As written | Cells grouped first |
 |---:|---:|---:|
@@ -85,31 +85,31 @@ I timed that line on made-up rows, 10 fields each:
 
 For those 4.5 seconds [the server answers nobody else](/blog/blocking-io-detection-story). The project has since fixed it, by grouping the cells in a `Map` before the loop.
 
-I ran my February scanner on that file too. It reports four things in it, and this line isn't one of them. Two are rated `high`: an `await` for each batch of rows, inside a database transaction, where waiting is the point.
+We ran my February scanner on that file too. It reports four things in it, and this line isn't one of them. Two are rated `high`: an `await` for each batch of rows, inside a database transaction, where waiting is the point.
 
-It was wrong in both directions. So I went back to what it had found the first time.
+It was wrong in both directions. So we went back to what it had found the first time.
 
 ## Re-running Study 04
 
-I went back to the 20 JavaScript repositories at the commits I'd scanned, and got the same 2,238 findings. Then I sorted them.
+We went back to the 20 JavaScript repositories at the commits I'd scanned, and got the same 2,238 findings. Then we sorted them.
 
 1,395 of them (62%) are in tests, examples, docs or scripts. And 704 (31%) don't run once per pass of the loop. Most of those are an `await` inside a function that's only defined in the loop, or inside an array callback, where the calls don't wait for each other. `Promise.all(ids.map(async ...))` is exactly that.
 
 The nested loops were worse. The detector wanted two loops *around* the loop, so it only reported loops three levels deep. It can't see the two-level loop from my own benchmark, the one with the 64× speedup. I'd measured one thing and counted another.
 
-Those 20 repositories are also libraries and build tools. They don't handle many rows or requests. So I added 51 applications that use a database, among them n8n, Kibana, Cal.com and Rocket.Chat, and started reading.
+Those 20 repositories are also libraries and build tools. They don't handle many rows or requests. So we added 51 applications that use a database, among them n8n, Kibana, Cal.com and Rocket.Chat, and started reading.
 
 ## When Is a Loop Worth Fixing?
 
-A loop counts as worth fixing only if three things hold. I wrote them down before reading any.
+A loop counts as worth fixing only if three things hold. We wrote them down before reading any.
 
 1. **The work repeats, and it doesn't have to.** Visiting every pair because you need every pair is fine.
 2. **The number of items can grow**, past 100 or so. Rows, files, messages. Not the columns of a form.
 3. **The fix keeps the behaviour.** Same output, same order, same errors.
 
-Then I collected the places where a loop might repeat work, plus whatever else my scanner reports, and drew a random sample of each kind: 300 from the applications and 65 from the February repositories.
+Then we collected the places where a loop might repeat work, plus whatever else my scanner reports, and drew a random sample of each kind: 300 from the applications and 65 from the February repositories.
 
-## What I Found
+## What We Found
 
 | In a loop | Places in the 51 applications | Read | Worth fixing |
 |---|---:|---:|---:|
@@ -122,7 +122,7 @@ Then I collected the places where a loop might repeat work, plus whatever else m
 | Anything else my scanner reports | 17,997 | 30 | 0 |
 | **All** | | **365** | **23** |
 
-Nested `for` loops are rare in applications, and most of the ones I read are fine. Leave out the awaits, scale the rest by how common each kind is, and nested `for` loops come to about 4% of the slow ones in the applications. That's a rough figure from small counts, but it isn't close.
+Nested `for` loops are rare in applications, and most of the ones we read are fine. Leave out the awaits, scale the rest by how common each kind is, and nested `for` loops come to about 4% of the slow ones in the applications. That's a rough figure from small counts, but it isn't close.
 
 What about the other 342? In 179, one side stays small: a fixed list, or things somebody adds by hand. In 67 the work is needed. 43 are in tests or tools, 27 cost next to nothing, 13 depend on the order, and 13 don't run once per pass.
 
@@ -140,7 +140,7 @@ These are my February benchmark's own numbers, for a nested loop against a `Map`
 | 10,000 | 62 ms | 0.95 ms | 65× faster |
 | 100,000 | 6,708 ms | 9.2 ms | 727× faster |
 
-I published the 10,000 row. The first two matter just as much, because about half of the loops I read live there. A `find()` over a dozen roles is the right code. Turning it into a `Map` makes it longer and no faster.
+I published the 10,000 row. The first two matter just as much, because about half of the loops we read live there. A `find()` over a dozen roles is the right code. Turning it into a `Map` makes it longer and no faster.
 
 "Refactor to Map immediately" was bad advice. Ask how long the list gets first.
 
@@ -155,7 +155,7 @@ flattenedBuckets.reduce((acc, { pattern, indexName, ...remaining }) => ({
 }), {});
 ```
 
-The [`...acc`](https://github.com/elastic/kibana/blob/9e28b5cff3c1126d3fc672ec4e7b78d22493d49b/x-pack/solutions/security/packages/ecs-data-quality-dashboard/impl/data_quality_panel/data_quality_details/storage_details/storage_treemap/utils/get_path_to_flattened_bucket_map.ts#L15) copies everything built so far, for every bucket. (I left out the type annotations.)
+The [`...acc`](https://github.com/elastic/kibana/blob/9e28b5cff3c1126d3fc672ec4e7b78d22493d49b/x-pack/solutions/security/packages/ecs-data-quality-dashboard/impl/data_quality_panel/data_quality_details/storage_details/storage_treemap/utils/get_path_to_flattened_bucket_map.ts#L15) copies everything built so far, for every bucket. (We left out the type annotations.)
 
 | Buckets | As written | Assigning to `acc` |
 |---:|---:|---:|
@@ -163,7 +163,7 @@ The [`...acc`](https://github.com/elastic/kibana/blob/9e28b5cff3c1126d3fc672ec4e
 | 1,000 | 98 ms | 0.18 ms |
 | 10,000 | 12,200 ms | 2.6 ms |
 
-Twelve seconds is the longest I saw. And the point of this code is to make lookups fast.
+Twelve seconds is the longest we saw. And the point of this code is to make lookups fast.
 
 People write it this way to avoid mutating things. That's a good habit, but here the object was made on the last line of the same expression, and nobody else has seen it. You can change it as much as you like.
 
@@ -186,7 +186,7 @@ The next pattern is the opposite. It looks wrong, and it usually isn't.
 
 ## 4. Waiting by mistake vs. waiting on purpose
 
-`await` in a loop is the most common thing my scanner reported: 22,085 times in the 51 applications, always as `high`. I read 75 of them, and five should change.
+`await` in a loop is the most common thing my scanner reported: 22,085 times in the 51 applications, always as `high`. We read 75 of them, and five should change.
 
 25 loop over a handful of items. 17 are in tests, scripts or migrations. 12 need the previous answer, like the cursor for the next page. Three cost next to nothing or never wait. And 13 depend on the order, in ways that aren't obvious.
 
@@ -206,18 +206,18 @@ Of the five that should change, one is [a query per item](/blog/n-plus-1-query-d
 
 Code Evolution Lab, the scanner I maintain, had rules that came from the February detector. On the 51 applications, version 1.8.0 makes 37,230 loop findings, 23,869 of them `high`. About 4% are worth fixing. It reports none of the copies and none of the `includes()`.
 
-I replaced them with two rules, one for a list searched for every item and one for a result copied for every item. They only report when the file shows that the lists grow, such as rows from a query, files on disk or the lines of a text. I tuned them on 26 of the applications and the February repositories. The other 25 I kept apart, to score once.
+We replaced them with two rules, one for a list searched for every item and one for a result copied for every item. They only report when the file shows that the lists grow, such as rows from a query, files on disk or the lines of a text. We tuned them on 26 of the applications and the February repositories. The other 25 we kept apart, to score once.
 
 | On the 25 applications kept apart | 1.8.0 | New rules |
 |---|---:|---:|
 | Findings | 24,202 | **51** |
 | Worth fixing | about 4%, as in all 51 | **24 (47%)** |
 
-Before I ran the score, I'd written down what would turn the rules on by default: at least half of the findings real. 47% isn't half. So they're off, and so are the old ones. You have to ask for them.
+Before we ran the score, we'd written down what would turn the rules on by default: at least half of the findings real. 47% isn't half. So they're off, and so are the old ones. You have to ask for them.
 
-They also miss a lot. Of the 18 slow loops of this kind that I found by reading, they report two. In most of the others the list arrives as a parameter or a prop, and nothing in the file says how long it is.
+They also miss a lot. Of the 18 slow loops of this kind that we found by reading, they report two. In most of the others the list arrives as a parameter or a prop, and nothing in the file says how long it is.
 
-I can't fix that with a better rule. Whether `items` holds ten things or ten thousand isn't written in the code. But you probably know.
+We can't fix that with a better rule. Whether `items` holds ten things or ten thousand isn't written in the code. But you probably know.
 
 ## The Fix
 
@@ -260,11 +260,11 @@ And for an `await`, look for one call that takes all the ids. If there isn't one
 
 **The labelling was AI-assisted, like the earlier reports in this series.** An AI agent read each place against the written criteria. Two others then read 133 of the 365 again without seeing the first labels, including everything the first had called worth fixing. They agreed on 126 (Cohen's kappa 0.83).
 
-For the new rules' 51 findings, a second blind reader took all of them. The first reading had 28 worth fixing and the second 24. They agreed on 43 (kappa 0.69), and I settled the rest from the code. The result is 24, and three are close calls. Whichever way those go, it stays under half.
+For the new rules' 51 findings, a second blind reader took all of them. The first reading had 28 worth fixing and the second 24. They agreed on 43 (kappa 0.69), and the rest were settled from the code. The result is 24, and three are close calls. Whichever way those go, it stays under half.
 
-**"Small" is a judgement.** I counted lists that people add to by hand as small, such as table columns, form fields and workflow steps. If every one of those could grow, up to 92 of the 365 would be worth fixing.
+**"Small" is a judgement.** We counted lists that people add to by hand as small, such as table columns, form fields and workflow steps. If every one of those could grow, up to 92 of the 365 would be worth fixing.
 
-**The timings are from minimal copies on made-up data.** I ran 15 of the 23 that way. Every fix gave the same output and was at least 2.9 times faster at 1,000 items.
+**The timings are from minimal copies on made-up data.** We ran 15 of the 23 that way. Every fix gave the same output and was at least 2.9 times faster at 1,000 items.
 
 ## Running This Yourself
 
@@ -282,13 +282,13 @@ You need 2.0 or later. Expect about half of what it reports to need no change. T
 Only when both lists are long. At 100 items on each side it's as fast as a `Map`. At 10,000 the search takes about 60 ms and the `Map` about 1 ms, and the gap keeps growing. If one of the lists is a short, fixed one, leave it.
 
 **When is a `Map` faster than `find()`?**
-From somewhere above 100 items, if you look up every item of another list. In my benchmark a `Map` was 3 times slower at 10 items, about even at 100, 7 times faster at 1,000 and 65 times faster at 10,000. That includes building it.
+From somewhere above 100 items, if you look up every item of another list. In my February benchmark a `Map` was 3 times slower at 10 items, about even at 100, 7 times faster at 1,000 and 65 times faster at 10,000. That includes building it.
 
 **Why is the spread operator slow in `reduce()`?**
 `{ ...acc, [key]: value }` copies everything collected so far on every step. With 1,000 items that's about half a million copied properties. Assigning to `acc` and returning it gives the same result in one pass.
 
 **Should I replace every `await` in a loop with `Promise.all`?**
-No. Of 75 I read, five should change. Keep the loop if each step needs the last one, if it runs in a transaction, or if it should stop at the first failure. If the calls really are independent, run them with a limit, so a long list doesn't exhaust your connections.
+No. Of 75 we read, five should change. Keep the loop if each step needs the last one, if it runs in a transaction, or if it should stop at the first failure. If the calls really are independent, run them with a limit, so a long list doesn't exhaust your connections.
 
 ## Caveats
 
@@ -296,6 +296,6 @@ No. Of 75 I read, five should change. Keep the loop if each step needs the last 
 
 **One file weighs a lot.** Lightdash copies a project with a search per chart, per tile and per tab, and that single file has 14 of the new rules' 51 findings. Without it, the score is 14 of 37.
 
-**JavaScript and TypeScript only.** The February article also had a Python half. I haven't re-checked it.
+**JavaScript and TypeScript only.** The February article also had a Python half. We haven't re-checked it.
 
 **One corpus.** These are popular open-source projects. Yours may have longer lists.

@@ -1,12 +1,12 @@
 ---
-title: "I Searched 1,199 Repos for Duplicate Queries and Found 8"
-pubDate: "2026-12-31"
+title: "We Searched 1,199 Repos for Duplicate Queries and Found 8"
+pubDate: "2027-01-01"
 heroImage: "../../assets/caching-detection-story.webp"
 author: "Ko-Hsin Liang"
 repo: "https://github.com/liangk/empirical-study"
-description: "In June I reported 1,247 cache opportunities. My own scan doesn't have them. I went back, found 8 duplicate queries, and a better place to look for more."
-excerpt: "An article I published in June said that the same query runs twice in the same request all the time. I've gone back to the data. The numbers aren't in it, and not one of the 12,009 findings is a query or a request that's sent twice. So I built a rule that looks for the real thing, in 1,199 repositories."
-lastmod: "2026-12-31"
+description: "In June I reported 1,247 cache opportunities. My own scan doesn't have them. We went back, found 8 duplicate queries, and a better place to look for more."
+excerpt: "An article I published in June said that the same query runs twice in the same request all the time. We've gone back to the data. The numbers aren't in it, and not one of the 12,009 findings is a query or a request that's sent twice. So we built a rule that looks for the real thing, in 1,199 repositories."
+lastmod: "2027-01-01"
 canonical_url: "https://stackinsight.dev/blog/caching-detection-story"
 twitter_card: "summary_large_image"
 twitter_site: "@stackinsightDev"
@@ -52,11 +52,11 @@ series: "Detector Application Reports"
 series_order: 11
 ---
 
-# I Searched 1,199 Repos for Duplicate Queries and Found 8
+# We Searched 1,199 Repos for Duplicate Queries and Found 8
 
-In June I wrote that I'd found [1,247 cache opportunities](/blog/cache-opportunities-empirical-study) in 311 Node.js repositories: the same function, request or query, run twice for one user request. I can't find those 1,247 in my data. The scan that I kept has 12,009 findings, and **not one of them is a request or a query that's sent twice**.
+In June I wrote that I'd found [1,247 cache opportunities](/blog/cache-opportunities-empirical-study) in 311 Node.js repositories: the same function, request or query, run twice for one user request. Those 1,247 aren't in my data. The scan that I kept has 12,009 findings, and **not one of them is a request or a query that's sent twice**.
 
-So I started again. I wrote a rule that looks for duplicate queries and nothing else, and ran it on 1,199 repositories, 103 of them applications with a database. It found eight that are real.
+So we started again. We wrote a rule that looks for duplicate queries and nothing else, and ran it on 1,199 repositories, 103 of them applications with a database. It found eight that are real.
 
 That's good news for most codebases. It also means that I'd been looking in the wrong place.
 
@@ -83,7 +83,7 @@ You don't need a cache for this. You need the variable one line further up. Infi
 
 ## What's Wrong with the June Article
 
-I scanned the same 311 repositories again, at the commits that were still on my disk. All 311 gave exactly the same findings. Then I compared them with what I'd published.
+We scanned the same 311 repositories again, at the commits that were still on my disk. All 311 gave exactly the same findings. Then we compared them with what I'd published.
 
 | I wrote | The scan has |
 |---|---:|
@@ -92,7 +92,7 @@ I scanned the same 311 repositories again, at the commits that were still on my 
 | 68 in Fastify, 54 in TypeORM | 50 and 33 |
 | "found in 72 Koa codebases" | Nothing about that |
 
-The published numbers come from a written summary. I took them over without checking them against the data, and I can't tell where they're from. One of them I can explain. I called `normalizeUrlArgument` the function that's repeated most, and it's a function in my own scanner.
+The published numbers come from a written summary. I took them over without checking them against the data, and we can't tell where they're from. One of them we can explain. I called `normalizeUrlArgument` the function that's repeated most, and it's a function in my own scanner.
 
 The 12,009 don't hold up any better:
 
@@ -108,7 +108,7 @@ And of those 231, 225 are small functions like `parseInt` and `encodeURIComponen
 
 ## 1. A query vs. a parseInt
 
-"The same work twice" sounds like waste. It depends on the work. I measured it in Node 22:
+"The same work twice" sounds like waste. It depends on the work. We measured it in Node 22:
 
 | | One call |
 |---|---:|
@@ -119,36 +119,36 @@ And of those 231, 225 are small functions like `parseInt` and `encodeURIComponen
 
 A microsecond is a millionth of a second. You can parse the same URL 1,000 times before it costs you as much as one request that never leaves the machine.
 
-In June I told you to memoize that first group, with a `Map` and `JSON.stringify(arg)` as the key. So I measured that as well. For `new URL`, the lookup takes 0.15 µs and saves 0.18. You'd add ten lines and a cache to look after, for three hundredths of a microsecond.
+In June I told you to memoize that first group, with a `Map` and `JSON.stringify(arg)` as the key. So we measured that as well. For `new URL`, the lookup takes 0.15 µs and saves 0.18. You'd add ten lines and a cache to look after, for three hundredths of a microsecond.
 
 Leave them alone. Look for the round trips.
 
 ## When Is a Second Query Waste?
 
-I wrote this down before I read any code. All four have to hold:
+We wrote this down before we read any code. All four have to hold:
 
 1. **Both run in one run.** Not two branches, and not a second try after the first one failed.
 2. **The answer is the same.** The same arguments, and nothing in between that could change it.
 3. **It costs something.** A round trip, a read from disk, or at least 0.1 ms.
 4. **It isn't on purpose.** Asking again after taking a lock is how you do it right.
 
-## 2. The code I knew vs. the code I didn't
+## 2. The code we knew vs. the code we didn't
 
-I built the rule on 51 applications from [the loops story](/blog/loops-detection-story). It reports the same read twice in one function if one run can reach both and nothing in between looks like a write. There it found nine. Six were real.
+We built the rule on 51 applications from [the loops story](/blog/loops-detection-story). It reports the same read twice in one function if one run can reach both and nothing in between looks like a write. There it found nine. Six were real.
 
-Then I ran it on code that I hadn't looked at. I'd set the bar beforehand: at least half of its findings real, or it doesn't run by default.
+Then we ran it on code that we hadn't looked at. We'd set the bar beforehand: at least half of its findings real, or it doesn't run by default.
 
 | | Repositories | Findings | Real |
 |---|---:|---:|---:|
-| Where I built it | 51 | 9 | 6 |
+| Where we built it | 51 | 9 | 6 |
 | Kept apart, first set | 1,096 | 6 | **0** |
 | Kept apart, second set | 52 | 13 | **2** |
 
-The first set was my mistake. It's mostly libraries and tools, and they don't have a database. So I wrote down 78 applications that do, and cloned the 52 that were left after checking.
+The first set was our mistake. It's mostly libraries and tools, and they don't have a database. So we wrote down 78 applications that do, and cloned the 52 that were left after checking.
 
-There it made 13 findings, and nine were tests. Tests ask the same thing twice all the time, to see what has changed. My rule knew `a.test.ts` and `a.spec.ts`. It didn't know `a.clienttest.tsx`, `a.integration.ts` or `conformance.ts`.
+There it made 13 findings, and nine were tests. Tests ask the same thing twice all the time, to see what has changed. Our rule knew `a.test.ts` and `a.spec.ts`. It didn't know `a.clienttest.tsx`, `a.integration.ts` or `conformance.ts`.
 
-Two of 13. If I'd only shown you the first row, it would have looked like a good rule.
+Two of 13. If we'd only shown you the first row, it would have looked like a good rule.
 
 ## 3. What the eight look like
 
@@ -169,23 +169,23 @@ const childCol = (await assocModel.getColumns(context))?.find((c) => c.column_na
 
 `getColumns` asks a cache first. With Redis that's still a round trip. Without it, it's a lookup in the same process, and costs next to nothing.
 
-Each of the eight costs one query. I'd fix them when I'm in the file anyway.
+Each of the eight costs one query. We'd fix them when we're in the file anyway.
 
 ## 4. One function vs. one request
 
 So inside a function, people keep the result. Eight in 1,199 repositories says that clearly enough.
 
-But my rule reads one function at a time. Think of a request that goes through a middleware that loads the user, a guard that loads the user to check a role, and a handler that loads the user. Each of the three is fine. You only see it when you follow the request, and no rule that reads one function will.
+But our rule reads one function at a time. Think of a request that goes through a middleware that loads the user, a guard that loads the user to check a role, and a handler that loads the user. Each of the three is fine. You only see it when you follow the request, and no rule that reads one function will.
 
-That's where I'd look now. And you don't need a scanner for it, because the running application knows.
+That's where we'd look now. And you don't need a scanner for it, because the running application knows.
 
 ## Rebuilding the Detector
 
 Code Evolution Lab, the scanner I maintain, had two caching rules. On those 51 applications version 1.8.0 made 10,688 findings with them.
 
-One reported a function called twice, if its name was `find`, `query` or `request`. `Array.find()` counts too, and that was 1,618 of them. It also took two different SQL statements for the same call. When I'd taken all of that out, 466 were left, and most of those were `DROP INDEX` in generated migrations. The other rule reported any request in a function called `handle` something, if the word "cache" wasn't near. I read a sample of 40. None was real, and for four I couldn't tell.
+One reported a function called twice, if its name was `find`, `query` or `request`. `Array.find()` counts too, and that was 1,618 of them. It also took two different SQL statements for the same call. When we'd taken all of that out, 466 were left, and most of those were `DROP INDEX` in generated migrations. The other rule reported any request in a function called `handle` something, if the word "cache" wasn't near. We read a sample of 40. None was real, and for four we couldn't tell.
 
-Both are gone. The new rule takes their place, but it doesn't run by default. I've taught it the test names and the writes that it had missed. I haven't scored it a third time. With those changes it reports three things in the 52 applications, and you can't call that a score.
+Both are gone. The new rule takes their place, but it doesn't run by default. We've taught it the test names and the writes that it had missed. We haven't scored it a third time. With those changes it reports three things in the 52 applications, and you can't call that a score.
 
 ## The Fix
 
@@ -215,7 +215,7 @@ app.use((req, res, next) => {
 });
 ```
 
-It prints a line like `GET /profile: 2x ["SELECT * FROM users WHERE id = $1",[1]]`, whichever functions the queries came from. I tried it with plain `pg` and with Knex. Anything that uses `pg` underneath should work the same way.
+It prints a line like `GET /profile: 2x ["SELECT * FROM users WHERE id = $1",[1]]`, whichever functions the queries came from. We tried it with plain `pg` and with Knex. Anything that uses `pg` underneath should work the same way.
 
 Use it on your own machine, and send **one request at a time**. With 15 at once it missed every duplicate that went through a full connection pool, because a query that waits for a connection loses track of its request.
 
@@ -243,7 +243,7 @@ Never make that `Map` global. That part of the June article still stands.
 
 **The scan and the times are measured. What's real was read by AI agents.** One agent read all 28 findings, and a second one read them without seeing the first labels. They agreed on real or not for 26 (Cohen's kappa 0.85). Both corrections by the second one were right.
 
-**And both of them were wrong once.** They'd called a ninth finding real, a list of secrets that Infisical looks up twice. The second lookup is in a branch for secrets that get a new name. While writing this, I looked at who calls the function, and nobody passes a new name. So it never runs.
+**And both of them were wrong once.** They'd called a ninth finding real, a list of secrets that Infisical looks up twice. The second lookup is in a branch for secrets that get a new name. While writing this, we looked at who calls the function, and nobody passes a new name. So it never runs.
 
 **Three of the eight depend on the installation.** Those are NocoDB's, with and without Redis.
 
@@ -260,7 +260,7 @@ You need 2.0 or later. Most likely it finds nothing. The counter above is the be
 ## Frequently Asked Questions
 
 **How do I find duplicate queries in a Node.js request?**
-Count them while the application runs. Wrap the query function of your database client, keep a counter per request in an `AsyncLocalStorage`, and print every query that ran more than once. A static scan only sees duplicates inside one function, and there I found eight in 1,199 repositories.
+Count them while the application runs. Wrap the query function of your database client, keep a counter per request in an `AsyncLocalStorage`, and print every query that ran more than once. A static scan only sees duplicates inside one function, and there we found eight in 1,199 repositories.
 
 **Should I memoize small functions like parseInt or new URL?**
 No. `new URL` takes 0.2 microseconds, and looking the result up in a `Map` with a JSON key takes 0.15. A cache pays off when the call leaves the process, or when it takes at least a tenth of a millisecond.
@@ -269,7 +269,7 @@ No. `new URL` takes 0.2 microseconds, and looking the result up in a `Map` with 
 Keeping a result only until the current request is done. The second function that needs it gets the first one's answer, and no other user ever sees it. It doesn't need Redis. A `Map` per request is enough.
 
 **When is it right to run the same query twice?**
-When something may have changed. After a write, after waiting for a lock, or when you poll until a job is done. My rule leaves those out where it can see them, and that's the hard part of it.
+When something may have changed. After a write, after waiting for a lock, or when you poll until a job is done. Our rule leaves those out where it can see them, and that's the hard part of it.
 
 ## Caveats
 

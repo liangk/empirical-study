@@ -1,12 +1,12 @@
 ---
 title: "My Layout Thrashing Benchmark Never Thrashed"
-pubDate: "2026-12-31"
+pubDate: "2027-01-01"
 heroImage: "../../assets/dom-layout-detection-story.webp"
 author: "Ko-Hsin Liang"
 repo: "https://github.com/liangk/empirical-study"
-description: "In May I said layout thrashing is 2.3x slower. Measured right, it's 74x at 1,000 elements. I read 82 loops that could do it, and 5 are worth fixing."
+description: "In May I said layout thrashing is 2.3x slower. Measured right, it's 74x at 1,000 elements. We read 82 loops that could do it, and 5 are worth fixing."
 excerpt: "The most famous DOM mistake got the most boring number in my study: 2.3 times slower. It should have made me suspicious. The benchmark wrote the same width back on every pass, so the browser had nothing to do. Done right, the same loop is 74 times slower. And in real projects it hardly ever matters."
-lastmod: "2026-12-31"
+lastmod: "2027-01-01"
 canonical_url: "https://stackinsight.dev/blog/dom-layout-detection-story"
 twitter_card: "summary_large_image"
 twitter_site: "@stackinsightDev"
@@ -55,11 +55,11 @@ series_order: 10
 
 # My Layout Thrashing Benchmark Never Thrashed
 
-In May I measured [layout thrashing](/blog/dom-manipulation-empirical-study), the best-known mistake you can make with the DOM, and told you it's 2.3 times slower than doing it right. I've measured it again. At 1,000 elements it's **74 times** slower, and at 5,000 it's 500 times.
+In May I measured [layout thrashing](/blog/dom-manipulation-empirical-study), the best-known mistake you can make with the DOM, and told you it's 2.3 times slower than doing it right. We've measured it again. At 1,000 elements it's **74 times** slower, and at 5,000 it's 500 times.
 
 The old benchmark had a bug. It wrote the same width back on every pass, so the browser had nothing to work out. However many passes it made, it did one layout.
 
-So it's far worse than I told you. It's also far rarer. I went back to the 2,789 findings of that study, and then read every loop in 147 repositories that could thrash. There are 82. Five are worth changing.
+So it's far worse than I told you. It's also far rarer. We went back to the 2,789 findings of that study, and then read every loop in 147 repositories that could thrash. There are 82. Five are worth changing.
 
 ---
 
@@ -91,7 +91,7 @@ for (let i = 0; i < n; i++) {
 
 I wrote it that way so that the box wouldn't grow. I didn't check what the browser did. It keeps count, so I could have.
 
-This time I counted, in Chromium 159:
+This time we counted, in Chromium 159:
 
 | | 100 elements | 1,000 | 5,000 | Layouts at 1,000 |
 |---|---:|---:|---:|---:|
@@ -107,7 +107,7 @@ The last row matters too. Reading costs nothing if nobody has changed anything.
 
 ## Re-running Study 08
 
-I scanned the same repositories at the commits of May, and got the same findings in all of them. (I wrote 275 repositories. 73 of my 300 were never found, and in seven the scanner crashed half way. So 220 were scanned to the end.)
+We scanned the same repositories at the commits of May, and got the same findings in all of them. (I wrote 275 repositories. 73 of my 300 were never found, and in seven the scanner crashed half way. So 220 were scanned to the end.)
 
 My article said that the scanner reports a read "after a style write inside a loop body". It doesn't. It reports any read, and never looks for the write.
 
@@ -122,14 +122,14 @@ And it's blind to the most common way to write the loop. It stops looking at the
 
 ## When Is a Loop Worth Changing?
 
-I wrote this down before I read any code. All four have to hold:
+We wrote this down before we read any code. All four have to hold:
 
 1. **It runs on a page**, on elements that are attached to it. Not a canvas, not a copy in memory.
 2. **The browser repeats the work.** Something in the loop reads the layout after something in it has changed the layout.
 3. **The number of passes can grow** past 100 or so. If it runs on every scroll event, 20 is enough.
 4. **The fix keeps the behaviour.**
 
-## What I Found
+## What We Found
 
 Of the 82 loops with a read and a write, in 147 repositories:
 
@@ -150,9 +150,9 @@ One `innerHTML +=` came on top of that, on a copy that isn't on the page.
 
 And the lists that do get long are mostly taken care of. Tables and editors in this set draw only the rows you can see. So you get 20 to 60 rows on the page, however many there are in the data.
 
-That's why I can't give you a rule for this. The code of a loop over ten buttons and of a loop over ten thousand rows is the same. You have to know your page.
+That's why we can't give you a rule for this. The code of a loop over ten buttons and of a loop over ten thousand rows is the same. You have to know your page.
 
-The best one that I found is in pdf.js, the PDF viewer in Firefox. When you drag the pages you've selected in the sidebar, [each one gets a placeholder](https://github.com/mozilla/pdf.js/blob/3b8f55603d3ed60e6a13f35416662ee9cf5d4812/web/pdf_thumbnail_viewer.js#L697-L705):
+The best one that we found is in pdf.js, the PDF viewer in Firefox. When you drag the pages you've selected in the sidebar, [each one gets a placeholder](https://github.com/mozilla/pdf.js/blob/3b8f55603d3ed60e6a13f35416662ee9cf5d4812/web/pdf_thumbnail_viewer.js#L697-L705):
 
 ```js
 for (const selected of this.#selectedPages) {
@@ -172,7 +172,7 @@ Small loops count when they run all the time. Highcharts Grid [measures each vis
 | Highcharts Grid, 60 rows | 1.8 ms | 0.8 ms |
 | Tabulator, 90 rows | 3.4 ms | 1.1 ms |
 
-I count these two as real, because you have 16 ms for a frame and they take one to three of them. But it's close. If someone told me it isn't worth a pull request, I wouldn't argue.
+We count these two as real, because you have 16 ms for a frame and they take one to three of them. But it's close. If someone told us it isn't worth a pull request, we wouldn't argue.
 
 Tabulator also shows that they know. When the same file draws the table for the first time, it inserts all the rows and measures them afterwards.
 
@@ -197,19 +197,19 @@ For 100 labels that's 4,400 layouts against 600, and 48 ms against 6. All five l
 
 In May I wrote: never use `innerHTML +=` in a loop, ever, for any reason. The cost is real. 1,000 elements take 256 ms, against 3 ms when you set `innerHTML` once.
 
-My scanner had found "innerHTML in a loop" 127 times. This time I looked at what's in those lines. 90 are in tests, examples and vendored files. **Of the other 37, none adds to `innerHTML`.** They set it, mostly on an element that was made on the same pass, and that's fine. Three of the 127 do add to it, in demo pages.
+My scanner had found "innerHTML in a loop" 127 times. This time we looked at what's in those lines. 90 are in tests, examples and vendored files. **Of the other 37, none adds to `innerHTML`.** They set it, mostly on an element that was made on the same pass, and that's fine. Three of the 127 do add to it, in demo pages.
 
-So I wrote a rule that finds the real thing, in `forEach` too, and ran it on 1,204 repositories. It found two. One builds [the rows of an on-screen keyboard](https://github.com/GitSquared/edex-ui/blob/04a00c4079908788b371c6ecdefff96d0d9950f8/src/classes/keyboard.class.js#L62), and a keyboard doesn't have many rows.
+So we wrote a rule that finds the real thing, in `forEach` too, and ran it on 1,204 repositories. It found two. One builds [the rows of an on-screen keyboard](https://github.com/GitSquared/edex-ui/blob/04a00c4079908788b371c6ecdefff96d0d9950f8/src/classes/keyboard.class.js#L62), and a keyboard doesn't have many rows.
 
 You can stop looking for this one.
 
 ## Rebuilding the Detector
 
-Code Evolution Lab, the scanner I maintain, had three DOM rules in version 1.8.0. One reported `appendChild` in a loop, although my own benchmark had shown that it costs nothing extra. It even reported the loop that fills a `DocumentFragment`, which was its own advice. One reported `innerHTML` when a variable was called `data` or `value`, as a security problem. I read 28 of those, and two were real. The third reported `document.write`, and both of its findings were fine.
+Code Evolution Lab, the scanner I maintain, had three DOM rules in version 1.8.0. One reported `appendChild` in a loop, although my own benchmark had shown that it costs nothing extra. It even reported the loop that fills a `DocumentFragment`, which was its own advice. One reported `innerHTML` when a variable was called `data` or `value`, as a security problem. We read 28 of those, and two were real. The third reported `document.write`, and both of its findings were fine.
 
-All three are gone. In their place is the rule for `innerHTML +=`. I'd set the bar before scoring: at least half of its findings real. With zero of two it doesn't run by default.
+All three are gone. In their place is the rule for `innerHTML +=`. We'd set the bar before scoring: at least half of its findings real. With zero of two it doesn't run by default.
 
-There's no rule for layout thrashing. I could have written one that finds these loops. It would have been wrong 15 times out of 16.
+There's no rule for layout thrashing. We could have written one that finds these loops. It would have been wrong 15 times out of 16.
 
 ## The Fix
 
@@ -257,11 +257,11 @@ Which one of the first two is ahead changes from run to run. A class is about tw
 
 ## Can You Trust These Numbers?
 
-**The times are measured. The rest was read by AI agents.** One agent read the 82 loops and decided which are worth changing. A second one read 31 of them and the two `innerHTML` findings, without seeing the first labels. They agreed on real or not for 29 of 33 (Cohen's kappa 0.53). That's not great. Most of the disagreement was about how many passes there can be. I settled those four from the code, or by measuring.
+**The times are measured. The rest was read by AI agents.** One agent read the 82 loops and decided which are worth changing. A second one read 31 of them and the two `innerHTML` findings, without seeing the first labels. They agreed on real or not for 29 of 33 (Cohen's kappa 0.53). That's not great. Most of the disagreement was about how many passes there can be. Those four were settled from the code, or by measuring.
 
-**The four "before and after" times are from small copies**, with made-up content. I didn't change pdf.js and measure it.
+**The four "before and after" times are from small copies**, with made-up content. We didn't change pdf.js and measure it.
 
-**It's one browser**, Chromium 159, without a window, on a server. I haven't measured Firefox or Safari. The number of layouts doesn't depend on the machine, but the milliseconds do.
+**It's one browser**, Chromium 159, without a window, on a server. We haven't measured Firefox or Safari. The number of layouts doesn't depend on the machine, but the milliseconds do.
 
 ## Running This Yourself
 
@@ -281,17 +281,17 @@ You need 2.0 or later. Expect it to find nothing.
 Code that reads a size such as `offsetHeight` and changes the layout in turn, so that the browser has to compute the layout for every read. In Chromium 1,000 elements take 214 ms this way, and 2.9 ms when all reads come first.
 
 **Does reading offsetHeight cause a reflow?**
-Only if something has changed since the last layout. I read it 1,000 times with nothing changed, and that took 0.3 ms and caused no layout. The same read after a write forces one.
+Only if something has changed since the last layout. We read it 1,000 times with nothing changed, and that took 0.3 ms and caused no layout. The same read after a write forces one.
 
 **Is appendChild in a loop slow?**
-No. The browser computes the layout once, after your loop. In my measurements 1,000 `appendChild` calls and a `DocumentFragment` both took 3 to 5 ms. It only gets slow if you measure something after each one.
+No. The browser computes the layout once, after your loop. In our measurements 1,000 `appendChild` calls and a `DocumentFragment` both took 3 to 5 ms. It only gets slow if you measure something after each one.
 
 **Is innerHTML += really that bad?**
 Yes, on long lists. It turns everything into text and parses it again on each pass, so 1,000 elements take 256 ms and 5,000 take 7 seconds. `insertAdjacentHTML('beforeend', html)` does the same without touching what's there, in 3.4 ms for 1,000.
 
 ## Caveats
 
-**I read loops, not components.** If React or Vue draws a list and every item measures itself in an effect, there's no loop in the code, and I didn't see it. That may be where layout thrashing lives today.
+**We read loops, not components.** If React or Vue draws a list and every item measures itself in an effect, there's no loop in the code, and we didn't see it. That may be where layout thrashing lives today.
 
 **A read in one function and a write in another** that take turns are missed too, if one calls the other from a loop.
 

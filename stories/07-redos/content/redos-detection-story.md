@@ -1,12 +1,12 @@
 ---
 title: "My ReDoS Scanner Was Counting Pipe Characters"
-pubDate: "2026-12-31"
+pubDate: "2027-01-01"
 heroImage: "../../assets/redos-detection-story.webp"
 author: "Ko-Hsin Liang"
 repo: "https://github.com/liangk/empirical-study"
-description: "I tested all 127,588 regexes in 313 JavaScript repositories for ReDoS. About 5% hang, and my old scanner missed most of them. See which patterns to fix."
-excerpt: "In May I reported 9,528 potential ReDoS patterns. My detector was flagging any group with a pipe in it. So I ran every regex in the same repositories, and found out which ones hang, and that four of the six safe versions I recommended hang too."
-lastmod: "2026-12-31"
+description: "We tested all 127,588 regexes in 313 JavaScript repositories for ReDoS. About 5% hang, and my old scanner missed most of them. See which patterns to fix."
+excerpt: "In May I reported 9,528 potential ReDoS patterns. My detector was flagging any group with a pipe in it. So we ran every regex in the same repositories, and found out which ones hang, and that four of the six safe versions I recommended hang too."
+lastmod: "2027-01-01"
 canonical_url: "https://stackinsight.dev/blog/redos-detection-story"
 twitter_card: "summary_large_image"
 twitter_site: "@stackinsightDev"
@@ -55,7 +55,7 @@ series_order: 7
 
 # My ReDoS Scanner Was Counting Pipe Characters
 
-ReDoS is a regex that takes seconds, or years, to say no to the wrong input. In May I scanned popular JavaScript repositories for it and reported 9,528 potential cases. I've now gone back to the same commits and run every regex in them, all 127,588. About 5% can be made to hang.
+ReDoS is a regex that takes seconds, or years, to say no to the wrong input. In May I scanned popular JavaScript repositories for it and reported 9,528 potential cases. We've now gone back to the same commits and run every regex in them, all 127,588. About 5% can be made to hang.
 
 My scanner wasn't finding those. It was flagging any group with a `|` in it. Of the regexes it points at in product code, 7.8% hang. Pick regexes at random and you get 5.1%.
 
@@ -77,7 +77,7 @@ Node.js runs your JavaScript on one thread, and a regex can't be interrupted fro
 
 ## 1. A pipe vs. a loop
 
-I ran the May detector, unchanged, on patterns where I know the answer.
+We ran the May detector, unchanged, on patterns where we know the answer.
 
 | Regex | Hangs | Reported |
 |---|---|---|
@@ -92,13 +92,13 @@ It reports a choice between two words and stays quiet about the textbook case. T
 
 The article did have a warning sign. I'd also tested every finding with a long input, and got 0 timeouts out of 9,528. I called that the most important finding and explained it. The real explanation is that the test compiled the name of the check. It ran `/overlapping_alternatives/` 9,516 times.
 
-A zero that clean deserved a control: one regex I knew would hang. This time I had one, and it paid off on the first day. A mistake in my new test made all 4,132 runs end in an error, which would have read as "nothing hangs".
+A zero that clean deserved a control: one regex we knew would hang. This time we had one, and it paid off on the first day. A mistake in our new test made all 4,132 runs end in an error, which would have read as "nothing hangs".
 
 So how many do?
 
-## What I Found
+## What We Found
 
-I collected every regex in the 313 repositories (the 329 I published included 16 repeats). For each one, [recheck](https://www.npmjs.com/package/recheck) looked for a text that attacks it. Then I ran that text in V8, the engine inside Node. A regex counts as hanging if it takes over one second on 100,000 characters or fewer. That's about the size of the largest JSON body Express accepts by default.
+We collected every regex in the 313 repositories (the 329 I published included 16 repeats). For each one, [recheck](https://www.npmjs.com/package/recheck) looked for a text that attacks it. Then we ran that text in V8, the engine inside Node. A regex counts as hanging if it takes over one second on 100,000 characters or fewer. That's about the size of the largest JSON body Express accepts by default.
 
 | | All | Product code |
 |---|---:|---:|
@@ -114,7 +114,7 @@ One regex in twenty sounds bad. But they're not all the same kind of slow.
 
 ## 2. Doubling vs. squaring
 
-There are two ways to hang. I timed one of each.
+There are two ways to hang. We timed one of each.
 
 | Exponential: `/(a\|a)*$/` | Time | Polynomial: `/\s+$/` | Time |
 |---|---:|---|---:|
@@ -152,13 +152,13 @@ Four of the six hang at 100,000 characters. They're far better than what they re
 
 The last column is worse. `/^token+end$/` doesn't repeat the word, it repeats the `n`. It rejects `tokentokenend`, which the original accepts, and accepts `tokennnend`, which the original rejects. Its perfect time came from an input it doesn't even match.
 
-A slow regex shows up in a profiler. A regex that quietly started accepting something else shows up in a bug report, months later. That's the risk in every ReDoS fix, and it nearly caught me again.
+A slow regex shows up in a profiler. A regex that quietly started accepting something else shows up in a bug report, months later. That's the risk in every ReDoS fix, and it nearly caught us.
 
 ## 4. A fix that looked right vs. one that is
 
-I wanted the scanner to suggest a rewrite. It makes small edits to the regex, dozens of them, and keeps one that's fast and matches the same. To check "matches the same", I compared old and new on generated texts. One run covered 22 million, with no difference anywhere.
+We wanted the scanner to suggest a rewrite. It makes small edits to the regex, dozens of them, and keeps one that's fast and matches the same. To check "matches the same", we compared old and new on generated texts. One run covered 22 million, with no difference anywhere.
 
-Then I tried it on my own May example. For `/(a{1,100})*b/` it suggested `/(a{1,100})?b/`.
+Then we tried it on my own May example. For `/(a{1,100})*b/` it suggested `/(a{1,100})?b/`.
 
 That's wrong. The two agree up to 100 `a`s and part ways at 101, because the original can start a second group and the new one can't. None of the 22 million texts had a run that long. The generator and the check drew their texts from the same place, so they were blind to the same thing.
 
@@ -170,7 +170,7 @@ What a group captures can't be proved this way, so that part is still tested on 
 
 The rules now ask the question I should have asked in May: does this hang? They parse the regex, look for two ways to read the same text, build that text, and count the steps a small matcher takes on it. They never run the regex, so a scan can't hang on what it's scanning.
 
-I ran both versions over the 18,081 files that contain a regex.
+We ran both versions over the 18,081 files that contain a regex.
 
 | `redos/dangerous-pattern` | 1.7.0 | Rebuilt |
 |---|---:|---:|
@@ -216,13 +216,13 @@ if (input.length > 1000) return false;
 
 ## Can You Trust These Numbers?
 
-**"Hangs" isn't "vulnerable".** A regex that only reads your own config file can hang and hurt nobody but you. I planned to label which of the 1,930 an attacker can reach, and I dropped it. I do that kind of reading with an AI assistant, and its safety rules stop it from tracing how to attack named projects. So I don't know how many are real vulnerabilities, and nothing here should be read as a count of them.
+**"Hangs" isn't "vulnerable".** A regex that only reads your own config file can hang and hurt nobody but you. We planned to label which of the 1,930 an attacker can reach, and we dropped it. That kind of reading was done by an AI assistant, and its safety rules stop it from tracing how to attack named projects. So we don't know how many are real vulnerabilities, and nothing here should be read as a count of them.
 
 **That's also why no project is named.** A regex that hangs might be a hole somebody can use. The counts are public and the list isn't.
 
 **The second line was drawn on one machine.** A regex just under a second here may be over it on yours. 100 distinct ones missed by less than 0.2 seconds.
 
-**5% is a floor.** `recheck` offers one attack per regex. If that one was fast, another might not be. And 5,844 regexes are built from variables, so I couldn't test them.
+**5% is a floor.** `recheck` offers one attack per regex. If that one was fast, another might not be. And 5,844 regexes are built from variables, so we couldn't test them.
 
 ## Running This Yourself
 
@@ -254,7 +254,7 @@ Not on the main thread. An `AbortController` or `setTimeout` can't fire while th
 
 **They miss some.** Regexes built at runtime, request data that passes through a function, and slow loops over longer pieces are all out of reach. A clean scan means nothing obvious was found.
 
-**`critical` never fired.** The scanner found no exponential regex applied to request data in these repositories, so only my own tests cover that case.
+**`critical` never fired.** The scanner found no exponential regex applied to request data in these repositories, so only our own tests cover that case.
 
 **Most polynomial rewrites are still quadratic.** They take a second at an estimated 10,000 to 32,000 characters instead of 2,000 or fewer. The suggestion tells you that, and a length limit is still a good idea.
 
